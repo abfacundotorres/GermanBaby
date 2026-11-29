@@ -363,137 +363,13 @@ vortäuschen|simular|Er wollte Krankheit vortäuschen.|Quería simular una enfer
 wahren|preservar|Wir wollen den Frieden wahren.|Queremos preservar la paz.
 zulassen|permitir / admitir|Das dürfen wir nicht zulassen.|Eso no lo podemos permitir.
 zurücktreten|renunciar (a un cargo)|Der Minister muss zurücktreten.|El ministro tiene que renunciar.
-die Rezession|la recesión|Die Rezession dauert schon lange.|La recesión ya dura mucho.
-der Export|la exportación|Der Export steigt.|La exportación sube.
-der Import|la importación|Der Import wird teurer.|La importación se encarece.
-der Handel|el comercio|Der Handel zwischen den Ländern wächst.|El comercio entre los países crece.
-die Investition|la inversión|Die Investition lohnt sich.|La inversión vale la pena.
-der Investor|el inversor|Der Investor will mehr Gewinn.|El inversor quiere más ganancias.
-das Kapital|el capital|Das Kapital ist knapp.|El capital es escaso.
-die Abgabe|el tributo / la entrega|Die Abgabe ist am Freitag.|La entrega es el viernes.
-die Altersvorsorge|la previsión para la vejez|Die Altersvorsorge wird wichtiger.|La previsión para la vejez se vuelve más importante.
-das Defizit|el déficit|Das Defizit wächst.|El déficit crece.
-die Subvention|el subsidio|Die Subvention läuft aus.|El subsidio termina.
-der Konzern|el grupo empresarial|Der Konzern hat tausend Mitarbeiter.|El grupo empresarial tiene mil empleados.
-der Mittelstand|las pymes|Der Mittelstand ist sehr wichtig.|Las pymes son muy importantes.
-die Gründung|la fundación|Die Gründung war im Jahr zweitausend.|La fundación fue en el año dos mil.
-die Insolvenz|la quiebra|Die Firma meldet Insolvenz an.|La empresa se declara en quiebra.
-der Gläubiger|el acreedor|Der Gläubiger will sein Geld.|El acreedor quiere su plata.
-der Schuldner|el deudor|Der Schuldner kann nicht zahlen.|El deudor no puede pagar.
-die Preissteigerung|el aumento de precios|Die Preissteigerung betrifft alle.|El aumento de precios afecta a todos.
-die Produktion|la producción|Die Produktion läuft wieder.|La producción vuelve a funcionar.
-der Hersteller|el fabricante|Der Hersteller gibt zwei Jahre Garantie.|El fabricante da dos años de garantía.
-der Lieferant|el proveedor|Der Lieferant kommt am Montag.|El proveedor viene el lunes.
-die Lohnerhöhung|el aumento de sueldo|Die Lohnerhöhung beträgt drei Prozent.|El aumento de sueldo es del tres por ciento.
-der Tarif|la tarifa / el convenio|Der Tarif gilt für alle.|El convenio vale para todos.
-der Arbeitnehmer|el empleado|Die Arbeitnehmer fordern mehr Lohn.|Los empleados exigen más sueldo.
-der Richter|el juez|Der Richter entscheidet morgen.|El juez decide mañana.
-der Staatsanwalt|el fiscal|Der Staatsanwalt prüft den Fall.|El fiscal revisa el caso.
-der Prozess|el juicio / el proceso|Der Prozess dauert schon ein Jahr.|El juicio ya dura un año.
-das Verfahren|el procedimiento|Das Verfahren ist eingestellt.|El procedimiento fue archivado.
-die Verfassung|la constitución|Die Verfassung schützt die Rechte.|La constitución protege los derechos.
-das Grundgesetz|la Ley Fundamental|Das Grundgesetz gilt seit neunzehnhundertneunundvierzig.|La Ley Fundamental rige desde 1949.
-die Bundesregierung|el gobierno federal|Die Bundesregierung plant eine Reform.|El gobierno federal planea una reforma.
-der Minister|el ministro|Der Minister spricht im Fernsehen.|El ministro habla en la televisión.
-das Parlament|el parlamento|Das Parlament stimmt morgen ab.|El parlamento vota mañana.
-die Verwaltung|la administración|Die Verwaltung ist langsam.|La administración es lenta.
-die Gesetzgebung|la legislación|Die Gesetzgebung ändert sich.|La legislación cambia.
-die Verordnung|el decreto / la ordenanza|Die Verordnung tritt morgen in Kraft.|El decreto entra en vigor mañana.
-die Richtlinie|la directriz|Die Richtlinie ist klar.|La directriz es clara.
-das Asyl|el asilo|Er hat Asyl beantragt.|Solicitó asilo.
-die Staatsangehörigkeit|la nacionalidad|Meine Staatsangehörigkeit ist argentinisch.|Mi nacionalidad es argentina.
-die Außenpolitik|la política exterior|Die Außenpolitik ist wichtig.|La política exterior es importante.
-der Konflikt|el conflicto|Der Konflikt dauert schon lange.|El conflicto ya dura mucho.
-die Sanktion|la sanción|Die Sanktionen wirken.|Las sanciones surten efecto.
-das Bündnis|la alianza|Das Bündnis ist stark.|La alianza es fuerte.
 die Europäische Union|la Unión Europea|Die Europäische Union hat viele Mitglieder.|La Unión Europea tiene muchos miembros.
-die Entwicklungshilfe|la ayuda al desarrollo|Die Entwicklungshilfe ist umstritten.|La ayuda al desarrollo es polémica.
-die Therapie|la terapia|Die Therapie dauert sechs Monate.|La terapia dura seis meses.
-die Infektion|la infección|Die Infektion ist nicht gefährlich.|La infección no es peligrosa.
-die Epidemie|la epidemia|Die Epidemie breitet sich aus.|La epidemia se extiende.
-die Pandemie|la pandemia|Die Pandemie hat alles verändert.|La pandemia cambió todo.
-das Immunsystem|el sistema inmune|Das Immunsystem schützt den Körper.|El sistema inmune protege el cuerpo.
-die Dosis|la dosis|Die Dosis ist zu hoch.|La dosis es demasiado alta.
-die Sucht|la adicción|Die Sucht ist eine Krankheit.|La adicción es una enfermedad.
-die Abhängigkeit|la dependencia|Die Abhängigkeit ist groß.|La dependencia es grande.
-die Depression|la depresión|Die Depression ist behandelbar.|La depresión se puede tratar.
-die Psychotherapie|la psicoterapia|Die Psychotherapie hilft ihm.|La psicoterapia lo ayuda.
-das Gesundheitswesen|el sistema de salud|Das Gesundheitswesen ist teuer.|El sistema de salud es caro.
-die Wissenschaft|la ciencia|Die Wissenschaft macht Fortschritte.|La ciencia hace progresos.
-die Theorie|la teoría|Die Theorie ist interessant.|La teoría es interesante.
-die These|la tesis|Die These ist umstritten.|La tesis es polémica.
-das Experiment|el experimento|Das Experiment war erfolgreich.|El experimento fue exitoso.
-die Auswertung|la evaluación (de datos)|Die Auswertung dauert eine Woche.|La evaluación lleva una semana.
-die Stichprobe|la muestra|Die Stichprobe ist zu klein.|La muestra es demasiado chica.
-die Innovation|la innovación|Innovation ist wichtig.|La innovación es importante.
-das Patent|la patente|Das Patent gehört der Firma.|La patente es de la empresa.
-die Automatisierung|la automatización|Die Automatisierung spart Zeit.|La automatización ahorra tiempo.
-der Roboter|el robot|Der Roboter arbeitet nachts.|El robot trabaja de noche.
-die Plattform|la plataforma|Die Plattform ist kostenlos.|La plataforma es gratis.
-die Artenvielfalt|la biodiversidad|Die Artenvielfalt ist bedroht.|La biodiversidad está amenazada.
-das Ökosystem|el ecosistema|Das Ökosystem ist empfindlich.|El ecosistema es delicado.
-die Abholzung|la tala|Die Abholzung zerstört den Wald.|La tala destruye el bosque.
-die Erderwärmung|el calentamiento global|Die Erderwärmung schreitet voran.|El calentamiento global avanza.
-der Treibhauseffekt|el efecto invernadero|Der Treibhauseffekt wird stärker.|El efecto invernadero se intensifica.
-die Windkraft|la energía eólica|Die Windkraft wird ausgebaut.|La energía eólica se amplía.
-die Solarenergie|la energía solar|Die Solarenergie ist sauber.|La energía solar es limpia.
-die Kernenergie|la energía nuclear|Die Kernenergie ist umstritten.|La energía nuclear es polémica.
-die Kohle|el carbón|Die Kohle verschmutzt die Luft.|El carbón contamina el aire.
-das Erdöl|el petróleo|Das Erdöl wird knapp.|El petróleo se vuelve escaso.
-der Rohstoff|la materia prima|Der Rohstoff ist teuer.|La materia prima es cara.
-der Naturschutz|la protección de la naturaleza|Der Naturschutz ist wichtig.|La protección de la naturaleza es importante.
-das Hochwasser|la crecida|Das Hochwasser steigt.|La crecida sube.
-der Sturm|la tormenta (viento)|Der Sturm hat Bäume umgeworfen.|La tormenta derribó árboles.
-die Hitzewelle|la ola de calor|Die Hitzewelle dauert eine Woche.|La ola de calor dura una semana.
-der Gletscher|el glaciar|Der Gletscher schmilzt.|El glaciar se derrite.
-die Trockenheit|la sequedad|Die Trockenheit schadet den Feldern.|La sequedad daña los campos.
-die Kunst|el arte|Die Kunst ist mein Hobby.|El arte es mi pasatiempo.
-das Kunstwerk|la obra de arte|Das Kunstwerk ist sehr wertvoll.|La obra de arte es muy valiosa.
-die Skulptur|la escultura|Die Skulptur steht im Park.|La escultura está en el parque.
-die Literatur|la literatura|Ich interessiere mich für Literatur.|Me interesa la literatura.
-der Autor|el autor|Der Autor liest aus seinem Buch.|El autor lee de su libro.
-der Schriftsteller|el escritor|Der Schriftsteller lebt in Wien.|El escritor vive en Viena.
-das Gedicht|el poema|Das Gedicht ist sehr kurz.|El poema es muy corto.
-die Übersetzung|la traducción|Die Übersetzung ist gut gelungen.|La traducción salió muy bien.
-das Publikum|el público|Das Publikum klatscht.|El público aplaude.
-der Zuschauer|el espectador|Die Zuschauer sind begeistert.|Los espectadores están entusiasmados.
-der Leser|el lector|Der Leser muss mitdenken.|El lector tiene que pensar.
-die Rezension|la reseña (crítica)|Die Rezension ist positiv.|La reseña es positiva.
-die Zeitschrift|la revista|Die Zeitschrift erscheint monatlich.|La revista sale mensualmente.
-die Redaktion|la redacción|Die Redaktion sucht neue Leute.|La redacción busca gente nueva.
-der Journalist|el periodista|Der Journalist schreibt über Politik.|El periodista escribe sobre política.
-die Reportage|el reportaje|Die Reportage ist sehr spannend.|El reportaje es muy atrapante.
-der Kommentar|el comentario|Der Kommentar ist kritisch.|El comentario es crítico.
-die Überschrift|el título (de un texto)|Die Überschrift ist zu lang.|El título es demasiado largo.
-das Urheberrecht|el derecho de autor|Das Urheberrecht schützt Autoren.|El derecho de autor protege a los autores.
-die Persönlichkeit|la personalidad|Sie hat eine starke Persönlichkeit.|Tiene una personalidad fuerte.
-das Bedürfnis|la necesidad|Jeder hat andere Bedürfnisse.|Cada uno tiene necesidades distintas.
-die Motivation|la motivación|Die Motivation fehlt mir.|Me falta motivación.
-das Klischee|el cliché|Das ist ein Klischee.|Eso es un cliché.
-die Erziehung|la crianza / la educación|Die Erziehung beginnt zu Hause.|La crianza empieza en casa.
-der Erwachsene|el adulto|Die Erwachsenen reden zu viel.|Los adultos hablan demasiado.
-die Generation|la generación|Die junge Generation denkt anders.|La generación joven piensa distinto.
-die Gleichstellung|la igualdad (de género)|Die Gleichstellung ist ein Ziel.|La igualdad es una meta.
-die Diskriminierung|la discriminación|Diskriminierung ist verboten.|La discriminación está prohibida.
-die Toleranz|la tolerancia|Toleranz ist wichtig.|La tolerancia es importante.
-die Einsamkeit|la soledad|Die Einsamkeit kann krank machen.|La soledad puede enfermar.
-die Solidarität|la solidaridad|Wir brauchen mehr Solidarität.|Necesitamos más solidaridad.
-die Gerechtigkeit|la justicia|Gerechtigkeit ist schwer zu messen.|La justicia es difícil de medir.
-das Selbstvertrauen|la autoconfianza|Sein Selbstvertrauen wächst.|Su autoconfianza crece.
-das Gemeinwohl|el bien común|Das Gemeinwohl steht an erster Stelle.|El bien común está primero.
 die Armutsgrenze|la línea de pobreza|Viele leben unter der Armutsgrenze.|Muchos viven bajo la línea de pobreza.
 die Lebensbedingungen|las condiciones de vida|Die Lebensbedingungen verbessern sich.|Las condiciones de vida mejoran.
 der Mangel|la falta / la escasez|Es herrscht Mangel an Fachkräften.|Hay escasez de personal calificado.
 der Überfluss|la abundancia|Wir leben im Überfluss.|Vivimos en la abundancia.
 der Verzicht|la renuncia|Der Verzicht fällt schwer.|Renunciar cuesta.
 der Fortbestand|la continuidad|Der Fortbestand der Firma ist gesichert.|La continuidad de la empresa está asegurada.
-die Anschaffung|la adquisición|Die Anschaffung kostet viel.|La adquisición cuesta mucho.
-die Ausgabe|el gasto / la edición|Die Ausgaben steigen.|Los gastos suben.
-das Budget|el presupuesto|Das Budget ist knapp.|El presupuesto es ajustado.
-die Prognose|el pronóstico|Die Prognose ist optimistisch.|El pronóstico es optimista.
-die Konjunktur|la coyuntura económica|Die Konjunktur ist schwach.|La coyuntura económica es débil.
-der Standort|la ubicación (empresarial)|Der Standort ist günstig.|La ubicación es conveniente.
-das Wachstum|el crecimiento|Das Wachstum ist gering.|El crecimiento es bajo.
 bereitwillig|dispuesto / de buena gana|Er hilft bereitwillig.|Ayuda de buena gana.
 dringlich|apremiante|Das Problem ist dringlich.|El problema es apremiante.
 einschlägig|pertinente|Er hat einschlägige Erfahrung.|Tiene experiencia pertinente.
@@ -972,9 +848,7 @@ die Beschäftigung|la ocupación|Die Beschäftigung gefällt mir.|La ocupación 
 die Beschreibung|la descripción|Die Beschreibung ist genau.|La descripción es exacta.
 der Besitz|la propiedad|Das Haus ist in meinem Besitz.|La casa es de mi propiedad.
 der Besitzer|el dueño|Der Besitzer wohnt nebenan.|El dueño vive al lado.
-die Besserung|la mejoría|Gute Besserung!|¡Que te mejores!
 die Bestätigung|la confirmación|Die Bestätigung kommt per Mail.|La confirmación llega por mail.
-die Betreuung|la atención / el cuidado|Die Betreuung ist gut.|La atención es buena.
 der Bewerber|el postulante|Der Bewerber ist pünktlich.|El postulante es puntual.
 der Bezug|la referencia / la relación|Ich nehme Bezug auf Ihren Brief.|Me remito a su carta.
 der Blickwinkel|el ángulo / el punto de vista|Das ist ein neuer Blickwinkel.|Es un ángulo nuevo.
@@ -986,7 +860,6 @@ die Dauer|la duración|Die Dauer beträgt zwei Stunden.|La duración es de dos h
 der Defekt|la falla|Der Defekt ist klein.|La falla es chica.
 die Dienstleistung|el servicio (prestación)|Die Dienstleistung ist teuer.|El servicio es caro.
 die Disziplin|la disciplina|Dafür braucht man Disziplin.|Para eso se necesita disciplina.
-die Dokumentation|la documentación|Die Dokumentation ist vollständig.|La documentación está completa.
 das Eigentum|la propiedad (bien)|Das ist mein Eigentum.|Es de mi propiedad.
 die Eile|la prisa|Ich habe keine Eile.|No tengo apuro.
 die Einführung|la introducción|Die Einführung ist kurz.|La introducción es corta.
@@ -1001,7 +874,6 @@ die Enge|la estrechez|Die Enge stört mich.|La estrechez me molesta.
 die Entlassung|el despido|Die Entlassung kam plötzlich.|El despido llegó de golpe.
 die Entstehung|el surgimiento / el origen|Die Entstehung ist unklar.|El origen no está claro.
 die Erfüllung|el cumplimiento|Die Erfüllung ist wichtig.|El cumplimiento es importante.
-die Erkrankung|la enfermedad|Die Erkrankung ist selten.|La enfermedad es rara.
 die Ermäßigung|el descuento / la tarifa reducida|Es gibt eine Ermäßigung für Studenten.|Hay una tarifa reducida para estudiantes.
 die Eröffnung|la inauguración|Die Eröffnung ist am Samstag.|La inauguración es el sábado.
 die Erwähnung|la mención|Die Erwähnung war kurz.|La mención fue breve.
@@ -1124,19 +996,16 @@ die Chance|la oportunidad|Jeder verdient eine zweite Chance.|Todos merecen una s
 die Dringlichkeit|la urgencia|Die Dringlichkeit des Problems ist klar.|La urgencia del problema es evidente.
 die Effizienz|la eficiencia|Die Effizienz der Abläufe soll steigen.|La eficiencia de los procesos debe aumentar.
 die Eigenverantwortung|la responsabilidad propia|Wir setzen auf Eigenverantwortung.|Apostamos a la responsabilidad individual.
-die Einbürgerung|la naturalización|Die Einbürgerung dauert mehrere Monate.|La naturalización lleva varios meses.
 die Einmischung|la intromisión|Wir lehnen jede Einmischung ab.|Rechazamos cualquier intromisión.
 die Entlastung|el alivio|Die Steuerreform bringt eine Entlastung.|La reforma tributaria trae un alivio.
 die Entscheidungsfreiheit|la libertad de decisión|Jeder hat Entscheidungsfreiheit.|Todos tienen libertad de decisión.
 die Erwerbstätigkeit|la actividad laboral|Die Erwerbstätigkeit der Frauen nimmt zu.|La actividad laboral de las mujeres aumenta.
-die Forschung|la investigación|Die Forschung braucht mehr Geld.|La investigación necesita más dinero.
 die Gefährdung|el peligro|Es besteht keine Gefährdung der Gesundheit.|No hay peligro para la salud.
 die Gewaltfreiheit|la no violencia|Der Protest setzte auf Gewaltfreiheit.|La protesta apostó por la no violencia.
 die Handlungsfähigkeit|la capacidad de acción|Die Handlungsfähigkeit der Regierung ist begrenzt.|La capacidad de acción del gobierno es limitada.
 die Hervorhebung|el realce|Die Hervorhebung wichtiger Stellen hilft beim Lernen.|Resaltar pasajes importantes ayuda a aprender.
 die Hintergrundinformation|la información de contexto|Der Artikel liefert viel Hintergrundinformation.|El artículo da mucha información de contexto.
 die Infrastruktur|la infraestructura|Die Infrastruktur auf dem Land ist schwach.|La infraestructura en el campo es débil.
-die Integration|la integración|Sprache ist der Schlüssel zur Integration.|El idioma es la clave de la integración.
 die Interpretation|la interpretación|Das Gedicht erlaubt mehrere Interpretationen.|El poema admite varias interpretaciones.
 die Kernaussage|el mensaje central|Die Kernaussage des Textes ist einfach.|El mensaje central del texto es simple.
 die Klarstellung|la aclaración|Eine Klarstellung ist nötig.|Hace falta una aclaración.
@@ -1144,13 +1013,10 @@ die Kompetenz|la competencia|Soziale Kompetenz ist im Beruf wichtig.|La competen
 die Lebensgrundlage|la base de subsistencia|Das Meer ist ihre Lebensgrundlage.|El mar es su base de subsistencia.
 die Lehre|la enseñanza / la doctrina|Aus der Krise ziehen wir eine Lehre.|De la crisis sacamos una enseñanza.
 die Mehrwertsteuer|el IVA|Die Mehrwertsteuer wurde erhöht.|Se subió el IVA.
-die Migration|la migración|Migration prägt die Geschichte Europas.|La migración marca la historia de Europa.
 die Mitverantwortung|la corresponsabilidad|Wir tragen Mitverantwortung für das Ergebnis.|Tenemos corresponsabilidad por el resultado.
 die Nachfolge|la sucesión|Die Nachfolge in der Firma ist geregelt.|La sucesión en la empresa está resuelta.
-die Nachhaltigkeit|la sostenibilidad|Nachhaltigkeit ist ein wichtiges Ziel.|La sostenibilidad es un objetivo importante.
 die Normalität|la normalidad|Langsam kehrt Normalität zurück.|De a poco vuelve la normalidad.
 die Obergrenze|el tope|Es gibt eine Obergrenze für die Kosten.|Hay un tope para los costos.
-die Prävention|la prevención|Prävention ist besser als Behandlung.|La prevención es mejor que el tratamiento.
 die Priorität|la prioridad|Sicherheit hat Priorität.|La seguridad tiene prioridad.
 die Provokation|la provocación|Das war eine bewusste Provokation.|Fue una provocación deliberada.
 die Qualifikation|la calificación|Seine Qualifikation reicht für die Stelle.|Su calificación alcanza para el puesto.
@@ -1222,7 +1088,6 @@ der Vorbehalt|la reserva|Ich habe Vorbehalte gegen den Plan.|Tengo reservas sobr
 der Zeitgeist|el espíritu de la época|Das passt zum Zeitgeist.|Eso encaja con el espíritu de la época.
 der Zusammenschluss|la fusión / la asociación|Der Zusammenschluss der Firmen wurde genehmigt.|Se aprobó la fusión de las empresas.
 das Fazit|la conclusión|Mein Fazit ist positiv.|Mi conclusión es positiva.
-das Grundrecht|el derecho fundamental|Die Meinungsfreiheit ist ein Grundrecht.|La libertad de opinión es un derecho fundamental.
 das Kriterium|el criterio|Preis ist nicht das einzige Kriterium.|El precio no es el único criterio.
 das Leitbild|la visión rectora|Das Leitbild der Schule betont Respekt.|La visión rectora de la escuela destaca el respeto.
 das Merkmal|la característica|Ein typisches Merkmal ist die Farbe.|Una característica típica es el color.
@@ -1300,10 +1165,6 @@ ungeachtet|sin tener en cuenta|Ungeachtet der Kritik machte er weiter.|Sin tener
 die Ablehnung|el rechazo|Die Ablehnung des Antrags war überraschend.|El rechazo de la solicitud fue sorpresivo.
 die Abschaffung|la abolición|Die Abschaffung der Gebühr ist beschlossen.|La abolición de la tasa está decidida.
 die Abwanderung|la emigración (de población)|Die Abwanderung junger Leute ist ein Problem.|La emigración de los jóvenes es un problema.
-die Alterung|el envejecimiento|Die Alterung der Gesellschaft stellt uns vor Fragen.|El envejecimiento de la sociedad nos plantea preguntas.
-die Amtszeit|el mandato|Die Amtszeit dauert vier Jahre.|El mandato dura cuatro años.
-die Anhörung|la audiencia|Die Anhörung findet im Parlament statt.|La audiencia se realiza en el parlamento.
-die Anklage|la acusación|Die Anklage lautet auf Betrug.|La acusación es por fraude.
 die Ankündigung|el anuncio|Die Ankündigung kam überraschend.|El anuncio fue sorpresivo.
 die Aufwertung|la revalorización|Die Aufwertung des Viertels trieb die Mieten hoch.|La revalorización del barrio subió los alquileres.
 die Auswanderung|la emigración|Die Auswanderung nach Übersee war früher häufig.|La emigración a ultramar era antes frecuente.
@@ -1311,17 +1172,13 @@ die Auszeichnung|la distinción|Sie erhielt eine hohe Auszeichnung.|Recibió una
 die Beeinträchtigung|el perjuicio|Die Beeinträchtigung des Verkehrs ist gering.|El perjuicio al tránsito es mínimo.
 die Befragung|la encuesta / el interrogatorio|Die Befragung dauerte zwei Stunden.|La encuesta duró dos horas.
 die Belastbarkeit|la resistencia / capacidad de carga|Die Belastbarkeit der Brücke wird geprüft.|Se controla la capacidad de carga del puente.
-die Berichterstattung|la cobertura informativa|Die Berichterstattung war einseitig.|La cobertura informativa fue unilateral.
 die Besteuerung|la tributación|Die Besteuerung von Erbschaften ist umstritten.|La tributación de las herencias es controvertida.
 die Bewältigung|el manejo / la superación|Die Bewältigung der Krise dauert Jahre.|Superar la crisis lleva años.
-die Demonstration|la manifestación|Die Demonstration verlief friedlich.|La manifestación fue pacífica.
 die Denkweise|la forma de pensar|Seine Denkweise ist mir fremd.|Su forma de pensar me es ajena.
 die Dimension|la dimensión|Das Problem hat eine neue Dimension erreicht.|El problema alcanzó una nueva dimensión.
 die Dunkelziffer|la cifra negra|Die Dunkelziffer der Fälle ist hoch.|La cifra negra de casos es alta.
 die Eigeninitiative|la iniciativa propia|Wir erwarten Eigeninitiative.|Esperamos iniciativa propia.
-die Eindämmung|la contención|Die Eindämmung der Kosten gelingt nicht.|No se logra contener los costos.
 die Einordnung|la clasificación|Die Einordnung der Daten ist schwierig.|La clasificación de los datos es difícil.
-die Einsparung|el ahorro|Die Einsparung beträgt zehn Prozent.|El ahorro es del diez por ciento.
 die Einschätzung|la valoración|Meine Einschätzung der Lage ist vorsichtig.|Mi valoración de la situación es cauta.
 die Einstufung|la categorización|Die Einstufung als Gefahr ist umstritten.|La categorización como peligro es controvertida.
 die Einwilligung|el consentimiento|Dafür brauchen wir Ihre Einwilligung.|Para eso necesitamos su consentimiento.
@@ -1330,57 +1187,41 @@ die Enthüllung|la revelación|Die Enthüllung sorgte für Aufsehen.|La revelaci
 die Ergänzung|el complemento|Eine Ergänzung des Textes ist nötig.|Hace falta complementar el texto.
 die Erneuerung|la renovación|Die Erneuerung der Brücke kostet Millionen.|La renovación del puente cuesta millones.
 die Erpressung|la extorsión|Das ist Erpressung!|¡Eso es extorsión!
-die Erschließung|el desarrollo (de una zona)|Die Erschließung des Gebiets beginnt bald.|El desarrollo de la zona empieza pronto.
 die Ersparnis|el ahorro (monto)|Die Ersparnis ist beträchtlich.|El ahorro es considerable.
 die Errungenschaft|el logro|Das ist eine große Errungenschaft.|Es un gran logro.
 die Fahrlässigkeit|la negligencia|Er handelte aus Fahrlässigkeit.|Actuó por negligencia.
-die Finanzierung|el financiamiento|Die Finanzierung des Projekts ist gesichert.|El financiamiento del proyecto está asegurado.
 die Fluktuation|la rotación|Die Fluktuation im Team ist hoch.|La rotación en el equipo es alta.
 die Formulierung|la formulación|Die Formulierung ist missverständlich.|La formulación se presta a malentendidos.
-die Gegenmaßnahme|la contramedida|Wir planen eine Gegenmaßnahme.|Planeamos una contramedida.
-die Gehaltserhöhung|el aumento de sueldo|Er verlangt eine Gehaltserhöhung.|Pide un aumento de sueldo.
 die Gesetzesänderung|el cambio de ley|Die Gesetzesänderung tritt im Januar in Kraft.|El cambio de ley entra en vigor en enero.
 die Gewalt|la violencia|Gewalt ist keine Lösung.|La violencia no es una solución.
 die Gewinnung|la obtención|Die Gewinnung von Energie belastet die Umwelt.|La obtención de energía daña el ambiente.
-die Grundversorgung|el abastecimiento básico|Die Grundversorgung ist gesichert.|El abastecimiento básico está asegurado.
 die Handhabung|el manejo|Die Handhabung des Geräts ist einfach.|El manejo del aparato es simple.
 die Hemmschwelle|el umbral de inhibición|Die Hemmschwelle ist im Internet niedriger.|El umbral de inhibición es más bajo en internet.
-die Hilfestellung|la ayuda|Wir bieten Hilfestellung bei der Suche.|Ofrecemos ayuda en la búsqueda.
-die Inflation|la inflación|Die Inflation liegt bei zwei Prozent.|La inflación está en dos por ciento.
 die Initiative|la iniciativa|Die Initiative ging von den Bürgern aus.|La iniciativa partió de los ciudadanos.
 die Intention|la intención|Seine Intention war gut.|Su intención era buena.
 die Intoleranz|la intolerancia|Intoleranz kann gefährlich werden.|La intolerancia puede volverse peligrosa.
 die Jugendkriminalität|la delincuencia juvenil|Die Jugendkriminalität ist zurückgegangen.|La delincuencia juvenil disminuyó.
 die Kennzeichnung|el etiquetado|Die Kennzeichnung der Produkte ist Pflicht.|El etiquetado de los productos es obligatorio.
 die Kontinuität|la continuidad|Wir brauchen Kontinuität in der Politik.|Necesitamos continuidad en la política.
-die Korruption|la corrupción|Die Korruption schadet dem Vertrauen.|La corrupción daña la confianza.
-die Kürzung|el recorte|Die Kürzung der Mittel trifft Schulen.|El recorte de fondos afecta a las escuelas.
-die Lebenserwartung|la esperanza de vida|Die Lebenserwartung steigt.|La esperanza de vida aumenta.
-die Legislaturperiode|el período legislativo|Die Legislaturperiode endet im Herbst.|El período legislativo termina en otoño.
 die Leistungsgesellschaft|la sociedad del rendimiento|Wir leben in einer Leistungsgesellschaft.|Vivimos en una sociedad del rendimiento.
 die Lieferkette|la cadena de suministro|Die Lieferkette ist unterbrochen.|La cadena de suministro está interrumpida.
 die Lockerung|la flexibilización|Die Lockerung der Regeln wird diskutiert.|Se discute flexibilizar las reglas.
 die Manipulation|la manipulación|Die Manipulation der Daten wurde entdeckt.|Se descubrió la manipulación de los datos.
 die Marktwirtschaft|la economía de mercado|Die Marktwirtschaft braucht klare Regeln.|La economía de mercado necesita reglas claras.
 die Mehrfachbelastung|la doble carga|Die Mehrfachbelastung von Eltern ist hoch.|La doble carga de los padres es alta.
-die Meinungsfreiheit|la libertad de opinión|Die Meinungsfreiheit gilt für alle.|La libertad de opinión rige para todos.
 die Missachtung|el desprecio (de normas)|Die Missachtung der Regeln wird bestraft.|El incumplimiento de las reglas se castiga.
 die Mitbestimmung|la cogestión|Die Mitbestimmung der Mitarbeiter ist gesetzlich geregelt.|La cogestión de los empleados está regulada por ley.
 die Mobilität|la movilidad|Die Mobilität der Zukunft ist elektrisch.|La movilidad del futuro es eléctrica.
 die Neuordnung|la reorganización|Die Neuordnung der Abteilungen beginnt im Mai.|La reorganización de los departamentos empieza en mayo.
-die Notlage|la situación de emergencia|Er half Menschen in Notlagen.|Ayudaba a personas en situaciones de emergencia.
 die Offenheit|la franqueza|Ich schätze ihre Offenheit.|Valoro su franqueza.
 die Organisation|la organización|Die Organisation arbeitet ehrenamtlich.|La organización trabaja de forma voluntaria.
 die Orientierung|la orientación|Ohne Orientierung fühle ich mich verloren.|Sin orientación me siento perdido.
 die Parallelgesellschaft|la sociedad paralela|Der Begriff Parallelgesellschaft ist umstritten.|El concepto de sociedad paralela es controvertido.
 die Partizipation|la participación|Die Partizipation der Jugendlichen wird gefördert.|Se fomenta la participación de los jóvenes.
-die Pressefreiheit|la libertad de prensa|Die Pressefreiheit ist ein hohes Gut.|La libertad de prensa es un bien preciado.
 die Produktivität|la productividad|Die Produktivität stieg um fünf Prozent.|La productividad subió un cinco por ciento.
 die Rahmenbedingung|la condición marco|Die Rahmenbedingungen müssen stimmen.|Las condiciones marco tienen que ser adecuadas.
-die Rechtsprechung|la jurisprudencia|Die Rechtsprechung hat sich geändert.|La jurisprudencia cambió.
 die Rücksichtnahme|la consideración|Rücksichtnahme ist im Zusammenleben wichtig.|La consideración es importante en la convivencia.
 die Sachlage|el estado de cosas|Die Sachlage ist eindeutig.|El estado de cosas es claro.
-die Sanierung|la rehabilitación|Die Sanierung des Gebäudes dauert ein Jahr.|La rehabilitación del edificio dura un año.
 die Schattenseite|el lado oscuro|Der Erfolg hat auch Schattenseiten.|El éxito también tiene su lado oscuro.
 die Schlichtung|el arbitraje|Die Schlichtung beendete den Streik.|El arbitraje puso fin a la huelga.
 die Schuldenlast|la carga de la deuda|Die Schuldenlast drückt das Land.|La carga de la deuda aplasta al país.
@@ -1392,7 +1233,6 @@ die Stabilität|la estabilidad|Die Stabilität der Preise ist wichtig.|La estabi
 die Tagung|la jornada / el congreso|Die Tagung findet in Wien statt.|El congreso se realiza en Viena.
 die Teilzeitarbeit|el trabajo de jornada parcial|Teilzeitarbeit ist bei Eltern beliebt.|El trabajo de jornada parcial es popular entre los padres.
 die Tragweite|el alcance|Die Tragweite der Entscheidung ist enorm.|El alcance de la decisión es enorme.
-die Überalterung|el envejecimiento excesivo|Die Überalterung belastet die Rentenkasse.|El envejecimiento excesivo pesa sobre la caja de jubilaciones.
 die Übersicht|la visión de conjunto / el resumen|Die Übersicht zeigt alle Kosten.|El resumen muestra todos los costos.
 die Umstellung|el cambio / la adaptación|Die Umstellung auf Ökostrom ist teuer.|El cambio a energía ecológica es caro.
 die Umverteilung|la redistribución|Viele fordern eine Umverteilung des Reichtums.|Muchos piden redistribuir la riqueza.
@@ -1406,10 +1246,6 @@ die Vergeltung|la represalia|Sie fürchten Vergeltung.|Temen represalias.
 die Verhandlungsbasis|la base de negociación|Das ist eine gute Verhandlungsbasis.|Es una buena base de negociación.
 die Verjährung|la prescripción|Die Verjährung tritt nach zehn Jahren ein.|La prescripción opera a los diez años.
 die Verlagerung|el traslado|Die Verlagerung der Produktion spart Kosten.|Trasladar la producción ahorra costos.
-die Vernetzung|la interconexión|Die Vernetzung der Forscher ist wichtig.|La interconexión de los investigadores es importante.
-die Verschuldung|el endeudamiento|Die Verschuldung des Staates steigt.|El endeudamiento del Estado aumenta.
-die Verschwendung|el derroche|Das ist reine Verschwendung.|Eso es puro derroche.
-die Verträglichkeit|la tolerancia (a un producto)|Die Verträglichkeit des Medikaments ist gut.|La tolerancia al medicamento es buena.
 die Verwendung|el uso|Die Verwendung von Plastik soll sinken.|El uso de plástico debería bajar.
 die Verzerrung|la distorsión|Die Umfrage zeigt eine Verzerrung.|La encuesta muestra una distorsión.
 die Vielzahl|la multitud|Es gibt eine Vielzahl von Gründen.|Hay multitud de razones.
@@ -1421,12 +1257,9 @@ die Wachstumsrate|la tasa de crecimiento|Die Wachstumsrate sinkt.|La tasa de cre
 die Weichenstellung|la definición del rumbo|Die Weichenstellung erfolgt jetzt.|El rumbo se define ahora.
 die Weitergabe|la transmisión|Die Weitergabe von Daten ist verboten.|La transmisión de datos está prohibida.
 die Wertvorstellung|el valor (concepción)|Wertvorstellungen ändern sich.|Las concepciones de valores cambian.
-die Wiederverwertung|el reciclaje|Die Wiederverwertung von Glas ist üblich.|El reciclaje de vidrio es habitual.
 die Willkür|la arbitrariedad|Das Urteil wirkt wie Willkür.|La sentencia parece arbitraria.
 die Wohlfahrt|el bienestar social|Die Wohlfahrt der Bürger steht im Vordergrund.|El bienestar de los ciudadanos está en primer plano.
 die Zahlungsfähigkeit|la solvencia|Die Zahlungsfähigkeit der Firma ist gefährdet.|La solvencia de la empresa está en peligro.
-die Zensur|la censura|Zensur ist in Demokratien verboten.|La censura está prohibida en las democracias.
-die Zerstörung|la destrucción|Die Zerstörung der Umwelt schreitet voran.|La destrucción del ambiente avanza.
 die Zivilcourage|el valor cívico|Es braucht Zivilcourage, um einzugreifen.|Hace falta valor cívico para intervenir.
 die Zugehörigkeit|la pertenencia|Das Gefühl der Zugehörigkeit ist wichtig.|El sentimiento de pertenencia es importante.
 die Zuspitzung|la agudización|Die Zuspitzung des Konflikts macht Sorgen.|La agudización del conflicto preocupa.
@@ -1457,8 +1290,6 @@ der Erfolgsdruck|la presión por el éxito|Der Erfolgsdruck macht krank.|La pres
 der Ernstfall|el caso de emergencia|Im Ernstfall rufen Sie die Feuerwehr.|En caso de emergencia llame a los bomberos.
 der Fachmann|el especialista|Fragen Sie einen Fachmann.|Consulte a un especialista.
 der Freiraum|el margen de libertad|Wir geben den Mitarbeitern Freiraum.|Les damos margen de libertad a los empleados.
-der Gesetzgeber|el legislador|Der Gesetzgeber muss reagieren.|El legislador debe reaccionar.
-der Gesetzesentwurf|el proyecto de ley|Der Gesetzesentwurf liegt im Parlament.|El proyecto de ley está en el parlamento.
 der Grenzfall|el caso límite|Das ist ein klarer Grenzfall.|Es un claro caso límite.
 der Grundgedanke|la idea básica|Der Grundgedanke ist einfach.|La idea básica es simple.
 der Gründer|el fundador|Der Gründer der Firma ist 80.|El fundador de la empresa tiene 80.
@@ -1469,11 +1300,9 @@ der Höhepunkt|el punto culminante|Das Konzert war der Höhepunkt des Festivals.
 der Indikator|el indicador|Die Zahl ist ein wichtiger Indikator.|La cifra es un indicador importante.
 der Kanon|el canon|Das Werk gehört zum literarischen Kanon.|La obra pertenece al canon literario.
 der Kernpunkt|el punto central|Das ist der Kernpunkt der Debatte.|Ese es el punto central del debate.
-der Klimawandel|el cambio climático|Der Klimawandel betrifft uns alle.|El cambio climático nos afecta a todos.
 der Kompromissvorschlag|la propuesta de compromiso|Der Kompromissvorschlag wurde angenommen.|Se aceptó la propuesta de compromiso.
 der Konsument|el consumidor|Der Konsument will Qualität.|El consumidor quiere calidad.
 der Kostenfaktor|el factor de costo|Energie ist ein großer Kostenfaktor.|La energía es un gran factor de costo.
-der Kreislauf|el ciclo / la circulación|Der Kreislauf des Wassers ist bekannt.|El ciclo del agua es conocido.
 der Krisenherd|el foco de crisis|Der Krisenherd liegt im Osten.|El foco de crisis está en el este.
 der Kurswechsel|el cambio de rumbo|Der Kurswechsel kam überraschend.|El cambio de rumbo fue sorpresivo.
 der Lebensabschnitt|la etapa de la vida|Das Studium ist ein wichtiger Lebensabschnitt.|La carrera es una etapa importante de la vida.
@@ -1483,29 +1312,23 @@ der Meilenstein|el hito|Das Projekt ist ein Meilenstein.|El proyecto es un hito.
 der Missstand|la irregularidad|Dieser Missstand muss aufgedeckt werden.|Esta irregularidad debe ser revelada.
 der Nährboden|el caldo de cultivo|Armut ist ein Nährboden für Gewalt.|La pobreza es caldo de cultivo para la violencia.
 der Normalfall|el caso normal|Im Normalfall dauert es zwei Tage.|En el caso normal tarda dos días.
-der Notstand|el estado de emergencia|Der Notstand wurde ausgerufen.|Se declaró el estado de emergencia.
 der Ruf|la reputación|Die Firma hat einen guten Ruf.|La empresa tiene buena reputación.
 der Rückhalt|el respaldo|Er hat den Rückhalt der Partei.|Tiene el respaldo del partido.
 der Sachverhalt|el hecho (jurídico)|Der Sachverhalt ist noch unklar.|Los hechos todavía no están claros.
-der Schadstoff|la sustancia nociva|Der Schadstoff gelangt ins Wasser.|La sustancia nociva llega al agua.
 der Schlüsselfaktor|el factor clave|Vertrauen ist ein Schlüsselfaktor.|La confianza es un factor clave.
-der Schwellenwert|el valor umbral|Der Schwellenwert wurde überschritten.|Se superó el valor umbral.
 der Skeptiker|el escéptico|Die Skeptiker bleiben in der Mehrheit.|Los escépticos siguen siendo mayoría.
 der Sozialstaat|el Estado social|Der Sozialstaat sichert die Grundversorgung.|El Estado social asegura el abastecimiento básico.
 der Stellenabbau|la supresión de puestos|Der Stellenabbau trifft viele Familien.|La supresión de puestos afecta a muchas familias.
 der Steuerzahler|el contribuyente|Der Steuerzahler trägt die Kosten.|El contribuyente carga con los costos.
-der Strukturwandel|el cambio estructural|Der Strukturwandel trifft die Region hart.|El cambio estructural golpea duro a la región.
 der Tatbestand|el hecho punible|Der Tatbestand ist erfüllt.|Se cumplen los elementos del delito.
 der Teufelskreis|el círculo vicioso|Das ist ein Teufelskreis.|Es un círculo vicioso.
 der Tiefpunkt|el punto más bajo|Das war der Tiefpunkt meiner Karriere.|Ese fue el punto más bajo de mi carrera.
 der Umschwung|el giro|Der Umschwung kam im Herbst.|El giro llegó en otoño.
-der Umweltschutz|la protección ambiental|Umweltschutz beginnt im Alltag.|La protección ambiental empieza en lo cotidiano.
 der Verbund|la asociación / el conjunto|Die Schulen arbeiten im Verbund.|Las escuelas trabajan en conjunto.
 der Verfall|la decadencia|Der Verfall der Gebäude ist sichtbar.|La decadencia de los edificios es visible.
 der Vermögenswert|el activo|Immobilien sind ein wichtiger Vermögenswert.|Los inmuebles son un activo importante.
 der Vertragspartner|la contraparte|Der Vertragspartner hat nicht gezahlt.|La contraparte no pagó.
 der Vertrauensverlust|la pérdida de confianza|Der Skandal führte zu einem Vertrauensverlust.|El escándalo llevó a una pérdida de confianza.
-der Verursacher|el causante|Der Verursacher des Schadens zahlt.|El causante del daño paga.
 der Vorbote|el presagio|Der Regen war ein Vorbote des Sturms.|La lluvia fue un presagio de la tormenta.
 der Vorrang|la prioridad|Sicherheit hat Vorrang.|La seguridad tiene prioridad.
 der Vorstoß|la iniciativa (avance)|Der Vorstoß des Ministers scheiterte.|La iniciativa del ministro fracasó.
@@ -1533,7 +1356,6 @@ das Gedankengut|el pensamiento (ideario)|Solches Gedankengut ist gefährlich.|Es
 das Gefälle|el desnivel / la brecha|Es gibt ein Gefälle zwischen Nord und Süd.|Hay una brecha entre norte y sur.
 das Gefüge|la estructura|Das soziale Gefüge verändert sich.|La estructura social cambia.
 das Hindernis|el obstáculo|Das größte Hindernis ist die Sprache.|El mayor obstáculo es el idioma.
-das Hilfsangebot|la oferta de ayuda|Das Hilfsangebot wird gut genutzt.|La oferta de ayuda se aprovecha bien.
 das Image|la imagen (pública)|Die Stadt hat ein neues Image.|La ciudad tiene una nueva imagen.
 das Jahrzehnt|la década|Das letzte Jahrzehnt brachte viele Veränderungen.|La última década trajo muchos cambios.
 das Kollektiv|el colectivo|Das Kollektiv trifft Entscheidungen gemeinsam.|El colectivo decide en conjunto.
@@ -1545,7 +1367,6 @@ das Mitspracherecht|el derecho a opinar|Die Eltern fordern ein Mitspracherecht.|
 das Mittelmaß|la mediocridad|Er gibt sich nicht mit Mittelmaß zufrieden.|No se conforma con la mediocridad.
 das Monopol|el monopolio|Die Firma hat ein Monopol.|La empresa tiene un monopolio.
 das Nachspiel|las consecuencias|Das wird ein Nachspiel haben.|Esto va a tener consecuencias.
-das Naturschutzgebiet|la reserva natural|Das Naturschutzgebiet ist für Besucher gesperrt.|La reserva natural está cerrada a los visitantes.
 das Präsidium|la presidencia (órgano)|Das Präsidium tagt morgen.|La presidencia se reúne mañana.
 das Reformvorhaben|el proyecto de reforma|Das Reformvorhaben stößt auf Widerstand.|El proyecto de reforma encuentra resistencia.
 das Regelwerk|el reglamento|Das Regelwerk ist sehr umfangreich.|El reglamento es muy extenso.
@@ -1563,7 +1384,6 @@ das Verbrechen|el crimen|Das Verbrechen wurde nie aufgeklärt.|El crimen nunca s
 das Versäumnis|la omisión|Das war ein schweres Versäumnis.|Fue una omisión grave.
 das Vertrauensverhältnis|la relación de confianza|Das Vertrauensverhältnis ist gestört.|La relación de confianza está dañada.
 das Vorzeichen|el signo / el indicio|Die Zahl hat ein negatives Vorzeichen.|El número tiene signo negativo.
-das Wahlrecht|el derecho al voto|Das Wahlrecht gilt ab 18.|El derecho al voto rige desde los 18.
 das Wirtschaftswachstum|el crecimiento económico|Das Wirtschaftswachstum verlangsamt sich.|El crecimiento económico se desacelera.
 das Zeitalter|la era|Wir leben im digitalen Zeitalter.|Vivimos en la era digital.
 das Zusammenspiel|la interacción|Das Zusammenspiel aller Faktoren ist entscheidend.|La interacción de todos los factores es decisiva.

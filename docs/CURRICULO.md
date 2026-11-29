@@ -27,10 +27,10 @@ Lo que el nivel **no** garantiza por sí solo: el B2 se mide con un examen, y en
 
 | Nivel | Palabras acumuladas (con entrenador) | Meta aproximada | Cobertura |
 |---|---|---|---|
-| A1 | 588 | 650 | 90 % |
-| A2 | 1.144 | 1.300 | 88 % |
-| B1 | 1.912 | 2.400 | 80 % |
-| B2 | 4.239 | 4.000 | 106 % |
+| A1 | 659 | 650 | 101 % |
+| A2 | 1.392 | 1.300 | 107 % |
+| B1 | 2.373 | 2.400 | 99 % |
+| B2 | 4.351 | 4.000 | 109 % |
 
 Metas: orden de magnitud de las listas de los exámenes del Goethe-Institut (A1, A2, B1); B2 no tiene lista oficial y 4.000 es una cifra de uso común. Por eso se leen como referencia, no como norma. El entrenador (`/words`, 2.121 palabras) fija el nivel de cada tanda con una línea `## A1`, `## A2`, `## B1` o `## B2` en `lib/content/core-vocab.ts`, y las tandas se ordenan por nivel.
 
@@ -78,6 +78,7 @@ Meta: pasar de ~19 h a ~40 h de primera pasada, para que terminar A1 equivalga a
 | B1 ampliado (2): 5 unidades más (einkauf3, umwelt2, medienwelt, beziehung2, bildung2; lib/content/b1-part7.ts y b1y-extras.ts), 124 palabras del entrenador a lecciones y 45 a vocabulario temático, con lectura, práctica y escucha larga (quedan 360 en el entrenador de B1) | B1 pasa de 29,7 a 36,6 h | hecho |
 | B1 ampliado (3): 5 unidades más (freizeit3, regeln2, wirtschaft2, urteil2, gesundheit3; lib/content/b1-part8.ts y b1z-extras.ts), 132 palabras del entrenador a lecciones y 45 a vocabulario temático, con lectura, práctica y escucha larga (quedan 183 en el entrenador de B1) | B1 pasa de 36,6 a 43,5 h | hecho |
 | B1 ampliado (4): 5 unidades más (wandel, wahrheit2, verwaltung, adjektive3, adjektive4; lib/content/b1-part9.ts y b1w-extras.ts), 135 palabras del entrenador a lecciones y 48 a vocabulario temático, con lectura, práctica y escucha larga. El entrenador de B1 quedó vacío | B1 pasa de 43,5 a 50,5 h | hecho |
+| B2 ampliado (1): 5 unidades de vocabulario (wirtschaft-b2, staat-b2, wissen-b2, klima-b2, kultur-b2; lib/content/b2-part6.ts y b2w-extras.ts), 135 palabras del entrenador a lecciones y 45 a vocabulario temático, con lectura (160+ palabras), práctica con producción libre y escucha larga (quedan 1.542 en el entrenador de B2) | B2 pasa de 24,3 a 31,3 h | hecho |
 | 38 lecturas de biblioteca A1 y 15 escuchas libres | +3,5 | hecho |
 | 5 lecciones temáticas con palabras nuevas (pasatiempos, profesiones, clima, cuerpo, mensajes) | +1,5 | hecho |
 | 20 consignas de escritura y 20 de oral con rúbrica (A1) | +3 | hecho |
