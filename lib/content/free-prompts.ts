@@ -16,6 +16,7 @@ import { FREE_PROMPTS_B1W } from "./b1w-extras.ts";
 import { FREE_PROMPTS_B2X } from "./b2-extras.ts";
 import { FREE_PROMPTS_B2W } from "./b2w-extras.ts";
 import { FREE_PROMPTS_B2V } from "./b2v-extras.ts";
+import { FREE_PROMPTS_B2U } from "./b2u-extras.ts";
 
 export const FREE_PROMPTS: Record<string, FreePrompt> = {
   ...FREE_PROMPTS_A1,
@@ -30,6 +31,7 @@ export const FREE_PROMPTS: Record<string, FreePrompt> = {
   ...FREE_PROMPTS_B2X,
   ...FREE_PROMPTS_B2W,
   ...FREE_PROMPTS_B2V,
+  ...FREE_PROMPTS_B2U,
   // ---------- A2
   vergangenheit: { prompt: "Contá cómo era tu vida hace unos años: dónde vivías, qué hacías y qué no podías hacer.", focus: ["war / hatte / konnte / musste", "früher o vor … Jahren", "seit"], minSentences: 3 },
   gesundheit: { prompt: "Contale a un médico cómo te sentís: qué te duele, desde cuándo y qué hacés para mejorar.", focus: ["tut weh / Ich habe …", "un verbo reflexivo", "un imperativo (Sie)"], minSentences: 3 },
