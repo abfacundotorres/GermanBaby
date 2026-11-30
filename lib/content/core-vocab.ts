@@ -168,13 +168,11 @@ die Branche|el sector (rubro)|In dieser Branche gibt es viel Konkurrenz.|En este
 die Bürokratie|la burocracia|Die Bürokratie kostet viel Zeit.|La burocracia lleva mucho tiempo.
 der Einfluss|la influencia|Der Einfluss der Medien ist groß.|La influencia de los medios es grande.
 die Einschränkung|la restricción|Es gibt keine Einschränkung.|No hay restricción.
-die Einstellung|la actitud / la contratación|Seine Einstellung gefällt mir.|Su actitud me gusta.
 die Empfehlung|la recomendación|Wir geben eine Empfehlung ab.|Damos una recomendación.
 die Entschädigung|la indemnización / la compensación|Er verlangt eine Entschädigung.|Exige una compensación.
 das Erbe|la herencia|Das Erbe ist groß.|La herencia es grande.
 die Erhebung|el relevamiento / la encuesta|Die Erhebung läuft bis Mai.|El relevamiento dura hasta mayo.
 die Erscheinung|el fenómeno / la apariencia|Das ist eine neue Erscheinung.|Es un fenómeno nuevo.
-die Fachkraft|el profesional calificado|Die Firma sucht eine Fachkraft.|La empresa busca un profesional calificado.
 die Forderung|la exigencia|Die Forderung ist berechtigt.|La exigencia es justificada.
 die Förderung|el apoyo / el subsidio|Die Förderung läuft bis Dezember.|El subsidio dura hasta diciembre.
 die Fragestellung|el planteo (de una pregunta)|Die Fragestellung ist komplex.|El planteo es complejo.
@@ -195,7 +193,6 @@ die Konkurrenz|la competencia|Die Konkurrenz schläft nicht.|La competencia no d
 die Konsequenz|la consecuencia|Das hat Konsequenzen.|Eso tiene consecuencias.
 die Kontrolle|el control|Die Kontrolle ist streng.|El control es estricto.
 die Kritik|la crítica|Die Kritik ist berechtigt.|La crítica es justificada.
-die Kündigung|el despido / la renuncia|Die Kündigung kam überraschend.|El despido llegó de sorpresa.
 die Lebensqualität|la calidad de vida|Die Lebensqualität ist hoch.|La calidad de vida es alta.
 die Leitung|la dirección / la línea|Die Leitung übernimmt Frau Berg.|La dirección la asume la Sra. Berg.
 das Missverständnis|el malentendido|Das war ein Missverständnis.|Fue un malentendido.
@@ -421,7 +418,6 @@ ablösen|reemplazar (en un puesto)|Man will den Chef ablösen.|Quieren reemplaza
 absagen|cancelar / rechazar|Wir müssen das Fest absagen.|Tenemos que cancelar la fiesta.
 abschreiben|copiar|Man darf nicht abschreiben.|No se debe copiar.
 absichern|asegurar|Wir wollen uns absichern.|Queremos asegurarnos.
-anbringen|colocar|Wir wollen ein Schild anbringen.|Queremos colocar un cartel.
 anfordern|solicitar|Wir müssen Unterlagen anfordern.|Tenemos que solicitar documentación.
 anhören|escuchar (con atención)|Wir wollen uns das Konzert anhören.|Queremos escuchar el concierto.
 anmerken|notar / comentar|Wir möchten kurz etwas anmerken.|Quisiéramos comentar algo brevemente.
@@ -429,7 +425,6 @@ anstoßen|brindar / chocar|Wir wollen auf den Erfolg anstoßen.|Queremos brindar
 antreiben|impulsar / motivar|Der Ehrgeiz kann uns antreiben.|La ambición nos puede impulsar.
 anvertrauen|confiar (algo)|Wir wollen dir das anvertrauen.|Te lo queremos confiar.
 anzeigen|denunciar / mostrar|Man kann den Diebstahl anzeigen.|Se puede denunciar el robo.
-aufbewahren|guardar / conservar|Wir müssen die Belege aufbewahren.|Tenemos que guardar los comprobantes.
 aufführen|representar / enumerar|Man will das Stück aufführen.|Quieren representar la obra.
 aufheben|guardar / levantar|Wir müssen den Beleg aufheben.|Tenemos que guardar el comprobante.
 aufnehmen|grabar / admitir|Wir wollen ein Lied aufnehmen.|Queremos grabar una canción.
@@ -504,105 +499,16 @@ grübeln|cavilar|Wir wollen nicht ständig grübeln.|No queremos cavilar todo el
 haften|responder (legalmente)|Wir können dafür nicht haften.|No podemos responder por eso.
 handhaben|manejar / aplicar|Wir wollen das flexibel handhaben.|Lo queremos manejar con flexibilidad.
 herbeiführen|provocar|Das kann eine Veränderung herbeiführen.|Eso puede provocar un cambio.
-der Führerschein|el carnet de conducir|Ich mache den Führerschein.|Estoy sacando el carnet de conducir.
-das Lenkrad|el volante|Das Lenkrad ist sehr alt.|El volante es muy viejo.
-die Bremse|el freno|Die Bremse funktioniert nicht.|El freno no funciona.
-der Reifen|el neumático|Der Reifen ist kaputt.|El neumático está roto.
-der Motor|el motor|Der Motor ist sehr laut.|El motor es muy ruidoso.
-die Panne|la avería|Wir hatten eine Panne.|Tuvimos una avería.
-der Kofferraum|el baúl|Der Kofferraum ist voll.|El baúl está lleno.
-das Kennzeichen|la patente|Das Kennzeichen ist nicht lesbar.|La patente no se puede leer.
-der Rucksack|la mochila|Mein Rucksack ist schwer.|Mi mochila es pesada.
-das Handgepäck|el equipaje de mano|Das Handgepäck ist begrenzt.|El equipaje de mano es limitado.
-der Zwischenstopp|la escala|Wir haben einen Zwischenstopp in Wien.|Tenemos una escala en Viena.
-die Pauschalreise|el viaje con paquete|Die Pauschalreise ist günstig.|El viaje con paquete es barato.
-die Rundreise|el circuito turístico|Wir machen eine Rundreise.|Hacemos un circuito turístico.
-die Halbpension|la media pensión|Die Halbpension kostet extra.|La media pensión cuesta extra.
-die Hauptsaison|la temporada alta|In der Hauptsaison ist alles teuer.|En temporada alta todo es caro.
-der Hammer|el martillo|Der Hammer liegt im Werkzeugkasten.|El martillo está en la caja de herramientas.
-der Nagel|el clavo|Der Nagel ist zu kurz.|El clavo es demasiado corto.
-die Schraube|el tornillo|Die Schraube ist locker.|El tornillo está flojo.
-die Bohrmaschine|el taladro|Die Bohrmaschine ist laut.|El taladro es ruidoso.
-die Leiter|la escalera (portátil)|Die Leiter steht an der Wand.|La escalera está apoyada en la pared.
-der Pinsel|el pincel|Der Pinsel ist nass.|El pincel está mojado.
-die Tapete|el papel pintado|Die Tapete löst sich.|El papel pintado se despega.
-die Fliese|la baldosa|Die Fliesen sind im Bad.|Las baldosas están en el baño.
-der Wasserschaden|el daño por agua|Der Wasserschaden ist groß.|El daño por agua es grande.
-der Heizkörper|el radiador|Der Heizkörper ist kalt.|El radiador está frío.
-das Schloss|la cerradura / el castillo|Das Schloss ist kaputt.|La cerradura está rota.
-die Tastatur|el teclado|Die Tastatur ist neu.|El teclado es nuevo.
-das WLAN|el wifi|Das WLAN funktioniert nicht.|El wifi no funciona.
-das Ladegerät|el cargador|Ich habe mein Ladegerät vergessen.|Me olvidé el cargador.
-der Speicher|la memoria / el almacenamiento|Der Speicher ist voll.|La memoria está llena.
-das Training|el entrenamiento|Das Training beginnt um sechs.|El entrenamiento empieza a las seis.
-der Sportler|el deportista|Der Sportler ist verletzt.|El deportista está lesionado.
-das Tor|el gol / el portón|Das Tor fiel in der letzten Minute.|El gol cayó en el último minuto.
-der Ball|la pelota|Der Ball ist rund.|La pelota es redonda.
-die Vorspeise|la entrada (comida)|Als Vorspeise gibt es Suppe.|De entrada hay sopa.
-die Hauptspeise|el plato principal|Die Hauptspeise ist Fisch.|El plato principal es pescado.
-der Nachtisch|el postre|Der Nachtisch ist lecker.|El postre está rico.
-die Soße|la salsa|Die Soße ist scharf.|La salsa es picante.
-die Beilage|la guarnición|Als Beilage gibt es Reis.|De guarnición hay arroz.
-schneiden|cortar|Wir müssen das Gemüse schneiden.|Tenemos que cortar la verdura.
-schälen|pelar|Wir müssen die Kartoffeln schälen.|Tenemos que pelar las papas.
-rühren|revolver|Wir müssen die Soße rühren.|Tenemos que revolver la salsa.
-mischen|mezclar|Wir wollen alles mischen.|Queremos mezclarlo todo.
-würzen|condimentar|Wir müssen die Suppe würzen.|Tenemos que condimentar la sopa.
-grillen|hacer a la parrilla|Wir wollen am Sonntag grillen.|Queremos hacer parrilla el domingo.
-abschmecken|probar y ajustar el sabor|Wir müssen die Suppe abschmecken.|Tenemos que probar y ajustar la sopa.
-die Abweichung|la desviación|Die Abweichung ist klein.|La desviación es chica.
-die Annäherung|el acercamiento|Die Annäherung ist schwierig.|El acercamiento es difícil.
-die Anpassung|la adaptación|Die Anpassung dauert lange.|La adaptación lleva tiempo.
-die Anschauung|la concepción / la visión|Das ist seine Anschauung.|Esa es su visión.
 der Ansatz|el enfoque|Der Ansatz ist neu.|El enfoque es nuevo.
-die Anspannung|la tensión|Die Anspannung ist groß.|La tensión es grande.
 der Aufwand|el esfuerzo / el costo|Der Aufwand ist hoch.|El esfuerzo es alto.
-die Ausdauer|la resistencia / la perseverancia|Dafür braucht man Ausdauer.|Para eso se necesita perseverancia.
-die Auseinandersetzung|la discusión / el enfrentamiento|Es gab eine heftige Auseinandersetzung.|Hubo un fuerte enfrentamiento.
-die Auslegung|la interpretación|Die Auslegung ist umstritten.|La interpretación es polémica.
 die Bandbreite|la gama|Die Bandbreite ist groß.|La gama es amplia.
-die Beharrlichkeit|la tenacidad|Beharrlichkeit zahlt sich aus.|La tenacidad rinde.
 die Berufung|la vocación / la apelación|Er hat Berufung eingelegt.|Presentó una apelación.
-das Bewusstsein|la conciencia|Das Bewusstsein wächst.|La conciencia crece.
-die Bindung|el vínculo|Die Bindung ist stark.|El vínculo es fuerte.
-die Einsicht|el entendimiento / la comprensión|Er zeigt wenig Einsicht.|Muestra poca comprensión.
-die Empörung|la indignación|Die Empörung ist groß.|La indignación es grande.
-die Enttäuschung|la decepción|Die Enttäuschung war riesig.|La decepción fue enorme.
-die Entfaltung|el desarrollo (pleno)|Die Entfaltung braucht Freiheit.|El desarrollo pleno necesita libertad.
-die Erleichterung|el alivio|Die Erleichterung war groß.|El alivio fue grande.
-die Fehleinschätzung|el error de cálculo|Das war eine Fehleinschätzung.|Fue un error de cálculo.
-die Fürsorge|el cuidado / la asistencia|Die Fürsorge ist wichtig.|El cuidado es importante.
-das Gewissen|la conciencia (moral)|Er hat ein schlechtes Gewissen.|Tiene cargo de conciencia.
 der Grundsatz|el principio|Das ist mein Grundsatz.|Ese es mi principio.
-die Hemmung|la inhibición|Er hat keine Hemmungen.|No tiene inhibiciones.
-der Hintergedanke|la segunda intención|Er hat keine Hintergedanken.|No tiene segundas intenciones.
-die Hingabe|la entrega / la dedicación|Sie arbeitet mit Hingabe.|Trabaja con entrega.
-die Kehrseite|la otra cara|Das ist die Kehrseite.|Esa es la otra cara.
 das Konzept|el concepto / el plan|Das Konzept überzeugt mich.|El concepto me convence.
-die Leidenschaft|la pasión|Er spielt mit Leidenschaft.|Juega con pasión.
 die Lebensweise|el estilo de vida|Die Lebensweise ändert sich.|El estilo de vida cambia.
 die Macht|el poder|Die Macht liegt bei den Bürgern.|El poder está en los ciudadanos.
-die Mentalität|la mentalidad|Die Mentalität ist anders.|La mentalidad es distinta.
-der Misserfolg|el fracaso|Der Misserfolg war schmerzhaft.|El fracaso fue doloroso.
-die Mühe|el esfuerzo / la molestia|Das war viel Mühe.|Fue mucho esfuerzo.
-die Rücksicht|la consideración|Wir nehmen Rücksicht auf die Nachbarn.|Tenemos consideración con los vecinos.
-die Schuld|la culpa / la deuda|Die Schuld liegt bei mir.|La culpa es mía.
-der Sinn|el sentido|Das hat keinen Sinn.|Eso no tiene sentido.
-die Spannung|la tensión / el suspenso|Die Spannung steigt.|La tensión sube.
 der Spielraum|el margen|Wir haben wenig Spielraum.|Tenemos poco margen.
-die Unabhängigkeit|la independencia|Die Unabhängigkeit ist wichtig.|La independencia es importante.
-die Unsicherheit|la inseguridad|Die Unsicherheit wächst.|La inseguridad crece.
-die Vernunft|la razón / el sentido común|Seine Vernunft siegt.|Su razón se impone.
-das Verständnis|la comprensión|Ich habe volles Verständnis.|Tengo plena comprensión.
-die Verwirrung|la confusión|Die Verwirrung ist groß.|La confusión es grande.
-die Vorliebe|la preferencia|Sie hat eine Vorliebe für Krimis.|Tiene preferencia por los policiales.
-der Vorwurf|el reproche|Der Vorwurf ist unfair.|El reproche es injusto.
-die Wertschätzung|el aprecio|Wertschätzung ist wichtig.|El aprecio es importante.
-der Wille|la voluntad|Der Wille ist da.|La voluntad está.
 die Zielgruppe|el público objetivo|Die Zielgruppe ist jung.|El público objetivo es joven.
-das Zugeständnis|la concesión|Wir machen ein Zugeständnis.|Hacemos una concesión.
-die Zumutung|el abuso / la exageración|Das ist eine Zumutung.|Eso es un abuso.
-die Zuversicht|la confianza (en el futuro)|Ich habe Zuversicht.|Tengo confianza.
 abweichend|divergente|Er hat eine abweichende Meinung.|Tiene una opinión divergente.
 anschaulich|ilustrativo|Das Beispiel ist anschaulich.|El ejemplo es ilustrativo.
 ausgewogen|equilibrado|Die Ernährung ist ausgewogen.|La alimentación es equilibrada.
@@ -696,7 +602,6 @@ ablegen|dejar / rendir (un examen)|Wir müssen die Prüfung ablegen.|Tenemos que
 abwarten|esperar y ver|Wir sollten erst abwarten.|Primero deberíamos esperar y ver.
 abwenden|evitar / apartar|Wir wollen den Schaden abwenden.|Queremos evitar el daño.
 anfassen|tocar|Man darf das nicht anfassen.|Eso no se debe tocar.
-anfertigen|elaborar / confeccionar|Wir wollen eine Kopie anfertigen.|Queremos hacer una copia.
 angehen|concernir / encarar|Das soll uns nichts angehen.|Eso no nos tiene que concernir.
 angehören|pertenecer|Wir wollen dem Team angehören.|Queremos pertenecer al equipo.
 angleichen|igualar|Man will die Löhne angleichen.|Quieren igualar los sueldos.
@@ -706,13 +611,10 @@ anordnen|ordenar / disponer|Man will eine Prüfung anordnen.|Quieren disponer un
 anpacken|encarar / agarrar|Wir müssen das Problem anpacken.|Tenemos que encarar el problema.
 anrechnen|computar / acreditar|Man kann die Zeit anrechnen.|Se puede computar el tiempo.
 ansammeln|acumular|Sich Schulden ansammeln lassen ist riskant.|Dejar acumular deudas es riesgoso.
-anschaffen|adquirir|Wir wollen ein neues Auto anschaffen.|Queremos adquirir un auto nuevo.
 ansiedeln|radicar|Man will neue Firmen ansiedeln.|Quieren radicar empresas nuevas.
 ansteigen|aumentar|Die Preise können weiter ansteigen.|Los precios pueden seguir aumentando.
 anstellen|contratar / poner en marcha|Man will mehr Leute anstellen.|Quieren contratar más gente.
-sich anstrengen|esforzarse|Wir müssen uns mehr anstrengen.|Tenemos que esforzarnos más.
 anzweifeln|poner en duda|Wir wollen das nicht anzweifeln.|No queremos ponerlo en duda.
-aufatmen|respirar aliviado|Wir können jetzt aufatmen.|Ahora podemos respirar aliviados.
 aufbrechen|partir / abrir a la fuerza|Wir wollen früh aufbrechen.|Queremos partir temprano.
 aufgreifen|retomar|Wir wollen die Idee aufgreifen.|Queremos retomar la idea.
 aufhalten|detener / demorar|Nichts kann uns aufhalten.|Nada nos puede detener.
@@ -721,13 +623,10 @@ aufschieben|postergar|Wir dürfen das nicht aufschieben.|No lo podemos postergar
 aufspüren|rastrear|Die Polizei will ihn aufspüren.|La policía lo quiere rastrear.
 aufsteigen|ascender / subir|Er kann im Beruf aufsteigen.|Puede ascender en su profesión.
 aufwerten|revalorizar|Man will die Gegend aufwerten.|Quieren revalorizar la zona.
-ausbessern|reparar (un daño menor)|Wir müssen das Dach ausbessern.|Tenemos que reparar el techo.
 ausdehnen|extender|Man will die Zeit ausdehnen.|Quieren extender el tiempo.
 ausdenken|imaginar / inventar|Wir müssen uns etwas ausdenken.|Tenemos que inventar algo.
 sich auskennen|ser experto / conocer bien|Wir wollen uns hier auskennen.|Queremos conocer bien acá.
 auslegen|adelantar (dinero) / interpretar|Ich kann das Geld auslegen.|Yo puedo adelantar la plata.
-ausleihen|pedir prestado / prestar|Wir wollen ein Buch ausleihen.|Queremos sacar un libro prestado.
-ausrechnen|calcular|Wir müssen das genau ausrechnen.|Tenemos que calcularlo con exactitud.
 ausrotten|exterminar|Man darf Tiere nicht ausrotten.|No se debe exterminar animales.
 aussortieren|descartar / separar|Wir müssen die Kleider aussortieren.|Tenemos que separar la ropa.
 ausstellen|exhibir / emitir|Man will ein Zeugnis ausstellen.|Quieren emitir un certificado.
@@ -736,7 +635,6 @@ aussuchen|elegir|Wir können uns etwas aussuchen.|Podemos elegir algo.
 auswandern|emigrar|Viele wollen ins Ausland auswandern.|Muchos quieren emigrar al exterior.
 auswählen|seleccionar|Wir müssen eins auswählen.|Tenemos que seleccionar uno.
 sich auswirken|repercutir|Das kann sich auf alle auswirken.|Eso puede repercutir en todos.
-befestigen|fijar|Wir müssen das Regal befestigen.|Tenemos que fijar la estantería.
 befreien|liberar|Wir wollen uns davon befreien.|Nos queremos liberar de eso.
 befriedigen|satisfacer|Das kann uns nicht befriedigen.|Eso no nos puede satisfacer.
 begeistern|entusiasmar|Wir wollen die Leute begeistern.|Queremos entusiasmar a la gente.
@@ -748,7 +646,6 @@ beklagen|lamentar|Wir müssen den Verlust beklagen.|Tenemos que lamentar la pér
 belegen|comprobar / ocupar|Wir können das belegen.|Lo podemos comprobar.
 beleuchten|iluminar / analizar|Wir wollen das Thema beleuchten.|Queremos analizar el tema.
 sich benehmen|comportarse|Wir müssen uns gut benehmen.|Tenemos que portarnos bien.
-beruhigen|calmar|Wir wollen die Leute beruhigen.|Queremos calmar a la gente.
 berühren|tocar / conmover|Das kann mich berühren.|Eso me puede conmover.
 beschenken|obsequiar|Wir wollen die Kinder beschenken.|Queremos obsequiar a los chicos.
 beschuldigen|acusar|Wir wollen niemanden beschuldigen.|No queremos acusar a nadie.
@@ -763,7 +660,6 @@ brüllen|rugir / gritar|Man muss nicht brüllen.|No hace falta gritar.
 dämpfen|amortiguar|Man will den Lärm dämpfen.|Quieren amortiguar el ruido.
 drängen|apremiar|Wir wollen niemanden drängen.|No queremos apremiar a nadie.
 dulden|tolerar|Wir können das nicht dulden.|No lo podemos tolerar.
-durchhalten|aguantar|Wir müssen noch durchhalten.|Tenemos que aguantar todavía.
 durchkommen|pasar / salir adelante|Wir wollen gut durchkommen.|Queremos salir bien adelante.
 einbeziehen|incluir|Wir wollen alle einbeziehen.|Queremos incluir a todos.
 einfallen|ocurrírsele a uno|Mir kann nichts einfallen.|No se me puede ocurrir nada.
@@ -774,7 +670,6 @@ einnehmen|ocupar / tomar (medicamento)|Man muss die Tabletten einnehmen.|Hay que
 einordnen|clasificar|Wir wollen das Ergebnis einordnen.|Queremos ubicar el resultado en contexto.
 sich einprägen|memorizar|Wir wollen uns das einprägen.|Queremos memorizar eso.
 einreisen|ingresar (a un país)|Wir wollen nach Deutschland einreisen.|Queremos ingresar a Alemania.
-einschlafen|dormirse|Ich kann nicht einschlafen.|No me puedo dormir.
 einstellen|contratar / suspender|Man will neue Leute einstellen.|Quieren contratar gente nueva.
 eintreffen|llegar|Der Zug soll um acht eintreffen.|El tren tiene que llegar a las ocho.
 eintreten|entrar / ocurrir|Das kann jederzeit eintreten.|Eso puede ocurrir en cualquier momento.
@@ -783,9 +678,6 @@ enden|terminar|Das Fest soll um zehn enden.|La fiesta tiene que terminar a las d
 entbehren|prescindir de|Wir wollen nichts entbehren.|No queremos prescindir de nada.
 entgegnen|replicar|Wir möchten darauf entgegnen.|Quisiéramos replicar a eso.
 entgehen|escaparse / perderse|Wir wollen uns nichts entgehen lassen.|No nos queremos perder nada.
-entmutigen|desalentar|Wir wollen niemanden entmutigen.|No queremos desalentar a nadie.
-entspannen|relajarse|Wir wollen uns entspannen.|Queremos relajarnos.
-entwerfen|diseñar|Wir wollen ein Haus entwerfen.|Queremos diseñar una casa.
 entziehen|quitar / sustraer|Man will ihm die Erlaubnis entziehen.|Le quieren quitar el permiso.
 erben|heredar|Wir wollen das Haus erben.|Vamos a heredar la casa.
 erhoffen|esperar (con ilusión)|Wir erhoffen uns viel davon.|Esperamos mucho de eso.
@@ -793,10 +685,8 @@ erkunden|explorar|Wir wollen die Stadt erkunden.|Queremos explorar la ciudad.
 erleichtern|facilitar / aliviar|Das kann uns die Arbeit erleichtern.|Eso nos puede facilitar el trabajo.
 erleiden|sufrir|Wir wollen keinen Schaden erleiden.|No queremos sufrir daños.
 erschaffen|crear|Wir wollen etwas Neues erschaffen.|Queremos crear algo nuevo.
-erschöpfen|agotar|Die Arbeit kann uns erschöpfen.|El trabajo nos puede agotar.
 erschüttern|conmocionar|Die Nachricht kann uns erschüttern.|La noticia nos puede conmocionar.
 ertragen|soportar|Wir können das nicht ertragen.|No lo podemos soportar.
-erwachen|despertar|Wir wollen aus dem Traum erwachen.|Queremos despertar del sueño.
 erwärmen|calentar|Wir müssen das Essen erwärmen.|Tenemos que calentar la comida.
 erziehen|criar / educar|Wir wollen Kinder gut erziehen.|Queremos criar bien a los chicos.
 erzwingen|forzar|Man kann nichts erzwingen.|No se puede forzar nada.
@@ -812,93 +702,47 @@ genügen|bastar|Das muss genügen.|Eso tiene que bastar.
 glänzen|brillar|Der Stein kann glänzen.|La piedra puede brillar.
 gönnen|conceder / desear algo bueno|Wir wollen dir das gönnen.|Te lo queremos conceder.
 greifen|agarrar|Wir müssen schnell greifen.|Tenemos que agarrar rápido.
-die Absage|la cancelación / el rechazo|Die Absage kam gestern.|La cancelación llegó ayer.
-die Abwechslung|la variedad / el cambio|Wir brauchen Abwechslung.|Necesitamos variedad.
-der Abschnitt|el tramo / el apartado|Der Abschnitt ist kurz.|El apartado es corto.
-die Altstadt|el casco antiguo|Die Altstadt ist wunderschön.|El casco antiguo es hermosísimo.
-die Anlage|la instalación / el complejo|Die Anlage ist sehr groß.|La instalación es muy grande.
-die Anreise|la llegada (viaje)|Die Anreise dauert zwei Tage.|El viaje de llegada dura dos días.
-die Anstrengung|el esfuerzo|Die Anstrengung hat sich gelohnt.|El esfuerzo valió la pena.
-die Anwendung|la aplicación|Die Anwendung ist einfach.|La aplicación es simple.
 das Anliegen|la petición|Wir haben ein Anliegen.|Tenemos una petición.
-der Apparat|el aparato|Der Apparat ist kaputt.|El aparato está roto.
-die Arbeitsbedingungen|las condiciones laborales|Die Arbeitsbedingungen sind gut.|Las condiciones laborales son buenas.
-das Arbeitsklima|el clima laboral|Das Arbeitsklima ist angenehm.|El clima laboral es agradable.
 die Aufnahme|la grabación / la admisión|Die Aufnahme dauert zwei Stunden.|La grabación dura dos horas.
 die Aufsicht|la supervisión|Die Aufsicht übernimmt der Lehrer.|La supervisión la asume el docente.
-der Auftritt|la presentación / la actuación|Der Auftritt war großartig.|La actuación fue magnífica.
-der Ausblick|la vista / la perspectiva|Der Ausblick ist traumhaft.|La vista es de ensueño.
 der Ausgangspunkt|el punto de partida|Das ist der Ausgangspunkt.|Ese es el punto de partida.
-die Auskunft|la información (dada)|Die Auskunft war falsch.|La información fue incorrecta.
-das Ausmaß|la magnitud|Das Ausmaß ist noch unklar.|La magnitud todavía no está clara.
 die Ausrede|la excusa|Das ist nur eine Ausrede.|Eso es solo una excusa.
-die Aussicht|la perspectiva / la vista|Die Aussichten sind gut.|Las perspectivas son buenas.
-der Austausch|el intercambio|Der Austausch ist wichtig.|El intercambio es importante.
-die Bedienung|el servicio / el manejo|Die Bedienung ist freundlich.|El servicio es amable.
-die Begegnung|el encuentro|Die Begegnung war kurz.|El encuentro fue corto.
 der Beginn|el comienzo|Der Beginn ist um acht.|El comienzo es a las ocho.
-die Begleitung|el acompañamiento|Ich komme in Begleitung.|Voy acompañado.
 die Begründung|la fundamentación|Die Begründung fehlt.|Falta la fundamentación.
 die Beobachtung|la observación|Die Beobachtung ist interessant.|La observación es interesante.
-der Berater|el asesor|Der Berater hilft uns.|El asesor nos ayuda.
-die Beratung|el asesoramiento|Die Beratung ist kostenlos.|El asesoramiento es gratis.
 die Bereitschaft|la disposición|Die Bereitschaft ist da.|La disposición está.
-die Berufserfahrung|la experiencia laboral|Er hat viel Berufserfahrung.|Tiene mucha experiencia laboral.
-die Beschäftigung|la ocupación|Die Beschäftigung gefällt mir.|La ocupación me gusta.
-die Beschreibung|la descripción|Die Beschreibung ist genau.|La descripción es exacta.
 der Besitz|la propiedad|Das Haus ist in meinem Besitz.|La casa es de mi propiedad.
 der Besitzer|el dueño|Der Besitzer wohnt nebenan.|El dueño vive al lado.
 die Bestätigung|la confirmación|Die Bestätigung kommt per Mail.|La confirmación llega por mail.
-der Bewerber|el postulante|Der Bewerber ist pünktlich.|El postulante es puntual.
 der Bezug|la referencia / la relación|Ich nehme Bezug auf Ihren Brief.|Me remito a su carta.
 der Blickwinkel|el ángulo / el punto de vista|Das ist ein neuer Blickwinkel.|Es un ángulo nuevo.
-die Broschüre|el folleto|Die Broschüre ist kostenlos.|El folleto es gratis.
 der Bruch|la ruptura / la fractura|Der Bruch ist verheilt.|La fractura sanó.
 der Dank|el agradecimiento|Vielen Dank für alles.|Muchas gracias por todo.
 die Darstellung|la presentación / el relato|Die Darstellung ist klar.|La exposición es clara.
-die Dauer|la duración|Die Dauer beträgt zwei Stunden.|La duración es de dos horas.
-der Defekt|la falla|Der Defekt ist klein.|La falla es chica.
-die Dienstleistung|el servicio (prestación)|Die Dienstleistung ist teuer.|El servicio es caro.
-die Disziplin|la disciplina|Dafür braucht man Disziplin.|Para eso se necesita disciplina.
 das Eigentum|la propiedad (bien)|Das ist mein Eigentum.|Es de mi propiedad.
-die Eile|la prisa|Ich habe keine Eile.|No tengo apuro.
 die Einführung|la introducción|Die Einführung ist kurz.|La introducción es corta.
-die Einheit|la unidad|Die Einheit ist wichtig.|La unidad es importante.
-die Einigung|el acuerdo|Die Einigung kam spät.|El acuerdo llegó tarde.
 die Einkünfte|los ingresos|Die Einkünfte sind niedrig.|Los ingresos son bajos.
 das Einverständnis|el consentimiento|Ich brauche dein Einverständnis.|Necesito tu consentimiento.
 die Einzelheit|el detalle|Die Einzelheiten sind noch offen.|Los detalles todavía están abiertos.
-der Empfang|la recepción / la bienvenida|Der Empfang war herzlich.|La bienvenida fue cálida.
 der Empfänger|el destinatario|Der Empfänger ist unbekannt.|El destinatario es desconocido.
-die Enge|la estrechez|Die Enge stört mich.|La estrechez me molesta.
-die Entlassung|el despido|Die Entlassung kam plötzlich.|El despido llegó de golpe.
 die Entstehung|el surgimiento / el origen|Die Entstehung ist unklar.|El origen no está claro.
 die Erfüllung|el cumplimiento|Die Erfüllung ist wichtig.|El cumplimiento es importante.
-die Ermäßigung|el descuento / la tarifa reducida|Es gibt eine Ermäßigung für Studenten.|Hay una tarifa reducida para estudiantes.
-die Eröffnung|la inauguración|Die Eröffnung ist am Samstag.|La inauguración es el sábado.
 die Erwähnung|la mención|Die Erwähnung war kurz.|La mención fue breve.
 die Existenz|la existencia|Seine Existenz ist gesichert.|Su sustento está asegurado.
 der Fachbegriff|el término técnico|Der Fachbegriff ist schwer.|El término técnico es difícil.
-die Fachrichtung|la especialidad|Meine Fachrichtung ist Physik.|Mi especialidad es la física.
 die Fahrerlaubnis|el permiso de conducir|Er hat keine Fahrerlaubnis.|No tiene permiso de conducir.
 der Fehlbetrag|el faltante|Der Fehlbetrag ist hoch.|El faltante es alto.
-die Festigkeit|la firmeza|Die Festigkeit ist gut.|La firmeza es buena.
 die Feststellung|la constatación|Die Feststellung ist wichtig.|La constatación es importante.
 die Flexibilität|la flexibilidad|Flexibilität ist gefragt.|Se pide flexibilidad.
 die Folgerung|la deducción|Die Folgerung ist logisch.|La deducción es lógica.
-die Fortbildung|la capacitación continua|Die Fortbildung dauert drei Tage.|La capacitación dura tres días.
 der Fortgang|el progreso|Der Fortgang ist gut.|El progreso es bueno.
 die Freigabe|la autorización|Die Freigabe fehlt noch.|Todavía falta la autorización.
 die Freundschaft|la amistad|Die Freundschaft ist wichtig.|La amistad es importante.
 der Fuhrpark|la flota de vehículos|Der Fuhrpark ist alt.|La flota es vieja.
-der Gebrauch|el uso|Der Gebrauch ist einfach.|El uso es simple.
 die Gefälligkeit|el favor|Das ist nur eine Gefälligkeit.|Eso es solo un favor.
 das Gehör|el oído|Sein Gehör ist sehr gut.|Su oído es muy bueno.
-die Genauigkeit|la exactitud|Die Genauigkeit ist wichtig.|La exactitud es importante.
 die Gesamtheit|la totalidad|Die Gesamtheit der Mitarbeiter ist da.|Están todos los empleados.
 der Gesichtspunkt|el aspecto / el punto de vista|Das ist ein wichtiger Gesichtspunkt.|Es un aspecto importante.
-die Gestaltung|el diseño|Die Gestaltung ist modern.|El diseño es moderno.
-der Gewinner|el ganador|Der Gewinner bekommt einen Preis.|El ganador recibe un premio.
 die Gewissheit|la certeza|Ich habe keine Gewissheit.|No tengo certeza.
 der Glaube|la fe / la creencia|Der Glaube gibt ihm Halt.|La fe le da apoyo.
 die Gleichgültigkeit|la indiferencia|Die Gleichgültigkeit ärgert mich.|La indiferencia me enoja.
@@ -948,7 +792,6 @@ die Berücksichtigung|la consideración|Unter Berücksichtigung aller Faktoren e
 die Debatte|el debate|Die Debatte war sehr lebhaft.|El debate fue muy animado.
 die Schlussfolgerung|la conclusión|Die Schlussfolgerung ist logisch.|La conclusión es lógica.
 die Vermutung|la suposición|Das ist nur eine Vermutung.|Es solo una suposición.
-die Sorgfalt|el esmero|Er arbeitet mit großer Sorgfalt.|Trabaja con mucho esmero.
 die Befugnis|la facultad|Er hat dazu keine Befugnis.|No tiene facultad para eso.
 der Bestandteil|el componente|Das ist ein wichtiger Bestandteil.|Es un componente importante.
 der Maßstab|el criterio / la escala|Das ist kein guter Maßstab.|No es un buen criterio.
@@ -999,7 +842,6 @@ die Eigenverantwortung|la responsabilidad propia|Wir setzen auf Eigenverantwortu
 die Einmischung|la intromisión|Wir lehnen jede Einmischung ab.|Rechazamos cualquier intromisión.
 die Entlastung|el alivio|Die Steuerreform bringt eine Entlastung.|La reforma tributaria trae un alivio.
 die Entscheidungsfreiheit|la libertad de decisión|Jeder hat Entscheidungsfreiheit.|Todos tienen libertad de decisión.
-die Erwerbstätigkeit|la actividad laboral|Die Erwerbstätigkeit der Frauen nimmt zu.|La actividad laboral de las mujeres aumenta.
 die Gefährdung|el peligro|Es besteht keine Gefährdung der Gesundheit.|No hay peligro para la salud.
 die Gewaltfreiheit|la no violencia|Der Protest setzte auf Gewaltfreiheit.|La protesta apostó por la no violencia.
 die Handlungsfähigkeit|la capacidad de acción|Die Handlungsfähigkeit der Regierung ist begrenzt.|La capacidad de acción del gobierno es limitada.
@@ -1009,7 +851,6 @@ die Infrastruktur|la infraestructura|Die Infrastruktur auf dem Land ist schwach.
 die Interpretation|la interpretación|Das Gedicht erlaubt mehrere Interpretationen.|El poema admite varias interpretaciones.
 die Kernaussage|el mensaje central|Die Kernaussage des Textes ist einfach.|El mensaje central del texto es simple.
 die Klarstellung|la aclaración|Eine Klarstellung ist nötig.|Hace falta una aclaración.
-die Kompetenz|la competencia|Soziale Kompetenz ist im Beruf wichtig.|La competencia social es importante en el trabajo.
 die Lebensgrundlage|la base de subsistencia|Das Meer ist ihre Lebensgrundlage.|El mar es su base de subsistencia.
 die Lehre|la enseñanza / la doctrina|Aus der Krise ziehen wir eine Lehre.|De la crisis sacamos una enseñanza.
 die Mehrwertsteuer|el IVA|Die Mehrwertsteuer wurde erhöht.|Se subió el IVA.
@@ -1019,19 +860,16 @@ die Normalität|la normalidad|Langsam kehrt Normalität zurück.|De a poco vuelv
 die Obergrenze|el tope|Es gibt eine Obergrenze für die Kosten.|Hay un tope para los costos.
 die Priorität|la prioridad|Sicherheit hat Priorität.|La seguridad tiene prioridad.
 die Provokation|la provocación|Das war eine bewusste Provokation.|Fue una provocación deliberada.
-die Qualifikation|la calificación|Seine Qualifikation reicht für die Stelle.|Su calificación alcanza para el puesto.
 die Realität|la realidad|Die Realität sieht anders aus.|La realidad es distinta.
 die Rechtfertigung|la justificación|Dafür gibt es keine Rechtfertigung.|Para eso no hay justificación.
 die Reihenfolge|el orden / la secuencia|Die Reihenfolge der Aufgaben ist egal.|El orden de las tareas da igual.
 die Relevanz|la relevancia|Die Relevanz des Themas ist unbestritten.|La relevancia del tema es indiscutible.
 die Reputation|la reputación|Die Firma hat eine gute Reputation.|La empresa tiene buena reputación.
 die Schwelle|el umbral|Die Schwelle zum Einstieg ist niedrig.|El umbral de entrada es bajo.
-die Selbstständigkeit|la autonomía / el trabajo independiente|Sie träumt von der Selbstständigkeit.|Sueña con trabajar por su cuenta.
 die Spaltung|la división|Die Spaltung der Gesellschaft macht Sorgen.|La división de la sociedad preocupa.
 die Steuerung|el control / la dirección|Die Steuerung des Projekts liegt bei ihr.|La conducción del proyecto está a su cargo.
 die Struktur|la estructura|Der Text hat eine klare Struktur.|El texto tiene una estructura clara.
 die Transparenz|la transparencia|Wir fordern mehr Transparenz.|Pedimos más transparencia.
-die Überlastung|la sobrecarga|Die Überlastung der Mitarbeiter ist ein Problem.|La sobrecarga de los empleados es un problema.
 die Überprüfung|la verificación|Eine Überprüfung der Zahlen ist nötig.|Hace falta verificar las cifras.
 die Überzeugungskraft|el poder de convicción|Ihre Rede hatte große Überzeugungskraft.|Su discurso tuvo gran poder de convicción.
 die Umgangsform|los modales|Gute Umgangsformen sind wichtig.|Los buenos modales son importantes.
@@ -1040,7 +878,6 @@ die Verallgemeinerung|la generalización|Das ist eine unzulässige Verallgemeine
 die Verantwortlichkeit|la responsabilidad (competencia)|Die Verantwortlichkeiten sind klar verteilt.|Las responsabilidades están claramente repartidas.
 die Verbreitung|la difusión|Die Verbreitung von Falschmeldungen schadet.|La difusión de noticias falsas perjudica.
 die Verfügbarkeit|la disponibilidad|Die Verfügbarkeit der Ware ist begrenzt.|La disponibilidad del producto es limitada.
-die Vergütung|la remuneración|Die Vergütung richtet sich nach der Erfahrung.|La remuneración depende de la experiencia.
 die Verhältnismäßigkeit|la proporcionalidad|Die Verhältnismäßigkeit der Maßnahme ist fraglich.|La proporcionalidad de la medida es dudosa.
 die Verknüpfung|la vinculación|Die Verknüpfung der Daten ist problematisch.|La vinculación de los datos es problemática.
 die Verlässlichkeit|la fiabilidad|Wir schätzen seine Verlässlichkeit.|Valoramos su fiabilidad.
@@ -1064,7 +901,6 @@ der Aspekt|el aspecto|Das ist ein wichtiger Aspekt.|Es un aspecto importante.
 der Begriff|el concepto|Der Begriff ist schwer zu erklären.|El concepto es difícil de explicar.
 der Betrag|el monto|Der Betrag wird abgebucht.|El monto se debita.
 der Diskurs|el discurso (debate)|Der öffentliche Diskurs hat sich verändert.|El debate público cambió.
-der Entwurf|el borrador|Der Entwurf wird noch überarbeitet.|El borrador todavía se está revisando.
 der Ertrag|el rendimiento|Der Ertrag der Ernte war gering.|El rendimiento de la cosecha fue bajo.
 der Faktor|el factor|Zeit ist ein entscheidender Faktor.|El tiempo es un factor decisivo.
 der Fehlschluss|la falacia|Das ist ein logischer Fehlschluss.|Es una falacia lógica.
@@ -1190,7 +1026,6 @@ die Erpressung|la extorsión|Das ist Erpressung!|¡Eso es extorsión!
 die Ersparnis|el ahorro (monto)|Die Ersparnis ist beträchtlich.|El ahorro es considerable.
 die Errungenschaft|el logro|Das ist eine große Errungenschaft.|Es un gran logro.
 die Fahrlässigkeit|la negligencia|Er handelte aus Fahrlässigkeit.|Actuó por negligencia.
-die Fluktuation|la rotación|Die Fluktuation im Team ist hoch.|La rotación en el equipo es alta.
 die Formulierung|la formulación|Die Formulierung ist missverständlich.|La formulación se presta a malentendidos.
 die Gesetzesänderung|el cambio de ley|Die Gesetzesänderung tritt im Januar in Kraft.|El cambio de ley entra en vigor en enero.
 die Gewalt|la violencia|Gewalt ist keine Lösung.|La violencia no es una solución.
@@ -1208,9 +1043,7 @@ die Lieferkette|la cadena de suministro|Die Lieferkette ist unterbrochen.|La cad
 die Lockerung|la flexibilización|Die Lockerung der Regeln wird diskutiert.|Se discute flexibilizar las reglas.
 die Manipulation|la manipulación|Die Manipulation der Daten wurde entdeckt.|Se descubrió la manipulación de los datos.
 die Marktwirtschaft|la economía de mercado|Die Marktwirtschaft braucht klare Regeln.|La economía de mercado necesita reglas claras.
-die Mehrfachbelastung|la doble carga|Die Mehrfachbelastung von Eltern ist hoch.|La doble carga de los padres es alta.
 die Missachtung|el desprecio (de normas)|Die Missachtung der Regeln wird bestraft.|El incumplimiento de las reglas se castiga.
-die Mitbestimmung|la cogestión|Die Mitbestimmung der Mitarbeiter ist gesetzlich geregelt.|La cogestión de los empleados está regulada por ley.
 die Mobilität|la movilidad|Die Mobilität der Zukunft ist elektrisch.|La movilidad del futuro es eléctrica.
 die Neuordnung|la reorganización|Die Neuordnung der Abteilungen beginnt im Mai.|La reorganización de los departamentos empieza en mayo.
 die Offenheit|la franqueza|Ich schätze ihre Offenheit.|Valoro su franqueza.
@@ -1218,7 +1051,6 @@ die Organisation|la organización|Die Organisation arbeitet ehrenamtlich.|La org
 die Orientierung|la orientación|Ohne Orientierung fühle ich mich verloren.|Sin orientación me siento perdido.
 die Parallelgesellschaft|la sociedad paralela|Der Begriff Parallelgesellschaft ist umstritten.|El concepto de sociedad paralela es controvertido.
 die Partizipation|la participación|Die Partizipation der Jugendlichen wird gefördert.|Se fomenta la participación de los jóvenes.
-die Produktivität|la productividad|Die Produktivität stieg um fünf Prozent.|La productividad subió un cinco por ciento.
 die Rahmenbedingung|la condición marco|Die Rahmenbedingungen müssen stimmen.|Las condiciones marco tienen que ser adecuadas.
 die Rücksichtnahme|la consideración|Rücksichtnahme ist im Zusammenleben wichtig.|La consideración es importante en la convivencia.
 die Sachlage|el estado de cosas|Die Sachlage ist eindeutig.|El estado de cosas es claro.
@@ -1230,15 +1062,11 @@ die Sicherung|la protección / el respaldo|Die Sicherung der Daten ist wichtig.|
 die Sozialleistung|la prestación social|Sozialleistungen sichern das Existenzminimum.|Las prestaciones sociales aseguran el mínimo vital.
 die Spekulation|la especulación|Das sind nur Spekulationen.|Son solo especulaciones.
 die Stabilität|la estabilidad|Die Stabilität der Preise ist wichtig.|La estabilidad de los precios es importante.
-die Tagung|la jornada / el congreso|Die Tagung findet in Wien statt.|El congreso se realiza en Viena.
-die Teilzeitarbeit|el trabajo de jornada parcial|Teilzeitarbeit ist bei Eltern beliebt.|El trabajo de jornada parcial es popular entre los padres.
 die Tragweite|el alcance|Die Tragweite der Entscheidung ist enorm.|El alcance de la decisión es enorme.
 die Übersicht|la visión de conjunto / el resumen|Die Übersicht zeigt alle Kosten.|El resumen muestra todos los costos.
 die Umstellung|el cambio / la adaptación|Die Umstellung auf Ökostrom ist teuer.|El cambio a energía ecológica es caro.
 die Umverteilung|la redistribución|Viele fordern eine Umverteilung des Reichtums.|Muchos piden redistribuir la riqueza.
-die Unterbringung|el alojamiento|Die Unterbringung der Gäste ist organisiert.|El alojamiento de los invitados está organizado.
 die Unterdrückung|la opresión|Die Unterdrückung der Opposition wurde kritisiert.|Se criticó la opresión de la oposición.
-die Unternehmenskultur|la cultura empresarial|Die Unternehmenskultur ist offen.|La cultura empresarial es abierta.
 die Unterscheidung|la distinción|Die Unterscheidung fällt nicht leicht.|La distinción no es fácil.
 die Verankerung|el arraigo / la consagración|Die Verankerung im Gesetz ist geplant.|Se planea consagrarlo en la ley.
 die Verbindlichkeit|el carácter vinculante|Die Verbindlichkeit der Regeln ist umstritten.|El carácter vinculante de las reglas es discutido.
@@ -1288,7 +1116,6 @@ der Engpass|el cuello de botella|Es gibt einen Engpass bei den Fachkräften.|Hay
 der Entscheidungsträger|el responsable de decidir|Die Entscheidungsträger müssen handeln.|Quienes deciden tienen que actuar.
 der Erfolgsdruck|la presión por el éxito|Der Erfolgsdruck macht krank.|La presión por el éxito enferma.
 der Ernstfall|el caso de emergencia|Im Ernstfall rufen Sie die Feuerwehr.|En caso de emergencia llame a los bomberos.
-der Fachmann|el especialista|Fragen Sie einen Fachmann.|Consulte a un especialista.
 der Freiraum|el margen de libertad|Wir geben den Mitarbeitern Freiraum.|Les damos margen de libertad a los empleados.
 der Grenzfall|el caso límite|Das ist ein klarer Grenzfall.|Es un claro caso límite.
 der Grundgedanke|la idea básica|Der Grundgedanke ist einfach.|La idea básica es simple.
@@ -1318,7 +1145,6 @@ der Sachverhalt|el hecho (jurídico)|Der Sachverhalt ist noch unklar.|Los hechos
 der Schlüsselfaktor|el factor clave|Vertrauen ist ein Schlüsselfaktor.|La confianza es un factor clave.
 der Skeptiker|el escéptico|Die Skeptiker bleiben in der Mehrheit.|Los escépticos siguen siendo mayoría.
 der Sozialstaat|el Estado social|Der Sozialstaat sichert die Grundversorgung.|El Estado social asegura el abastecimiento básico.
-der Stellenabbau|la supresión de puestos|Der Stellenabbau trifft viele Familien.|La supresión de puestos afecta a muchas familias.
 der Steuerzahler|el contribuyente|Der Steuerzahler trägt die Kosten.|El contribuyente carga con los costos.
 der Tatbestand|el hecho punible|Der Tatbestand ist erfüllt.|Se cumplen los elementos del delito.
 der Teufelskreis|el círculo vicioso|Das ist ein Teufelskreis.|Es un círculo vicioso.
@@ -1327,7 +1153,6 @@ der Umschwung|el giro|Der Umschwung kam im Herbst.|El giro llegó en otoño.
 der Verbund|la asociación / el conjunto|Die Schulen arbeiten im Verbund.|Las escuelas trabajan en conjunto.
 der Verfall|la decadencia|Der Verfall der Gebäude ist sichtbar.|La decadencia de los edificios es visible.
 der Vermögenswert|el activo|Immobilien sind ein wichtiger Vermögenswert.|Los inmuebles son un activo importante.
-der Vertragspartner|la contraparte|Der Vertragspartner hat nicht gezahlt.|La contraparte no pagó.
 der Vertrauensverlust|la pérdida de confianza|Der Skandal führte zu einem Vertrauensverlust.|El escándalo llevó a una pérdida de confianza.
 der Vorbote|el presagio|Der Regen war ein Vorbote des Sturms.|La lluvia fue un presagio de la tormenta.
 der Vorrang|la prioridad|Sicherheit hat Vorrang.|La seguridad tiene prioridad.
@@ -1343,14 +1168,10 @@ der Zusammenbruch|el colapso|Der Zusammenbruch der Firma kam plötzlich.|El cola
 der Zwiespalt|el dilema interior|Er steckt in einem Zwiespalt.|Está en un dilema interior.
 das Ablaufdatum|la fecha de vencimiento|Das Ablaufdatum steht auf der Packung.|La fecha de vencimiento está en el paquete.
 das Abkommen|el acuerdo|Das Abkommen wurde unterzeichnet.|El acuerdo fue firmado.
-das Anforderungsprofil|el perfil requerido|Das Anforderungsprofil ist anspruchsvoll.|El perfil requerido es exigente.
-das Arbeitsverhältnis|la relación laboral|Das Arbeitsverhältnis endet im März.|La relación laboral termina en marzo.
-das Aufgabenfeld|el campo de tareas|Sein Aufgabenfeld ist breit.|Su campo de tareas es amplio.
 das Desinteresse|el desinterés|Sein Desinteresse war offensichtlich.|Su desinterés era evidente.
 das Einkommensgefälle|la brecha de ingresos|Das Einkommensgefälle zwischen Stadt und Land wächst.|La brecha de ingresos entre ciudad y campo crece.
 das Engagement|el compromiso|Wir danken für Ihr Engagement.|Agradecemos su compromiso.
 das Ermessen|la discreción|Das liegt in Ihrem Ermessen.|Eso queda a su criterio.
-das Fachwissen|el conocimiento especializado|Dafür braucht man Fachwissen.|Para eso se necesita conocimiento especializado.
 das Fehlverhalten|la mala conducta|Sein Fehlverhalten wurde bestraft.|Su mala conducta fue sancionada.
 das Gedankengut|el pensamiento (ideario)|Solches Gedankengut ist gefährlich.|Ese tipo de ideario es peligroso.
 das Gefälle|el desnivel / la brecha|Es gibt ein Gefälle zwischen Nord und Süd.|Hay una brecha entre norte y sur.
@@ -1363,7 +1184,6 @@ das Konstrukt|la construcción (abstracta)|Das ist ein theoretisches Konstrukt.|
 das Lebenswerk|la obra de toda una vida|Das Museum ist sein Lebenswerk.|El museo es la obra de su vida.
 das Machtgefüge|la estructura de poder|Das Machtgefüge hat sich verschoben.|La estructura de poder se desplazó.
 das Missverhältnis|la desproporción|Es gibt ein Missverhältnis zwischen Lohn und Leistung.|Hay una desproporción entre sueldo y rendimiento.
-das Mitspracherecht|el derecho a opinar|Die Eltern fordern ein Mitspracherecht.|Los padres exigen derecho a opinar.
 das Mittelmaß|la mediocridad|Er gibt sich nicht mit Mittelmaß zufrieden.|No se conforma con la mediocridad.
 das Monopol|el monopolio|Die Firma hat ein Monopol.|La empresa tiene un monopolio.
 das Nachspiel|las consecuencias|Das wird ein Nachspiel haben.|Esto va a tener consecuencias.
