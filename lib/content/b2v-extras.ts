@@ -191,7 +191,7 @@ export const PRACTICE_B2V: Record<string, Lesson> = {
       cz("Der ___ trainiert für den Marathon und läuft jeden Morgen zehn Kilometer.", "El deportista entrena para el maratón y corre cada mañana diez kilómetros.", ["Sportler", "Nachtisch", "Ball", "Tor"], "Sportler", "«der Sportler» = deportista."),
       qz("¿Qué palabra significa «la guarnición»?", ["die Beilage", "die Soße", "die Vorspeise", "die Hauptspeise"], "die Beilage", "«die Beilage» = guarnición."),
       qz("¿Cuál oración es correcta?", ["Nach dem Spiel müssen wir uns erst einmal entspannen.", "Nach dem Spiel müssen wir uns erst einmal entspannt.", "Nach dem Spiel wir müssen uns erst einmal entspannen.", "Nach dem Spiel müssen uns wir erst einmal entspannen."], "Nach dem Spiel müssen wir uns erst einmal entspannen.", "Modal + «sich entspannen» al final."),
-      { kind: "build", es: "Hay que revolver la salsa despacio", answer: "Man muss die Soße langsam rühren", extra: ["rührt", "mischen", "der"] },
+      { kind: "build", es: "Hay que revolver la salsa despacio", answer: "Man muss die Soße langsam rühren", extra: ["rührt", "schneiden", "der"] },
       { kind: "write", es: "Ella aguanta hasta el final.", references: ["Sie hält bis zum Ende durch"] },
       { kind: "dictation", de: "Der Nachtisch war ein Genuss", es: "El postre fue un placer" },
       { kind: "speak", de: "Nach der Anstrengung schlafe ich sofort ein", es: "Después del esfuerzo me duermo enseguida" },
@@ -362,7 +362,7 @@ export const THEMATIC_B2V: Record<string, Lesson> = {
       ["f", "Kundin", "Die Beschreibung im Plan klingt gut. Wie groß ist das Ausmaß des Anbaus?", "La descripción en el plano suena bien. ¿Qué tamaño tiene la ampliación?"],
       ["m", "Architekt", "Etwa vierzig Quadratmeter. Die Festigkeit der Wände ist wichtig, deshalb arbeiten wir mit Sorgfalt.", "Unos cuarenta metros cuadrados. La firmeza de las paredes es importante, por eso trabajamos con esmero."],
       ["f", "Kundin", "Und die Genauigkeit der Maße? Ich möchte keine Enge in den Zimmern.", "¿Y la exactitud de las medidas? No quiero estrechez en los cuartos."],
-      ["m", "Architekt", "Keine Sorge. Jede Einheit wird zentimetergenau geplant.", "No se preocupe. Cada unidad se planea con precisión de centímetro."],
+      ["m", "Architekt", "Keine Sorge. Als Einheit nehmen wir den Zentimeter: Alles wird zentimetergenau geplant.", "No se preocupe. Tomamos el centímetro como unidad: todo se planea con precisión de centímetro."],
     ],
     [
       { type: "choice", q: "¿Cómo es el living?", options: ["Abierto y luminoso", "Pequeño", "Oscuro", "Cerrado"], answer: "Abierto y luminoso", why: "«offen und hell»" },

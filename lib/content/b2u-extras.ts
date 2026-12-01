@@ -162,7 +162,7 @@ export const PRACTICE_B2U: Record<string, Lesson> = {
       cz("Die Firma hat die Frist nicht ___ und muss jetzt zahlen.", "La empresa no respetó el plazo y ahora debe pagar.", ["eingehalten", "verzichtet", "verweigert", "zugesichert"], "eingehalten", "«einhalten» → participio «eingehalten»."),
       qz("¿Qué palabra significa «la indemnización»?", ["die Entschädigung", "die Haftung", "die Klage", "die Instanz"], "die Entschädigung", "«die Entschädigung» = indemnización."),
       qz("¿Cuál oración es correcta?", ["Der Vertrag verpflichtet beide Seiten zur Zahlung.", "Der Vertrag verpflichtet beide Seiten zu Zahlung.", "Der Vertrag verpflichtet beide Seiten zur Zahlen.", "Der Vertrag beide Seiten verpflichtet zur Zahlung."], "Der Vertrag verpflichtet beide Seiten zur Zahlung.", "«verpflichten zu» + dativo: «zur Zahlung»."),
-      { kind: "build", es: "El organismo es responsable de este trámite", answer: "Die Behörde ist für diesen Antrag zuständig", extra: ["Zuständigkeit", "ihr", "den"] },
+      { kind: "build", es: "El organismo es responsable de esta solicitud", answer: "Die Behörde ist für diesen Antrag zuständig", extra: ["Zuständigkeit", "ihr", "den"] },
       { kind: "write", es: "Wir müssen einen Nachweis einreichen.", references: ["Wir müssen einen Nachweis einreichen"] },
       { kind: "dictation", de: "Die Regelung gilt ab Januar", es: "La normativa rige desde enero" },
       { kind: "speak", de: "Ich verzichte auf die Entschädigung", es: "Renuncio a la indemnización" },
@@ -350,7 +350,7 @@ export const THEMATIC_B2U: Record<string, Lesson> = {
           w("der Tatbestand", "el hecho punible", "🔍", "Der Tatbestand ist erfüllt.", "Se cumplen los elementos del delito.")
     ],
     [
-      cz("Ohne ___ des Chefs darf niemand die Kasse öffnen.", "Sin la facultad del jefe nadie puede abrir la caja.", ["Befugnis", "Verjährung", "Willkür", "Vorgabe"], "Befugnis", "«die Befugnis» = facultad."),
+      cz("Wer keine ___ hat, darf die Kasse nicht öffnen.", "Quien no tiene la facultad no puede abrir la caja.", ["Befugnis", "Verjährung", "Willkür", "Verbindlichkeit"], "Befugnis", "«die Befugnis» = facultad."),
       cz("Eine ___ bedeutet, dass der Staat ohne klare Regeln und nach Laune entscheidet.", "Una arbitrariedad significa que el Estado decide sin reglas claras y según su humor.", ["Willkür", "Vorschrift", "Vorgabe", "Auflage"], "Willkür", "«die Willkür» = arbitrariedad."),
       { kind: "write", es: "la prescripción", references: ["die Verjährung"] },
       { kind: "write", es: "la norma", references: ["die Vorschrift"] },
@@ -359,9 +359,9 @@ export const THEMATIC_B2U: Record<string, Lesson> = {
     "Un abogado y una clienta hablan de una causa",
     [
       ["m", "Anwalt", "Der Tatbestand ist klar. Aber die Verjährung könnte eine Rolle spielen.", "El hecho punible es claro. Pero la prescripción podría influir."],
-      ["f", "Klientin", "Hatte die Behörde die Befugnis, diese Auflage zu erteilen?", "¿Tenía el organismo la facultad de imponer esta condición?"],
+      ["f", "Klientin", "Hatte die Behörde die Befugnis, diese Auflage zu erteilen? Es gab keine klare Vorgabe.", "¿Tenía el organismo la facultad de imponer esta condición? No había una pauta clara."],
       ["m", "Anwalt", "Das prüfen wir. Eine Vorschrift fordert die Berücksichtigung Ihrer Lage.", "Lo revisamos. Una norma exige la consideración de su situación."],
-      ["f", "Klientin", "Und die Vorgabe der Verbindlichkeit? Ist die Entscheidung bindend?", "¿Y la pauta del carácter vinculante? ¿La decisión es vinculante?"],
+      ["f", "Klientin", "Und wie steht es mit der Verbindlichkeit? Ist die Entscheidung bindend?", "¿Y qué pasa con el carácter vinculante? ¿La decisión es vinculante?"],
       ["m", "Anwalt", "Ja, aber Willkür ist ausgeschlossen. Wir haben gute Chancen.", "Sí, pero la arbitrariedad está descartada. Tenemos buenas chances."],
     ],
     [

@@ -488,7 +488,7 @@ export const UNITS_B2_PART6: Unit[] = [
         exercises: [
           cz("Im Sommer gab es eine ___ mit über vierzig Grad.", "En el verano hubo una ola de calor con más de cuarenta grados.", ["Hitzewelle", "Zerstörung", "Notlage", "Rezession"], "Hitzewelle", "«die Hitzewelle» = ola de calor."),
           cz("Nach dem langen Regen stieg das ___, und mehrere Dörfer standen unter Wasser.", "Después de la lluvia larga subió la crecida y varios pueblos quedaron bajo el agua.", ["Hochwasser", "Gletscher", "Sturm", "Notstand"], "Hochwasser", "«das Hochwasser» = crecida; «das» + neutro."),
-          cz("Wegen der schweren ___ blieben die Felder ohne Wasser, und die Ernte war schlecht.", "Por la fuerte sequedad los campos quedaron sin agua y la cosecha fue mala.", ["Trockenheit", "Zerstörung", "Notlage", "Windkraft"], "Trockenheit", "«die Trockenheit» = sequía, falta de agua."),
+          cz("Wegen der schweren ___ blieben die Felder ohne Wasser, und die Ernte war schlecht.", "Por la fuerte sequedad los campos quedaron sin agua y la cosecha fue mala.", ["Trockenheit", "Zerstörung", "Gletscher", "Windkraft"], "Trockenheit", "«die Trockenheit» = sequía, falta de agua."),
           cz("Der ___ schmilzt jedes Jahr ein Stück mehr.", "El glaciar se derrite cada año un poco más.", ["Gletscher", "Sturm", "Notstand", "Kreislauf"], "Gletscher", "«der Gletscher» = glaciar."),
           { kind: "write", es: "el estado de emergencia", references: ["der Notstand"] },
           { kind: "speak", de: "Die Zerstörung nach dem Sturm war enorm", es: "La destrucción después de la tormenta fue enorme" },
@@ -538,7 +538,7 @@ export const UNITS_B2_PART6: Unit[] = [
           { de: "die Übersetzung", es: "la traducción", example: { de: "Die Übersetzung ist gut gelungen.", es: "La traducción salió muy bien." } },
           { de: "das Publikum", es: "el público", example: { de: "Das Publikum klatscht.", es: "El público aplaude." } }],
         exercises: [
-          cz("Die ___ im Park wurde aus Stein gemacht.", "La escultura del parque fue hecha de piedra.", ["Skulptur", "Literatur", "Übersetzung", "Kunst"], "Skulptur", "«die Skulptur» = escultura."),
+          cz("Die ___ im Park wurde aus Stein gemacht.", "La escultura del parque fue hecha de piedra.", ["Skulptur", "Literatur", "Übersetzung", "Reportage"], "Skulptur", "«die Skulptur» = escultura."),
           cz("Der ___ hat gestern in der Buchhandlung aus seinem neuen Buch gelesen.", "El autor leyó ayer en la librería de su libro nuevo.", ["Autor", "Gedicht", "Kunstwerk", "Publikum"], "Autor", "«der Autor» = el autor; «der» + masculino."),
           cz("Das ___ hat nach der Lesung lange geklatscht.", "El público aplaudió mucho después de la lectura.", ["Publikum", "Gedicht", "Kunstwerk", "Literatur"], "Publikum", "«das Publikum» = el público."),
           cz("Die ___ aus dem Deutschen ins Spanische war schwierig.", "La traducción del alemán al español fue difícil.", ["Übersetzung", "Skulptur", "Literatur", "Kunst"], "Übersetzung", "«die Übersetzung» = traducción."),
