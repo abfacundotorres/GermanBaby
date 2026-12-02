@@ -50,7 +50,7 @@ export const READINGS_B2W: Record<string, Lesson> = {
       { type: "choice", q: "¿Qué hizo el parlamento ayer?", options: ["Votó una ley nueva", "Eligió a un ministro", "Cerró una sesión", "Discutió un presupuesto"], answer: "Votó una ley nueva", why: "«über ein neues Gesetz abgestimmt»" },
       { type: "choice", q: "¿Qué critica la oposición?", options: ["Que se limitan derechos fundamentales", "Que el ministro falta", "Que hay muchos tributos", "Que la ley es muy corta"], answer: "Que se limitan derechos fundamentales", why: "«Grundrechte einschränke»" },
       { type: "choice", q: "¿Qué dijo el juez en la televisión?", options: ["Que toda ley debe ser compatible con la constitución", "Que el parlamento se equivocó", "Que no hay que votar", "Que la ley es perfecta"], answer: "Que toda ley debe ser compatible con la constitución", why: "«jedes Gesetz zur Verfassung passen muss»" },
-      { type: "choice", q: "¿Quién debería obtener más fácil la nacionalidad?", options: ["Quien vive hace mucho y está integrado", "Quien tiene dinero", "Quien trabaja en el gobierno", "Quien nació en el extranjero"], answer: "Quien vive hace mucho y está integrado", why: "«lange in Deutschland lebt und gut integriert ist»" },
+      { type: "choice", q: "¿Quién debería obtener más fácil la nacionalidad?", options: ["Quien vive hace mucho y está integrado", "Quien tiene dinero", "Quien trabaja en el gobierno", "Quien tiene familiares alemanes"], answer: "Quien vive hace mucho y está integrado", why: "«lange in Deutschland lebt und gut integriert ist»" },
       { type: "tf", q: "La votación fue unánime.", answer: false, why: "«knappe Mehrheit»" },
       { type: "tf", q: "La oposición quiere revisar la Ley Fundamental.", answer: true, why: "«das Grundgesetz prüfen lassen»" },
     ],
@@ -105,7 +105,7 @@ export const READINGS_B2W: Record<string, Lesson> = {
     [], [],
     "Ein Tag in der Redaktion",
     [
-      "Als Journalistin arbeite ich in der Redaktion einer Kulturzeitschrift. Heute schreibe ich eine Reportage über einen Schriftsteller, der gerade sein erstes Gedicht-Buch veröffentlicht hat. Die Überschrift habe ich lange gesucht, denn sie soll die Leser neugierig machen. Der Autor hat mir erzählt, dass die Übersetzung seiner Gedichte ins Deutsche schwierig war. Nach der Lesung hat das Publikum lange geklatscht, und ich habe mir viele Notizen für meinen Kommentar gemacht. Er sagte, dass Schreiben für ihn eine Form von Freiheit sei.",
+      "Als Journalistin arbeite ich in der Redaktion einer Kulturzeitschrift. Heute schreibe ich eine Reportage über einen Schriftsteller, der gerade seinen ersten Gedichtband veröffentlicht hat. Die Überschrift habe ich lange gesucht, denn sie soll die Leser neugierig machen. Der Autor hat mir erzählt, dass die Übersetzung seiner Gedichte ins Deutsche schwierig war. Nach der Lesung hat das Publikum lange geklatscht, und ich habe mir viele Notizen für meinen Kommentar gemacht. Er sagte, dass Schreiben für ihn eine Form von Freiheit sei.",
       "Zu Hause denke ich oft über unsere Gesellschaft nach. Toleranz, Solidarität und Gleichstellung sind für mich keine Schlagworte, sondern Aufgaben. Wenn die Einsamkeit zunimmt, müssen wir mit Kunst und Literatur Orte der Begegnung schaffen. Jede Generation hat andere Bedürfnisse, und eine gute Erziehung hilft, die Persönlichkeit zu stärken. Mit meinem Beitrag schreibe ich dagegen an, dass Diskriminierung als normal gilt. Der Zuschauer oder Leser soll am Ende mehr verstehen als vorher. Deshalb besuche ich am Wochenende oft Ausstellungen und spreche mit Menschen über ihre Erfahrungen. Das gibt mir neue Ideen für meine Texte.",
     ],
     [
@@ -113,7 +113,7 @@ export const READINGS_B2W: Record<string, Lesson> = {
       "En casa pienso a menudo en nuestra sociedad. Tolerancia, solidaridad e igualdad no son para mí consignas sino tareas. Si aumenta la soledad, tenemos que crear con arte y literatura lugares de encuentro. Cada generación tiene otras necesidades y una buena crianza ayuda a fortalecer la personalidad. Con mi aporte escribo contra la idea de que la discriminación sea normal. El espectador o lector debería entender al final más que antes. Por eso los fines de semana visito a menudo exposiciones y hablo con personas sobre sus experiencias. Eso me da ideas nuevas para mis textos.",
     ],
     [
-      { type: "choice", q: "¿Sobre quién escribe el reportaje?", options: ["Un escritor que publicó su primer libro de poemas", "Un político", "Un actor", "Un pintor"], answer: "Un escritor que publicó su primer libro de poemas", why: "«sein erstes Gedicht-Buch veröffentlicht»" },
+      { type: "choice", q: "¿Sobre quién escribe el reportaje?", options: ["Un escritor que publicó su primer libro de poemas", "Un político", "Un actor", "Un pintor"], answer: "Un escritor que publicó su primer libro de poemas", why: "«sein erstes Gedichtband veröffentlicht»" },
       { type: "choice", q: "¿Para qué debe servir el título?", options: ["Para despertar curiosidad", "Para resumir todo", "Para confundir", "Para cumplir el espacio"], answer: "Para despertar curiosidad", why: "«soll die Leser neugierig machen»" },
       { type: "choice", q: "¿Qué fue difícil según el autor?", options: ["La traducción de sus poemas", "La publicación", "La lectura", "La corrección"], answer: "La traducción de sus poemas", why: "«Übersetzung … war schwierig»" },
       { type: "choice", q: "¿Qué debe crearse si aumenta la soledad?", options: ["Lugares de encuentro con arte y literatura", "Más trabajo", "Más reglas", "Más tecnología"], answer: "Lugares de encuentro con arte y literatura", why: "«Orte der Begegnung»" },
@@ -587,7 +587,7 @@ export const LONG_B2W: Record<string, Lesson> = {
       ["m", "Moderator", "Spielen auch Roboter eine Rolle?", "¿Los robots también juegan un papel?"],
       ["f", "Dr. Klein", "Ja, bei Operationen und bei der Automatisierung von Laborarbeiten. Aber Psychotherapie bleibt Menschensache.", "Sí, en operaciones y en la automatización de trabajos de laboratorio. Pero la psicoterapia sigue siendo cosa de personas."],
       ["m", "Moderator", "Wie sieht es mit digitalen Plattformen aus?", "¿Qué hay de las plataformas digitales?"],
-      ["f", "Dr. Klein", "Sie sorgen für Vernetzung. So können Teams weltweit schneller arbeiten und teilen ihre Daten.", "Generan interconexión. Así los equipos de todo el mundo trabajan más rápido y comparten sus datos."],
+      ["f", "Dr. Klein", "Sie sorgen für Vernetzung. So können Teams weltweit schneller arbeiten und ihre Daten teilen.", "Generan interconexión. Así los equipos de todo el mundo trabajan más rápido y comparten sus datos."],
       ["m", "Moderator", "Wird die Lebenserwartung weiter steigen?", "¿Seguirá subiendo la esperanza de vida?"],
       ["f", "Dr. Klein", "Wahrscheinlich ja, aber wir müssen auch die Abhängigkeit von Medikamenten und die Depression ernster nehmen.", "Probablemente sí, pero también tenemos que tomar más en serio la dependencia de medicamentos y la depresión."],
     ],
@@ -623,7 +623,7 @@ export const LONG_B2W: Record<string, Lesson> = {
       ["f", "Dr. Schmidt", "Weniger verschwenden, mehr Wiederverwertung und Nachhaltigkeit im Alltag. Und die Politik muss mit dem Umweltschutz ernst machen.", "Derrochar menos, más reciclaje y sostenibilidad en la vida diaria. Y la política tiene que tomarse en serio la protección ambiental."],
     ],
     [
-      { type: "choice", q: "¿Qué refuerza el calentamiento global?", options: ["El efecto invernadero", "La lluvia", "El viento", "El hielo"], answer: "El efecto invernadero", why: "«verstärkt den Treibhauseffekt»" },
+      { type: "choice", q: "¿Qué efecto refuerza el calentamiento global?", options: ["El efecto invernadero", "La lluvia", "El viento", "El hielo"], answer: "El efecto invernadero", why: "«verstärkt den Treibhauseffekt»" },
       { type: "choice", q: "¿Por qué llueve más fuerte?", options: ["Una atmósfera más cálida absorbe más agua", "Hay más nubes", "Hay más viento", "Hay más ciudades"], answer: "Una atmósfera más cálida absorbe más agua", why: "«wärmere Atmosphäre nimmt mehr Wasser auf»" },
       { type: "choice", q: "¿Qué cambia cuando se derriten los glaciares?", options: ["El ciclo del agua", "La temperatura del mar", "La altura de las montañas", "El tipo de bosque"], answer: "El ciclo del agua", why: "«verändert den Kreislauf des Wassers»" },
       { type: "choice", q: "¿Qué energías crecen rápido?", options: ["La eólica y la solar", "El carbón y el petróleo", "La nuclear", "La hidráulica"], answer: "La eólica y la solar", why: "«Windkraft und Solarenergie wachsen schnell»" },

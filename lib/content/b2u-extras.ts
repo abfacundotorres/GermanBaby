@@ -106,7 +106,7 @@ export const READINGS_B2U: Record<string, Lesson> = {
     "Eine Umfrage zur Mobilität",
     [
       "Die Stadt hat eine Befragung zur Mobilität durchgeführt. Tausend Personen wurden zu ihren Wegen befragt, und die Daten wurden erfasst und ausgewertet. Die Fragestellung lautete: Wie kommen die Menschen zur Arbeit? Als wichtigster Indikator galt der Anteil der Radfahrer. Die Analyse zeigt einen klaren Anstieg bei den Radfahrern und einen Rückgang bei den Autofahrern. Das Resultat passt zu dem Trend der letzten Jahre. Die Ergebnisse wurden in einer Tabelle zusammengefasst und im Internet veröffentlicht.",
-      "Bei der Interpretation spielen mehrere Faktoren eine Rolle: der Preis, die Zeit und das Wetter. Ein weiteres Kriterium ist die Sicherheit auf den Straßen. Die Forscher belegen ihre Aussagen mit Zahlen und beziffern den Anstieg auf zwölf Prozent. Sie warnen jedoch vor falschen Schlüssen: Die Stichprobe ist groß, aber nicht perfekt. Aus den Daten kann man zwar schlussfolgern, dass der Trend anhält, doch die Wahrscheinlichkeit hängt von der Politik ab. Als Aspekt bleibt die Frage nach Radwegen offen. Der Bürgermeister kündigte an, bei der nächsten Sitzung über neue Radwege zu sprechen. Die Bürger sollen ihre Meinung dazu äußern können.",
+      "Bei der Interpretation spielen mehrere Faktoren eine Rolle: der Preis, die Zeit und das Wetter. Ein weiteres Kriterium ist die Sicherheit auf den Straßen. Die Forscher belegen ihre Aussagen mit Zahlen und beziffern den Anstieg auf zwölf Prozent. Sie warnen jedoch vor falschen Schlüssen: Die Stichprobe ist groß, aber nicht perfekt. Aus den Daten kann man zwar schlussfolgern, dass der Trend anhält, doch die Wahrscheinlichkeit hängt von der Politik ab. Offen bleibt noch ein Aspekt: die Frage nach Radwegen. Der Bürgermeister kündigte an, bei der nächsten Sitzung über neue Radwege zu sprechen. Die Bürger sollen ihre Meinung dazu äußern können.",
     ],
     [
       "La ciudad realizó una encuesta sobre movilidad. A mil personas se les preguntó por sus trayectos y los datos se registraron y evaluaron. El planteo fue: ¿cómo llega la gente al trabajo? Como indicador más importante se tomó la proporción de ciclistas. El análisis muestra un claro aumento de ciclistas y un descenso de automovilistas. El resultado coincide con la tendencia de los últimos años. Los resultados se resumieron en una tabla y se publicaron en internet.",
@@ -577,7 +577,7 @@ export const LONG_B2U: Record<string, Lesson> = {
     "Una moderadora entrevista a un economista",
     [
       ["f", "Klara", "Dr. Brandt, wie viele Menschen leben bei uns unter der Armutsgrenze?", "Dr. Brandt, ¿cuántas personas viven entre nosotros bajo la línea de pobreza?"],
-      ["m", "Dr. Brandt", "Etwa jeder Sechste. Das ist viel für ein Land mit so großem Wohlstand.", "Casi uno de cada seis. Es mucho para un país con tanto bienestar."],
+      ["m", "Dr. Brandt", "Etwa jeder Sechste. Das ist viel für ein Land mit so großem Wohlstand.", "Aproximadamente uno de cada seis. Es mucho para un país con tanto bienestar."],
       ["f", "Klara", "Woran liegt das?", "¿A qué se debe?"],
       ["m", "Dr. Brandt", "An der Ungleichheit. Das Einkommensgefälle wächst, obwohl die Wirtschaft wächst.", "A la desigualdad. La brecha de ingresos crece, aunque la economía crezca."],
       ["f", "Klara", "Und die Kluft zwischen Arm und Reich?", "¿Y la brecha entre pobres y ricos?"],
@@ -592,7 +592,7 @@ export const LONG_B2U: Record<string, Lesson> = {
       ["m", "Dr. Brandt", "Mit guten Lebensbedingungen, einer fairen Verteilung und weniger Ausbeutung. Dann steigt auch die Lebensqualität.", "Con buenas condiciones de vida, un reparto justo y menos explotación. Entonces sube también la calidad de vida."],
     ],
     [
-      { type: "choice", q: "¿Cuántas personas viven bajo la línea de pobreza?", options: ["Casi uno de cada seis", "Uno de cada diez", "Uno de cada dos", "Uno de cada veinte"], answer: "Casi uno de cada seis", why: "«jeder Sechste»" },
+      { type: "choice", q: "¿Cuántas personas viven bajo la línea de pobreza?", options: ["Aproximadamente uno de cada seis", "Uno de cada diez", "Uno de cada dos", "Uno de cada veinte"], answer: "Aproximadamente uno de cada seis", why: "«jeder Sechste»" },
       { type: "choice", q: "¿Qué crece, según Brandt?", options: ["La brecha de ingresos", "La pobreza absoluta", "El IVA", "La inflación"], answer: "La brecha de ingresos", why: "«Einkommensgefälle wächst»" },
       { type: "choice", q: "¿Qué hiere la dignidad de los chicos?", options: ["La exclusión y la desventaja", "La falta de escuelas", "El ruido", "El clima"], answer: "La exclusión y la desventaja", why: "«Ausgrenzung und Benachteiligung … Würde»" },
       { type: "choice", q: "¿Qué prefiere en lugar del IVA?", options: ["Una redistribución a través del ingreso", "Menos prestaciones", "Más deuda", "Un impuesto a la herencia"], answer: "Una redistribución a través del ingreso", why: "«Umverteilung über das Einkommen»" },

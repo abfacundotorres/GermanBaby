@@ -216,12 +216,12 @@ export const UNITS_B2_PART7: Unit[] = [
           lines: [
             { who: "f", name: "Mia", de: "Mein Laptop spinnt. Die Tastatur reagiert nicht, und das WLAN bricht ständig ab.", es: "Mi laptop anda mal. El teclado no responde y el wifi se corta todo el tiempo." },
             { who: "m", name: "Nick", de: "Vielleicht ist der Speicher voll. Hast du das Ladegerät angeschlossen?", es: "Quizás la memoria esté llena. ¿Conectaste el cargador?" },
-            { who: "f", name: "Mia", de: "Ja. Neulich gab es einen Wasserschaden, weil ich Kaffee verschüttet habe.", es: "Sí. El otro día hubo un daño por agua porque derramé café." },
+            { who: "f", name: "Mia", de: "Ja. Das Problem begann nach einem Wasserschaden: Ich habe Kaffee verschüttet.", es: "Sí. El problema empezó después de un daño por agua: derramé café." },
             { who: "m", name: "Nick", de: "Dann bring den Apparat zur Reparatur. Danach installieren wir die Anwendung neu.", es: "Entonces llevá el aparato a reparar. Después instalamos de nuevo la aplicación." },
           ],
           questions: [
             { type: "choice", q: "¿Qué no responde?", options: ["El teclado", "La pantalla", "El cargador", "El mouse"], answer: "El teclado", why: "«Die Tastatur reagiert nicht»" },
-            { type: "choice", q: "¿Por qué hubo un daño por agua?", options: ["Mia derramó café", "Hubo una lluvia", "Se rompió un caño", "Se cayó el vaso"], answer: "Mia derramó café", why: "«weil ich Kaffee verschüttet habe»" },
+            { type: "choice", q: "¿Por qué hubo un daño por agua?", options: ["Mia derramó café", "Hubo una lluvia", "Se rompió un caño", "Se cayó el vaso"], answer: "Mia derramó café", why: "«Ich habe Kaffee verschüttet»" },
             { type: "tf", q: "Nick propone llevar el aparato a reparar.", answer: true, why: "«bring den Apparat zur Reparatur»" },
           ],
         },
