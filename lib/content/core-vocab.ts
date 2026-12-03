@@ -171,83 +171,35 @@ der Wandel|el cambio|Der Wandel ist spürbar.|El cambio se nota.
 die Wechselwirkung|la interacción|Es gibt eine Wechselwirkung.|Hay una interacción.
 der Zwang|la obligación / la coacción|Es gibt keinen Zwang.|No hay obligación.
 absichtlich|a propósito|Er hat das absichtlich getan.|Lo hizo a propósito.
-akut|agudo|Das Problem ist akut.|El problema es agudo.
 angemessen|adecuado / razonable|Der Preis ist angemessen.|El precio es razonable.
-anspruchsvoll|exigente|Die Aufgabe ist anspruchsvoll.|La tarea es exigente.
-aufwendig|costoso / laborioso|Das Verfahren ist sehr aufwendig.|El trámite es muy laborioso.
 ausdrücklich|expresamente|Das ist ausdrücklich verboten.|Eso está expresamente prohibido.
 ausführlich|detallado|Wir sprechen ausführlich darüber.|Hablamos en detalle de eso.
 ausgeprägt|marcado|Er hat einen ausgeprägten Sinn für Humor.|Tiene un marcado sentido del humor.
 ausschließlich|exclusivamente|Das gilt ausschließlich für Mitglieder.|Eso vale exclusivamente para socios.
 bedeutend|importante|Das ist ein bedeutender Fortschritt.|Es un avance importante.
-bedenklich|preocupante|Die Lage ist bedenklich.|La situación es preocupante.
-beträchtlich|considerable|Die Kosten sind beträchtlich.|Los costos son considerables.
 bewusst|consciente|Wir müssen uns dessen bewusst sein.|Tenemos que ser conscientes de eso.
-dauerhaft|duradero|Wir suchen eine dauerhafte Lösung.|Buscamos una solución duradera.
 effektiv|efectivo|Die Methode ist sehr effektiv.|El método es muy efectivo.
-ehrgeizig|ambicioso|Der Plan ist sehr ehrgeizig.|El plan es muy ambicioso.
-eindrucksvoll|impresionante|Das Konzert war eindrucksvoll.|El concierto fue impresionante.
 empfindlich|sensible|Die Haut ist sehr empfindlich.|La piel es muy sensible.
-entscheidend|decisivo|Das ist ein entscheidender Punkt.|Es un punto decisivo.
-erheblich|considerable|Der Unterschied ist erheblich.|La diferencia es considerable.
 fließend|fluido / con fluidez|Sie spricht fließend Deutsch.|Habla alemán con fluidez.
 flexibel|flexible|Wir sind sehr flexibel.|Somos muy flexibles.
 fragwürdig|cuestionable|Das Ergebnis ist fragwürdig.|El resultado es cuestionable.
-gelassen|sereno|Er bleibt immer gelassen.|Siempre se queda sereno.
 gerechtfertigt|justificado|Die Kritik ist gerechtfertigt.|La crítica está justificada.
-gesetzlich|legal|Das ist gesetzlich geregelt.|Eso está regulado por ley.
-gewaltig|enorme / imponente|Der Unterschied ist gewaltig.|La diferencia es enorme.
-glaubwürdig|creíble|Der Zeuge ist glaubwürdig.|El testigo es creíble.
 grundlegend|fundamental|Das ist eine grundlegende Frage.|Es una pregunta fundamental.
-hartnäckig|obstinado / persistente|Er ist sehr hartnäckig.|Es muy obstinado.
-kompliziert|complicado|Das Verfahren ist kompliziert.|El trámite es complicado.
-komplex|complejo|Das Thema ist sehr komplex.|El tema es muy complejo.
 konsequent|consecuente|Sie handelt immer konsequent.|Siempre actúa con coherencia.
 kontrovers|controvertido|Das Thema ist sehr kontrovers.|El tema es muy controvertido.
-langwierig|largo y trabajoso|Das Verfahren ist langwierig.|El trámite es largo y trabajoso.
 maßgeblich|determinante|Er war maßgeblich beteiligt.|Participó de forma determinante.
-nahezu|casi|Das ist nahezu unmöglich.|Eso es casi imposible.
 notwendig|necesario|Das ist notwendig.|Eso es necesario.
-nüchtern|sobrio / objetivo|Der Bericht ist sehr nüchtern.|El informe es muy sobrio.
-objektiv|objetivo|Wir wollen objektiv bleiben.|Queremos mantenernos objetivos.
-offensichtlich|evidente|Der Fehler ist offensichtlich.|El error es evidente.
 optimal|óptimo|Das ist die optimale Lösung.|Esa es la solución óptima.
-rasch|rápido|Wir brauchen eine rasche Antwort.|Necesitamos una respuesta rápida.
-rechtlich|jurídico|Rechtlich ist das kein Problem.|Jurídicamente no es un problema.
-riskant|riesgoso|Der Plan ist riskant.|El plan es riesgoso.
-schwerwiegend|grave|Das ist ein schwerwiegender Fehler.|Es un error grave.
-subjektiv|subjetivo|Das ist nur subjektiv.|Eso es solo subjetivo.
-tiefgreifend|profundo|Die Veränderung ist tiefgreifend.|El cambio es profundo.
-überflüssig|innecesario|Das ist überflüssig.|Eso es innecesario.
-überzeugend|convincente|Das Argument ist überzeugend.|El argumento es convincente.
 umfassend|amplio / completo|Wir brauchen umfassende Informationen.|Necesitamos información completa.
 umstritten|polémico|Das Gesetz ist sehr umstritten.|La ley es muy polémica.
-unausweichlich|inevitable|Die Folgen sind unausweichlich.|Las consecuencias son inevitables.
 unerlässlich|imprescindible|Geduld ist unerlässlich.|La paciencia es imprescindible.
-ungewiss|incierto|Die Zukunft ist ungewiss.|El futuro es incierto.
-unverzichtbar|indispensable|Das ist unverzichtbar.|Eso es indispensable.
 vielfältig|variado|Das Angebot ist sehr vielfältig.|La oferta es muy variada.
-vorübergehend|transitorio|Das ist nur vorübergehend.|Eso es solo transitorio.
-widersprüchlich|contradictorio|Die Aussagen sind widersprüchlich.|Las declaraciones son contradictorias.
 zunehmend|cada vez más|Es wird zunehmend schwierig.|Se vuelve cada vez más difícil.
-zwingend|obligatorio / forzoso|Das ist nicht zwingend nötig.|Eso no es forzosamente necesario.
 ebenso|igualmente|Das gilt ebenso für dich.|Eso vale igualmente para vos.
 demnach|según eso|Demnach ist alles in Ordnung.|Según eso, está todo en orden.
-insbesondere|en especial|Insbesondere die Jungen sind betroffen.|En especial están afectados los jóvenes.
-hingegen|en cambio|Er ist ruhig, sie hingegen ist laut.|Él es tranquilo; ella, en cambio, es ruidosa.
-somit|por lo tanto|Somit ist das Problem gelöst.|Por lo tanto, el problema está resuelto.
 nämlich|es que / pues|Ich komme später, ich habe nämlich Termine.|Llego más tarde, es que tengo citas.
-ohnehin|de todos modos|Das ist ohnehin klar.|Eso ya está claro de todos modos.
-vielmehr|más bien|Es ist nicht teuer, vielmehr günstig.|No es caro, más bien barato.
 weitgehend|en gran medida|Das Problem ist weitgehend gelöst.|El problema está resuelto en gran medida.
-zudem|además|Zudem ist die Lage ruhig.|Además la zona es tranquila.
-zugleich|al mismo tiempo|Er ist Lehrer und zugleich Autor.|Es docente y al mismo tiempo autor.
-ausnahmslos|sin excepción|Das gilt ausnahmslos für alle.|Eso vale para todos sin excepción.
-größtenteils|en su mayor parte|Das stimmt größtenteils.|Eso es cierto en su mayor parte.
-keinesfalls|bajo ningún concepto|Das darf keinesfalls passieren.|Eso no debe pasar bajo ningún concepto.
-mittlerweile|mientras tanto / ya|Mittlerweile ist alles fertig.|Ya está todo listo.
 überwiegend|en su mayoría|Die Gäste sind überwiegend jung.|Los invitados son en su mayoría jóvenes.
-zeitweise|por momentos|Zeitweise regnet es stark.|Por momentos llueve fuerte.
 abschätzen|estimar|Wir können die Kosten schwer abschätzen.|Los costos son difíciles de estimar.
 sich aneignen|apropiarse / adquirir|Wir wollen uns neues Wissen aneignen.|Queremos adquirir conocimientos nuevos.
 sich anschließen|sumarse|Wir wollen uns der Gruppe anschließen.|Queremos sumarnos al grupo.
@@ -302,20 +254,12 @@ dringlich|apremiante|Das Problem ist dringlich.|El problema es apremiante.
 einschlägig|pertinente|Er hat einschlägige Erfahrung.|Tiene experiencia pertinente.
 folgerichtig|lógico / coherente|Das ist folgerichtig.|Eso es coherente.
 fortschrittlich|progresista / avanzado|Die Stadt ist sehr fortschrittlich.|La ciudad es muy avanzada.
-gegenwärtig|actual|Die gegenwärtige Lage ist schwierig.|La situación actual es difícil.
-gewissenhaft|escrupuloso|Er arbeitet gewissenhaft.|Trabaja con escrúpulo.
-hilflos|indefenso|Er fühlt sich hilflos.|Se siente indefenso.
-lückenhaft|con lagunas|Die Liste ist lückenhaft.|La lista tiene lagunas.
-mühsam|trabajoso|Der Weg war mühsam.|El camino fue trabajoso.
 naheliegend|evidente / lógico|Das ist naheliegend.|Eso es lo más lógico.
 sachlich|objetivo / factual|Die Diskussion blieb sachlich.|La discusión se mantuvo objetiva.
 selbstkritisch|autocrítico|Sie ist sehr selbstkritisch.|Es muy autocrítica.
-stichhaltig|sólido (argumento)|Das Argument ist stichhaltig.|El argumento es sólido.
-unbestritten|indiscutido|Das ist unbestritten.|Eso es indiscutido.
 unerwartet|inesperado|Das kam völlig unerwartet.|Eso vino totalmente inesperado.
 unvermeidlich|inevitable|Das ist unvermeidlich.|Eso es inevitable.
 verantwortungsvoll|responsable|Sie handelt verantwortungsvoll.|Actúa con responsabilidad.
-vergleichsweise|comparativamente|Das ist vergleichsweise günstig.|Eso es comparativamente barato.
 verlässlich|fiable|Er ist ein verlässlicher Partner.|Es un socio fiable.
 vollkommen|completo / perfecto|Das ist vollkommen richtig.|Eso es completamente correcto.
 wahrnehmbar|perceptible|Der Unterschied ist kaum wahrnehmbar.|La diferencia casi no se percibe.
@@ -323,24 +267,11 @@ wegweisend|innovador / pionero|Das Projekt ist wegweisend.|El proyecto es pioner
 zeitgemäß|actual / acorde a la época|Das Konzept ist zeitgemäß.|El concepto es actual.
 zielgerichtet|dirigido a un objetivo|Wir arbeiten zielgerichtet.|Trabajamos con objetivos claros.
 zukunftsfähig|con futuro|Das Modell ist zukunftsfähig.|El modelo tiene futuro.
-zweifellos|sin duda|Das ist zweifellos richtig.|Eso es sin duda correcto.
-alsbald|pronto|Wir melden uns alsbald.|Nos comunicamos pronto.
 andererseits|por otro lado|Andererseits ist es auch teuer.|Por otro lado también es caro.
-anderweitig|de otro modo / en otro lado|Wir müssen anderweitig suchen.|Tenemos que buscar en otro lado.
-diesbezüglich|al respecto|Haben Sie diesbezüglich Fragen?|¿Tiene preguntas al respecto?
 einerseits|por un lado|Einerseits ist es schön.|Por un lado es lindo.
-erstmals|por primera vez|Das passiert erstmals.|Eso pasa por primera vez.
-fortan|de ahora en adelante|Fortan gilt die neue Regel.|De ahora en adelante rige la regla nueva.
-hierbei|en esto / al hacerlo|Hierbei ist Vorsicht nötig.|Al hacerlo se necesita cuidado.
 hinsichtlich|con respecto a|Hinsichtlich der Kosten gibt es keine Probleme.|Con respecto a los costos no hay problemas.
-inwiefern|en qué medida|Inwiefern ist das wichtig?|¿En qué medida es importante?
-mitunter|a veces|Das kann mitunter schwierig sein.|Eso puede ser difícil a veces.
 sodass|de modo que|Es regnet, sodass wir drinnen bleiben.|Llueve, de modo que nos quedamos adentro.
 sofern|siempre que|Wir kommen, sofern es nicht regnet.|Vamos, siempre que no llueva.
-vielerorts|en muchos lugares|Vielerorts gibt es Probleme.|En muchos lugares hay problemas.
-weshalb|por lo cual|Das ist der Grund, weshalb wir kommen.|Esa es la razón por la cual venimos.
-wiederum|a su vez|Das hängt wiederum vom Wetter ab.|Eso depende a su vez del clima.
-zumeist|en general|Die Gäste sind zumeist jung.|Los invitados son en general jóvenes.
 abbauen|desmontar / reducir|Wir wollen die Bürokratie abbauen.|Queremos reducir la burocracia.
 abbrechen|interrumpir / cancelar|Wir müssen die Reise abbrechen.|Tenemos que cancelar el viaje.
 ablaufen|transcurrir / vencer|Der Pass kann bald ablaufen.|El pasaporte puede vencer pronto.
@@ -424,90 +355,42 @@ die Macht|el poder|Die Macht liegt bei den Bürgern.|El poder está en los ciuda
 der Spielraum|el margen|Wir haben wenig Spielraum.|Tenemos poco margen.
 die Zielgruppe|el público objetivo|Die Zielgruppe ist jung.|El público objetivo es joven.
 abweichend|divergente|Er hat eine abweichende Meinung.|Tiene una opinión divergente.
-anschaulich|ilustrativo|Das Beispiel ist anschaulich.|El ejemplo es ilustrativo.
-ausgewogen|equilibrado|Die Ernährung ist ausgewogen.|La alimentación es equilibrada.
 begehrt|codiciado|Die Stelle ist begehrt.|El puesto es codiciado.
 beharrlich|tenaz|Er arbeitet beharrlich.|Trabaja con tenacidad.
-beschwerlich|penoso|Der Weg ist beschwerlich.|El camino es penoso.
-bodenständig|con los pies en la tierra|Er ist sehr bodenständig.|Es muy terrenal.
 dürftig|escaso / pobre|Die Auswahl ist dürftig.|La selección es pobre.
 eigenartig|extraño|Das ist eigenartig.|Eso es extraño.
 eigenständig|independiente|Sie arbeitet eigenständig.|Trabaja de forma independiente.
-eilig|apurado|Ich habe es eilig.|Estoy apurado.
 eintönig|monótono|Die Arbeit ist eintönig.|El trabajo es monótono.
 empfehlenswert|recomendable|Das Buch ist empfehlenswert.|El libro es recomendable.
-enorm|enorme|Der Aufwand ist enorm.|El esfuerzo es enorme.
-entspannt|relajado|Ich bin heute sehr entspannt.|Hoy estoy muy relajado.
 erfreulich|alentador|Das ist erfreulich.|Eso es alentador.
 ernsthaft|serio / en serio|Er denkt ernsthaft darüber nach.|Lo piensa en serio.
-fahrlässig|negligente|Das war fahrlässig.|Eso fue negligente.
 flüchtig|fugaz / superficial|Ich habe den Text nur flüchtig gelesen.|Leí el texto solo por encima.
-förderlich|beneficioso|Das ist der Gesundheit förderlich.|Eso es beneficioso para la salud.
 geistig|mental / intelectual|Geistige Arbeit ist anstrengend.|El trabajo intelectual es agotador.
 gelungen|logrado|Das Fest war gelungen.|La fiesta salió bien.
 geräumig|espacioso|Die Wohnung ist sehr geräumig.|El departamento es muy espacioso.
-geschickt|hábil|Er ist sehr geschickt.|Es muy hábil.
-gewagt|arriesgado|Das ist ein gewagter Plan.|Es un plan arriesgado.
-gründlich|minucioso|Er arbeitet sehr gründlich.|Trabaja con mucha minuciosidad.
-hektisch|agitado|Der Tag war hektisch.|El día fue agitado.
-hinderlich|que estorba|Das ist hinderlich.|Eso estorba.
 intensiv|intenso|Wir lernen intensiv.|Estudiamos de forma intensa.
 kostspielig|costoso|Das Hobby ist kostspielig.|El pasatiempo es costoso.
 lästig|molesto|Das ist wirklich lästig.|Eso es realmente molesto.
 locker|relajado / flojo|Die Stimmung ist locker.|El ambiente es relajado.
 lohnenswert|que vale la pena|Der Besuch ist lohnenswert.|La visita vale la pena.
-mangelhaft|deficiente|Die Qualität ist mangelhaft.|La calidad es deficiente.
-mühelos|sin esfuerzo|Er löst das mühelos.|Lo resuelve sin esfuerzo.
 nachlässig|descuidado|Er arbeitet nachlässig.|Trabaja con descuido.
-nachteilig|desventajoso|Das ist nachteilig.|Eso es desventajoso.
-naiv|ingenuo|Das ist naiv.|Eso es ingenuo.
-nebensächlich|secundario|Das ist nebensächlich.|Eso es secundario.
-nutzlos|inútil|Das ist nutzlos.|Eso es inútil.
-oberflächlich|superficial|Die Diskussion war oberflächlich.|La discusión fue superficial.
-plausibel|plausible|Die Erklärung ist plausibel.|La explicación es plausible.
 prächtig|espléndido|Das Wetter ist prächtig.|El clima es espléndido.
 provisorisch|provisorio|Das ist nur provisorisch.|Eso es solo provisorio.
-rücksichtslos|sin consideración|Er fährt rücksichtslos.|Maneja sin consideración.
-rücksichtsvoll|considerado|Sie ist sehr rücksichtsvoll.|Es muy considerada.
 sachkundig|competente|Sie ist sehr sachkundig.|Es muy competente.
-schlagfertig|rápido de respuesta|Er ist sehr schlagfertig.|Tiene respuesta rápida.
-schleppend|lento / pesado|Das Verfahren verläuft schleppend.|El trámite avanza con lentitud.
-schlicht|sencillo|Das Zimmer ist schlicht.|La habitación es sencilla.
-selbstlos|desinteresado|Sie hilft selbstlos.|Ayuda de forma desinteresada.
 sinnlos|sin sentido|Das ist sinnlos.|Eso no tiene sentido.
 spärlich|escaso|Das Licht ist spärlich.|La luz es escasa.
-standhaft|firme|Er bleibt standhaft.|Se mantiene firme.
-tadellos|impecable|Seine Arbeit ist tadellos.|Su trabajo es impecable.
-tatkräftig|enérgico / activo|Sie hilft tatkräftig.|Ayuda con energía.
-träge|perezoso / lento|Das Auto ist träge.|El auto es lento.
-trügerisch|engañoso|Der Schein ist trügerisch.|La apariencia es engañosa.
 übertrieben|exagerado|Das ist übertrieben.|Eso es exagerado.
-umständlich|engorroso|Das Verfahren ist umständlich.|El trámite es engorroso.
 unauffällig|discreto|Er ist sehr unauffällig.|Es muy discreto.
 unentbehrlich|imprescindible|Das ist unentbehrlich.|Eso es imprescindible.
 unerträglich|insoportable|Die Hitze ist unerträglich.|El calor es insoportable.
-ungeduldig|impaciente|Er ist sehr ungeduldig.|Es muy impaciente.
-unhöflich|descortés|Das war unhöflich.|Eso fue descortés.
 unverständlich|incomprensible|Das ist unverständlich.|Eso es incomprensible.
-unvorstellbar|inimaginable|Das ist unvorstellbar.|Eso es inimaginable.
-verantwortungslos|irresponsable|Das ist verantwortungslos.|Eso es irresponsable.
-verblüffend|sorprendente|Das Ergebnis ist verblüffend.|El resultado es sorprendente.
 verfügbar|disponible|Das Zimmer ist nicht verfügbar.|La habitación no está disponible.
-verheerend|devastador|Die Folgen waren verheerend.|Las consecuencias fueron devastadoras.
 verlockend|tentador|Das Angebot ist verlockend.|La oferta es tentadora.
-verständnisvoll|comprensivo|Sie ist sehr verständnisvoll.|Es muy comprensiva.
 verwandt|emparentado|Wir sind miteinander verwandt.|Somos parientes.
 voreingenommen|prejuiciado|Er ist voreingenommen.|Está prejuiciado.
 vorsätzlich|premeditado|Das war vorsätzlich.|Eso fue premeditado.
-waghalsig|temerario|Das war waghalsig.|Eso fue temerario.
-weitreichend|de gran alcance|Die Folgen sind weitreichend.|Las consecuencias son de gran alcance.
-wirksam|eficaz|Das Mittel ist wirksam.|El remedio es eficaz.
 wohlhabend|adinerado|Die Familie ist wohlhabend.|La familia es adinerada.
 zäh|duro / tenaz|Das Fleisch ist zäh.|La carne está dura.
-zerstreut|distraído|Er ist heute sehr zerstreut.|Hoy está muy distraído.
-zielstrebig|decidido / con rumbo|Sie arbeitet zielstrebig.|Trabaja con determinación.
-zügig|rápido|Wir arbeiten zügig.|Trabajamos con rapidez.
-zurückhaltend|reservado|Er ist sehr zurückhaltend.|Es muy reservado.
 glücklicherweise|por suerte|Glücklicherweise ist nichts passiert.|Por suerte no pasó nada.
 abfangen|interceptar / amortiguar|Wir wollen den Brief abfangen.|Queremos interceptar la carta.
 abhalten|disuadir / celebrar|Nichts kann mich davon abhalten.|Nada me puede disuadir de eso.
@@ -661,42 +544,30 @@ der Großteil|la mayor parte|Der Großteil ist fertig.|La mayor parte está list
 die Gunst|el favor|Er hat ihre Gunst gewonnen.|Se ganó su favor.
 anwesend|presente|Alle sind anwesend.|Todos están presentes.
 abwesend|ausente|Er ist heute abwesend.|Hoy está ausente.
-beständig|constante|Das Wetter ist beständig.|El clima es estable.
 beteiligt|involucrado|Wir sind alle beteiligt.|Estamos todos involucrados.
 bewundernswert|admirable|Das ist bewundernswert.|Eso es admirable.
 bündig|conciso|Die Antwort ist kurz und bündig.|La respuesta es breve y concisa.
-dankbar|agradecido|Ich bin Ihnen dankbar.|Le estoy agradecido.
-dauernd|constante / siempre|Er ruft dauernd an.|Llama todo el tiempo.
-derzeitig|actual|Die derzeitige Lage ist unklar.|La situación actual no está clara.
 dünn besiedelt|poco poblado|Die Gegend ist dünn besiedelt.|La zona está poco poblada.
 ehrenamtlich|voluntario|Sie arbeitet ehrenamtlich.|Trabaja como voluntaria.
 eigenmächtig|por cuenta propia|Er handelt eigenmächtig.|Actúa por cuenta propia.
 einheitlich|uniforme|Die Regeln sind einheitlich.|Las reglas son uniformes.
 einmalig|único|Das Angebot ist einmalig.|La oferta es única.
-einseitig|unilateral / parcial|Die Berichterstattung ist einseitig.|La cobertura es parcial.
 einstimmig|por unanimidad|Der Beschluss war einstimmig.|La resolución fue unánime.
-empört|indignado|Alle waren empört.|Todos estaban indignados.
 entschlossen|decidido|Sie ist entschlossen.|Está decidida.
 erforderlich|requerido|Das ist erforderlich.|Eso es requerido.
 erschwinglich|accesible (precio)|Der Preis ist erschwinglich.|El precio es accesible.
 fälschlicherweise|erróneamente|Er wurde fälschlicherweise beschuldigt.|Fue acusado erróneamente.
 fehlerfrei|sin errores|Der Text ist fehlerfrei.|El texto no tiene errores.
-folglich|en consecuencia|Folglich müssen wir warten.|En consecuencia tenemos que esperar.
-fraglich|dudoso|Das ist fraglich.|Eso es dudoso.
 fristgerecht|dentro del plazo|Wir liefern fristgerecht.|Entregamos dentro del plazo.
 gebührenfrei|sin cargo|Die Beratung ist gebührenfrei.|El asesoramiento es sin cargo.
 gebräuchlich|usual|Das Wort ist gebräuchlich.|La palabra es de uso común.
-gefährdet|en peligro|Die Art ist gefährdet.|La especie está en peligro.
 gegensätzlich|opuesto|Die Meinungen sind gegensätzlich.|Las opiniones son opuestas.
 gegenseitig|mutuo|Wir helfen uns gegenseitig.|Nos ayudamos mutuamente.
 geheim|secreto|Das ist geheim.|Eso es secreto.
-gelegentlich|ocasional|Er kommt gelegentlich vorbei.|Pasa ocasionalmente.
 gemäßigt|moderado|Das Klima ist gemäßigt.|El clima es templado.
 genügend|suficiente|Wir haben genügend Zeit.|Tenemos tiempo suficiente.
-geringfügig|insignificante|Der Unterschied ist geringfügig.|La diferencia es insignificante.
 gesellschaftlich|social|Das ist ein gesellschaftliches Problem.|Es un problema social.
 gewaltsam|violento|Der Konflikt wurde gewaltsam beendet.|El conflicto terminó con violencia.
-gleichgültig|indiferente|Das ist mir nicht gleichgültig.|Eso no me es indiferente.
 gleichzeitig|simultáneo|Wir kommen gleichzeitig an.|Llegamos al mismo tiempo.
 die Debatte|el debate|Die Debatte war sehr lebhaft.|El debate fue muy animado.
 die Vermutung|la suposición|Das ist nur eine Vermutung.|Es solo una suposición.
@@ -715,12 +586,9 @@ entgegenwirken|contrarrestar|Wir wollen dem Trend entgegenwirken.|Queremos contr
 unterstellen|atribuir / suponer|Man unterstellt ihm böse Absichten.|Se le atribuyen malas intenciones.
 zurückgehen|disminuir|Die Zahlen können zurückgehen.|Las cifras pueden disminuir.
 auffällig|llamativo|Sein Verhalten ist auffällig.|Su comportamiento es llamativo.
-bedeutsam|significativo|Das ist ein bedeutsamer Schritt.|Es un paso significativo.
 hinreichend|suficiente|Die Beweise sind nicht hinreichend.|Las pruebas no son suficientes.
 nachhaltig|sostenible|Wir suchen eine nachhaltige Lösung.|Buscamos una solución sostenible.
-rechtmäßig|legítimo|Das ist ein rechtmäßiger Anspruch.|Es un derecho legítimo.
 vergleichbar|comparable|Die Fälle sind nicht vergleichbar.|Los casos no son comparables.
-vorrangig|prioritario|Das ist vorrangig zu behandeln.|Eso debe tratarse con prioridad.
 zwangsläufig|por fuerza|Das führt zwangsläufig zu Problemen.|Eso lleva por fuerza a problemas.
 die Abgrenzung|la delimitación|Die Abgrenzung der beiden Begriffe fällt schwer.|Delimitar los dos conceptos cuesta.
 die Akzeptanz|la aceptación|Die Akzeptanz neuer Regeln braucht Zeit.|La aceptación de nuevas reglas lleva tiempo.
@@ -838,33 +706,24 @@ aktiv|activo|Er ist politisch aktiv.|Es políticamente activo.
 alltäglich|cotidiano|Das ist eine alltägliche Situation.|Es una situación cotidiana.
 angebracht|apropiado|Vorsicht ist hier angebracht.|Aquí corresponde tener cuidado.
 angesehen|respetado|Sie ist eine angesehene Ärztin.|Es una médica respetada.
-anhaltend|persistente|Der anhaltende Regen macht Probleme.|La lluvia persistente causa problemas.
 anstößig|ofensivo|Der Text enthält anstößige Wörter.|El texto contiene palabras ofensivas.
 ausschlaggebend|decisivo|Das war der ausschlaggebende Grund.|Ese fue el motivo decisivo.
 bahnbrechend|revolucionario|Das ist eine bahnbrechende Entdeckung.|Es un descubrimiento revolucionario.
 bedingt|condicionado|Die Erlaubnis ist bedingt gültig.|El permiso es válido con condiciones.
 befangen|parcial|Der Richter galt als befangen.|Se consideró parcial al juez.
 beispielhaft|ejemplar|Ihr Einsatz ist beispielhaft.|Su dedicación es ejemplar.
-bemerkenswert|notable|Das ist ein bemerkenswertes Ergebnis.|Es un resultado notable.
 bestimmend|determinante|Das Thema ist bestimmend für die Debatte.|El tema es determinante para el debate.
 eindringlich|enfático|Er warnte eindringlich vor den Folgen.|Advirtió con insistencia sobre las consecuencias.
-einschneidend|drástico|Das waren einschneidende Veränderungen.|Fueron cambios drásticos.
-engagiert|comprometido|Sie ist eine engagierte Lehrerin.|Es una docente comprometida.
 erfahrungsgemäß|según la experiencia|Erfahrungsgemäß dauert das länger.|Según la experiencia, eso tarda más.
 folgenreich|de graves consecuencias|Das war ein folgenreicher Fehler.|Fue un error de graves consecuencias.
 gravierend|grave|Das ist ein gravierender Unterschied.|Es una diferencia grave.
-heikel|delicado|Das ist ein heikles Thema.|Es un tema delicado.
 herkömmlich|convencional|Herkömmliche Methoden reichen nicht.|Los métodos convencionales no alcanzan.
-nachvollziehbar|comprensible|Seine Entscheidung ist nachvollziehbar.|Su decisión es comprensible.
 offenkundig|evidente|Das ist offenkundig falsch.|Es evidentemente falso.
-pauschal|generalizado|Man darf nicht pauschal urteilen.|No se debe juzgar de manera generalizada.
 ungerecht|injusto|Das Urteil ist ungerecht.|La sentencia es injusta.
 unumstritten|indiscutido|Sein Talent ist unumstritten.|Su talento es indiscutido.
 verhältnismäßig|relativamente|Die Preise sind verhältnismäßig niedrig.|Los precios son relativamente bajos.
-vielschichtig|complejo / multifacético|Das Problem ist vielschichtig.|El problema es multifacético.
 zukunftsweisend|que marca el rumbo|Das ist ein zukunftsweisendes Projekt.|Es un proyecto que marca el rumbo.
 zweifelhaft|dudoso|Die Quelle ist zweifelhaft.|La fuente es dudosa.
-gegebenenfalls|llegado el caso|Gegebenenfalls rufen wir Sie an.|Llegado el caso, lo llamamos.
 nichtsdestotrotz|no obstante|Nichtsdestotrotz bleibt der Plan bestehen.|No obstante, el plan se mantiene.
 infolgedessen|por consiguiente|Infolgedessen wurde der Termin verschoben.|Por consiguiente, se pospuso la fecha.
 umgekehrt|al revés|Es war genau umgekehrt.|Fue exactamente al revés.
@@ -1118,80 +977,41 @@ zurückhalten|retener / contener|Er konnte seine Wut kaum zurückhalten.|Apenas 
 zuwiderlaufen|ir en contra|Das kann unseren Interessen zuwiderlaufen.|Eso puede ir en contra de nuestros intereses.
 abgelegen|apartado|Das Dorf liegt abgelegen.|El pueblo está apartado.
 abwertend|despectivo|Er sprach abwertend über sie.|Habló de ella de manera despectiva.
-angespannt|tenso|Die Lage ist angespannt.|La situación está tensa.
-anmaßend|presuntuoso|Sein Ton war anmaßend.|Su tono fue presuntuoso.
 anspruchslos|poco exigente|Er ist ein anspruchsloser Gast.|Es un huésped poco exigente.
-arglos|ingenuo / confiado|Das Kind war arglos.|El chico era confiado.
 aufgeschlossen|abierto|Sie ist neuen Ideen gegenüber aufgeschlossen.|Está abierta a ideas nuevas.
 aufwändig|costoso (en esfuerzo)|Die Reparatur ist aufwändig.|La reparación es muy trabajosa.
 ausgeglichen|equilibrado|Er hat einen ausgeglichenen Charakter.|Tiene un carácter equilibrado.
 berechtigt|legítimo|Seine Sorge ist berechtigt.|Su preocupación es legítima.
 berüchtigt|de mala fama|Das Viertel ist berüchtigt.|El barrio tiene mala fama.
 besonnen|ponderado|Sie reagierte besonnen.|Reaccionó con ponderación.
-bestürzt|consternado|Wir sind bestürzt über die Nachricht.|Estamos consternados por la noticia.
 beunruhigend|inquietante|Die Zahlen sind beunruhigend.|Las cifras son inquietantes.
 bewährt|probado|Das ist eine bewährte Methode.|Es un método probado.
 diffus|difuso|Das Bild ist noch diffus.|El panorama todavía es difuso.
 dubios|dudoso|Er macht dubiose Geschäfte.|Hace negocios dudosos.
-einvernehmlich|de común acuerdo|Die Trennung war einvernehmlich.|La separación fue de común acuerdo.
 empfindsam|sensible|Sie ist eine empfindsame Person.|Es una persona sensible.
 entgegengesetzt|opuesto|Sie haben entgegengesetzte Meinungen.|Tienen opiniones opuestas.
 entscheidungsfreudig|decidido|Der Chef ist sehr entscheidungsfreudig.|El jefe es muy decidido.
-fadenscheinig|poco convincente|Seine Ausrede war fadenscheinig.|Su excusa era poco convincente.
-fundiert|fundado|Das ist eine fundierte Kritik.|Es una crítica fundada.
 geläufig|corriente|Der Begriff ist heute geläufig.|El concepto es hoy corriente.
-glaubhaft|creíble|Seine Aussage ist glaubhaft.|Su declaración es creíble.
 gleichermaßen|por igual|Das gilt für alle gleichermaßen.|Eso rige para todos por igual.
 halbherzig|a medias|Sie versuchte es nur halbherzig.|Lo intentó solo a medias.
-heftig|fuerte / violento|Es gab eine heftige Diskussion.|Hubo una discusión violenta.
-idealistisch|idealista|Er ist ein idealistischer Lehrer.|Es un docente idealista.
 ignorant|ignorante (desconsiderado)|Sein ignorantes Verhalten ärgert uns.|Su comportamiento desconsiderado nos enoja.
 inakzeptabel|inaceptable|Das ist inakzeptabel.|Eso es inaceptable.
 inhaltlich|en cuanto al contenido|Inhaltlich gibt es keine Einwände.|En cuanto al contenido, no hay objeciones.
 intakt|intacto|Das Gebäude blieb intakt.|El edificio quedó intacto.
-irreführend|engañoso|Die Werbung ist irreführend.|La publicidad es engañosa.
-irreversibel|irreversible|Der Schaden ist irreversibel.|El daño es irreversible.
-kleinlich|mezquino|Sei bitte nicht so kleinlich.|No seas tan mezquino, por favor.
 lebensnah|cercano a la realidad|Der Unterricht ist lebensnah.|La clase está cerca de la vida real.
-lückenlos|sin lagunas|Der Bericht ist lückenlos.|El informe no tiene lagunas.
 makaber|macabro|Der Witz war makaber.|El chiste era macabro.
 problematisch|problemático|Die Lage ist problematisch.|La situación es problemática.
-scheinbar|aparente|Das ist ein scheinbarer Widerspruch.|Es una contradicción aparente.
-skrupellos|sin escrúpulos|Er ist ein skrupelloser Geschäftsmann.|Es un empresario sin escrúpulos.
 stillschweigend|tácitamente|Sie hat stillschweigend zugestimmt.|Aceptó tácitamente.
 tragfähig|sostenible (viable)|Wir brauchen eine tragfähige Lösung.|Necesitamos una solución viable.
-übermäßig|excesivo|Übermäßiger Lärm schadet der Gesundheit.|El ruido excesivo daña la salud.
-überschaubar|manejable|Der Aufwand ist überschaubar.|El esfuerzo es manejable.
 unabdingbar|imprescindible|Das ist unabdingbar.|Eso es imprescindible.
-unabsehbar|imprevisible|Die Folgen sind unabsehbar.|Las consecuencias son imprevisibles.
 unangemessen|inadecuado|Seine Reaktion war unangemessen.|Su reacción fue inadecuada.
-unbegründet|infundado|Die Angst ist unbegründet.|El miedo es infundado.
-unerheblich|irrelevante|Das ist unerheblich.|Eso es irrelevante.
-unfreiwillig|involuntario|Er wurde unfreiwillig Zeuge.|Fue testigo sin querer.
 ungehindert|sin obstáculos|Die Autos konnten ungehindert passieren.|Los autos pudieron pasar sin obstáculos.
-unlängst|hace poco|Unlängst wurde das Gesetz geändert.|Hace poco se cambió la ley.
-unmissverständlich|inequívoco|Sie sagte es unmissverständlich.|Lo dijo de forma inequívoca.
-unrealistisch|poco realista|Der Plan ist unrealistisch.|El plan es poco realista.
 unscheinbar|discreto|Das Haus ist unscheinbar.|La casa es discreta.
-unstrittig|indiscutido|Das ist unstrittig.|Eso es indiscutido.
-unverbindlich|sin compromiso|Das Angebot ist unverbindlich.|La oferta es sin compromiso.
 unverhältnismäßig|desproporcionado|Die Strafe ist unverhältnismäßig.|La pena es desproporcionada.
 unvoreingenommen|imparcial|Er hört unvoreingenommen zu.|Escucha sin prejuicios.
-verbindlich|vinculante|Die Zusage ist verbindlich.|La confirmación es vinculante.
 verbreitet|difundido|Der Irrtum ist weit verbreitet.|El error está muy difundido.
-verdächtig|sospechoso|Das Paket sah verdächtig aus.|El paquete parecía sospechoso.
-vereinzelt|aislado|Es gab vereinzelte Proteste.|Hubo protestas aisladas.
 vermeintlich|supuesto|Der vermeintliche Täter war unschuldig.|El supuesto culpable era inocente.
-verpflichtend|obligatorio|Die Teilnahme ist verpflichtend.|La participación es obligatoria.
 verschwenderisch|derrochador|Er führt ein verschwenderisches Leben.|Lleva una vida derrochadora.
-versöhnlich|conciliador|Sie schlug einen versöhnlichen Ton an.|Adoptó un tono conciliador.
-voreilig|precipitado|Triff keine voreiligen Entscheidungen.|No tomes decisiones precipitadas.
-vorläufig|provisorio|Das ist nur eine vorläufige Lösung.|Es solo una solución provisoria.
-vorteilhaft|ventajoso|Das Angebot ist vorteilhaft.|La oferta es ventajosa.
-wiederholt|reiterado|Er kam wiederholt zu spät.|Llegó tarde reiteradamente.
-willkürlich|arbitrario|Die Auswahl war willkürlich.|La selección fue arbitraria.
-zusehends|a ojos vistas|Die Lage verbessert sich zusehends.|La situación mejora a ojos vistas.
-zweckmäßig|funcional|Die Ausstattung ist zweckmäßig.|El equipamiento es funcional.
 ## C1
 die Abhandlung|el tratado|Er verfasste eine Abhandlung über die Aufklärung.|Redactó un tratado sobre la Ilustración.
 die Ablösung|el relevo / la sustitución|Die Ablösung des Chefs kam überraschend.|El relevo del jefe fue sorpresivo.
