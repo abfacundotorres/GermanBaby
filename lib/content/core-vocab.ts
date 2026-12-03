@@ -10,114 +10,45 @@ das Restaurant|el restaurante|Das Restaurant ist sehr gut.|El restaurante es muy
 ## A2
 ## B1
 ## B2
-abwägen|sopesar|Wir müssen Vor- und Nachteile abwägen.|Tenemos que sopesar ventajas y desventajas.
-abschaffen|abolir|Die Stadt will die Gebühr abschaffen.|La ciudad quiere abolir la tasa.
-anerkennen|reconocer|Wir müssen seine Leistung anerkennen.|Tenemos que reconocer su logro.
-angreifen|atacar|Man darf niemanden angreifen.|No se debe atacar a nadie.
-anpassen|adaptar|Wir müssen uns den Regeln anpassen.|Tenemos que adaptarnos a las reglas.
-anregen|incentivar / sugerir|Das Buch kann viele Diskussionen anregen.|El libro puede generar muchas discusiones.
 anstreben|aspirar a|Wir wollen eine Lösung anstreben.|Queremos aspirar a una solución.
 anwenden|aplicar|Wir können die Regel hier anwenden.|Podemos aplicar la regla acá.
-aufbauen|construir / armar|Wir wollen ein Unternehmen aufbauen.|Queremos construir una empresa.
-aufklären|aclarar / informar|Wir müssen die Bevölkerung aufklären.|Tenemos que informar a la población.
-aufweisen|presentar / mostrar|Das Gebäude kann viele Schäden aufweisen.|El edificio puede presentar muchos daños.
-ausbauen|ampliar|Man will das Netz ausbauen.|Quieren ampliar la red.
-ausgleichen|compensar|Das müssen wir irgendwie ausgleichen.|Eso lo tenemos que compensar de algún modo.
-auslösen|desencadenar|Das kann eine Krise auslösen.|Eso puede desencadenar una crisis.
-ausnutzen|aprovecharse de|Man darf andere nicht ausnutzen.|No se debe aprovecharse de otros.
-ausschließen|excluir|Wir können das nicht ausschließen.|No lo podemos excluir.
-ausüben|ejercer|Er will seinen Beruf wieder ausüben.|Quiere volver a ejercer su profesión.
 bedauern|lamentar|Wir bedauern die Verzögerung.|Lamentamos la demora.
-bedenken|tener en cuenta / considerar|Man muss auch die Kosten bedenken.|También hay que tener en cuenta los costos.
 bedienen|atender / manejar|Wir bedienen unsere Kunden schnell.|Atendemos rápido a nuestros clientes.
-beeindrucken|impresionar|Das Ergebnis soll uns beeindrucken.|El resultado nos tiene que impresionar.
 sich befassen|ocuparse (de un tema)|Wir befassen uns mit dem Thema.|Nos ocupamos del tema.
 befördern|transportar / ascender|Man wollte ihn befördern.|Querían ascenderlo.
-begrenzen|limitar|Wir wollen die Kosten begrenzen.|Queremos limitar los costos.
 behindern|obstaculizar|Das kann die Arbeit behindern.|Eso puede obstaculizar el trabajo.
 beherrschen|dominar|Sie will drei Sprachen beherrschen.|Quiere dominar tres idiomas.
-beibehalten|mantener|Wir wollen den Plan beibehalten.|Queremos mantener el plan.
-beitreten|afiliarse|Er will dem Verein beitreten.|Quiere afiliarse al club.
-belasten|cargar / afectar|Die Kosten können das Budget belasten.|Los costos pueden afectar el presupuesto.
 belohnen|recompensar|Wir wollen gute Arbeit belohnen.|Queremos recompensar el buen trabajo.
 beschränken|restringir|Man will den Verkehr beschränken.|Quieren restringir el tráfico.
-beseitigen|eliminar|Wir wollen die Fehler beseitigen.|Queremos eliminar los errores.
 sich beteiligen|participar|Alle sollen sich beteiligen.|Todos tienen que participar.
 betrachten|considerar / observar|Wir betrachten das Problem genauer.|Observamos el problema más de cerca.
-beunruhigen|inquietar|Das soll Sie nicht beunruhigen.|Eso no lo tiene que inquietar.
-bewirken|lograr / provocar|Wir können damit viel bewirken.|Con eso podemos lograr mucho.
-bezeichnen|designar|Man kann das als Erfolg bezeichnen.|Eso se puede calificar de éxito.
 dienen|servir|Das Gebäude kann als Schule dienen.|El edificio puede servir de escuela.
-durchsetzen|imponer / hacer valer|Wir wollen unsere Idee durchsetzen.|Queremos imponer nuestra idea.
-einsehen|entender / admitir|Er will seinen Fehler einsehen.|Quiere admitir su error.
-enthalten|contener|Das Paket kann Fehler enthalten.|El paquete puede contener errores.
-entlasten|aliviar|Das Gesetz soll die Familien entlasten.|La ley tiene que aliviar a las familias.
 sich entschließen|decidirse|Wir müssen uns bald entschließen.|Tenemos que decidirnos pronto.
 ergreifen|tomar (medidas) / agarrar|Wir müssen Maßnahmen ergreifen.|Tenemos que tomar medidas.
 sich erkundigen|informarse|Ich möchte mich nach dem Preis erkundigen.|Quiero informarme del precio.
-ermutigen|alentar|Wir wollen alle ermutigen.|Queremos alentar a todos.
 erneuern|renovar|Wir wollen den Vertrag erneuern.|Queremos renovar el contrato.
-erschweren|dificultar|Das kann die Arbeit erschweren.|Eso puede dificultar el trabajo.
-erwägen|considerar / barajar|Wir wollen alle Möglichkeiten erwägen.|Queremos barajar todas las posibilidades.
 erweitern|ampliar|Wir wollen unser Angebot erweitern.|Queremos ampliar nuestra oferta.
 erzielen|lograr|Wir wollen gute Ergebnisse erzielen.|Queremos lograr buenos resultados.
-festhalten|retener / dejar constancia|Wir möchten das schriftlich festhalten.|Queremos dejarlo por escrito.
-festlegen|fijar|Wir müssen den Termin festlegen.|Tenemos que fijar la fecha.
-fortsetzen|continuar|Wir wollen die Arbeit fortsetzen.|Queremos continuar el trabajo.
-gelten|valer / regir|Die Regel soll für alle gelten.|La regla tiene que valer para todos.
-hinnehmen|aceptar (resignarse)|Das können wir nicht hinnehmen.|Eso no lo podemos aceptar.
-hinterfragen|cuestionar|Man sollte alles hinterfragen.|Habría que cuestionarlo todo.
 konfrontieren|confrontar|Wir wollen ihn damit konfrontieren.|Lo queremos confrontar con eso.
 lindern|aliviar (dolor)|Die Salbe kann den Schmerz lindern.|La pomada puede aliviar el dolor.
 mildern|atenuar|Wir wollen die Folgen mildern.|Queremos atenuar las consecuencias.
-missbrauchen|abusar|Man darf Macht nicht missbrauchen.|No se debe abusar del poder.
 mitwirken|colaborar|Wir wollen daran mitwirken.|Queremos colaborar en eso.
-nachgeben|ceder|Wir wollen nicht nachgeben.|No queremos ceder.
-nachlassen|disminuir|Der Regen soll bald nachlassen.|La lluvia tiene que aflojar pronto.
 nachvollziehen|entender (razonamiento)|Ich kann das gut nachvollziehen.|Lo puedo entender bien.
-neigen|tender|Er kann zum Übertreiben neigen.|Puede tender a exagerar.
-optimieren|optimizar|Wir wollen den Ablauf optimieren.|Queremos optimizar el proceso.
-prägen|marcar / influir|Das Erlebnis kann ihn prägen.|La experiencia lo puede marcar.
-preisgeben|revelar|Er will nichts preisgeben.|No quiere revelar nada.
 reagieren|reaccionar|Wir müssen schnell reagieren.|Tenemos que reaccionar rápido.
-resultieren|resultar|Daraus kann ein Problem resultieren.|De ahí puede resultar un problema.
-scheuen|temer / rehuir|Wir scheuen keine Mühe.|No rehuimos el esfuerzo.
-schwanken|oscilar / vacilar|Die Preise können schwanken.|Los precios pueden oscilar.
 sich sehnen|anhelar|Wir sehnen uns nach Ruhe.|Anhelamos tranquilidad.
 sicherstellen|asegurar|Wir müssen das sicherstellen.|Tenemos que asegurar eso.
 spiegeln|reflejar|Das Bild kann die Stimmung spiegeln.|La imagen puede reflejar el ánimo.
-stärken|fortalecer|Wir wollen das Vertrauen stärken.|Queremos fortalecer la confianza.
-überschreiten|superar / cruzar|Wir dürfen die Grenze nicht überschreiten.|No podemos cruzar el límite.
 übertragen|transmitir / trasladar|Man kann die Ergebnisse übertragen.|Se pueden trasladar los resultados.
-überwinden|superar|Wir wollen die Krise überwinden.|Queremos superar la crisis.
-umfassen|abarcar|Das Angebot soll alles umfassen.|La oferta tiene que abarcarlo todo.
-umsetzen|poner en práctica|Wir wollen den Plan umsetzen.|Queremos poner en práctica el plan.
-unterbreiten|presentar (una propuesta)|Wir wollen Ihnen ein Angebot unterbreiten.|Le queremos presentar una oferta.
 verankern|anclar / consagrar|Das Recht soll im Gesetz verankert sein.|El derecho tiene que estar consagrado en la ley.
 veranlassen|disponer / hacer que|Wir wollen eine Prüfung veranlassen.|Queremos disponer una revisión.
-verbergen|ocultar|Er will nichts verbergen.|No quiere ocultar nada.
-vereinfachen|simplificar|Wir wollen das Verfahren vereinfachen.|Queremos simplificar el trámite.
-verfügen|disponer de|Die Firma kann über viel Geld verfügen.|La empresa puede disponer de mucha plata.
 vergeben|adjudicar / perdonar|Man will die Aufträge vergeben.|Quieren adjudicar los encargos.
 verkörpern|encarnar|Sie kann die Hoffnung verkörpern.|Ella puede encarnar la esperanza.
 verleihen|otorgar / prestar|Man will ihm einen Preis verleihen.|Le quieren otorgar un premio.
 vermitteln|transmitir / mediar|Wir wollen Wissen vermitteln.|Queremos transmitir conocimiento.
 vernachlässigen|descuidar|Man darf die Kinder nicht vernachlässigen.|No se debe descuidar a los chicos.
-verschärfen|endurecer / agravar|Man will die Regeln verschärfen.|Quieren endurecer las reglas.
-verschweigen|callar / ocultar|Er wollte die Wahrheit verschweigen.|Quería ocultar la verdad.
-versöhnen|reconciliar|Wir wollen uns versöhnen.|Queremos reconciliarnos.
-verstärken|reforzar|Wir wollen die Kontrollen verstärken.|Queremos reforzar los controles.
-vertiefen|profundizar|Wir wollen das Thema vertiefen.|Queremos profundizar el tema.
-verweisen|remitir / aludir|Wir möchten auf die Quelle verweisen.|Queremos remitir a la fuente.
-verwirklichen|hacer realidad|Wir wollen unseren Traum verwirklichen.|Queremos hacer realidad nuestro sueño.
-vorantreiben|impulsar|Wir wollen das Projekt vorantreiben.|Queremos impulsar el proyecto.
 voraussetzen|presuponer|Das kann man nicht voraussetzen.|Eso no se puede presuponer.
-vorbeugen|prevenir|Man kann Krankheiten vorbeugen.|Se pueden prevenir enfermedades.
 vorgehen|proceder|Wir müssen vorsichtig vorgehen.|Tenemos que proceder con cuidado.
 widerspiegeln|reflejar|Das Ergebnis soll die Meinung widerspiegeln.|El resultado tiene que reflejar la opinión.
-zuordnen|asignar|Wir müssen die Aufgaben zuordnen.|Tenemos que asignar las tareas.
-zurückführen|atribuir|Man kann das auf einen Fehler zurückführen.|Eso se puede atribuir a un error.
-zuspitzen|agudizarse|Die Lage kann sich zuspitzen.|La situación se puede agudizar.
 die Auswirkung|el efecto / la repercusión|Die Auswirkungen sind noch unklar.|Las repercusiones todavía no están claras.
 die Anforderung|el requisito / la exigencia|Die Anforderungen sind hoch.|Las exigencias son altas.
 der Anspruch|el derecho / la pretensión|Er hat Anspruch auf Urlaub.|Tiene derecho a vacaciones.
@@ -200,53 +131,30 @@ demnach|según eso|Demnach ist alles in Ordnung.|Según eso, está todo en orden
 nämlich|es que / pues|Ich komme später, ich habe nämlich Termine.|Llego más tarde, es que tengo citas.
 weitgehend|en gran medida|Das Problem ist weitgehend gelöst.|El problema está resuelto en gran medida.
 überwiegend|en su mayoría|Die Gäste sind überwiegend jung.|Los invitados son en su mayoría jóvenes.
-abschätzen|estimar|Wir können die Kosten schwer abschätzen.|Los costos son difíciles de estimar.
 sich aneignen|apropiarse / adquirir|Wir wollen uns neues Wissen aneignen.|Queremos adquirir conocimientos nuevos.
 sich anschließen|sumarse|Wir wollen uns der Gruppe anschließen.|Queremos sumarnos al grupo.
 auffordern|exigir / invitar a|Wir müssen ihn dazu auffordern.|Tenemos que exigirle eso.
 aufsuchen|acudir a|Wir sollten einen Arzt aufsuchen.|Deberíamos acudir a un médico.
 ausbilden|formar / capacitar|Die Firma will junge Leute ausbilden.|La empresa quiere formar a gente joven.
-ausgrenzen|excluir (socialmente)|Wir wollen niemanden ausgrenzen.|No queremos excluir a nadie.
 beinhalten|incluir / implicar|Der Vertrag kann viele Punkte beinhalten.|El contrato puede incluir muchos puntos.
 sich beziehen|referirse|Wir beziehen uns auf Ihre Anfrage.|Nos referimos a su consulta.
-eindämmen|contener|Man will die Kosten eindämmen.|Quieren contener los costos.
-einführen|introducir / implementar|Wir wollen ein neues System einführen.|Queremos implementar un sistema nuevo.
-eingreifen|intervenir|Die Polizei muss eingreifen.|La policía tiene que intervenir.
-einleiten|iniciar / encaminar|Wir wollen Maßnahmen einleiten.|Queremos iniciar medidas.
-einreichen|presentar (un documento)|Wir müssen den Antrag einreichen.|Tenemos que presentar la solicitud.
 einsparen|ahorrar|Wir wollen Energie einsparen.|Queremos ahorrar energía.
-enttäuschen|decepcionar|Wir wollen niemanden enttäuschen.|No queremos decepcionar a nadie.
-erfüllen|cumplir / satisfacer|Wir müssen die Bedingungen erfüllen.|Tenemos que cumplir las condiciones.
-ergänzen|complementar|Wir möchten kurz ergänzen.|Quisiéramos agregar brevemente.
 sich ergeben|resultar|Daraus kann sich etwas ergeben.|De eso puede resultar algo.
 erkranken|enfermarse|Viele Menschen können erkranken.|Mucha gente puede enfermarse.
-erlassen|dictar / eximir|Man will ein neues Gesetz erlassen.|Quieren dictar una ley nueva.
 erlernen|aprender (adquirir)|Man kann eine Sprache erlernen.|Un idioma se puede aprender.
-ernennen|nombrar|Man will sie zur Direktorin ernennen.|La quieren nombrar directora.
-erstatten|reembolsar|Wir wollen die Kosten erstatten.|Queremos reembolsar los costos.
 sich erweisen|resultar / demostrarse|Das kann sich als Fehler erweisen.|Eso puede resultar un error.
-feststehen|estar decidido|Der Termin soll bald feststehen.|La fecha tiene que quedar fijada pronto.
 gestatten|permitir|Wir können das nicht gestatten.|Eso no lo podemos permitir.
 gliedern|estructurar|Wir wollen den Text gliedern.|Queremos estructurar el texto.
-herrschen|reinar / predominar|Hier soll Ruhe herrschen.|Acá tiene que reinar la calma.
 hinterlassen|dejar (tras de sí)|Wir wollen keine Spuren hinterlassen.|No queremos dejar huellas.
-hinzufügen|agregar|Wir möchten etwas hinzufügen.|Quisiéramos agregar algo.
 konkurrieren|competir|Die Firmen konkurrieren miteinander.|Las empresas compiten entre sí.
-kontrollieren|controlar|Wir wollen alles kontrollieren.|Queremos controlarlo todo.
-nachkommen|cumplir (una obligación)|Wir müssen der Pflicht nachkommen.|Tenemos que cumplir con la obligación.
 offenbaren|revelar|Er will seine Gefühle offenbaren.|Quiere revelar sus sentimientos.
 pflegen|cuidar / mantener|Wir pflegen die Kontakte.|Mantenemos los contactos.
 überfordern|exigir de más / sobrepasar|Wir wollen niemanden überfordern.|No queremos exigirle de más a nadie.
-überleben|sobrevivir|Wir wollen die Krise überleben.|Queremos sobrevivir a la crisis.
 übersehen|pasar por alto|Man darf das nicht übersehen.|Eso no se puede pasar por alto.
 unterlassen|abstenerse|Wir sollten das unterlassen.|Deberíamos abstenernos de eso.
-verfassen|redactar|Wir wollen einen Brief verfassen.|Queremos redactar una carta.
-verhängen|imponer (una sanción)|Man will eine Strafe verhängen.|Quieren imponer una sanción.
 verschlechtern|empeorar|Die Lage kann sich verschlechtern.|La situación puede empeorar.
 versäumen|perder (una ocasión) / omitir|Wir wollen nichts versäumen.|No queremos perdernos nada.
 wahren|preservar|Wir wollen den Frieden wahren.|Queremos preservar la paz.
-zulassen|permitir / admitir|Das dürfen wir nicht zulassen.|Eso no lo podemos permitir.
-zurücktreten|renunciar (a un cargo)|Der Minister muss zurücktreten.|El ministro tiene que renunciar.
 die Europäische Union|la Unión Europea|Die Europäische Union hat viele Mitglieder.|La Unión Europea tiene muchos miembros.
 der Fortbestand|la continuidad|Der Fortbestand der Firma ist gesichert.|La continuidad de la empresa está asegurada.
 bereitwillig|dispuesto / de buena gana|Er hilft bereitwillig.|Ayuda de buena gana.
@@ -275,7 +183,6 @@ sofern|siempre que|Wir kommen, sofern es nicht regnet.|Vamos, siempre que no llu
 abbauen|desmontar / reducir|Wir wollen die Bürokratie abbauen.|Queremos reducir la burocracia.
 abbrechen|interrumpir / cancelar|Wir müssen die Reise abbrechen.|Tenemos que cancelar el viaje.
 ablaufen|transcurrir / vencer|Der Pass kann bald ablaufen.|El pasaporte puede vencer pronto.
-ablösen|reemplazar (en un puesto)|Man will den Chef ablösen.|Quieren reemplazar al jefe.
 absagen|cancelar / rechazar|Wir müssen das Fest absagen.|Tenemos que cancelar la fiesta.
 abschreiben|copiar|Man darf nicht abschreiben.|No se debe copiar.
 absichern|asegurar|Wir wollen uns absichern.|Queremos asegurarnos.
@@ -293,7 +200,6 @@ aufrufen|llamar / convocar|Man will zum Streik aufrufen.|Quieren convocar a una 
 aufrechterhalten|mantener|Wir wollen den Kontakt aufrechterhalten.|Queremos mantener el contacto.
 aufteilen|repartir|Wir wollen die Kosten aufteilen.|Queremos repartir los costos.
 auftreten|aparecer / presentarse|Das Problem kann plötzlich auftreten.|El problema puede aparecer de golpe.
-ausarbeiten|elaborar|Wir wollen einen Plan ausarbeiten.|Queremos elaborar un plan.
 ausbrechen|estallar / escaparse|Ein Streit kann ausbrechen.|Una pelea puede estallar.
 ausfallen|suspenderse / caerse|Das Konzert muss ausfallen.|El concierto se tiene que suspender.
 ausführen|ejecutar / llevar a cabo|Wir wollen den Auftrag ausführen.|Queremos ejecutar el encargo.
@@ -312,7 +218,6 @@ beliefern|abastecer|Wir können die Läden beliefern.|Podemos abastecer a los ne
 berechnen|calcular / cobrar|Wir müssen die Kosten berechnen.|Tenemos que calcular los costos.
 berichtigen|corregir|Wir müssen den Fehler berichtigen.|Tenemos que corregir el error.
 beschäftigen|ocupar / emplear|Die Firma will mehr Leute beschäftigen.|La empresa quiere emplear más gente.
-beschleunigen|acelerar|Wir wollen das Verfahren beschleunigen.|Queremos acelerar el trámite.
 beschädigen|dañar|Wir wollen nichts beschädigen.|No queremos dañar nada.
 besetzen|ocupar / cubrir (un puesto)|Wir müssen die Stelle besetzen.|Tenemos que cubrir el puesto.
 besichtigen|visitar / recorrer|Wir wollen das Schloss besichtigen.|Queremos recorrer el castillo.
@@ -321,7 +226,6 @@ betreiben|operar / dedicarse a|Wir wollen ein Geschäft betreiben.|Queremos mane
 bewilligen|aprobar (un pedido)|Man will den Antrag bewilligen.|Quieren aprobar la solicitud.
 bewahren|preservar|Wir wollen die Ruhe bewahren.|Queremos mantener la calma.
 blockieren|bloquear|Wir wollen die Straße nicht blockieren.|No queremos bloquear la calle.
-darlegen|exponer|Wir wollen unsere Gründe darlegen.|Queremos exponer nuestras razones.
 dazugehören|formar parte|Wir wollen dazugehören.|Queremos formar parte.
 drohen|amenazar con|Dem Betrieb kann die Pleite drohen.|A la empresa le puede amenazar la quiebra.
 durchlaufen|recorrer / pasar por|Wir müssen mehrere Stufen durchlaufen.|Tenemos que pasar por varias etapas.
@@ -329,7 +233,6 @@ ehren|honrar|Man will ihn ehren.|Lo quieren honrar.
 eintragen|anotar / inscribir|Wir müssen uns in die Liste eintragen.|Tenemos que anotarnos en la lista.
 einwilligen|consentir|Wir können nicht einwilligen.|No podemos consentir.
 empfangen|recibir (a alguien)|Wir wollen die Gäste empfangen.|Queremos recibir a los invitados.
-entfalten|desplegar / desarrollar|Er kann sich hier frei entfalten.|Acá se puede desarrollar libremente.
 entlohnen|remunerar|Man muss die Arbeit gut entlohnen.|Hay que remunerar bien el trabajo.
 ereignen|ocurrir|Ein Unfall kann sich ereignen.|Un accidente puede ocurrir.
 ernähren|alimentar / mantener|Er muss eine große Familie ernähren.|Tiene que mantener a una familia grande.
@@ -340,11 +243,8 @@ erschrecken|asustar|Wir wollen niemanden erschrecken.|No queremos asustar a nadi
 ersparen|ahorrar (evitar)|Das kann uns viel Ärger ersparen.|Eso nos puede ahorrar muchos problemas.
 forschen|investigar|Wir wollen an dem Thema forschen.|Queremos investigar el tema.
 fortfahren|continuar|Wir wollen mit der Arbeit fortfahren.|Queremos continuar con el trabajo.
-gewähren|conceder|Man will einen Kredit gewähren.|Quieren conceder un crédito.
 grübeln|cavilar|Wir wollen nicht ständig grübeln.|No queremos cavilar todo el tiempo.
-haften|responder (legalmente)|Wir können dafür nicht haften.|No podemos responder por eso.
 handhaben|manejar / aplicar|Wir wollen das flexibel handhaben.|Lo queremos manejar con flexibilidad.
-herbeiführen|provocar|Das kann eine Veränderung herbeiführen.|Eso puede provocar un cambio.
 der Ansatz|el enfoque|Der Ansatz ist neu.|El enfoque es nuevo.
 der Aufwand|el esfuerzo / el costo|Der Aufwand ist hoch.|El esfuerzo es alto.
 die Bandbreite|la gama|Die Bandbreite ist groß.|La gama es amplia.
@@ -401,26 +301,18 @@ abwenden|evitar / apartar|Wir wollen den Schaden abwenden.|Queremos evitar el da
 anfassen|tocar|Man darf das nicht anfassen.|Eso no se debe tocar.
 angehen|concernir / encarar|Das soll uns nichts angehen.|Eso no nos tiene que concernir.
 angehören|pertenecer|Wir wollen dem Team angehören.|Queremos pertenecer al equipo.
-angleichen|igualar|Man will die Löhne angleichen.|Quieren igualar los sueldos.
-ankurbeln|reactivar|Man will die Wirtschaft ankurbeln.|Quieren reactivar la economía.
 anlocken|atraer|Das kann viele Touristen anlocken.|Eso puede atraer a muchos turistas.
-anordnen|ordenar / disponer|Man will eine Prüfung anordnen.|Quieren disponer una revisión.
 anpacken|encarar / agarrar|Wir müssen das Problem anpacken.|Tenemos que encarar el problema.
 anrechnen|computar / acreditar|Man kann die Zeit anrechnen.|Se puede computar el tiempo.
 ansammeln|acumular|Sich Schulden ansammeln lassen ist riskant.|Dejar acumular deudas es riesgoso.
 ansiedeln|radicar|Man will neue Firmen ansiedeln.|Quieren radicar empresas nuevas.
 ansteigen|aumentar|Die Preise können weiter ansteigen.|Los precios pueden seguir aumentando.
 anstellen|contratar / poner en marcha|Man will mehr Leute anstellen.|Quieren contratar más gente.
-anzweifeln|poner en duda|Wir wollen das nicht anzweifeln.|No queremos ponerlo en duda.
 aufbrechen|partir / abrir a la fuerza|Wir wollen früh aufbrechen.|Queremos partir temprano.
-aufgreifen|retomar|Wir wollen die Idee aufgreifen.|Queremos retomar la idea.
 aufhalten|detener / demorar|Nichts kann uns aufhalten.|Nada nos puede detener.
-auflösen|disolver / resolver|Man will den Verein auflösen.|Quieren disolver el club.
 aufschieben|postergar|Wir dürfen das nicht aufschieben.|No lo podemos postergar.
 aufspüren|rastrear|Die Polizei will ihn aufspüren.|La policía lo quiere rastrear.
 aufsteigen|ascender / subir|Er kann im Beruf aufsteigen.|Puede ascender en su profesión.
-aufwerten|revalorizar|Man will die Gegend aufwerten.|Quieren revalorizar la zona.
-ausdehnen|extender|Man will die Zeit ausdehnen.|Quieren extender el tiempo.
 ausdenken|imaginar / inventar|Wir müssen uns etwas ausdenken.|Tenemos que inventar algo.
 sich auskennen|ser experto / conocer bien|Wir wollen uns hier auskennen.|Queremos conocer bien acá.
 auslegen|adelantar (dinero) / interpretar|Ich kann das Geld auslegen.|Yo puedo adelantar la plata.
@@ -428,41 +320,28 @@ ausrotten|exterminar|Man darf Tiere nicht ausrotten.|No se debe exterminar anima
 aussortieren|descartar / separar|Wir müssen die Kleider aussortieren.|Tenemos que separar la ropa.
 ausstellen|exhibir / emitir|Man will ein Zeugnis ausstellen.|Quieren emitir un certificado.
 ausstrahlen|irradiar / transmitir|Man will die Sendung ausstrahlen.|Quieren transmitir el programa.
-aussuchen|elegir|Wir können uns etwas aussuchen.|Podemos elegir algo.
 auswandern|emigrar|Viele wollen ins Ausland auswandern.|Muchos quieren emigrar al exterior.
-auswählen|seleccionar|Wir müssen eins auswählen.|Tenemos que seleccionar uno.
 sich auswirken|repercutir|Das kann sich auf alle auswirken.|Eso puede repercutir en todos.
 befreien|liberar|Wir wollen uns davon befreien.|Nos queremos liberar de eso.
 befriedigen|satisfacer|Das kann uns nicht befriedigen.|Eso no nos puede satisfacer.
-begeistern|entusiasmar|Wir wollen die Leute begeistern.|Queremos entusiasmar a la gente.
 sich begnügen|conformarse|Wir wollen uns nicht begnügen.|No nos queremos conformar.
 behalten|quedarse con|Wir dürfen das Geschenk behalten.|Podemos quedarnos con el regalo.
-beharren|insistir|Wir wollen darauf beharren.|Queremos insistir en eso.
-beklagen|lamentar|Wir müssen den Verlust beklagen.|Tenemos que lamentar la pérdida.
 beleuchten|iluminar / analizar|Wir wollen das Thema beleuchten.|Queremos analizar el tema.
 sich benehmen|comportarse|Wir müssen uns gut benehmen.|Tenemos que portarnos bien.
-berühren|tocar / conmover|Das kann mich berühren.|Eso me puede conmover.
 beschenken|obsequiar|Wir wollen die Kinder beschenken.|Queremos obsequiar a los chicos.
 beschuldigen|acusar|Wir wollen niemanden beschuldigen.|No queremos acusar a nadie.
 besorgen|conseguir / comprar|Wir müssen noch Brot besorgen.|Todavía tenemos que conseguir pan.
-bestärken|reafirmar|Das kann uns bestärken.|Eso nos puede reafirmar.
-bevorzugen|favorecer / preferir|Man darf niemanden bevorzugen.|No se debe favorecer a nadie.
 bewerten|evaluar / calificar|Wir müssen die Arbeit bewerten.|Tenemos que evaluar el trabajo.
 bewundern|admirar|Wir bewundern seinen Mut.|Admiramos su coraje.
 bezeugen|atestiguar|Wir können das bezeugen.|Lo podemos atestiguar.
 billigen|aprobar / dar el visto bueno|Man will den Plan billigen.|Quieren dar el visto bueno al plan.
 brüllen|rugir / gritar|Man muss nicht brüllen.|No hace falta gritar.
-dämpfen|amortiguar|Man will den Lärm dämpfen.|Quieren amortiguar el ruido.
 drängen|apremiar|Wir wollen niemanden drängen.|No queremos apremiar a nadie.
-dulden|tolerar|Wir können das nicht dulden.|No lo podemos tolerar.
 durchkommen|pasar / salir adelante|Wir wollen gut durchkommen.|Queremos salir bien adelante.
-einbeziehen|incluir|Wir wollen alle einbeziehen.|Queremos incluir a todos.
 einfallen|ocurrírsele a uno|Mir kann nichts einfallen.|No se me puede ocurrir nada.
-einfügen|insertar|Wir wollen einen Satz einfügen.|Queremos insertar una oración.
 einholen|alcanzar / recabar|Wir müssen Informationen einholen.|Tenemos que recabar información.
 einlösen|canjear / cumplir|Wir können den Gutschein einlösen.|Podemos canjear el vale.
 einnehmen|ocupar / tomar (medicamento)|Man muss die Tabletten einnehmen.|Hay que tomar las pastillas.
-einordnen|clasificar|Wir wollen das Ergebnis einordnen.|Queremos ubicar el resultado en contexto.
 sich einprägen|memorizar|Wir wollen uns das einprägen.|Queremos memorizar eso.
 einreisen|ingresar (a un país)|Wir wollen nach Deutschland einreisen.|Queremos ingresar a Alemania.
 einstellen|contratar / suspender|Man will neue Leute einstellen.|Quieren contratar gente nueva.
@@ -474,18 +353,10 @@ entbehren|prescindir de|Wir wollen nichts entbehren.|No queremos prescindir de n
 entgehen|escaparse / perderse|Wir wollen uns nichts entgehen lassen.|No nos queremos perder nada.
 entziehen|quitar / sustraer|Man will ihm die Erlaubnis entziehen.|Le quieren quitar el permiso.
 erben|heredar|Wir wollen das Haus erben.|Vamos a heredar la casa.
-erhoffen|esperar (con ilusión)|Wir erhoffen uns viel davon.|Esperamos mucho de eso.
 erkunden|explorar|Wir wollen die Stadt erkunden.|Queremos explorar la ciudad.
-erleichtern|facilitar / aliviar|Das kann uns die Arbeit erleichtern.|Eso nos puede facilitar el trabajo.
-erleiden|sufrir|Wir wollen keinen Schaden erleiden.|No queremos sufrir daños.
-erschaffen|crear|Wir wollen etwas Neues erschaffen.|Queremos crear algo nuevo.
-erschüttern|conmocionar|Die Nachricht kann uns erschüttern.|La noticia nos puede conmocionar.
-ertragen|soportar|Wir können das nicht ertragen.|No lo podemos soportar.
 erwärmen|calentar|Wir müssen das Essen erwärmen.|Tenemos que calentar la comida.
 erziehen|criar / educar|Wir wollen Kinder gut erziehen.|Queremos criar bien a los chicos.
 erzwingen|forzar|Man kann nichts erzwingen.|No se puede forzar nada.
-fesseln|cautivar / atar|Das Buch kann uns fesseln.|El libro nos puede cautivar.
-fortbestehen|seguir existiendo|Die Firma soll fortbestehen.|La empresa tiene que seguir existiendo.
 fortschreiten|avanzar|Die Arbeit soll fortschreiten.|El trabajo tiene que avanzar.
 füllen|llenar|Wir müssen das Glas füllen.|Tenemos que llenar el vaso.
 gedenken|recordar / conmemorar|Wir wollen der Opfer gedenken.|Queremos recordar a las víctimas.
@@ -579,11 +450,7 @@ der Zustand|el estado|Der Zustand des Patienten ist stabil.|El estado del pacien
 das Dilemma|el dilema|Wir stehen vor einem Dilemma.|Estamos ante un dilema.
 das Phänomen|el fenómeno|Das ist ein neues Phänomen.|Es un fenómeno nuevo.
 das Wesen|la esencia / el ser|Das liegt im Wesen der Sache.|Eso está en la esencia del asunto.
-beanspruchen|reclamar / requerir|Er will das Recht beanspruchen.|Quiere reclamar el derecho.
-beeinträchtigen|perjudicar|Lärm beeinträchtigt den Schlaf.|El ruido perjudica el sueño.
 einschränken|limitar|Man muss die Kosten einschränken.|Hay que limitar los costos.
-entgegenwirken|contrarrestar|Wir wollen dem Trend entgegenwirken.|Queremos contrarrestar la tendencia.
-unterstellen|atribuir / suponer|Man unterstellt ihm böse Absichten.|Se le atribuyen malas intenciones.
 zurückgehen|disminuir|Die Zahlen können zurückgehen.|Las cifras pueden disminuir.
 auffällig|llamativo|Sein Verhalten ist auffällig.|Su comportamiento es llamativo.
 hinreichend|suficiente|Die Beweise sind nicht hinreichend.|Las pruebas no son suficientes.
@@ -682,25 +549,14 @@ das Tabu|el tabú|Über Geld zu reden ist ein Tabu.|Hablar de plata es un tabú.
 das Umdenken|el cambio de mentalidad|Es braucht ein Umdenken in der Politik.|Hace falta un cambio de mentalidad en la política.
 abweichen|desviarse|Die Ergebnisse können stark abweichen.|Los resultados pueden desviarse mucho.
 anfechten|impugnar|Sie will das Urteil anfechten.|Quiere impugnar la sentencia.
-anknüpfen|retomar|Wir können an das Gespräch anknüpfen.|Podemos retomar la conversación.
 anprangern|denunciar públicamente|Die Zeitung will die Missstände anprangern.|El diario quiere denunciar los abusos.
 außer Acht lassen|dejar de lado|Man darf diesen Punkt nicht außer Acht lassen.|No se debe dejar de lado este punto.
 begünstigen|favorecer|Das Wetter kann die Ernte begünstigen.|El clima puede favorecer la cosecha.
 berufen|nombrar / apelar a|Sie wurde in die Kommission berufen.|La nombraron en la comisión.
-deuten|interpretar|Wie soll man dieses Zeichen deuten?|¿Cómo hay que interpretar esta señal?
-durchschauen|ver a través de|Er kann sie leicht durchschauen.|Puede calarla fácilmente.
 entkräften|desvirtuar|Das Gutachten kann den Vorwurf entkräften.|El peritaje puede desvirtuar la acusación.
-entlarven|desenmascarar|Der Bericht will den Betrug entlarven.|El informe quiere desenmascarar el fraude.
 erfordern|requerir|Diese Aufgabe erfordert viel Geduld.|Esta tarea requiere mucha paciencia.
-erproben|probar|Wir wollen das Verfahren erproben.|Queremos probar el procedimiento.
-gewichten|ponderar|Man muss die Argumente gewichten.|Hay que ponderar los argumentos.
 offenlegen|revelar|Die Firma muss ihre Zahlen offenlegen.|La empresa debe revelar sus cifras.
-relativieren|relativizar|Man sollte das Ergebnis relativieren.|Habría que relativizar el resultado.
 sich stützen|apoyarse|Er will sich auf Studien stützen.|Quiere apoyarse en estudios.
-überdenken|reconsiderar|Wir sollten den Plan überdenken.|Deberíamos reconsiderar el plan.
-verallgemeinern|generalizar|Man darf nicht verallgemeinern.|No se debe generalizar.
-vorwerfen|reprochar|Man kann ihm nichts vorwerfen.|No se le puede reprochar nada.
-zugestehen|conceder|Ich muss ihm das zugestehen.|Tengo que concederle eso.
 abstrakt|abstracto|Das Thema ist sehr abstrakt.|El tema es muy abstracto.
 aktiv|activo|Er ist politisch aktiv.|Es políticamente activo.
 alltäglich|cotidiano|Das ist eine alltägliche Situation.|Es una situación cotidiana.
@@ -891,7 +747,6 @@ das Vertrauensverhältnis|la relación de confianza|Das Vertrauensverhältnis is
 das Vorzeichen|el signo / el indicio|Die Zahl hat ein negatives Vorzeichen.|El número tiene signo negativo.
 das Zeitalter|la era|Wir leben im digitalen Zeitalter.|Vivimos en la era digital.
 das Zusammenspiel|la interacción|Das Zusammenspiel aller Faktoren ist entscheidend.|La interacción de todos los factores es decisiva.
-absehen|prever|Das Ende lässt sich noch nicht absehen.|El final todavía no se puede prever.
 andauern|persistir|Der Streit kann noch lange andauern.|La disputa puede persistir mucho tiempo.
 anfallen|surgir (costos, trabajo)|Dafür können zusätzliche Kosten anfallen.|Para eso pueden surgir costos adicionales.
 aufarbeiten|procesar / reelaborar|Wir müssen die Vergangenheit aufarbeiten.|Tenemos que procesar el pasado.
@@ -900,79 +755,44 @@ aufkommen|surgir|Zweifel können jederzeit aufkommen.|Las dudas pueden surgir en
 aufstocken|aumentar (una cantidad)|Wir wollen das Personal aufstocken.|Queremos aumentar el personal.
 auslagern|externalizar|Die Firma will die Produktion auslagern.|La empresa quiere externalizar la producción.
 ausschöpfen|agotar (posibilidades)|Wir müssen alle Möglichkeiten ausschöpfen.|Tenemos que agotar todas las posibilidades.
-bedingen|condicionar|Das eine kann das andere bedingen.|Una cosa puede condicionar a la otra.
-bekunden|manifestar|Viele bekundeten ihr Interesse.|Muchos manifestaron su interés.
 belaufen|ascender a|Die Kosten belaufen sich auf 5.000 Euro.|Los costos ascienden a 5.000 euros.
-bemängeln|objetar|Die Kunden bemängeln die lange Wartezeit.|Los clientes objetan la larga espera.
 bereinigen|aclarar / depurar|Wir wollen das Missverständnis bereinigen.|Queremos aclarar el malentendido.
-bescheinigen|certificar|Der Arzt bescheinigt die Krankheit.|El médico certifica la enfermedad.
-beschwichtigen|apaciguar|Er versuchte, die Menge zu beschwichtigen.|Intentó apaciguar a la multitud.
 besiegeln|sellar|Ein Handschlag besiegelte den Vertrag.|Un apretón de manos selló el contrato.
 bezwecken|tener por objeto|Was soll das bezwecken?|¿Qué se pretende lograr con eso?
-dokumentieren|documentar|Wir müssen alles genau dokumentieren.|Tenemos que documentarlo todo con precisión.
-drosseln|reducir (velocidad, consumo)|Die Regierung will den Verbrauch drosseln.|El gobierno quiere reducir el consumo.
 durchdringen|penetrar|Der Regen kann durch den Stoff durchdringen.|La lluvia puede penetrar la tela.
 einfordern|exigir|Er kann sein Recht einfordern.|Puede exigir su derecho.
-eingestehen|admitir|Sie muss ihren Fehler eingestehen.|Ella tiene que admitir su error.
 einschreiten|intervenir|Die Polizei musste einschreiten.|La policía tuvo que intervenir.
-einstufen|clasificar|Die Behörde will das Risiko hoch einstufen.|La autoridad quiere clasificar el riesgo como alto.
-empören|indignar|Das Urteil kann viele empören.|La sentencia puede indignar a muchos.
 entgegenkommen|ir al encuentro|Wir wollen den Kunden entgegenkommen.|Queremos ir al encuentro de los clientes.
 erarbeiten|elaborar|Wir müssen ein Konzept erarbeiten.|Tenemos que elaborar un concepto.
 erbringen|aportar / rendir|Die Firma muss den Nachweis erbringen.|La empresa debe aportar la prueba.
-ergründen|indagar|Man will die Ursache ergründen.|Se quiere indagar la causa.
 erhärten|confirmar (sospecha)|Neue Beweise können den Verdacht erhärten.|Nuevas pruebas pueden confirmar la sospecha.
 erlangen|obtener|Er will die Staatsbürgerschaft erlangen.|Quiere obtener la ciudadanía.
-erschließen|abrir / desarrollar|Neue Märkte lassen sich erschließen.|Se pueden abrir nuevos mercados.
 erstreben|aspirar a|Wir erstreben eine faire Lösung.|Aspiramos a una solución justa.
 erwirken|conseguir (por trámite)|Der Anwalt will eine Entscheidung erwirken.|El abogado quiere conseguir una resolución.
-festschreiben|dejar establecido|Man will das Recht im Gesetz festschreiben.|Se quiere dejar el derecho establecido en la ley.
 festsetzen|fijar|Das Gericht wird die Strafe festsetzen.|El tribunal va a fijar la pena.
 fortführen|continuar|Wir wollen das Projekt fortführen.|Queremos continuar el proyecto.
-gedeihen|prosperar|Pflanzen können hier gut gedeihen.|Las plantas pueden prosperar bien acá.
 gutheißen|aprobar|Ich kann sein Verhalten nicht gutheißen.|No puedo aprobar su comportamiento.
 herabsetzen|rebajar|Man will das Alter herabsetzen.|Se quiere bajar la edad.
-herausfordern|desafiar|Das Problem will uns herausfordern.|El problema nos quiere desafiar.
-hervorbringen|producir / dar origen a|Das Land kann viele Talente hervorbringen.|El país puede producir muchos talentos.
 hervorrufen|provocar|Das kann Ärger hervorrufen.|Eso puede provocar enojo.
-hinauslaufen|desembocar|Das wird auf Streit hinauslaufen.|Eso va a terminar en pelea.
 hinzuziehen|consultar / sumar|Wir sollten einen Experten hinzuziehen.|Deberíamos sumar a un experto.
-inszenieren|escenificar|Der Regisseur will das Stück neu inszenieren.|El director quiere escenificar la obra de nuevo.
-kennzeichnen|caracterizar / marcar|Man muss die Produkte kennzeichnen.|Hay que etiquetar los productos.
-lahmlegen|paralizar|Der Streik kann den Verkehr lahmlegen.|La huelga puede paralizar el tránsito.
-missachten|desobedecer|Man darf die Regeln nicht missachten.|No se deben desobedecer las reglas.
 nachholen|recuperar|Ich muss den Unterricht nachholen.|Tengo que recuperar la clase.
-nahelegen|sugerir|Das Ergebnis kann einen Wechsel nahelegen.|El resultado puede sugerir un cambio.
-protokollieren|levantar acta|Wir müssen die Sitzung protokollieren.|Tenemos que levantar acta de la reunión.
-reglementieren|reglamentar|Man will den Verkauf reglementieren.|Se quiere reglamentar la venta.
-sanieren|rehabilitar|Die Stadt will das Schulhaus sanieren.|La ciudad quiere rehabilitar la escuela.
 schmälern|mermar|Das kann seinen Verdienst schmälern.|Eso puede mermar su mérito.
-schüren|atizar|Man darf keine Angst schüren.|No se debe atizar el miedo.
 sich bewähren|probar su valor|Die Methode wird sich bewähren.|El método va a probar su valor.
 sich etablieren|establecerse|Die Firma konnte sich schnell etablieren.|La empresa pudo establecerse rápido.
 sich herausstellen|resultar|Es kann sich herausstellen, dass er recht hat.|Puede resultar que tenga razón.
 sich widersetzen|oponerse|Er wollte sich der Anordnung widersetzen.|Quiso oponerse a la orden.
-standhalten|resistir|Die Brücke soll dem Sturm standhalten.|El puente debe resistir la tormenta.
 umgehen|eludir / tratar con|Man kann die Regel nicht umgehen.|No se puede eludir la regla.
-unterbinden|impedir|Wir wollen den Missbrauch unterbinden.|Queremos impedir el abuso.
 unterschätzen|subestimar|Man darf den Aufwand nicht unterschätzen.|No se debe subestimar el esfuerzo.
 unterwerfen|someter|Er wollte sich den Regeln nicht unterwerfen.|No quiso someterse a las reglas.
-verbürgen|garantizar|Die Bank will die Schulden verbürgen.|El banco quiere avalar las deudas.
 verfehlen|no alcanzar / errar|Wir wollen das Ziel nicht verfehlen.|No queremos errar el objetivo.
 vergegenwärtigen|hacerse presente|Man sollte sich die Folgen vergegenwärtigen.|Habría que tener presentes las consecuencias.
 vergüten|remunerar|Die Überstunden werden vergütet.|Las horas extra se remuneran.
 verharmlosen|minimizar|Man darf das Risiko nicht verharmlosen.|No se debe minimizar el riesgo.
 verlagern|trasladar|Die Firma will die Produktion verlagern.|La empresa quiere trasladar la producción.
 versiegen|secarse|Die Quelle kann im Sommer versiegen.|La fuente puede secarse en verano.
-verteidigen|defender|Sie will ihre Meinung verteidigen.|Quiere defender su opinión.
 verzögern|retrasar|Der Regen kann die Arbeiten verzögern.|La lluvia puede retrasar las obras.
 voraussagen|predecir|Niemand kann die Zukunft voraussagen.|Nadie puede predecir el futuro.
-vorenthalten|privar / negar|Man darf ihm die Information nicht vorenthalten.|No se le puede negar la información.
-vorführen|presentar / exponer|Wir wollen das Gerät vorführen.|Queremos presentar el aparato.
-vorgeben|establecer / fingir|Der Staat will die Regeln vorgeben.|El Estado quiere establecer las reglas.
 vorherrschen|predominar|Hier kann Unsicherheit vorherrschen.|Acá puede predominar la inseguridad.
-vorsehen|prever (planificar)|Das Gesetz will Strafen vorsehen.|La ley quiere prever sanciones.
-zugutekommen|beneficiar|Das Geld soll den Kindern zugutekommen.|El dinero debe beneficiar a los chicos.
 zurückhalten|retener / contener|Er konnte seine Wut kaum zurückhalten.|Apenas pudo contener su furia.
 zuwiderlaufen|ir en contra|Das kann unseren Interessen zuwiderlaufen.|Eso puede ir en contra de nuestros intereses.
 abgelegen|apartado|Das Dorf liegt abgelegen.|El pueblo está apartado.

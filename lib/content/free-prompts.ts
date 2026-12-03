@@ -16,6 +16,7 @@ import { FREE_PROMPTS_B1W } from "./b1w-extras.ts";
 import { FREE_PROMPTS_B2X } from "./b2-extras.ts";
 import { FREE_PROMPTS_B2W } from "./b2w-extras.ts";
 import { FREE_PROMPTS_B2T } from "./b2t-extras.ts";
+import { FREE_PROMPTS_B2S } from "./b2s-extras.ts";
 import { FREE_PROMPTS_B2V } from "./b2v-extras.ts";
 import { FREE_PROMPTS_B2U } from "./b2u-extras.ts";
 
@@ -32,6 +33,7 @@ export const FREE_PROMPTS: Record<string, FreePrompt> = {
   ...FREE_PROMPTS_B2X,
   ...FREE_PROMPTS_B2W,
   ...FREE_PROMPTS_B2T,
+  ...FREE_PROMPTS_B2S,
   ...FREE_PROMPTS_B2V,
   ...FREE_PROMPTS_B2U,
   // ---------- A2
