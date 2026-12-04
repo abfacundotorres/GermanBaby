@@ -1,6 +1,8 @@
 // Consignas de expresión oral: monólogos de 30 segundos a 2 minutos. Se graban, se transcriben con Azure y se puntúan
 // con la misma rúbrica que la escritura (/api/rubric), más fluidez y pronunciación medidas por Azure.
 
+import { SPEAKING_B } from "./production-b.ts";
+
 export type SpeakingLevel = "A1" | "A2" | "B1" | "B2" | "C1";
 export type SpeakingTask = {
   id: string; level: SpeakingLevel; emoji: string; title: string;
@@ -128,4 +130,5 @@ export const SPEAKING: SpeakingTask[] = [
   { id: "s-a2-plaene", level: "A2", emoji: "🗓️", title: "Pasado, presente y futuro", genre: "Relato", register: "neutral",
     prompt: "Contá qué hiciste anteayer, qué hacés hoy y qué vas a hacer pasado mañana, con palabras como zum Glück, leider o endlich.",
     points: ["una actividad de anteayer", "una de hoy", "una de pasado mañana", "una expresión de opinión (zum Glück, leider…)"], minSeconds: 30, maxSeconds: 80, tip: "Vorgestern war ich … Heute … Übermorgen fahre ich …" },
+  ...SPEAKING_B,
 ];

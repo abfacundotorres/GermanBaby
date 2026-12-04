@@ -1,6 +1,8 @@
 // Consignas de escritura con rúbrica por nivel. Cada una pide cubrir unos puntos de contenido, en un registro y con un largo mínimo.
 // La corrección (/api/rubric) puntúa cuatro criterios de 0 a 5. Para sumar una consigna, agregá una entrada.
 
+import { WRITING_B } from "./production-b.ts";
+
 export type WritingLevel = "A1" | "A2" | "B1" | "B2" | "C1";
 export type WritingTask = {
   id: string; level: WritingLevel; emoji: string; title: string;
@@ -159,4 +161,5 @@ export const WRITING: WritingTask[] = [
   { id: "a2-jahreszeit", level: "A2", emoji: "🍂", title: "Tu estación favorita", genre: "Texto breve", register: "neutral",
     prompt: "Describí tu estación favorita: cómo es el clima, qué paisaje ves, qué ropa usás y qué hacés.",
     points: ["estación", "clima o temperatura", "ropa", "una actividad", "por qué te gusta"], minWords: 50, maxWords: 110, tip: "Meine Lieblingsjahreszeit ist … Dann sind es … Grad. Ich ziehe … an und gehe …" },
+  ...WRITING_B,
 ];
