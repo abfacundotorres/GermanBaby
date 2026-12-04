@@ -85,6 +85,7 @@ Meta: pasar de ~19 h a ~40 h de primera pasada, para que terminar A1 equivalga a
 | B2 ampliado (4): 5 unidades más de adjetivos y adverbios en pares de contraste por campo semántico (bewerten-b2, charakter-b2, zeitlich-b2, ausmass-b2, risiko-b2; lib/content/b2-part9.ts y b2t-extras.ts). Las 180 palabras salieron del entrenador de B2 | B2 pasa de 46,4 a 53,7 h | hecho |
 | B2 ampliado (5): 5 unidades más de verbos por campo semántico (entscheiden-b2, wandel-b2, ordnung-b2, spannung-b2, mitteilen-b2; lib/content/b2-part10.ts y b2s-extras.ts). Las 180 palabras salieron del entrenador de B2 | B2 pasa de 53,7 a 61,2 h | hecho |
 | B2 ampliado (6): 5 unidades más de sustantivos abstractos (werte-b2, markt-b2, reform-b2, krise-b2, argument-b2; lib/content/b2-part11.ts y b2r-extras.ts). Las 180 palabras salieron del entrenador de B2 | B2 pasa de 61,2 a 68,6 h | hecho |
+| B2 ampliado (7): 5 unidades más de verbos por campo semántico (ziel-b2, umgang-b2, info-b2, ressource-b2, prozess-b2; lib/content/b2-part12.ts y b2q-extras.ts). Las 180 palabras salieron del entrenador de B2 | B2 pasa de 68,6 a 75,9 h | hecho |
 | Producción B1 y B2: +8 consignas de escritura y +8 orales por nivel (lib/content/production-b.ts) y +2 simulacros por nivel (lib/content/exams-b.ts) | sin horas contadas en report:time | hecho |
 | 38 lecturas de biblioteca A1 y 15 escuchas libres | +3,5 | hecho |
 | 5 lecciones temáticas con palabras nuevas (pasatiempos, profesiones, clima, cuerpo, mensajes) | +1,5 | hecho |
