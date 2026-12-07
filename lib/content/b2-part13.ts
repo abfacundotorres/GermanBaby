@@ -43,7 +43,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Der Palast war innen noch ___ als außen: überall Gold und Marmor.", "El palacio era por dentro aún más espléndido que por fuera: oro y mármol por todos lados.", ["prächtiger", "effektiver", "optimaler", "bewährter"], "prächtiger", "«prächtig» = espléndido."),
           cz("Die Entdeckung war ___: Sie veränderte die ganze Medizin.", "El descubrimiento fue revolucionario: cambió toda la medicina.", ["bahnbrechend", "empfehlenswert", "lohnenswert", "erfreulich"], "bahnbrechend", "«bahnbrechend» = revolucionario."),
           cz("Das Projekt ist ___ für die ganze Branche: Viele werden es kopieren.", "El proyecto marca el camino para todo el sector: muchos lo copiarán.", ["optimal", "wegweisend", "bewährt", "prächtig"], "wegweisend", "«wegweisend» = innovador / pionero."),
-          { kind: "write", es: "Das Hotel ist wirklich empfehlenswert.", references: ["Das Hotel ist wirklich empfehlenswert"] },
+          { kind: "write", es: "El hotel es realmente recomendable.", references: ["Das Hotel ist wirklich empfehlenswert"] },
           { kind: "speak", de: "Die Methode ist wirklich effektiv", es: "El método es realmente eficaz" },
         ],
         dialogue: {
@@ -85,7 +85,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Solches Verhalten ist völlig ___.", "Un comportamiento así es completamente inaceptable.", ["dürftig", "inakzeptabel", "dubios", "sinnlos"], "inakzeptabel", "«inakzeptabel» = inaceptable."),
           cz("Die Hitze im Zug war einfach ___.", "El calor en el tren era simplemente insoportable.", ["problematisch", "unerträglich", "dubios", "fragwürdig"], "unerträglich", "«unerträglich» = insoportable."),
           cz("Das ständige Telefonklingeln wird langsam ___.", "El constante sonido del teléfono se está volviendo molesto.", ["dürftig", "fragwürdig", "zweifelhaft", "lästig"], "lästig", "«lästig» = molesto."),
-          { kind: "write", es: "Solches Verhalten ist völlig inakzeptabel.", references: ["Solches Verhalten ist völlig inakzeptabel"] },
+          { kind: "write", es: "Un comportamiento así es completamente inaceptable.", references: ["Solches Verhalten ist völlig inakzeptabel"] },
           { kind: "speak", de: "Das Frühstück war ziemlich dürftig", es: "El desayuno era bastante pobre" },
         ],
         dialogue: {
@@ -127,7 +127,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Es ist ___, dass die Frauen weniger verdienen als die Männer.", "Es injusto que las mujeres ganen menos que los hombres.", ["ungerecht", "berechtigt", "angemessen", "gerechtfertigt"], "ungerecht", "«ungerecht» = injusto."),
           cz("Der Hund ist ganz klein, trotzdem ist seine Angst völlig ___.", "El perro es muy chico, igual su miedo es totalmente exagerado.", ["angemessen", "gerechtfertigt", "übertrieben", "verhältnismäßig"], "übertrieben", "«übertrieben» = exagerado."),
           cz("Der Film wurde wegen einiger ___ Szenen verboten.", "La película fue prohibida por algunas escenas escandalosas.", ["angemessenen", "gerechtfertigten", "anstößigen", "verhältnismäßigen"], "anstößigen", "«anstößig» = ofensivo."),
-          { kind: "write", es: "Die Strafe war völlig unverhältnismäßig.", references: ["Die Strafe war völlig unverhältnismäßig"] },
+          { kind: "write", es: "La pena fue totalmente desproporcionada.", references: ["Die Strafe war völlig unverhältnismäßig"] },
           { kind: "speak", de: "Die Kritik ist völlig gerechtfertigt", es: "La crítica está totalmente justificada" },
         ],
         dialogue: {
@@ -184,7 +184,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Der Bericht informiert ___ über alle Kosten.", "El informe informa de manera exhaustiva sobre todos los costos.", ["gravierend", "umfassend", "ausgeprägt", "zunehmend"], "umfassend", "«umfassend» = amplio / completo."),
           cz("Wir haben ___ gelernt, um die Prüfung zu bestehen.", "Estudiamos intensamente para aprobar el examen.", ["maßgeblich", "gravierend", "ausschlaggebend", "intensiv"], "intensiv", "«intensiv» = intenso."),
           cz("Im Herbst wird es ___ dunkler.", "En otoño se vuelve cada vez más oscuro.", ["zunehmend", "grundlegend", "umfassend", "bedeutend"], "zunehmend", "«zunehmend» = cada vez más."),
-          { kind: "write", es: "Der Fehler ist gravierend.", references: ["Der Fehler ist gravierend"] },
+          { kind: "write", es: "El error es grave.", references: ["Der Fehler ist gravierend"] },
           { kind: "speak", de: "Der Preis war ausschlaggebend", es: "El precio fue decisivo" },
         ],
         dialogue: {
@@ -226,7 +226,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Im Nebel war das Licht ___ und unklar.", "En la niebla la luz era difusa y poco clara.", ["bündig", "diffus", "ausführlich", "sachlich"], "diffus", "«diffus» = difuso."),
           cz("Seine Erklärung war ___: Niemand begriff sie.", "Su explicación fue incomprensible: nadie la entendió.", ["bündig", "sachlich", "fließend", "unverständlich"], "unverständlich", "«unverständlich» = incomprensible."),
           cz("Das Essen schmeckte ___, fast wie Seife.", "La comida tenía un sabor extraño, casi como jabón.", ["bündig", "fließend", "ausdrücklich", "eigenartig"], "eigenartig", "«eigenartig» = extraño."),
-          { kind: "write", es: "Bitte antworten Sie kurz und bündig.", references: ["Bitte antworten Sie kurz und bündig"] },
+          { kind: "write", es: "Por favor responda en forma breve y concisa.", references: ["Bitte antworten Sie kurz und bündig"] },
           { kind: "speak", de: "Sie spricht fließend Deutsch", es: "Ella habla alemán con fluidez" },
         ],
         dialogue: {
@@ -268,7 +268,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Die Beweise sind nicht ___: Das Gericht kann ihn nicht verurteilen.", "Las pruebas no son suficientes: el tribunal no puede condenarlo.", ["spärlich", "überwiegend", "gleichermaßen", "hinreichend"], "hinreichend", "«hinreichend» = suficiente."),
           cz("Die Beleuchtung im Keller war nur ___.", "La iluminación en el sótano era apenas escasa.", ["erforderlich", "ausschließlich", "weitgehend", "spärlich"], "spärlich", "«spärlich» = escaso."),
           cz("Für die Stelle ist ein Führerschein ___.", "Para el puesto hace falta licencia de conducir.", ["ebenso", "gleichermaßen", "spärlich", "erforderlich"], "erforderlich", "«erforderlich» = requerido."),
-          { kind: "write", es: "Für die Stelle ist ein Führerschein erforderlich.", references: ["Für die Stelle ist ein Führerschein erforderlich"] },
+          { kind: "write", es: "Para el puesto hace falta licencia de conducir.", references: ["Für die Stelle ist ein Führerschein erforderlich"] },
           { kind: "speak", de: "Wir haben genügend Zeit", es: "Tenemos suficiente tiempo" },
         ],
         dialogue: {
@@ -325,7 +325,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("In der Krise blieb der Chef ruhig und ___.", "En la crisis el jefe se mantuvo calmo y sensato.", ["besonnen", "absichtlich", "vorsätzlich", "aufgeschlossen"], "besonnen", "«besonnen» = ponderado."),
           cz("Nach dem Urlaub wirkt sie sehr ___ und gelassen.", "Después de las vacaciones parece muy equilibrada y serena.", ["vorsätzlich", "absichtlich", "konsequent", "ausgeglichen"], "ausgeglichen", "«ausgeglichen» = equilibrado."),
           cz("Er ist ___ für neue Ideen und hört gern zu.", "Él está abierto a ideas nuevas y escucha con gusto.", ["vorsätzlich", "konsequent", "aufgeschlossen", "bewusst"], "aufgeschlossen", "«aufgeschlossen» = abierto."),
-          { kind: "write", es: "Er hat sich bewusst dafür entschieden.", references: ["Er hat sich bewusst dafür entschieden"] },
+          { kind: "write", es: "Se decidió a conciencia por eso.", references: ["Er hat sich bewusst dafür entschieden"] },
           { kind: "speak", de: "Sie ist ruhig und besonnen", es: "Ella es calma y sensata" },
         ],
         dialogue: {
@@ -367,7 +367,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Wer ___ ist, erkennt eigene Fehler schnell.", "Quien es autocrítico reconoce rápido sus propios errores.", ["selbstkritisch", "eigenmächtig", "ignorant", "nachlässig"], "selbstkritisch", "«selbstkritisch» = autocrítico."),
           cz("Eltern müssen mit dem Internet ___ umgehen.", "Los padres deben manejar internet con responsabilidad.", ["selbstkritisch", "verantwortungsvoll", "eigenmächtig", "befangen"], "verantwortungsvoll", "«verantwortungsvoll» = responsable."),
           cz("Er hat ___ gehandelt, ohne den Chef zu fragen.", "Actuó por su cuenta, sin preguntar al jefe.", ["eigenmächtig", "selbstkritisch", "unvoreingenommen", "verantwortungsvoll"], "eigenmächtig", "«eigenmächtig» = por cuenta propia."),
-          { kind: "write", es: "Er hat eigenmächtig gehandelt.", references: ["Er hat eigenmächtig gehandelt"] },
+          { kind: "write", es: "Actuó por su cuenta, sin autorización.", references: ["Er hat eigenmächtig gehandelt"] },
           { kind: "speak", de: "Eine Richterin muss unvoreingenommen sein", es: "Una jueza debe ser imparcial" },
         ],
         dialogue: {
@@ -409,7 +409,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Das ist eine ___ Frage, die man nicht scherzhaft beantworten darf.", "Esta es una pregunta seria que no se puede responder en broma.", ["unscheinbare", "ernsthafte", "lockere", "zähe"], "ernsthafte", "«ernsthaft» = serio / en serio."),
           cz("Sie ist eine ___ Kollegin: Man kann sich immer auf sie verlassen.", "Es una colega confiable: siempre se puede contar con ella.", ["empfindliche", "verlässliche", "unscheinbare", "lockere"], "verlässliche", "«verlässlich» = fiable."),
           cz("Das Haus sieht ___ aus, doch innen ist es sehr elegant.", "La casa parece modesta, pero por dentro es muy elegante.", ["verlässlich", "entscheidungsfreudig", "unscheinbar", "ernsthaft"], "unscheinbar", "«unscheinbar» = discreto."),
-          { kind: "write", es: "Sie ist eine verlässliche Kollegin.", references: ["Sie ist eine verlässliche Kollegin"] },
+          { kind: "write", es: "Es una colega confiable.", references: ["Sie ist eine verlässliche Kollegin"] },
           { kind: "speak", de: "Die Verhandlungen waren sehr zäh", es: "Las negociaciones fueron muy arduas" },
         ],
         dialogue: {
@@ -466,7 +466,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Der Bau der neuen Straße ist in der Stadt sehr ___.", "La construcción de la nueva calle es muy discutida en la ciudad.", ["einstimmig", "einheitlich", "umstritten", "gegenseitig"], "umstritten", "«umstritten» = polémico."),
           cz("Seine Leistung ist ___: Alle Experten loben sie.", "Su rendimiento es indiscutido: todos los expertos lo elogian.", ["gegensätzlich", "kontrovers", "unumstritten", "umstritten"], "unumstritten", "«unumstritten» = indiscutido."),
           cz("Die beiden Autos sind kaum ___: Eins ist viel größer.", "Los dos autos apenas son comparables: uno es mucho más grande.", ["einstimmig", "gegenseitig", "vergleichbar", "entgegengesetzt"], "vergleichbar", "«vergleichbar» = comparable."),
-          { kind: "write", es: "Der Vorschlag wurde einstimmig angenommen.", references: ["Der Vorschlag wurde einstimmig angenommen"] },
+          { kind: "write", es: "La propuesta fue aprobada por unanimidad.", references: ["Der Vorschlag wurde einstimmig angenommen"] },
           { kind: "speak", de: "Das Thema ist sehr umstritten", es: "El tema es muy discutido" },
         ],
         dialogue: {
@@ -508,7 +508,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Man heizt hier noch auf ___ Weise: mit Holz.", "Aquí todavía se calefacciona de forma convencional: con leña.", ["gewaltsamer", "herkömmlicher", "geheimer", "gemäßigter"], "herkömmlicher", "«herkömmlich» = convencional."),
           cz("Diese Krankheit ist in warmen Ländern weit ___.", "Esta enfermedad está muy extendida en países cálidos.", ["geheim", "gewaltsam", "stillschweigend", "verbreitet"], "verbreitet", "«verbreitet» = difundido."),
           cz("Solche Probleme sind für uns ganz ___.", "Esos problemas son para nosotros totalmente cotidianos.", ["gewaltsam", "geheim", "gemäßigt", "alltäglich"], "alltäglich", "«alltäglich» = cotidiano."),
-          { kind: "write", es: "Dieses Wort ist heute kaum noch gebräuchlich.", references: ["Dieses Wort ist heute kaum noch gebräuchlich"] },
+          { kind: "write", es: "Esta palabra ya casi no se usa hoy.", references: ["Dieses Wort ist heute kaum noch gebräuchlich"] },
           { kind: "speak", de: "Der Code ist streng geheim", es: "El código es estrictamente secreto" },
         ],
         dialogue: {
@@ -550,7 +550,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Der Direktor war krank und deshalb ___.", "El director estaba enfermo y por eso ausente.", ["anwesend", "abwesend", "fristgerecht", "beteiligt"], "abwesend", "«abwesend» = ausente."),
           cz("Mehrere Firmen waren an dem Projekt ___.", "Varias empresas participaron en el proyecto.", ["fehlerfrei", "beteiligt", "gebührenfrei", "einmalig"], "beteiligt", "«beteiligt» = involucrado."),
           cz("Das Buch ist leider nicht mehr ___.", "El libro lamentablemente ya no está disponible.", ["verfügbar", "bedingt", "fristgerecht", "gebührenfrei"], "verfügbar", "«verfügbar» = disponible."),
-          { kind: "write", es: "Der Anruf bei der Hotline ist gebührenfrei.", references: ["Der Anruf bei der Hotline ist gebührenfrei"] },
+          { kind: "write", es: "La llamada a la línea de atención es gratuita.", references: ["Der Anruf bei der Hotline ist gebührenfrei"] },
           { kind: "speak", de: "Das Buch ist leider nicht mehr verfügbar", es: "El libro ya no está disponible" },
         ],
         dialogue: {
@@ -607,7 +607,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Nach dem Streit war seine Kündigung nur ___.", "Después de la pelea su renuncia fue solo lógica.", ["folgerichtig", "zeitgemäß", "fortschrittlich", "zukunftsfähig"], "folgerichtig", "«folgerichtig» = lógico / coherente."),
           cz("Wer ___ arbeitet, erreicht sein Ziel schneller.", "Quien trabaja con objetivos claros alcanza su meta más rápido.", ["zeitgemäß", "folgenreich", "zielgerichtet", "fortschrittlich"], "zielgerichtet", "«zielgerichtet» = dirigido a un objetivo."),
           cz("Für diesen Beruf ist Geduld ___.", "Para esta profesión la paciencia es indispensable.", ["unerlässlich", "fortschrittlich", "zukunftsfähig", "folgenreich"], "unerlässlich", "«unerlässlich» = imprescindible."),
-          { kind: "write", es: "Das Projekt ist wirklich zukunftsweisend.", references: ["Das Projekt ist wirklich zukunftsweisend"] },
+          { kind: "write", es: "El proyecto realmente marca el camino hacia el futuro.", references: ["Das Projekt ist wirklich zukunftsweisend"] },
           { kind: "speak", de: "Wir wollen nachhaltig leben", es: "Queremos vivir de manera sostenible" },
         ],
         dialogue: {
@@ -649,7 +649,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Sie hat ___ Erfahrung in diesem Bereich.", "Ella tiene experiencia específica en este campo.", ["dringliche", "wahrnehmbare", "abweichende", "einschlägige"], "einschlägige", "«einschlägig» = pertinente."),
           cz("Die Lage ist ___: Wir müssen sofort handeln.", "La situación es urgente: tenemos que actuar enseguida.", ["naheliegend", "erfahrungsgemäß", "auffällig", "dringlich"], "dringlich", "«dringlich» = apremiante."),
           cz("Seine Aussage ist ___ von der des Zeugen.", "Su declaración difiere de la del testigo.", ["abweichend", "dringlich", "naheliegend", "wahrnehmbar"], "abweichend", "«abweichend» = divergente."),
-          { kind: "write", es: "Die Lage ist dringlich.", references: ["Die Lage ist dringlich"] },
+          { kind: "write", es: "La situación es urgente.", references: ["Die Lage ist dringlich"] },
           { kind: "speak", de: "Es ist offenkundig", es: "Es evidente" },
         ],
         dialogue: {
@@ -691,7 +691,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Die Wohnung ist ___ und hell.", "El departamento es amplio y luminoso.", ["flüchtig", "unerwartet", "eintönig", "geräumig"], "geräumig", "«geräumig» = espacioso."),
           cz("Er hat ___ nichts bemerkt.", "Por suerte él no notó nada.", ["unerwartet", "ungehindert", "glücklicherweise", "flüchtig"], "glücklicherweise", "«glücklicherweise» = por suerte."),
           cz("Die Touristen konnten ___ die Grenze überqueren.", "Los turistas pudieron cruzar la frontera sin obstáculos.", ["geräumig", "ungehindert", "flüchtig", "eintönig"], "ungehindert", "«ungehindert» = sin obstáculos."),
-          { kind: "write", es: "Die Wohnung ist geräumig und hell.", references: ["Die Wohnung ist geräumig und hell"] },
+          { kind: "write", es: "El departamento es amplio y luminoso.", references: ["Die Wohnung ist geräumig und hell"] },
           { kind: "speak", de: "Der Besuch kam völlig unerwartet", es: "La visita llegó totalmente inesperada" },
         ],
         dialogue: {

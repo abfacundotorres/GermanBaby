@@ -43,7 +43,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Pünktlichkeit gilt in Deutschland als ___: Wer zu spät kommt, verstößt gegen die Regel.", "La puntualidad se considera en Alemania una norma: quien llega tarde infringe la regla.", ["Identität", "Norm", "Wertvorstellung", "Zugehörigkeit"], "Norm", "«Norm» = la norma."),
           cz("Über Geld spricht man in manchen Familien nicht: Das Thema ist ein ___.", "De plata en algunas familias no se habla: el tema es un tabú.", ["Selbstbild", "Stereotyp", "Tabu", "Lebensstil"], "Tabu", "«Tabu» = el tabú."),
           cz("Das ___, dass alle Deutschen pünktlich sind, stimmt nicht immer.", "El estereotipo de que todos los alemanes son puntuales no siempre es cierto.", ["Stereotyp", "Tabu", "Selbstbild", "Lebensstil"], "Stereotyp", "«Stereotyp» = el estereotipo."),
-          { kind: "write", es: "Pünktlichkeit gilt hier als Norm.", references: ["Pünktlichkeit gilt hier als Norm"] },
+          { kind: "write", es: "Aquí la puntualidad se considera la norma.", references: ["Pünktlichkeit gilt hier als Norm"] },
           { kind: "speak", de: "Das Thema ist für viele ein Tabu", es: "El tema es un tabú para muchos" },
         ],
         dialogue: {
@@ -127,7 +127,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Zwischen den beiden besteht seit der Schulzeit eine enge ___.", "Entre los dos hay una estrecha amistad desde la escuela.", ["Entfremdung", "Selbstverwirklichung", "Freundschaft", "Reputation"], "Freundschaft", "«Freundschaft» = la amistad."),
           cz("Nach Jahren im Ausland spürte er eine ___ von seiner Heimat.", "Después de años en el extranjero sintió un distanciamiento de su tierra.", ["Freundschaft", "Selbstverwirklichung", "Entfremdung", "Reputation"], "Entfremdung", "«Entfremdung» = el distanciamiento."),
           cz("Er will im Beruf nicht nur Geld verdienen, sondern auch seine Persönlichkeit entfalten: Es geht ihm um ___.", "En el trabajo no quiere solo ganar plata, sino también desarrollar su personalidad: le importa la autorrealización.", ["Reputation", "Entfremdung", "Freundschaft", "Selbstverwirklichung"], "Selbstverwirklichung", "«Selbstverwirklichung» = la autorrealización."),
-          { kind: "write", es: "Kostenlose Bildung ist kein Privileg.", references: ["Kostenlose Bildung ist kein Privileg"] },
+          { kind: "write", es: "La educación gratuita no es un privilegio.", references: ["Kostenlose Bildung ist kein Privileg"] },
           { kind: "speak", de: "Sie ist für viele ein Vorbild", es: "Para muchos ella es un modelo" },
         ],
         dialogue: {
@@ -184,7 +184,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Dieser ___ liefert Strom in die ganze Region.", "Este proveedor suministra electricidad a toda la región.", ["Konsument", "Anbieter", "Absatz", "Aufschwung"], "Anbieter", "«Anbieter» = el proveedor."),
           cz("Der ___ bezahlt am Ende den Preis im Laden.", "El consumidor paga al final el precio en el local.", ["Anbieter", "Absatz", "Konsument", "Aufschwung"], "Konsument", "«Konsument» = el consumidor."),
           cz("Die Firma hat ein ___: Es gibt keine andere, die dasselbe liefert.", "La empresa tiene un monopolio: no hay otra que provea lo mismo.", ["Monopol", "Betrieb", "Konsument", "Absatz"], "Monopol", "«Monopol» = el monopolio."),
-          { kind: "write", es: "Die Konkurrenz ist in dieser Branche groß.", references: ["Die Konkurrenz ist in dieser Branche groß"] },
+          { kind: "write", es: "La competencia en este sector es grande.", references: ["Die Konkurrenz ist in dieser Branche groß"] },
           { kind: "speak", de: "Die Firma zieht am Jahresende Bilanz", es: "La empresa hace el balance a fin de año" },
         ],
         dialogue: {
@@ -226,7 +226,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("In der Kasse fehlen 50 Euro. Wir müssen den ___ erklären.", "En la caja faltan 50 euros. Tenemos que explicar el faltante.", ["Mehrwert", "Ertrag", "Fehlbetrag", "Ersparnis"], "Fehlbetrag", "«Fehlbetrag» = el faltante."),
           cz("Ein Haus ist ein wichtiger ___: Sein Wert steigt oft mit der Zeit.", "Una casa es un activo importante: su valor suele subir con el tiempo.", ["Aufwand", "Fehlbetrag", "Verdienst", "Vermögenswert"], "Vermögenswert", "«Vermögenswert» = el activo."),
           cz("Der ___ für die Reparatur war hoch: Es dauerte Wochen und kostete viel.", "El esfuerzo para la reparación fue grande: llevó semanas y costó mucho.", ["Aufwand", "Ertrag", "Mehrwert", "Ersparnis"], "Aufwand", "«Aufwand» = el esfuerzo / el costo."),
-          { kind: "write", es: "Der Aufwand für die Reparatur war hoch.", references: ["Der Aufwand für die Reparatur war hoch"] },
+          { kind: "write", es: "El esfuerzo para la reparación fue alto.", references: ["Der Aufwand für die Reparatur war hoch"] },
           { kind: "speak", de: "Bitte überweisen Sie den Betrag bis Freitag", es: "Por favor transfiera el monto hasta el viernes" },
         ],
         dialogue: {
@@ -268,7 +268,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Fremdes ___ zu beschädigen ist strafbar.", "Dañar la propiedad ajena es punible.", ["Erbe", "Eigentum", "Gründer", "Fuhrpark"], "Eigentum", "«Eigentum» = la propiedad (bien)."),
           cz("Sie hat von ihrer Großmutter ein großes ___ bekommen: ein Haus und viel Geld.", "Recibió de su abuela una gran herencia: una casa y mucha plata.", ["Gründer", "Erbe", "Fuhrpark", "Besitz"], "Erbe", "«Erbe» = la herencia."),
           cz("Der ___ der Firma hat sie vor vierzig Jahren in einer Garage gestartet.", "El fundador de la empresa la inició hace cuarenta años en un garaje.", ["Fuhrpark", "Gründer", "Besitz", "Erbe"], "Gründer", "«Gründer» = el fundador."),
-          { kind: "write", es: "Die Infrastruktur des Landes ist gut.", references: ["Die Infrastruktur des Landes ist gut"] },
+          { kind: "write", es: "La infraestructura del país es buena.", references: ["Die Infrastruktur des Landes ist gut"] },
           { kind: "speak", de: "Der Gründer hat die Firma in einer Garage gestartet", es: "El fundador inició la empresa en un garaje" },
         ],
         dialogue: {
@@ -325,7 +325,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Im Wahlkampf kam kurz vor der Wahl ein plötzlicher ___ der Stimmung.", "En la campaña llegó poco antes de la elección un giro repentino del clima de opinión.", ["Kurswechsel", "Umschwung", "Vorstoß", "Reform"], "Umschwung", "«Umschwung» = el giro."),
           cz("Der Umzug in die Stadt war der ___ in ihrem Leben: Danach war alles anders.", "La mudanza a la ciudad fue el punto de inflexión en su vida: después todo fue distinto.", ["Vorstoß", "Kurswechsel", "Reform", "Wendepunkt"], "Wendepunkt", "«Wendepunkt» = el punto de inflexión."),
           cz("Mit einem ___ im Parlament wollte die Partei das Thema auf die Tagesordnung bringen.", "Con una iniciativa en el parlamento el partido quiso poner el tema en la agenda.", ["Wendepunkt", "Kurswechsel", "Vorstoß", "Umschwung"], "Vorstoß", "«Vorstoß» = la iniciativa (avance)."),
-          { kind: "write", es: "Die Reform soll im nächsten Jahr beginnen.", references: ["Die Reform soll im nächsten Jahr beginnen"] },
+          { kind: "write", es: "La reforma debe empezar el año próximo.", references: ["Die Reform soll im nächsten Jahr beginnen"] },
           { kind: "speak", de: "Das war der Wendepunkt in ihrem Leben", es: "Ese fue el punto de inflexión en su vida" },
         ],
         dialogue: {
@@ -367,7 +367,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Nach langen Gesprächen kamen alle zu einem ___: Alle waren einverstanden.", "Después de largas conversaciones todos llegaron a un consenso: todos estaban de acuerdo.", ["Machtkampf", "Wählerwille", "Kompromissvorschlag", "Konsens"], "Konsens", "«Konsens» = el consenso."),
           cz("Der Vermittler machte einen ___, den beide Seiten annehmen konnten.", "El mediador hizo una propuesta de compromiso que ambas partes pudieron aceptar.", ["Kompromissvorschlag", "Konsens", "Machtkampf", "Wählerwille"], "Kompromissvorschlag", "«Kompromissvorschlag» = la propuesta de compromiso."),
           cz("Im Parlament gab es eine lange ___ über das neue Gesetz.", "En el parlamento hubo un largo debate sobre la nueva ley.", ["Konsens", "Machtkampf", "Wählerwille", "Debatte"], "Debatte", "«Debatte» = el debate."),
-          { kind: "write", es: "Im Parlament gab es eine lange Debatte.", references: ["Im Parlament gab es eine lange Debatte"] },
+          { kind: "write", es: "En el parlamento hubo un largo debate.", references: ["Im Parlament gab es eine lange Debatte"] },
           { kind: "speak", de: "Alle kamen zu einem Konsens", es: "Todos llegaron a un consenso" },
         ],
         dialogue: {
@@ -409,7 +409,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Ich verbitte mir jede ___ in meine privaten Angelegenheiten.", "Me opongo a toda intromisión en mis asuntos privados.", ["Steuerung", "Einmischung", "Aufsicht", "Verweigerung"], "Einmischung", "«Einmischung» = la intromisión."),
           cz("Die ___ der Zusammenarbeit führte zu einem Konflikt.", "La negativa a colaborar llevó a un conflicto.", ["Schlichtung", "Steuerung", "Aufsicht", "Verweigerung"], "Verweigerung", "«Verweigerung» = la negativa."),
           cz("Die beiden Länder unterzeichneten ein ___ über den Handel.", "Los dos países firmaron un acuerdo sobre el comercio.", ["Abkommen", "Aufsicht", "Obergrenze", "Einmischung"], "Abkommen", "«Abkommen» = el acuerdo."),
-          { kind: "write", es: "Der Staat will eine Obergrenze für Mieten festlegen.", references: ["Der Staat will eine Obergrenze für Mieten festlegen"] },
+          { kind: "write", es: "El Estado quiere fijar un tope para los alquileres.", references: ["Der Staat will eine Obergrenze für Mieten festlegen"] },
           { kind: "speak", de: "Die Länder haben ein Abkommen unterzeichnet", es: "Los países firmaron un acuerdo" },
         ],
         dialogue: {
@@ -466,7 +466,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Wer krank ist, kann nicht arbeiten, verdient weniger und wird noch kränker: ein ___.", "Quien está enfermo no puede trabajar, gana menos y se enferma más: un círculo vicioso.", ["Missstand", "Versäumnis", "Teufelskreis", "Zwiespalt"], "Teufelskreis", "«Teufelskreis» = el círculo vicioso."),
           cz("Die Reporterin deckte einen ___ im Pflegeheim auf: Die Bewohner bekamen zu wenig zu essen.", "La periodista destapó una irregularidad en el hogar de ancianos: los residentes recibían muy poca comida.", ["Teufelskreis", "Missstand", "Zwiespalt", "Hürde"], "Missstand", "«Missstand» = la irregularidad."),
           cz("Die Behörde räumte ein ___ ein: Man hatte den Antrag nicht rechtzeitig bearbeitet.", "La autoridad admitió una omisión: no se había tramitado la solicitud a tiempo.", ["Hindernis", "Versäumnis", "Zwiespalt", "Teufelskreis"], "Versäumnis", "«Versäumnis» = la omisión."),
-          { kind: "write", es: "Er steckt in einem Dilemma.", references: ["Er steckt in einem Dilemma"] },
+          { kind: "write", es: "Está metido en un dilema.", references: ["Er steckt in einem Dilemma"] },
           { kind: "speak", de: "Für Rollstuhlfahrer ist jede Treppe eine Barriere", es: "Para quienes usan silla de ruedas cada escalera es una barrera" },
         ],
         dialogue: {
@@ -508,7 +508,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Bei der Feier gab es einen ___: Der Gast schrie den Gastgeber an und verließ den Saal.", "En la fiesta hubo un escándalo: el invitado le gritó al anfitrión y se fue del salón.", ["Verfall", "Tiefpunkt", "Zusammenbruch", "Eklat"], "Eklat", "«Eklat» = el escándalo."),
           cz("Der Streit hatte ein juristisches ___: Die Firma wurde verklagt.", "La pelea tuvo un epílogo judicial: la empresa fue demandada.", ["Eklat", "Nachspiel", "Verfall", "Tiefpunkt"], "Nachspiel", "«Nachspiel» = las consecuencias."),
           cz("Wir fürchten eine weitere ___ der Lage, wenn niemand eingreift.", "Tememos un nuevo agravamiento de la situación si nadie interviene.", ["Zusammenbruch", "Verfall", "Zuspitzung", "Tiefpunkt"], "Zuspitzung", "«Zuspitzung» = la agudización."),
-          { kind: "write", es: "Nach dem Skandal gab es einen Vertrauensverlust.", references: ["Nach dem Skandal gab es einen Vertrauensverlust"] },
+          { kind: "write", es: "Después del escándalo hubo una pérdida de confianza.", references: ["Nach dem Skandal gab es einen Vertrauensverlust"] },
           { kind: "speak", de: "Die Region gilt als Krisenherd", es: "La región es considerada un foco de crisis" },
         ],
         dialogue: {
@@ -550,7 +550,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Der Arzt sprach von hoher ___: Der Patient muss sofort behandelt werden.", "El médico habló de gran urgencia: el paciente debe ser tratado de inmediato.", ["Dringlichkeit", "Besorgnis", "Beeinträchtigung", "Bedrohung"], "Dringlichkeit", "«Dringlichkeit» = la urgencia."),
           cz("Die Experten sehen dringenden ___: Die Lage darf nicht so bleiben.", "Los expertos ven una necesidad urgente de actuar: la situación no puede seguir así.", ["Handlungsbedarf", "Ernstfall", "Zeitdruck", "Erfolgsdruck"], "Handlungsbedarf", "«Handlungsbedarf» = la necesidad de actuar."),
           cz("Die Feuerwehr übt regelmäßig, damit im ___ alles klappt.", "Los bomberos practican con regularidad para que en caso de emergencia todo salga bien.", ["Handlungsbedarf", "Ernstfall", "Zeitdruck", "Erfolgsdruck"], "Ernstfall", "«Ernstfall» = el caso de emergencia."),
-          { kind: "write", es: "Die Experten sehen dringenden Handlungsbedarf.", references: ["Die Experten sehen dringenden Handlungsbedarf"] },
+          { kind: "write", es: "Los expertos ven una necesidad urgente de actuar.", references: ["Die Experten sehen dringenden Handlungsbedarf"] },
           { kind: "speak", de: "Junge Sportler leiden unter Erfolgsdruck", es: "Los deportistas jóvenes sufren presión por el éxito" },
         ],
         dialogue: {
@@ -607,7 +607,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("In der Energiepolitik ist ein ___ nötig: Man muss anders über Strom nachdenken.", "En la política energética hace falta un cambio de mentalidad: hay que pensar distinto sobre la electricidad.", ["Umdenken", "Kernpunkt", "Blickwinkel", "Gesichtspunkt"], "Umdenken", "«Umdenken» = el cambio de mentalidad."),
           cz("Das Problem hat eine neue ___ bekommen: Es betrifft jetzt auch die Wirtschaft.", "El problema adquirió una nueva dimensión: ahora afecta también a la economía.", ["Dimension", "Denkweise", "Ansatz", "Kernpunkt"], "Dimension", "«Dimension» = la dimensión."),
           cz("Die ___ dieser Entscheidung ist enorm: Sie wird das Leben von Millionen verändern.", "El alcance de esta decisión es enorme: va a cambiar la vida de millones.", ["Tragweite", "Denkweise", "Blickwinkel", "Gesichtspunkt"], "Tragweite", "«Tragweite» = el alcance."),
-          { kind: "write", es: "Aus dem Blickwinkel eines Kindes sieht alles anders aus.", references: ["Aus dem Blickwinkel eines Kindes sieht alles anders aus"] },
+          { kind: "write", es: "Desde el ángulo de un niño todo se ve distinto.", references: ["Aus dem Blickwinkel eines Kindes sieht alles anders aus"] },
           { kind: "speak", de: "Die Tragweite der Entscheidung ist enorm", es: "El alcance de la decisión es enorme" },
         ],
         dialogue: {
@@ -691,7 +691,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Ein typisches ___ dieser Vogelart ist der rote Schnabel.", "Una característica típica de esta especie de ave es el pico rojo.", ["Merkmal", "Kontrast", "Maßstab", "Schwerpunkt"], "Merkmal", "«Merkmal» = la característica."),
           cz("Der ___ zwischen Arm und Reich ist in der Stadt besonders sichtbar.", "El contraste entre pobres y ricos es particularmente visible en la ciudad.", ["Maßstab", "Schwerpunkt", "Kontrast", "Stellenwert"], "Kontrast", "«Kontrast» = el contraste."),
           cz("Der Norden ist der ___ zum Süden: Hier ist alles anders.", "El norte es el polo opuesto al sur: acá todo es distinto.", ["Maßstab", "Gegenpol", "Schwerpunkt", "Merkmal"], "Gegenpol", "«Gegenpol» = el polo opuesto."),
-          { kind: "write", es: "Der Schwerpunkt des Kurses liegt auf der Aussprache.", references: ["Der Schwerpunkt des Kurses liegt auf der Aussprache"] },
+          { kind: "write", es: "El énfasis del curso está en la pronunciación.", references: ["Der Schwerpunkt des Kurses liegt auf der Aussprache"] },
           { kind: "speak", de: "Die Sicherheit hat oberste Priorität", es: "La seguridad tiene la máxima prioridad" },
         ],
         dialogue: {

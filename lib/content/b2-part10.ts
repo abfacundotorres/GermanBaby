@@ -43,7 +43,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Bei der Bewertung muss man die Kriterien unterschiedlich ___: Die Sicherheit zählt mehr als der Preis.", "En la evaluación hay que ponderar los criterios de manera distinta: la seguridad cuenta más que el precio.", ["durchschauen", "ergründen", "gewichten", "hinterfragen"], "gewichten", "«gewichten» = ponderar."),
           cz("Sie konnte den Plan des Betrügers sofort ___.", "Ella pudo ver a través del plan del estafador enseguida.", ["durchschauen", "ergründen", "relativieren", "gewichten"], "durchschauen", "«durchschauen» = ver a través de."),
           cz("Die Forscher wollen die Ursachen der Krankheit ___.", "Los investigadores quieren indagar las causas de la enfermedad.", ["relativieren", "ergründen", "gewichten", "erwägen"], "ergründen", "«ergründen» = indagar."),
-          { kind: "write", es: "Man muss alle Argumente genau abwägen.", references: ["Man muss alle Argumente genau abwägen"] },
+          { kind: "write", es: "Hay que sopesar con cuidado todos los argumentos.", references: ["Man muss alle Argumente genau abwägen"] },
           { kind: "speak", de: "Ich möchte das noch einmal überdenken", es: "Quiero reconsiderarlo una vez más" },
         ],
         dialogue: {
@@ -85,7 +85,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Die Gäste ___ ihr Interesse an dem Projekt.", "Los invitados manifiestan su interés en el proyecto.", ["beharren", "bekunden", "bemängeln", "beklagen"], "bekunden", "«bekunden» = manifestar."),
           cz("Die Kunden ___ vor allem die schlechte Qualität.", "Los clientes objetan sobre todo la mala calidad.", ["beharren", "bemängeln", "bekunden", "eingestehen"], "bemängeln", "«bemängeln» = objetar."),
           cz("Die Bewohner ___ den Verlust ihres alten Parks.", "Los vecinos lamentan la pérdida de su viejo parque.", ["beharren", "anzweifeln", "einsehen", "beklagen"], "beklagen", "«beklagen» = lamentar."),
-          { kind: "write", es: "Er konnte seinen Fehler nicht einsehen.", references: ["Er konnte seinen Fehler nicht einsehen"] },
+          { kind: "write", es: "No pudo reconocer su error.", references: ["Er konnte seinen Fehler nicht einsehen"] },
           { kind: "speak", de: "Ich muss meinen Fehler eingestehen", es: "Tengo que admitir mi error" },
         ],
         dialogue: {
@@ -127,7 +127,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Der Arzt konnte eine schwere Krankheit ___.", "El médico pudo descartar una enfermedad grave.", ["auswählen", "ausschließen", "zuordnen", "vorsehen"], "ausschließen", "«ausschließen» = excluir."),
           cz("Das Gesetz soll eine Frist von drei Monaten ___.", "La ley debe prever un plazo de tres meses.", ["auswählen", "vorsehen", "zuordnen", "bevorzugen"], "vorsehen", "«vorsehen» = prever (planificar)."),
           cz("Die Kinder müssen die Bilder den richtigen Wörtern ___.", "Los chicos tienen que asignar las imágenes a las palabras correctas.", ["zuordnen", "ausschließen", "vorsehen", "bevorzugen"], "zuordnen", "«zuordnen» = asignar."),
-          { kind: "write", es: "Wir müssen den Termin noch festlegen.", references: ["Wir müssen den Termin noch festlegen"] },
+          { kind: "write", es: "Todavía tenemos que fijar la fecha.", references: ["Wir müssen den Termin noch festlegen"] },
           { kind: "speak", de: "Ich bevorzuge einen ruhigen Ort", es: "Prefiero un lugar tranquilo" },
         ],
         dialogue: {
@@ -184,7 +184,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Die Polizei will die Kontrollen am Wochenende ___.", "La policía quiere reforzar los controles el fin de semana.", ["erschaffen", "verstärken", "vertiefen", "vereinfachen"], "verstärken", "«verstärken» = reforzar."),
           cz("Ein neuer Park soll das Viertel ___ und attraktiver machen.", "Un parque nuevo debe revalorizar el barrio y volverlo más atractivo.", ["vertiefen", "aufwerten", "vereinfachen", "erschaffen"], "aufwerten", "«aufwerten» = revalorizar."),
           cz("Der Künstler wollte eine völlig neue Figur ___.", "El artista quería crear un personaje completamente nuevo.", ["vertiefen", "vereinfachen", "aufwerten", "erschaffen"], "erschaffen", "«erschaffen» = crear."),
-          { kind: "write", es: "Die Stadt will das Radwegenetz ausbauen.", references: ["Die Stadt will das Radwegenetz ausbauen"] },
+          { kind: "write", es: "La ciudad quiere ampliar la red de ciclovías.", references: ["Die Stadt will das Radwegenetz ausbauen"] },
           { kind: "speak", de: "Wir müssen unsere Abläufe optimieren", es: "Tenemos que optimizar nuestros procesos" },
         ],
         dialogue: {
@@ -226,7 +226,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Die Polizei musste die Demonstration ___.", "La policía tuvo que disolver la manifestación.", ["beibehalten", "anpassen", "angleichen", "auflösen"], "auflösen", "«auflösen» = disolver / resolver."),
           cz("Die Zeitung will das Thema in der nächsten Ausgabe wieder ___.", "El diario quiere retomar el tema en la próxima edición.", ["auflösen", "ablösen", "angleichen", "aufgreifen"], "aufgreifen", "«aufgreifen» = retomar."),
           cz("Ich möchte an unser Gespräch von gestern ___.", "Quiero retomar nuestra conversación de ayer.", ["beibehalten", "anknüpfen", "ablösen", "auflösen"], "anknüpfen", "«anknüpfen» = retomar."),
-          { kind: "write", es: "Wir wollen das Gespräch morgen fortsetzen.", references: ["Wir wollen das Gespräch morgen fortsetzen"] },
+          { kind: "write", es: "Queremos continuar la conversación mañana.", references: ["Wir wollen das Gespräch morgen fortsetzen"] },
           { kind: "speak", de: "Ich möchte an unser Gespräch anknüpfen", es: "Quiero retomar nuestra conversación" },
         ],
         dialogue: {
@@ -268,7 +268,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Mit einem neuen Computer kann man die Arbeit stark ___.", "Con una computadora nueva se puede acelerar mucho el trabajo.", ["gedeihen", "entfalten", "einführen", "beschleunigen"], "beschleunigen", "«beschleunigen» = acelerar."),
           cz("Mit zehn Jahren konnte sie ihr Talent endlich ___.", "A los diez años pudo por fin desplegar su talento.", ["entfalten", "gedeihen", "einführen", "umsetzen"], "entfalten", "«entfalten» = desplegar / desarrollar."),
           cz("In diesem Boden ___ Tomaten besonders gut.", "En esta tierra los tomates prosperan especialmente bien.", ["entfalten", "ankurbeln", "gedeihen", "einleiten"], "gedeihen", "«gedeihen» = prosperar."),
-          { kind: "write", es: "Der Minister will den Bau vorantreiben.", references: ["Der Minister will den Bau vorantreiben"] },
+          { kind: "write", es: "El ministro quiere impulsar la obra.", references: ["Der Minister will den Bau vorantreiben"] },
           { kind: "speak", de: "Wir wollen das Projekt vorantreiben", es: "Queremos impulsar el proyecto" },
         ],
         dialogue: {
@@ -325,7 +325,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Der Arzt wird bestimmt eine Untersuchung ___.", "El médico seguramente va a ordenar un estudio.", ["gelten", "herrschen", "anordnen", "abschaffen"], "anordnen", "«anordnen» = ordenar / disponer."),
           cz("Er konnte seinen Vorschlag gegen alle Widerstände ___.", "Pudo imponer su propuesta contra todas las resistencias.", ["gelten", "durchsetzen", "herrschen", "abschaffen"], "durchsetzen", "«durchsetzen» = imponer / hacer valer."),
           cz("Man will die Rechte der Kinder im Gesetz ___.", "Se quiere dejar establecidos en la ley los derechos de los niños.", ["festschreiben", "gelten", "herrschen", "verhängen"], "festschreiben", "«festschreiben» = dejar establecido."),
-          { kind: "write", es: "Das Parlament hat ein neues Gesetz erlassen.", references: ["Das Parlament hat ein neues Gesetz erlassen"] },
+          { kind: "write", es: "El parlamento promulgó una nueva ley.", references: ["Das Parlament hat ein neues Gesetz erlassen"] },
           { kind: "speak", de: "Diese Regel gilt für alle", es: "Esta regla rige para todos" },
         ],
         dialogue: {
@@ -367,7 +367,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("In der Schule darf man niemanden wegen seiner Herkunft ___.", "En la escuela no se debe excluir a nadie por su origen.", ["ausgrenzen", "gewähren", "beanspruchen", "ausdehnen"], "ausgrenzen", "«ausgrenzen» = excluir (socialmente)."),
           cz("Der Lehrer will alle Schüler in die Planung ___.", "El docente quiere incluir a todos los alumnos en la planificación.", ["vorenthalten", "einbeziehen", "begrenzen", "unterbinden"], "einbeziehen", "«einbeziehen» = incluir."),
           cz("Er kann das Erbe für sich ___.", "Él puede reclamar la herencia para sí.", ["ausdehnen", "ausgrenzen", "unterbinden", "beanspruchen"], "beanspruchen", "«beanspruchen» = reclamar / requerir."),
-          { kind: "write", es: "Die Stadt will die Geschwindigkeit begrenzen.", references: ["Die Stadt will die Geschwindigkeit begrenzen"] },
+          { kind: "write", es: "La ciudad quiere limitar la velocidad.", references: ["Die Stadt will die Geschwindigkeit begrenzen"] },
           { kind: "speak", de: "Niemand darf ausgegrenzt werden", es: "Nadie debe ser excluido" },
         ],
         dialogue: {
@@ -409,7 +409,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Er möchte gern dem Sportverein ___.", "Le gustaría afiliarse al club deportivo.", ["beitreten", "zurücktreten", "ernennen", "erstatten"], "beitreten", "«beitreten» = afiliarse."),
           cz("Bis Freitag muss man den Antrag beim Amt ___.", "Hasta el viernes hay que presentar la solicitud en la oficina.", ["ernennen", "beitreten", "einreichen", "zurücktreten"], "einreichen", "«einreichen» = presentar (un documento)."),
           cz("Der Händler wird dir den Kaufpreis ___.", "El comerciante te va a reembolsar el precio de compra.", ["ernennen", "erstatten", "beitreten", "zurücktreten"], "erstatten", "«erstatten» = reembolsar."),
-          { kind: "write", es: "Man muss den Antrag bis Freitag einreichen.", references: ["Man muss den Antrag bis Freitag einreichen"] },
+          { kind: "write", es: "Hay que presentar la solicitud hasta el viernes.", references: ["Man muss den Antrag bis Freitag einreichen"] },
           { kind: "speak", de: "Ich möchte dem Verein beitreten", es: "Quiero afiliarme al club" },
         ],
         dialogue: {
@@ -466,7 +466,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Ein Streik kann den ganzen Verkehr ___.", "Una huelga puede paralizar todo el tránsito.", ["schüren", "zuspitzen", "lahmlegen", "eingreifen"], "lahmlegen", "«lahmlegen» = paralizar."),
           cz("Der junge Boxer wollte den Weltmeister ___.", "El joven boxeador quería desafiar al campeón del mundo.", ["eindämmen", "lahmlegen", "herausfordern", "schüren"], "herausfordern", "«herausfordern» = desafiar."),
           cz("Manche Politiker ___ die Angst vor Fremden.", "Algunos políticos atizan el miedo a los extraños.", ["lahmlegen", "schüren", "herausfordern", "eingreifen"], "schüren", "«schüren» = atizar."),
-          { kind: "write", es: "Die Polizei musste in den Streit eingreifen.", references: ["Die Polizei musste in den Streit eingreifen"] },
+          { kind: "write", es: "La policía tuvo que intervenir en la pelea.", references: ["Die Polizei musste in den Streit eingreifen"] },
           { kind: "speak", de: "Der Konflikt wird sich zuspitzen", es: "El conflicto se va a agudizar" },
         ],
         dialogue: {
@@ -508,7 +508,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Die Stadt muss die Schäden nach dem Sturm schnell ___.", "La ciudad tiene que eliminar rápido los daños después de la tormenta.", ["beseitigen", "entgegenwirken", "überschreiten", "beeinträchtigen"], "beseitigen", "«beseitigen» = eliminar."),
           cz("Er musste seine Angst ___, um auf die Bühne zu gehen.", "Tuvo que superar su miedo para subir al escenario.", ["überschreiten", "entlasten", "beeinträchtigen", "überwinden"], "überwinden", "«überwinden» = superar."),
           cz("Wer die Geschwindigkeit deutlich ___, muss eine Strafe zahlen.", "Quien supera claramente la velocidad debe pagar una multa.", ["beseitigt", "entgegenwirkt", "überschreitet", "entlastet"], "überschreitet", "«überschreiten» = superar / cruzar."),
-          { kind: "write", es: "Der Lärm kann den Schlaf beeinträchtigen.", references: ["Der Lärm kann den Schlaf beeinträchtigen"] },
+          { kind: "write", es: "El ruido puede perjudicar el sueño.", references: ["Der Lärm kann den Schlaf beeinträchtigen"] },
           { kind: "speak", de: "Ich muss meine Angst überwinden", es: "Tengo que superar mi miedo" },
         ],
         dialogue: {
@@ -550,7 +550,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Gesunde Ernährung kann vielen Krankheiten ___.", "Una alimentación sana puede prevenir muchas enfermedades.", ["ausgleichen", "beunruhigen", "vorbeugen", "enttäuschen"], "vorbeugen", "«vorbeugen» = prevenir."),
           cz("Gegen Abend wird der Regen ___.", "Hacia la noche la lluvia va a disminuir.", ["enttäuschen", "nachlassen", "versöhnen", "vorbeugen"], "nachlassen", "«nachlassen» = disminuir."),
           cz("Die Preise für Benzin ___ stark: Mal sind sie hoch, mal niedrig.", "Los precios de la nafta oscilan mucho: a veces altos, a veces bajos.", ["scheuen", "schwanken", "versöhnen", "vorbeugen"], "schwanken", "«schwanken» = oscilar / vacilar."),
-          { kind: "write", es: "Gesunde Ernährung kann Krankheiten vorbeugen.", references: ["Gesunde Ernährung kann Krankheiten vorbeugen"] },
+          { kind: "write", es: "Una alimentación sana puede prevenir enfermedades.", references: ["Gesunde Ernährung kann Krankheiten vorbeugen"] },
           { kind: "speak", de: "Nach dem Streit wollen sie sich versöhnen", es: "Después de la pelea quieren reconciliarse" },
         ],
         dialogue: {
@@ -607,7 +607,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Man wird Sie an eine andere Stelle ___.", "Lo van a remitir a otra oficina.", ["darlegen", "vorführen", "verweisen", "unterbreiten"], "verweisen", "«verweisen» = remitir / aludir."),
           cz("Der Chef will uns morgen ein neues Angebot ___.", "El jefe quiere presentarnos mañana una oferta nueva.", ["entlarven", "verbergen", "unterbreiten", "aufklären"], "unterbreiten", "«unterbreiten» = presentar (una propuesta)."),
           cz("Der Verkäufer will uns das neue Gerät ___.", "El vendedor quiere mostrarnos el aparato nuevo.", ["verbergen", "vorführen", "entlarven", "verweisen"], "vorführen", "«vorführen» = presentar / exponer."),
-          { kind: "write", es: "Die Polizei konnte den Fall aufklären.", references: ["Die Polizei konnte den Fall aufklären"] },
+          { kind: "write", es: "La policía pudo esclarecer el caso.", references: ["Die Polizei konnte den Fall aufklären"] },
           { kind: "speak", de: "Er wollte sein Geheimnis nicht preisgeben", es: "No quería revelar su secreto" },
         ],
         dialogue: {
@@ -649,7 +649,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Das Gerät kann mehrere Mängel ___.", "El aparato puede presentar varios defectos.", ["aufweisen", "verfassen", "deuten", "festhalten"], "aufweisen", "«aufweisen» = presentar / mostrar."),
           cz("Das Paket soll Bücher und Zeitschriften ___.", "El paquete debe contener libros y revistas.", ["verfassen", "deuten", "dokumentieren", "enthalten"], "enthalten", "«enthalten» = contener."),
           cz("Der Kurs ___ insgesamt vierzig Stunden.", "El curso abarca en total cuarenta horas.", ["deutet", "verfasst", "bezeichnet", "umfasst"], "umfasst", "«umfassen» = abarcar."),
-          { kind: "write", es: "Man muss jeden Schritt genau dokumentieren.", references: ["Man muss jeden Schritt genau dokumentieren"] },
+          { kind: "write", es: "Hay que documentar cada paso con precisión.", references: ["Man muss jeden Schritt genau dokumentieren"] },
           { kind: "speak", de: "Ich möchte den Moment festhalten", es: "Quiero dejar constancia del momento" },
         ],
         dialogue: {
@@ -691,7 +691,7 @@ export const UNITS_B2_PART10: Unit[] = [
           cz("Die Spenden sollen vor allem den Kindern ___.", "Las donaciones deben beneficiar sobre todo a los chicos.", ["bewirken", "herbeiführen", "bedingen", "zugutekommen"], "zugutekommen", "«zugutekommen» = beneficiar."),
           cz("Die Lehrerin wollte die Schüler ___, mehr zu sprechen.", "La docente quería alentar a los alumnos a hablar más.", ["bewirken", "herbeiführen", "bedingen", "ermutigen"], "ermutigen", "«ermutigen» = alentar."),
           cz("Das Buch soll Kinder zum Nachdenken ___.", "El libro debe incentivar a los chicos a pensar.", ["bewirken", "bedingen", "zugutekommen", "anregen"], "anregen", "«anregen» = incentivar / sugerir."),
-          { kind: "write", es: "Man kann den Erfolg auf harte Arbeit zurückführen.", references: ["Man kann den Erfolg auf harte Arbeit zurückführen"] },
+          { kind: "write", es: "Se puede atribuir el éxito al trabajo duro.", references: ["Man kann den Erfolg auf harte Arbeit zurückführen"] },
           { kind: "speak", de: "Die Spenden sollen den Kindern zugutekommen", es: "Las donaciones deben beneficiar a los chicos" },
         ],
         dialogue: {

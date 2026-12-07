@@ -1,5 +1,5 @@
 // B2 ampliado (b2-part14.ts): lectura, práctica, vocabulario temático y escucha larga de las 5 unidades nuevas
-// (valores, mercado, reformas, crisis, argumentos). Todo es «bonus».
+// (wirkung, regel, gruppe, sicht, zustand). Todo es «bonus».
 
 import type { Lesson } from "../curriculum.ts";
 import type { FreePrompt } from "./free-prompts.ts";

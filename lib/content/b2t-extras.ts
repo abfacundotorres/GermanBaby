@@ -162,7 +162,7 @@ export const PRACTICE_B2T: Record<string, Lesson> = {
       qz("¿Qué palabra significa «ambicioso»?", ["naiv", "ehrgeizig", "träge", "zerstreut"], "ehrgeizig", "«ehrgeizig» = ambicioso."),
       qz("¿Cuál oración es correcta?", ["Sie bleibt in jeder Situation gelassene.", "Sie bleibt in jeder Situation gelassen.", "Sie in jeder Situation bleibt gelassen.", "Sie bleibt in jeder Situation zu gelassen."], "Sie bleibt in jeder Situation gelassen.", "Con «bleiben» el adjetivo va sin terminación: «bleibt gelassen»."),
       { kind: "build", es: "Él se mantuvo sereno y amable", answer: "Er blieb gelassen und freundlich", extra: ["bleibt", "gelassene", "war"] },
-      { kind: "write", es: "Sie ist ehrgeizig und zielstrebig.", references: ["Sie ist ehrgeizig und zielstrebig"] },
+      { kind: "write", es: "Es ambiciosa y decidida.", references: ["Sie ist ehrgeizig und zielstrebig"] },
       { kind: "dictation", de: "Er ist ein sehr hartnäckiger Mensch", es: "Es una persona muy obstinada" },
       { kind: "speak", de: "Ich bin manchmal ein bisschen ungeduldig", es: "A veces soy un poco impaciente" },
     ],

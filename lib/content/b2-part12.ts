@@ -43,7 +43,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Der Läufer wird das Limit knapp ___.", "El corredor va a quedar un poco corto del límite.", ["ergreifen", "erlangen", "bezwecken", "verfehlen"], "verfehlen", "«verfehlen» = no alcanzar / errar."),
           cz("Was willst du mit dieser Frage ___?", "¿Qué te propones con esta pregunta?", ["anstreben", "erlangen", "bezwecken", "erarbeiten"], "bezwecken", "«bezwecken» = tener por objeto."),
           cz("Jetzt muss man die Gelegenheit ___ und schnell handeln.", "Ahora hay que aprovechar la oportunidad y actuar rápido.", ["erzielen", "ergreifen", "erlangen", "erwirken"], "ergreifen", "«ergreifen» = tomar (medidas) / agarrar."),
-          { kind: "write", es: "Sie will einen guten Abschluss erzielen.", references: ["Sie will einen guten Abschluss erzielen"] },
+          { kind: "write", es: "Quiere lograr un buen resultado final.", references: ["Sie will einen guten Abschluss erzielen"] },
           { kind: "speak", de: "Ich möchte mehr Erfahrung erlangen", es: "Quiero adquirir más experiencia" },
         ],
         dialogue: {
@@ -85,7 +85,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Wir sollten das Problem endlich ___, statt ewig zu diskutieren.", "Deberíamos encarar el problema de una vez, en lugar de discutir eternamente.", ["anpacken", "abwenden", "veranlassen", "umgehen"], "anpacken", "«anpacken» = encarar / agarrar."),
           cz("Wegen des Staus konnte sie am Telefon nicht ___.", "Por el tráfico no pudo comunicarse por teléfono.", ["vorgehen", "abwenden", "durchkommen", "anwenden"], "durchkommen", "«durchkommen» = pasar / salir adelante."),
           cz("Nur ein schneller Anruf konnte die Gefahr noch ___.", "Solo una llamada rápida pudo todavía evitar el peligro.", ["durchkommen", "anpacken", "abwenden", "handhaben"], "abwenden", "«abwenden» = evitar / apartar."),
-          { kind: "write", es: "Man muss in solchen Fällen ruhig vorgehen.", references: ["Man muss in solchen Fällen ruhig vorgehen"] },
+          { kind: "write", es: "En casos así hay que proceder con calma.", references: ["Man muss in solchen Fällen ruhig vorgehen"] },
           { kind: "speak", de: "Wir sollten das Problem anpacken", es: "Deberíamos encarar el problema" },
         ],
         dialogue: {
@@ -127,7 +127,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Bitte ___ Sie in der Bibliothek jedes laute Gespräch.", "Por favor, absténganse en la biblioteca de toda conversación en voz alta.", ["beschränken", "unterlassen", "behindern", "aufschieben"], "unterlassen", "«unterlassen» = abstenerse."),
           cz("Wer ständig zu spät kommt, wird wichtige Informationen ___.", "Quien llega siempre tarde se perderá información importante.", ["verzögern", "blockieren", "abfangen", "versäumen"], "versäumen", "«versäumen» = perder (una ocasión) / omitir."),
           cz("Der Torwart konnte den Ball gerade noch ___.", "El arquero pudo interceptar la pelota por poco.", ["aufschieben", "unterlassen", "abfangen", "behindern"], "abfangen", "«abfangen» = interceptar / amortiguar."),
-          { kind: "write", es: "Man sollte nichts auf morgen aufschieben.", references: ["Man sollte nichts auf morgen aufschieben"] },
+          { kind: "write", es: "No se debería postergar nada para mañana.", references: ["Man sollte nichts auf morgen aufschieben"] },
           { kind: "speak", de: "Das Wetter kann die Lieferung verzögern", es: "El clima puede demorar la entrega" },
         ],
         dialogue: {
@@ -184,7 +184,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("In der Wüste muss man vieles ___, was uns selbstverständlich scheint.", "En el desierto hay que prescindir de muchas cosas que nos parecen obvias.", ["bewundern", "gönnen", "entbehren", "grübeln"], "entbehren", "«entbehren» = prescindir de."),
           cz("Man darf niemanden ___, ohne Beweise zu haben.", "No se debe acusar a nadie sin tener pruebas.", ["bewundern", "gönnen", "beschuldigen", "entbehren"], "beschuldigen", "«beschuldigen» = acusar."),
           cz("Der Trainer begann plötzlich zu ___, weil das Team schlecht spielte.", "El entrenador empezó de pronto a gritar porque el equipo jugaba mal.", ["bedauern", "brüllen", "grübeln", "entbehren"], "brüllen", "«brüllen» = rugir / gritar."),
-          { kind: "write", es: "Er bedauert, dass er nicht kommen konnte.", references: ["Er bedauert, dass er nicht kommen konnte"] },
+          { kind: "write", es: "Lamenta no haber podido venir.", references: ["Er bedauert, dass er nicht kommen konnte"] },
           { kind: "speak", de: "Ich gönne dir den Erfolg", es: "Te deseo el éxito" },
         ],
         dialogue: {
@@ -226,7 +226,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Zum Geburtstag ___ die Kinder ihre Oma mit Blumen.", "Para su cumpleaños los chicos obsequian a su abuela con flores.", ["beschenken", "pflegen", "vernachlässigen", "erziehen"], "beschenken", "«beschenken» = obsequiar."),
           cz("Eltern müssen ihre Kinder zu verantwortungsvollen Menschen ___.", "Los padres tienen que educar a sus hijos para que sean personas responsables.", ["ehren", "erziehen", "wahren", "anvertrauen"], "erziehen", "«erziehen» = criar / educar."),
           cz("Er muss allein eine Familie mit vier Kindern ___.", "Tiene que mantener solo a una familia con cuatro hijos.", ["beschenken", "ehren", "ernähren", "belohnen"], "ernähren", "«ernähren» = alimentar / mantener."),
-          { kind: "write", es: "Er pflegt seine kranke Mutter.", references: ["Er pflegt seine kranke Mutter"] },
+          { kind: "write", es: "Cuida a su madre enferma.", references: ["Er pflegt seine kranke Mutter"] },
           { kind: "speak", de: "Man muss ein Geheimnis wahren", es: "Hay que guardar un secreto" },
         ],
         dialogue: {
@@ -268,7 +268,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Die Kollegen ___ ihn, endlich eine Entscheidung zu treffen.", "Los colegas lo apremian a tomar por fin una decisión.", ["gehorchen", "bewilligen", "gestatten", "drängen"], "drängen", "«drängen» = apremiar."),
           cz("Der Hund muss seinem Besitzer ___.", "El perro tiene que obedecer a su dueño.", ["drängen", "billigen", "gehorchen", "bewilligen"], "gehorchen", "«gehorchen» = obedecer."),
           cz("Der Richter will zuerst alle Zeugen ___.", "El juez quiere escuchar primero a todos los testigos.", ["anhören", "billigen", "gestatten", "einwilligen"], "anhören", "«anhören» = escuchar (con atención)."),
-          { kind: "write", es: "Die Behörde muss den Antrag genehmigen.", references: ["Die Behörde muss den Antrag genehmigen"] },
+          { kind: "write", es: "La autoridad tiene que aprobar la solicitud.", references: ["Die Behörde muss den Antrag genehmigen"] },
           { kind: "speak", de: "Ich kann das nicht billigen", es: "No puedo aprobar eso" },
         ],
         dialogue: {
@@ -325,7 +325,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Das Dokument soll alle Kosten genau ___.", "El documento debe indicar todos los costos con exactitud.", ["verankern", "gliedern", "ausweisen", "voraussetzen"], "ausweisen", "«ausweisen» = identificarse / expulsar."),
           cz("In der Liste sind alle Teilnehmer ___.", "En la lista están enumerados todos los participantes.", ["beinhaltet", "gegliedert", "übertragen", "aufgeführt"], "aufgeführt", "«aufführen» = representar / enumerar."),
           cz("Man muss sich vor dem Kurs in die Liste ___.", "Hay que inscribirse en la lista antes del curso.", ["aufführen", "ausweisen", "eintragen", "voraussetzen"], "eintragen", "«eintragen» = anotar / inscribir."),
-          { kind: "write", es: "Der Text lässt sich in drei Teile gliedern.", references: ["Der Text lässt sich in drei Teile gliedern"] },
+          { kind: "write", es: "El texto puede dividirse en tres partes.", references: ["Der Text lässt sich in drei Teile gliedern"] },
           { kind: "speak", de: "Das setzt gute Kenntnisse voraus", es: "Eso presupone buenos conocimientos" },
         ],
         dialogue: {
@@ -367,7 +367,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Der Film ___ das Thema aus verschiedenen Blickwinkeln.", "La película ilumina el tema desde distintos ángulos.", ["bezeugt", "errät", "beleuchtet", "berichtigt"], "beleuchtet", "«beleuchten» = iluminar / analizar."),
           cz("Mehrere Zeugen können ___, dass er zu Hause war.", "Varios testigos pueden atestiguar que él estaba en casa.", ["voraussagen", "nachvollziehen", "bezeugen", "beleuchten"], "bezeugen", "«bezeugen» = atestiguar."),
           cz("Niemand kann ___, wie sich das Wetter im Winter entwickelt.", "Nadie puede predecir cómo evolucionará el clima en invierno.", ["berichtigen", "vermitteln", "offenbaren", "voraussagen"], "voraussagen", "«voraussagen» = predecir."),
-          { kind: "write", es: "Ich kann seine Entscheidung gut nachvollziehen.", references: ["Ich kann seine Entscheidung gut nachvollziehen"] },
+          { kind: "write", es: "Puedo entender bien su decisión.", references: ["Ich kann seine Entscheidung gut nachvollziehen"] },
           { kind: "speak", de: "Bitte berichtigen Sie mich", es: "Por favor corríjame" },
         ],
         dialogue: {
@@ -409,7 +409,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("In der Prüfung darf man nicht beim Nachbarn ___.", "En el examen no se puede copiar del compañero.", ["abschreiben", "erkunden", "forschen", "ausbilden"], "abschreiben", "«abschreiben» = copiar."),
           cz("Man kann das Gesetz auf zwei Arten ___.", "La ley se puede interpretar de dos maneras.", ["abschreiben", "bearbeiten", "auslegen", "erkunden"], "auslegen", "«auslegen» = adelantar (dinero) / interpretar."),
           cz("Die Kinder wollen sich ein neues Spiel ___.", "Los chicos quieren inventar un juego nuevo.", ["übersehen", "abschreiben", "forschen", "ausdenken"], "ausdenken", "«ausdenken» = imaginar / inventar."),
-          { kind: "write", es: "In der Prüfung darf man nicht abschreiben.", references: ["In der Prüfung darf man nicht abschreiben"] },
+          { kind: "write", es: "En el examen no se puede copiar.", references: ["In der Prüfung darf man nicht abschreiben"] },
           { kind: "speak", de: "Ich möchte eine neue Sprache erlernen", es: "Quiero aprender un idioma nuevo" },
         ],
         dialogue: {
@@ -466,7 +466,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Der Mechaniker muss die Kosten der Reparatur genau ___.", "El mecánico tiene que calcular con exactitud los costos de la reparación.", ["berechnen", "entlohnen", "aufstocken", "belaufen"], "berechnen", "«berechnen» = calcular / cobrar."),
           cz("Arbeiter in diesem Beruf sollten besser ___ werden.", "Los trabajadores de esta profesión deberían ser mejor remunerados.", ["ausgezahlt", "entlohnt", "ausgelagert", "berechnet"], "entlohnt", "«entlohnen» = remunerar."),
           cz("Die Regierung will die Steuern für Familien ___.", "El gobierno quiere reducir los impuestos para las familias.", ["aufstocken", "einsparen", "herabsetzen", "auslagern"], "herabsetzen", "«herabsetzen» = rebajar."),
-          { kind: "write", es: "Die Kosten belaufen sich auf 5000 Euro.", references: ["Die Kosten belaufen sich auf 5000 Euro"] },
+          { kind: "write", es: "Los costos ascienden a 5000 euros.", references: ["Die Kosten belaufen sich auf 5000 Euro"] },
           { kind: "speak", de: "Wir wollen Energie einsparen", es: "Queremos ahorrar energía" },
         ],
         dialogue: {
@@ -508,7 +508,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Mit dem Zug ___ man sich viel Zeit und Ärger.", "Con el tren uno se ahorra mucho tiempo y fastidio.", ["beliefert", "besetzt", "betreibt", "erspart"], "erspart", "«ersparen» = ahorrar (evitar)."),
           cz("Bei diesem Auftrag werden hohe Kosten ___.", "En este encargo se generarán altos costos.", ["besetzen", "anfallen", "einstellen", "ansiedeln"], "anfallen", "«anfallen» = surgir (costos, trabajo)."),
           cz("Ein Skandal kann den guten Ruf einer Firma ___.", "Un escándalo puede perjudicar la buena reputación de una empresa.", ["ansiedeln", "anstellen", "schmälern", "beliefern"], "schmälern", "«schmälern» = mermar."),
-          { kind: "write", es: "Die Firma will drei neue Mitarbeiter anstellen.", references: ["Die Firma will drei neue Mitarbeiter anstellen"] },
+          { kind: "write", es: "La empresa quiere contratar a tres empleados nuevos.", references: ["Die Firma will drei neue Mitarbeiter anstellen"] },
           { kind: "speak", de: "Die Bäckerei beliefert mehrere Cafés", es: "La panadería abastece a varios cafés" },
         ],
         dialogue: {
@@ -550,7 +550,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Im Keller haben sich über Jahre viele Kartons ___.", "En el sótano se acumularon muchas cajas a lo largo de los años.", ["aufgeteilt", "eingelöst", "eingefordert", "angesammelt"], "angesammelt", "«ansammeln» = acumular."),
           cz("Wegen der Armut wollen viele junge Leute ___.", "A causa de la pobreza muchos jóvenes quieren emigrar.", ["absichern", "aufteilen", "abbauen", "auswandern"], "auswandern", "«auswandern» = emigrar."),
           cz("Die Mieter wollen von der Hausverwaltung eine Reparatur ___.", "Los inquilinos quieren exigir a la administración una reparación.", ["einlösen", "einfordern", "verlagern", "ansammeln"], "einfordern", "«einfordern» = exigir."),
-          { kind: "write", es: "Viele Firmen wollen ihre Produktion verlagern.", references: ["Viele Firmen wollen ihre Produktion verlagern"] },
+          { kind: "write", es: "Muchas empresas quieren trasladar su producción.", references: ["Viele Firmen wollen ihre Produktion verlagern"] },
           { kind: "speak", de: "Man kann sich gegen Schäden absichern", es: "Uno puede protegerse contra daños" },
         ],
         dialogue: {
@@ -607,7 +607,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Wegen des Sturms musste der Zug die Fahrt ___.", "A causa de la tormenta el tren tuvo que interrumpir el viaje.", ["abbrechen", "erneuern", "fortschreiten", "andauern"], "abbrechen", "«abbrechen» = interrumpir / cancelar."),
           cz("Er will sein Studium noch in diesem Jahr ___.", "Él quiere terminar sus estudios este mismo año.", ["abbrechen", "verschlechtern", "erweitern", "beenden"], "beenden", "«beenden» = terminar."),
           cz("Die Verhandlungen werden noch mehrere Tage ___.", "Las negociaciones van a durar todavía varios días.", ["andauern", "beenden", "fortführen", "erneuern"], "andauern", "«andauern» = persistir."),
-          { kind: "write", es: "Die Stadt will die alte Brücke erneuern.", references: ["Die Stadt will die alte Brücke erneuern"] },
+          { kind: "write", es: "La ciudad quiere renovar el puente viejo.", references: ["Die Stadt will die alte Brücke erneuern"] },
           { kind: "speak", de: "Die Verhandlungen werden andauern", es: "Las negociaciones van a durar" },
         ],
         dialogue: {
@@ -649,7 +649,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Im Norden soll in diesem Jahr kühles Wetter ___.", "En el norte este año debería predominar un clima fresco.", ["ausbrechen", "ablaufen", "vorherrschen", "erkranken"], "vorherrschen", "«vorherrschen» = predominar."),
           cz("Der Reisepass kann schon im März ___.", "El pasaporte puede vencer ya en marzo.", ["vorherrschen", "erkranken", "ereignen", "ablaufen"], "ablaufen", "«ablaufen» = transcurrir / vencer."),
           cz("Viele Kinder können im Winter an einer Grippe ___.", "Muchos chicos pueden enfermarse de gripe en invierno.", ["ablaufen", "erkranken", "vorherrschen", "auftreten"], "erkranken", "«erkranken» = enfermarse."),
-          { kind: "write", es: "Ein solcher Unfall kann sich jederzeit ereignen.", references: ["Ein solcher Unfall kann sich jederzeit ereignen"] },
+          { kind: "write", es: "Un accidente así puede ocurrir en cualquier momento.", references: ["Ein solcher Unfall kann sich jederzeit ereignen"] },
           { kind: "speak", de: "Das Medikament kann Müdigkeit hervorrufen", es: "El medicamento puede provocar cansancio" },
         ],
         dialogue: {
@@ -691,7 +691,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Das Gericht will einen neuen Termin ___.", "El tribunal quiere fijar una nueva fecha.", ["erobern", "verharmlosen", "festsetzen", "anstoßen"], "festsetzen", "«festsetzen» = fijar."),
           cz("Mit einem Handschlag wurde der Vertrag ___.", "Con un apretón de manos se selló el contrato.", ["unterschätzt", "besiegelt", "erobert", "angetrieben"], "besiegelt", "«besiegeln» = sellar."),
           cz("Das Verhalten der Firma kann den Regeln ___.", "El comportamiento de la empresa puede contradecir las reglas.", ["festsetzen", "antreiben", "zuwiderlaufen", "erobern"], "zuwiderlaufen", "«zuwiderlaufen» = ir en contra."),
-          { kind: "write", es: "Man sollte die Gefahr nicht unterschätzen.", references: ["Man sollte die Gefahr nicht unterschätzen"] },
+          { kind: "write", es: "No se debería subestimar el peligro.", references: ["Man sollte die Gefahr nicht unterschätzen"] },
           { kind: "speak", de: "Der Politiker will die Krise verharmlosen", es: "El político quiere restar importancia a la crisis" },
         ],
         dialogue: {

@@ -246,7 +246,7 @@ export const UNITS_B2_PART7: Unit[] = [
           cz("Ein Architekt soll das neue Haus für die Familie ___.", "Un arquitecto debe diseñar la casa nueva para la familia.", ["entwerfen", "ausleihen", "aufbewahren", "befestigen"], "entwerfen", "«entwerfen» = diseñar."),
           cz("Bevor wir malen, müssen wir genau ___, wie viel Farbe wir brauchen.", "Antes de pintar tenemos que calcular con exactitud cuánta pintura necesitamos.", ["ausrechnen", "ausleihen", "anbringen", "aufbewahren"], "ausrechnen", "«ausrechnen» = calcular."),
           cz("Die Fotos möchte ich gut ___, damit sie nicht verloren gehen.", "Las fotos quiero guardarlas bien para que no se pierdan.", ["aufbewahren", "anfertigen", "anschaffen", "ausbessern"], "aufbewahren", "«aufbewahren» = guardar, conservar."),
-          { kind: "write", es: "Ich bringe ein Schild an der Tür an.", references: ["Ich bringe ein Schild an der Tür an"] },
+          { kind: "write", es: "Pongo un cartel en la puerta.", references: ["Ich bringe ein Schild an der Tür an"] },
           { kind: "speak", de: "Wir wollen uns ein neues Sofa anschaffen", es: "Queremos comprarnos un sofá nuevo" },
         ],
         dialogue: {
@@ -301,7 +301,7 @@ export const UNITS_B2_PART7: Unit[] = [
           cz("Zuerst muss man die Zwiebel klein ___.", "Primero hay que cortar la cebolla en trocitos.", ["schneiden", "schälen", "rühren", "mischen"], "schneiden", "«klein schneiden» = cortar en trozos chicos."),
           cz("Dann muss man die Kartoffeln ___, weil man die Schale nicht essen will.", "Después hay que pelar las papas porque no se quiere comer la cáscara.", ["schälen", "rühren", "mischen", "schneiden"], "schälen", "«schälen» = pelar."),
           cz("Man muss die Soße langsam ___, damit sie nicht anbrennt.", "Hay que revolver la salsa despacio para que no se queme.", ["rühren", "schälen", "schneiden", "grillen"], "rühren", "«rühren» = revolver."),
-          { kind: "write", es: "Mischen Sie Mehl und Eier.", references: ["Mischen Sie Mehl und Eier"] },
+          { kind: "write", es: "Mezcle harina y huevos.", references: ["Mischen Sie Mehl und Eier"] },
           { kind: "write", es: "el plato principal", references: ["die Hauptspeise"] },
         ],
         dialogue: {
@@ -379,7 +379,7 @@ export const UNITS_B2_PART7: Unit[] = [
           cz("Das Kind konnte nicht ___, weil draußen ein Gewitter war.", "El chico no podía dormirse porque afuera había una tormenta.", ["einschlafen", "erwachen", "aufatmen", "durchhalten"], "einschlafen", "«einschlafen» = dormirse."),
           cz("Schlechte Noten sollen dich nicht ___, sondern motivieren.", "Las malas notas no deben desalentarte sino motivarte.", ["entmutigen", "durchhalten", "einschlafen", "erwachen"], "entmutigen", "«entmutigen» = desalentar."),
           cz("Die lange Wanderung hat uns völlig ___.", "La larga caminata nos dejó totalmente agotados.", ["erschöpft", "erwacht", "durchgehalten", "eingeschlafen"], "erschöpft", "«erschöpfen» → participio «erschöpft»."),
-          { kind: "write", es: "Beruhige dich, es ist nichts passiert!", references: ["Beruhige dich, es ist nichts passiert", "Beruhig dich, es ist nichts passiert"] },
+          { kind: "write", es: "¡Tranquilizate, no pasó nada!", references: ["Beruhige dich, es ist nichts passiert", "Beruhig dich, es ist nichts passiert"] },
           { kind: "speak", de: "Ich muss mich mehr anstrengen", es: "Tengo que esforzarme más" },
         ],
         dialogue: {

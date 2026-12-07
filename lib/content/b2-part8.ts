@@ -41,7 +41,7 @@ export const UNITS_B2_PART8: Unit[] = [
           cz("Als Beleg für seine These führt er eine neue Studie ___.", "Como prueba de su tesis cita un estudio nuevo.", ["an", "auf", "aus", "zu"], "an", "«anführen» es separable: «er führt … an»."),
           cz("Die Regierung wird die Frage der Energie in einer Debatte ausführlich ___.", "El gobierno debatirá a fondo la cuestión de la energía en un debate.", ["erörtern", "unterstreichen", "veranschaulichen", "anführen"], "erörtern", "«erörtern» = discutir un tema a fondo."),
           cz("Der Arzt will die Bedeutung von Bewegung besonders ___.", "El médico quiere enfatizar especialmente la importancia del movimiento.", ["betonen", "bezweifeln", "abstreiten", "einwenden"], "betonen", "«betonen» = enfatizar."),
-          { kind: "write", es: "Das Diagramm verdeutlicht den Unterschied.", references: ["Das Diagramm verdeutlicht den Unterschied"] },
+          { kind: "write", es: "El gráfico aclara la diferencia.", references: ["Das Diagramm verdeutlicht den Unterschied"] },
           { kind: "speak", de: "Die Lehrerin hebt die wichtigsten Punkte hervor", es: "La maestra resalta los puntos más importantes" },
         ],
         dialogue: {
@@ -81,7 +81,7 @@ export const UNITS_B2_PART8: Unit[] = [
           cz("Das kann niemand ___: Die Sonne geht im Osten auf.", "Eso nadie puede negarlo: el sol sale por el este.", ["bestreiten", "begründen", "einwenden", "thematisieren"], "bestreiten", "«bestreiten» = negar, poner en duda."),
           cz("Eine These muss man mit Fakten ___, sonst glaubt sie niemand.", "Una tesis hay que respaldarla con hechos, si no nadie le cree.", ["untermauern", "abstreiten", "einwenden", "thematisieren"], "untermauern", "«untermauern» = respaldar con argumentos."),
           cz("Die Zeitung will das Problem der Armut endlich ___.", "El diario quiere por fin poner el problema de la pobreza en el debate público.", ["thematisieren", "abstreiten", "widerlegen", "bezweifeln"], "thematisieren", "«thematisieren» = abordar como tema."),
-          { kind: "write", es: "Du musst deine Meinung begründen.", references: ["Du musst deine Meinung begründen"] },
+          { kind: "write", es: "Tenés que fundamentar tu opinión.", references: ["Du musst deine Meinung begründen"] },
           { kind: "speak", de: "Ich möchte etwas einwenden", es: "Quisiera objetar algo" },
         ],
         dialogue: {
@@ -120,7 +120,7 @@ export const UNITS_B2_PART8: Unit[] = [
           cz("Als der Chef fragte, ob das stimmt, ___ sie ruhig: Das ist falsch.", "Cuando el jefe preguntó si era cierto, ella replicó con calma: eso es falso.", ["entgegnete", "andeutete", "bekanntgab", "aussprach"], "entgegnete", "«entgegnen» = replicar."),
           cz("Der Sprecher will die Forderungen nochmals ___: Wir bleiben dabei.", "El vocero quiere reafirmar otra vez las exigencias: nos mantenemos en eso.", ["bekräftigen", "andeuten", "entgegnen", "aussprechen"], "bekräftigen", "«bekräftigen» = reafirmar."),
           cz("Zum Abschied will ich dir meinen Dank ___.", "Al despedirme quiero expresarte mi agradecimiento.", ["aussprechen", "andeuten", "entgegnen", "verkünden"], "aussprechen", "«einen Dank aussprechen» = expresar agradecimiento."),
-          { kind: "write", es: "Ich konnte darauf nichts erwidern.", references: ["Ich konnte darauf nichts erwidern"] },
+          { kind: "write", es: "No pude responder nada a eso.", references: ["Ich konnte darauf nichts erwidern"] },
           { kind: "speak", de: "Der Minister hat eine Änderung angedeutet", es: "El ministro insinuó un cambio" },
         ],
         dialogue: {
@@ -215,7 +215,7 @@ export const UNITS_B2_PART8: Unit[] = [
           cz("Sie hat zugegeben und ___, dass sie einen Fehler gemacht hat.", "Admitió y concedió que cometió un error.", ["eingeräumt", "verzichtet", "verweigert", "verhandelt"], "eingeräumt", "«einräumen» = admitir, conceder."),
           cz("Nach dem Unfall musste er auf das Autofahren ___.", "Después del accidente tuvo que renunciar a manejar.", ["verzichten", "verhandeln", "einhalten", "gewährleisten"], "verzichten", "«auf etwas verzichten» = renunciar a algo."),
           cz("Die Firma muss die Sicherheit der Arbeiter ___.", "La empresa debe garantizar la seguridad de los obreros.", ["gewährleisten", "verweigern", "verzichten", "verhandeln"], "gewährleisten", "«gewährleisten» = garantizar."),
-          { kind: "write", es: "Der Vertrag verpflichtet uns zur Zahlung.", references: ["Der Vertrag verpflichtet uns zur Zahlung"] },
+          { kind: "write", es: "El contrato nos obliga a pagar.", references: ["Der Vertrag verpflichtet uns zur Zahlung"] },
         ],
         dialogue: {
           title: "El contrato de trabajo",
@@ -443,7 +443,7 @@ export const UNITS_B2_PART8: Unit[] = [
           cz("Der Täter hat alles ___ und die Tat bereut.", "El autor confesó todo y se arrepintió del hecho.", ["gestanden", "gefälscht", "bedroht", "durchsucht"], "gestanden", "«gestehen» → participio «gestanden»."),
           cz("Er hat seine Unterschrift auf dem Vertrag ___.", "Falsificó su firma en el contrato.", ["gefälscht", "gestanden", "beleidigt", "freigesprochen"], "gefälscht", "«fälschen» → participio «gefälscht»."),
           cz("Die Firma hat ihre Kunden jahrelang ___ und falsche Rechnungen geschickt.", "La empresa estafó durante años a sus clientes y mandó facturas falsas.", ["betrogen", "durchsucht", "festgenommen", "gestanden"], "betrogen", "«betrügen» → participio «betrogen»."),
-          { kind: "write", es: "Er hat mich mit einem Messer bedroht.", references: ["Er hat mich mit einem Messer bedroht"] },
+          { kind: "write", es: "Me amenazó con un cuchillo.", references: ["Er hat mich mit einem Messer bedroht"] },
           { kind: "speak", de: "Das Gericht wird ihn streng bestrafen", es: "El tribunal lo castigará con severidad" },
         ],
         dialogue: {
@@ -578,7 +578,7 @@ export const UNITS_B2_PART8: Unit[] = [
           cz("Jede Behauptung muss man mit Quellen ___.", "Toda afirmación hay que comprobarla con fuentes.", ["belegen", "erfassen", "befragen", "beobachten"], "belegen", "«belegen» = comprobar con pruebas."),
           cz("Aus diesen Zahlen kann man ___, dass die Preise weiter steigen.", "De estas cifras se puede concluir que los precios seguirán subiendo.", ["schlussfolgern", "beobachten", "befragen", "beziffern"], "schlussfolgern", "«schlussfolgern» = sacar una conclusión."),
           cz("In der Datenbank werden alle Kunden mit Namen und Adresse ___.", "En la base de datos se registran todos los clientes con nombre y dirección.", ["erfasst", "beziffert", "gefolgert", "belegt"], "erfasst", "«erfassen» = registrar."),
-          { kind: "write", es: "Daraus folgern wir, dass es stimmt.", references: ["Daraus folgern wir, dass es stimmt"] },
+          { kind: "write", es: "De eso deducimos que es cierto.", references: ["Daraus folgern wir, dass es stimmt"] },
           { kind: "speak", de: "Die Stadt erhebt Daten zur Luftqualität", es: "La ciudad releva datos sobre la calidad del aire" },
         ],
         dialogue: {
