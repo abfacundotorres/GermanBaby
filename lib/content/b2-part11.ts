@@ -649,7 +649,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Aus ___ hat sie die Stelle abgelehnt: Sie glaubt fest an ihre Werte.", "Rechazó el puesto por convicción: cree firmemente en sus valores.", ["Gewissheit", "Überzeugung", "Vermutung", "Begründung"], "Überzeugung", "«Überzeugung» = la convicción."),
           cz("Erst nach dem Test hatte sie ___: Das Ergebnis war sicher.", "Recién después del test tuvo certeza: el resultado era seguro.", ["Vermutung", "Gewissheit", "Begründung", "Beobachtung"], "Gewissheit", "«Gewissheit» = la certeza."),
           cz("Er stimmte dem Plan nur mit ___ zu: Er hatte Zweifel.", "Aprobó el plan solo con reservas: tenía dudas.", ["Begründung", "Vorbehalt", "Darstellung", "Folgerung"], "Vorbehalt", "«Vorbehalt» = la reserva."),
-          { kind: "write", es: "Das ist nur eine Vermutung: Beweise haben wir noch nicht.", references: ["Das ist nur eine Vermutung"] },
+          { kind: "write", es: "Eso es solo una suposición: pruebas todavía no tenemos.", references: ["Das ist nur eine Vermutung"] },
           { kind: "speak", de: "Aus Überzeugung hat sie abgelehnt", es: "Rechazó por convicción" },
         ],
         dialogue: {
