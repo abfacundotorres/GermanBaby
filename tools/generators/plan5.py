@@ -1,0 +1,22 @@
+import collections
+U={
+"urteil":["optimal effektiv bewährt empfehlenswert lohnenswert erfreulich prächtig bahnbrechend wegweisend",
+"dürftig sinnlos fragwürdig zweifelhaft dubios problematisch inakzeptabel unerträglich lästig",
+"gerechtfertigt berechtigt angemessen unangemessen verhältnismäßig unverhältnismäßig ungerecht übertrieben anstößig",
+"abwertend berüchtigt angesehen begehrt wohlhabend anspruchslos kostspielig verlockend erschwinglich"],
+"grad":["ausgeprägt bedeutend gravierend maßgeblich ausschlaggebend grundlegend umfassend intensiv zunehmend",
+"ausführlich ausdrücklich eindringlich bündig sachlich fließend diffus unverständlich eigenartig",
+"weitgehend überwiegend ausschließlich gleichermaßen ebenso genügend hinreichend spärlich erforderlich",
+"demnach nämlich infolgedessen nichtsdestotrotz umgekehrt gleichzeitig zwangsläufig unvermeidlich notwendig"],
+"haltung":["bewusst absichtlich vorsätzlich beharrlich konsequent entschlossen besonnen ausgeglichen aufgeschlossen",
+"nachlässig halbherzig ignorant voreingenommen unvoreingenommen befangen selbstkritisch verantwortungsvoll eigenmächtig",
+"bereitwillig entscheidungsfreudig empfindlich empfindsam locker zäh ernsthaft verlässlich unscheinbar",
+"eigenständig flexibel sachkundig geistig ehrenamtlich beispielhaft bewundernswert unauffällig fälschlicherweise"],
+"gesellschaft":["einheitlich einstimmig gegensätzlich entgegengesetzt gegenseitig kontrovers umstritten unumstritten vergleichbar",
+"geheim stillschweigend gewaltsam gemäßigt gebräuchlich geläufig herkömmlich verbreitet alltäglich",
+"fristgerecht gebührenfrei fehlerfrei bedingt einmalig anwesend abwesend beteiligt verfügbar",
+"gesellschaftlich inhaltlich abstrakt aktiv intakt lebensnah verwandt vollkommen provisorisch"],
+"zukunft":["fortschrittlich zeitgemäß zukunftsfähig zukunftsweisend nachhaltig folgenreich folgerichtig zielgerichtet unerlässlich",
+"naheliegend offenkundig auffällig wahrnehmbar erfahrungsgemäß vermeintlich einschlägig dringlich abweichend",
+"unerwartet unentbehrlich unabdingbar angebracht eintönig flüchtig geräumig glücklicherweise ungehindert",
+"aufwändig tragfähig verschwenderisch geheim_x"]}
