@@ -214,6 +214,7 @@ export const PROPER = new Set([
   "lenz",
   "behrens",
   "dietz",
+  "ben",
   "kuhn",
   "peru",
   "eva",
