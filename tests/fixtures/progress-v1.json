@@ -1,0 +1,17 @@
+{
+  "updatedAt": 1760000000000,
+  "xp": 1340,
+  "gems": 85,
+  "freezes": 1,
+  "history": { "2025-10-01": 60, "2025-10-02": 45 },
+  "sound": true,
+  "daily": { "date": "2025-10-02", "xp": 45, "lessons": 1, "correct": 12, "claimed": ["lessons"] },
+  "dailyGoal": 50,
+  "streak": { "count": 12, "lastDate": "2025-10-02" },
+  "lessons": { "hallo/gruesse": { "stars": 3, "bestAccuracy": 1, "completedAt": "2025-09-20T10:00:00.000Z" } },
+  "srs": { "Hallo": { "box": 3, "due": "2025-10-05" }, "danke": 2, "Tisch": { "foo": 1 } },
+  "achievements": ["first_lesson"],
+  "stats": { "bestPron": 88, "chats": 2, "spoken": 5, "bestStreak": 12 },
+  "voice": "de-DE-KatjaNeural",
+  "mistakes": []
+}

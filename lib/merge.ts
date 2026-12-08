@@ -22,6 +22,7 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
   const out: Progress = structuredClone(n);
 
   out.updatedAt = Math.max(a.updatedAt, b.updatedAt);
+  out.version = Math.max(a.version ?? 1, b.version ?? 1);
   out.xp = Math.max(a.xp, b.xp);
   out.achievements = [...new Set([...a.achievements, ...b.achievements])];
   out.stats = {

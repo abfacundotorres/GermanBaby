@@ -8,6 +8,7 @@ import type { MistakeInput } from "./mistakes.ts";
 import type { Step } from "./session.ts";
 import { costUsd } from "./pricing.ts";
 import { mergeProgress } from "./merge.ts";
+import { migrate, SCHEMA_VERSION } from "./migrate.ts";
 
 export type { SrsItem } from "./srs.ts";
 import { dueSorted, gradeItem, spreadBacklog, type SrsItem } from "./srs.ts";
@@ -55,6 +56,7 @@ export type Meter = {
 };
 
 export type Progress = {
+  version: number; // formato de los datos guardados (ver lib/migrate.ts)
   updatedAt: number;
   fastMic: boolean; // la grabación corta apenas dejás de hablar (no espera el silencio largo de Azure)
   meter: Meter; // ms desde 1970; la sincronización decide qué copia es más nueva
@@ -103,6 +105,7 @@ const DEFAULT: Progress = {
   updatedAt: 0,
   fastMic: true,
   meter: freshMeter(),
+  version: SCHEMA_VERSION,
   xp: 0,
   aiDailyLimit: 60,
   aiMonthlyBudget: 3,
@@ -136,7 +139,8 @@ function rollAi(a: AiUsage) {
 }
 
 /** Completa campos que falten (datos de versiones anteriores) y reinicia lo diario. */
-function normalize(raw: Partial<Progress>): Progress {
+function normalize(input: Partial<Progress>): Progress {
+  const raw = migrate(input as Record<string, unknown>, today()) as Partial<Progress>;
   const p = { ...structuredClone(DEFAULT), ...raw } as Progress;
   p.stats = { ...DEFAULT.stats, ...raw.stats };
   p.daily = { ...freshDaily(), ...raw.daily };
