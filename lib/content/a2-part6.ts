@@ -620,7 +620,7 @@ export const UNITS_A2_PART6: Unit[] = [
           { de: "das Schaf", es: "la oveja", example: { de: "Die Schafe sind weiß.", es: "Las ovejas son blancas." } },
         ],
         exercises: [
-          cz("Nachts sehe ich den ___ und viele Sterne am Himmel.", "De noche veo la luna y muchas estrellas en el cielo.", ["Mond", "Himmel", "Gras", "Huhn"], "Mond", "«der Mond» = la luna."),
+          cz("Nachts sehe ich den ___ und viele Sterne am Himmel.", "De noche veo la luna y muchas estrellas en el cielo.", ["Mond", "Fisch", "Gras", "Huhn"], "Mond", "«der Mond» = la luna."),
           cz("Auf der ___ stehen eine Kuh und ein Schaf.", "En el prado hay una vaca y una oveja.", ["Wiese", "Himmel", "Mond", "Stern"], "Wiese", "«die Wiese» = el prado."),
           cz("Die ___ gibt uns Milch.", "La vaca nos da leche.", ["Kuh", "Huhn", "Schwein", "Schaf"], "Kuh", "«die Kuh» = la vaca."),
           { kind: "write", es: "El cielo es azul.", references: ["Der Himmel ist blau"] },

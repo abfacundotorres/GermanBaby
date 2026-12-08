@@ -128,7 +128,7 @@ export const THEMATIC: Record<string, Lesson> = {
     [
       cz("Ich habe eine neue Stelle gefunden und gestern ___.", "Encontré un puesto nuevo y ayer renuncié.", ["gekündigt", "erhöht", "verstoßen", "gemietet"], "gekündigt", "«kündigen» sin objeto = renunciar al trabajo."),
       cz("Das ___ gegen den Vertrag.", "Eso infringe el contrato.", ["verstößt", "kündigt", "erhöht", "verlangt"], "verstößt", "«verstoßen gegen» = infringir."),
-      cz("Der ___ will die Miete erhöhen, aber die Mieter sind dagegen.", "El locador quiere aumentar el alquiler, pero los inquilinos están en contra.", ["Vermieter", "Mieter", "Anwalt", "Schadensersatz"], "Vermieter", "El «Vermieter» cobra el alquiler; el «Mieter» lo paga."),
+      cz("Der ___ will die Miete erhöhen, aber die Mieter sind dagegen.", "El locador quiere aumentar el alquiler, pero los inquilinos están en contra.", ["Vermieter", "Makler", "Anwalt", "Schadensersatz"], "Vermieter", "El «Vermieter» cobra el alquiler; el «Mieter» lo paga."),
       { kind: "quiz", question: "«Die Firma hat ihm gekündigt.» ¿Qué pasó?", options: ["La empresa lo despidió", "Él renunció a la empresa", "La empresa le subió el sueldo", "Él demandó a la empresa"], answer: "La empresa lo despidió", explanation: "Con la persona en dativo («ihm»), «kündigen» es despedir. «Er hat gekündigt» sería renunciar.", category: "vocabulario" },
       { kind: "build", es: "Sin abogado no voy a juicio", answer: "Ohne Anwalt gehe ich nicht vor Gericht", extra: ["Urteil", "zum", "kein"] },
       { kind: "write", es: "El contrato todavía es válido", references: ["Der Vertrag ist noch gültig"] },
@@ -186,7 +186,7 @@ export const THEMATIC: Record<string, Lesson> = {
     [
       cz("Wir haben mehr verkauft, deshalb ist der ___ gestiegen.", "Vendimos más, por eso subió la ganancia.", ["Gewinn", "Verlust", "Kredit", "Wettbewerb"], "Gewinn", "Vender más da «Gewinn»; el «Verlust» es lo contrario."),
       cz("Für einen Kredit zahlt man der Bank ___.", "Por un crédito se le pagan intereses al banco.", ["Zinsen", "Steuern", "Ausgaben", "Gehälter"], "Zinsen", "Los «Zinsen» son el precio del dinero prestado; las «Steuern» se le pagan al Estado."),
-      cz("Die ___ nach Fahrrädern ist in der Krise gestiegen.", "La demanda de bicicletas subió en la crisis.", ["Nachfrage", "Wirtschaft", "Steuer", "Krise"], "Nachfrage", "«die Nachfrage nach» = la demanda de."),
+      cz("Die ___ nach Fahrrädern ist in der Krise gestiegen.", "La demanda de bicicletas subió en la crisis.", ["Nachfrage", "Wirtschaft", "Steuer", "Werbung"], "Nachfrage", "«die Nachfrage nach» = la demanda de."),
       { kind: "quiz", question: "«Die Firma ist pleite.» ¿Qué significa?", options: ["La empresa quebró", "La empresa creció", "La empresa paga buenos sueldos", "La empresa tomó un crédito"], answer: "La empresa quebró", explanation: "«pleite sein» = estar en quiebra. De una persona: no tener un peso.", category: "vocabulario" },
       { kind: "build", es: "Los gastos son más altos que la ganancia", answer: "Die Ausgaben sind höher als der Gewinn", extra: ["Verlust", "ist", "wie"] },
       { kind: "write", es: "Tengo deudas con el banco", references: ["Ich habe Schulden bei der Bank"], hint: "«bei der Bank»." },

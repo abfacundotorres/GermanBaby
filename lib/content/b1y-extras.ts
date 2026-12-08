@@ -428,7 +428,7 @@ export const THEMATIC_B1Y: Record<string, Lesson> = {
     [
       cz("Nach langem Nachdenken habe ich einen ___ gefasst: Ich ziehe um.", "Después de pensar mucho tomé una decisión: me mudo.", ["Entschluss", "Wunsch", "Erwartung", "Schicksal"], "Entschluss", "«der Entschluss» = la determinación / decisión."),
       cz("Was hast du am Wochenende ___?", "¿Qué tenés planeado para el fin de semana?", ["vor", "an", "auf", "aus"], "vor", "«vorhaben» es separable: «Was hast du … vor?»."),
-      cz("Die ___ ist vorbei, aber wir können die Zukunft gestalten.", "El pasado ya pasó, pero podemos darle forma al futuro.", ["Vergangenheit", "Zukunft", "Absicht", "Erwartung"], "Vergangenheit", "«die Vergangenheit» = el pasado."),
+      cz("Die ___ ist vorbei, aber wir können die Zukunft gestalten.", "El pasado ya pasó, pero podemos darle forma al futuro.", ["Vergangenheit", "Wirkung", "Absicht", "Erwartung"], "Vergangenheit", "«die Vergangenheit» = el pasado."),
       { kind: "write", es: "Mi deseo es viajar por el mundo.", references: ["Mein Wunsch ist, um die Welt zu reisen", "Mein Wunsch ist es, um die Welt zu reisen", "Mein Wunsch ist, die Welt zu bereisen"] },
       { kind: "write", es: "Tengo la intención de cambiar de trabajo.", references: ["Ich habe die Absicht, den Job zu wechseln", "Ich habe die Absicht, die Arbeit zu wechseln", "Ich beabsichtige, den Job zu wechseln"] },
     ],

@@ -73,7 +73,7 @@ export const UNITS_B2_PART6: Unit[] = [
         exercises: [
           cz("Der kleine Betrieb musste ___ anmelden und hat alles verloren.", "La pequeña empresa tuvo que declararse en quiebra y lo perdió todo.", ["Insolvenz", "Konzern", "Defizit", "Subvention"], "Insolvenz", "«Insolvenz anmelden» = declararse en quiebra."),
           cz("Die Regierung gibt der Landwirtschaft eine ___, damit die Preise niedrig bleiben.", "El gobierno da a la agricultura un subsidio para que los precios sigan bajos.", ["Subvention", "Insolvenz", "Gründung", "Abgabe"], "Subvention", "«die Subvention» = subsidio estatal."),
-          cz("Der ___ will sein Geld zurück, aber der Schuldner kann nicht zahlen.", "El acreedor quiere su dinero de vuelta, pero el deudor no puede pagar.", ["Gläubiger", "Schuldner", "Mittelstand", "Defizit"], "Gläubiger", "«der Gläubiger» = acreedor; «der Schuldner» = deudor."),
+          cz("Der ___ will sein Geld zurück, aber der Schuldner kann nicht zahlen.", "El acreedor quiere su dinero de vuelta, pero el deudor no puede pagar.", ["Gläubiger", "Gewinn", "Mittelstand", "Defizit"], "Gläubiger", "«der Gläubiger» = acreedor; «der Schuldner» = deudor."),
           cz("Der Staat gibt mehr aus, als er einnimmt: Das ___ wächst jedes Jahr.", "El Estado gasta más de lo que ingresa: el déficit crece cada año.", ["Defizit", "Mittelstand", "Konzern", "Gläubiger"], "Defizit", "«das Defizit» = déficit; «das» + neutro."),
           { kind: "write", es: "el tributo", references: ["die Abgabe"] },
           { kind: "speak", de: "Die Gründung der Firma war ein großes Risiko", es: "La fundación de la empresa fue un gran riesgo" },

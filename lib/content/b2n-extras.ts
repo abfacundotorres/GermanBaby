@@ -284,7 +284,7 @@ export const THEMATIC_B2N: Record<string, Lesson> = {
       w("sich sehnen", "anhelar", "💭", "Wir sehnen uns nach Ruhe.", "Anhelamos tranquilidad.")
     ],
     [
-      cz("Das Land ist ___: Auf einem Quadratkilometer leben nur wenige Menschen.", "El país es poco poblado: en un kilómetro cuadrado viven pocas personas.", ["Mittelmaß", "Sachgebiet", "Unterfangen", "dünn besiedelt"], "dünn besiedelt", "«dünn besiedelt» = poco poblado."),
+      cz("Das Land ist ___: Auf einem Quadratkilometer leben nur wenige Menschen.", "El país es poco poblado: en un kilómetro cuadrado viven pocas personas.", ["sehr laut", "dicht besiedelt", "ziemlich hell", "dünn besiedelt"], "dünn besiedelt", "«dünn besiedelt» = poco poblado."),
       cz("Die ___ hat ihren Sitz in Brüssel.", "La Unión Europea tiene su sede en Bruselas.", ["Europäische Union", "Stimmungsbild", "Mittelmaß", "Sachgebiet"], "Europäische Union", "«Europäische Union» = la Unión Europea."),
       { kind: "write", es: "anhelar", references: ["sich sehnen"] },
       { kind: "write", es: "mediocridad", references: ["Mittelmaß"] },
