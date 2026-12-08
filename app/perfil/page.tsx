@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import {
-  aiAllowance, ACHIEVEMENTS, FEATURES, type Feature, FREEZE_COST, MAX_FREEZES, buyFreeze, currentStreak, exportProgress, importProgress, lastDays, levelFor,
+  aiAllowance, ACHIEVEMENTS, FEATURES, type Feature, FREEZE_COST, MAX_FREEZES, buyFreeze, currentStreak, backupAgeDays, exportProgress, importProgress, lastDays, levelFor,
   resetProgress, setSetting, useHydrated, useProgress, xpForLevel,
 } from "@/lib/progress";
 import { speak } from "@/lib/speech";
@@ -41,6 +41,8 @@ export default function Perfil() {
   const [updating, setUpdating] = useState(false);
   const [backup, setBackup] = useState("");
   const [confirmReset, setConfirmReset] = useState(false);
+  const [replaceAll, setReplaceAll] = useState(false);
+  const [, bump] = useState(0);
   const sync = useSyncStatus();
 
   if (!hydrated) return <main className="container" />;
@@ -74,9 +76,25 @@ export default function Perfil() {
     }
   };
 
-  const restore = () => {
-    if (importProgress(backup.trim())) { note("✅ Progreso restaurado."); setBackup(""); }
+  const restore = (text = backup) => {
+    if (importProgress(text.trim(), replaceAll ? "replace" : "merge")) { note(replaceAll ? "✅ Progreso reemplazado." : "✅ Copia fusionada con tu progreso."); setBackup(""); }
     else note("Ese texto no es una copia válida.");
+  };
+
+  const download = () => {
+    const url = URL.createObjectURL(new Blob([exportProgress()], { type: "application/json" }));
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `dankedonkey-${new Date().toLocaleDateString("sv-SE")}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    bump((n) => n + 1);
+    note("Archivo guardado.");
+  };
+
+  const upload = async (f: File | undefined) => {
+    if (!f) return;
+    try { restore(await f.text()); } catch { note("No pude leer el archivo."); }
   };
 
   // Limpia las cachés del navegador y recarga con la versión más nueva del sitio. No toca el progreso.
@@ -285,13 +303,25 @@ export default function Perfil() {
       <section className="card stack">
         <div className="h2" style={{ margin: 0 }}>Copia de seguridad</div>
         <div className="muted small">
-          Tu progreso vive en este navegador. Si borrás los datos del sitio, lo perdés. Copialo de vez en cuando y guardalo en tus notas.
+          Tu progreso vive en este navegador. Si borrás los datos del sitio, lo perdés. Guardá un archivo de vez en cuando.
+          {(() => { const d = backupAgeDays(); return d === null ? " Todavía no guardaste ninguna copia desde este dispositivo." : ` Última copia: ${d === 0 ? "hoy" : `hace ${d} día${d === 1 ? "" : "s"}`}.`; })()}
+        </div>
+        <div className="grid2">
+          <button className="btn" onClick={download}>💾 Guardar archivo</button>
+          <label className="btn" style={{ textAlign: "center", cursor: "pointer" }}>
+            📂 Cargar archivo
+            <input type="file" accept="application/json,.json" style={{ display: "none" }} onChange={(e) => { void upload(e.target.files?.[0]); e.target.value = ""; }} />
+          </label>
         </div>
         <textarea className="input" value={backup} onChange={(e) => setBackup(e.target.value)} placeholder="Acá aparece la copia, o pegá una para restaurar" />
         <div className="grid2">
           <button className="btn" onClick={copy}>📋 Copiar progreso</button>
-          <button className="btn" onClick={restore} disabled={!backup.trim()}>♻️ Restaurar</button>
+          <button className="btn" onClick={() => restore()} disabled={!backup.trim()}>♻️ Restaurar</button>
         </div>
+        <label className="muted small" style={{ display: "flex", gap: 8, alignItems: "center" }}>
+          <input type="checkbox" checked={replaceAll} onChange={(e) => setReplaceAll(e.target.checked)} />
+          Reemplazar todo en vez de fusionar (por defecto se suma a lo que ya tenés y no se pierde nada)
+        </label>
       </section>
 
       <section className="stack">

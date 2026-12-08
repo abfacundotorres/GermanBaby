@@ -36,3 +36,20 @@ test("copia de seguridad: incluye los historiales y no los mezcla con el progres
   assert.equal((getProgress() as unknown as { extras?: unknown }).extras, undefined, "extras no queda dentro del progreso");
   assert.equal(importProgress("no es json"), false);
 });
+
+test("restaurar fusiona por defecto: no pierde lo que ya había; reemplazar sí reemplaza", async () => {
+  const { importProgress, getProgress, addXp, completeLesson, exportProgress, backupAgeDays } = await import("../lib/progress.ts");
+  const mine = getProgress().xp;
+  const extra = { ...JSON.parse(exportProgress()), xp: 5, lessons: { "x/y": { stars: 1, bestAccuracy: 1, completedAt: "2026-01-01T00:00:00Z" } }, extras: { writing: [{ id: "otro", at: 7 }] } };
+  addXp(10);
+  assert.equal(backupAgeDays(), 0);
+  assert.ok(importProgress(JSON.stringify(extra)));
+  assert.ok(getProgress().xp >= mine + 10, "el XP mayor se conserva");
+  assert.ok(getProgress().lessons["x/y"], "la lección de la copia se suma");
+  const w = JSON.parse(store.get("germanbaby.writing.v1")!);
+  assert.ok(w.some((e: { id: string }) => e.id === "otro") && w.some((e: { id: string }) => e.id === "a1-vorstellung"), "historiales unidos");
+  completeLesson("z/z", 1, []);
+  assert.ok(importProgress(JSON.stringify({ ...extra, xp: 1 }), "replace"));
+  assert.equal(getProgress().xp, 1);
+  assert.equal(getProgress().lessons["z/z"], undefined);
+});

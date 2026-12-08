@@ -7,6 +7,7 @@ import { BONUS_PREV, LESSON_ORDER } from "./curriculum.ts";
 import type { MistakeInput } from "./mistakes.ts";
 import type { Step } from "./session.ts";
 import { costUsd } from "./pricing.ts";
+import { mergeProgress } from "./merge.ts";
 
 export type { SrsItem } from "./srs.ts";
 import { dueSorted, gradeItem, spreadBacklog, type SrsItem } from "./srs.ts";
@@ -480,20 +481,47 @@ export function exportProgress() {
   for (const [name, key] of Object.entries(EXTRA_KEYS)) {
     try { const v = JSON.parse(localStorage.getItem(key) ?? "null"); if (Array.isArray(v)) extras[name] = v; } catch { /* sin historial */ }
   }
+  try { localStorage.setItem(BACKUP_KEY, today()); } catch { /* sin espacio */ }
   return JSON.stringify({ ...load(), extras });
 }
 
-export function importProgress(text: string): boolean {
+const BACKUP_KEY = "germanbaby.lastbackup.v1";
+
+/** Días desde la última copia exportada en este dispositivo (null si nunca). */
+export function backupAgeDays(): number | null {
+  try {
+    const d = localStorage.getItem(BACKUP_KEY);
+    return d ? Math.max(0, daysBetween(d, today())) : null;
+  } catch { return null; }
+}
+
+/** Une dos historiales (simulacros o rúbrica) sin duplicar: la clave es consigna + fecha. */
+function unionHistory(cur: unknown, inc: unknown[]): unknown[] {
+  const key = (x: unknown) => { const o = x as { id?: unknown; at?: unknown }; return `${String(o?.id)}|${String(o?.at)}`; };
+  const seen = new Map<string, unknown>();
+  for (const x of [...(Array.isArray(cur) ? cur : []), ...inc]) seen.set(key(x), x);
+  return [...seen.values()].sort((a, b) => Number((a as { at?: number }).at ?? 0) - Number((b as { at?: number }).at ?? 0));
+}
+
+/**
+ * Restaura una copia. Por defecto se FUSIONA con lo que hay (no se pierde nada de ninguno de los dos lados);
+ * con mode "replace" se reemplaza todo (la nube, si está activa, igual volverá a fusionar lo que tenga).
+ */
+export function importProgress(text: string, mode: "merge" | "replace" = "merge"): boolean {
   try {
     const raw = JSON.parse(text);
     if (typeof raw !== "object" || raw === null || typeof raw.xp !== "number" || typeof raw.lessons !== "object") return false;
     const { extras: _extras, ...rest } = raw; // los historiales no forman parte del progreso
     void _extras;
-    save(normalize(rest));
-    // Los historiales de la copia reemplazan a los actuales, pero solo si vienen en la copia.
+    const incoming = normalize(rest);
+    save(mode === "merge" ? mergeProgress(load(), incoming) : incoming);
     for (const [name, key] of Object.entries(EXTRA_KEYS)) {
       const v = raw.extras?.[name];
-      if (Array.isArray(v)) { try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* sin espacio */ } }
+      if (!Array.isArray(v)) continue;
+      try {
+        const next = mode === "merge" ? unionHistory(JSON.parse(localStorage.getItem(key) ?? "null"), v) : v;
+        localStorage.setItem(key, JSON.stringify(next));
+      } catch { /* sin espacio */ }
     }
     return true;
   } catch {

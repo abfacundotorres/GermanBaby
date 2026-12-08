@@ -8,7 +8,8 @@ import { LIBRARY } from "@/lib/content/library";
 import { SPEAKING } from "@/lib/content/speaking";
 import { WRITING } from "@/lib/content/writing";
 import { levelFromProgress } from "@/lib/level";
-import { dueItems, useProgress } from "@/lib/progress";
+import { backupAgeDays, dueItems, useProgress } from "@/lib/progress";
+import { useSyncStatus } from "@/lib/sync";
 
 const ORDER = ["A1", "A2", "B1", "B2", "C1"] as const;
 type Lv = (typeof ORDER)[number];
@@ -31,6 +32,10 @@ export default function Today() {
   const did = p.daily.did ?? [];
   const due = dueItems(p).length;
   const started = Object.keys(p.lessons).length > 0;
+  const sync = useSyncStatus();
+  const age = backupAgeDays();
+  // Sin nube activa, un aviso suave si hace más de 14 días que no se guarda una copia.
+  const warnBackup = started && sync.state !== "ok" && sync.state !== "syncing" && sync.state !== "starting" && (age === null || age >= 14);
 
   const steps = useMemo<Step[]>(() => {
     const lv: Lv = levelFromProgress(p.lessons);
@@ -73,6 +78,11 @@ export default function Today() {
           <span>›</span>
         </Link>
       ))}
+      {warnBackup && (
+        <Link href="/perfil" className="small muted" style={{ textDecoration: "none" }}>
+          💾 {age === null ? "Todavía no guardaste una copia de tu progreso." : `Hace ${age} días que no guardás una copia.`} Tocá para guardar un archivo.
+        </Link>
+      )}
     </section>
   );
 }
