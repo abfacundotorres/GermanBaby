@@ -8,7 +8,8 @@ import type { MistakeInput } from "./mistakes.ts";
 import type { Step } from "./session.ts";
 import { costUsd } from "./pricing.ts";
 
-export type SrsItem = { box: number; due: string }; // due = YYYY-MM-DD
+export type { SrsItem } from "./srs.ts";
+import { dueSorted, gradeItem, spreadBacklog, type SrsItem } from "./srs.ts";
 
 export type Mistake = MistakeInput & {
   id: string;
@@ -309,14 +310,13 @@ export function recordPronunciation(score: number) {
 
 // ---------- Repaso espaciado (cajas de Leitner) ----------
 
-const INTERVALS = [0, 1, 3, 7, 16, 35]; // días por caja (1..5)
-
 export function dueItems(p: Progress): string[] {
-  const t = today();
-  return Object.entries(p.srs)
-    .filter(([, s]) => s.due <= t)
-    .sort((a, b) => a[1].box - b[1].box)
-    .map(([de]) => de);
+  return dueSorted(p.srs, today());
+}
+
+/** Tras una pausa larga: deja 25 palabras para hoy y reparte el resto en los días siguientes. */
+export function spreadReviewBacklog() {
+  update((p) => { p.srs = spreadBacklog(p.srs, today(), 25); return p; });
 }
 
 /** Palabras nuevas del entrenador: entran al repaso espaciado para mañana. */
@@ -329,10 +329,7 @@ export function learnWords(des: string[]) {
 
 export function reviewItem(de: string, correct: boolean) {
   update((p) => {
-    const item = p.srs[de] ?? { box: 1, due: today() };
-    item.box = correct ? Math.min(item.box + 1, 5) : 1;
-    item.due = addDays(today(), correct ? INTERVALS[item.box] : 0);
-    p.srs[de] = item;
+    p.srs[de] = gradeItem(p.srs[de], correct, today());
     return p;
   });
 }

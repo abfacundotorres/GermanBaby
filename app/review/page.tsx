@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { buildReviewSession } from "@/lib/session";
-import { dueItems, markDid, openMistakes, reviewItem, useProgress } from "@/lib/progress";
+import { dueItems, markDid, openMistakes, reviewItem, spreadReviewBacklog, useProgress } from "@/lib/progress";
 import { LessonPlayer } from "@/components/LessonPlayer";
 
 export default function ReviewPage() {
@@ -18,7 +18,7 @@ export default function ReviewPage() {
         <div className="mascot">🔁</div>
         <div className="h1">Repaso espaciado</div>
         <p className="muted">
-          Las palabras que sabés bien vuelven cada vez más espaciadas (1, 3, 7, 16 y 35 días). Las que fallás vuelven hoy mismo.
+          Las palabras que sabés bien vuelven cada vez más espaciadas (1, 3, 7, 16, 35, 80 y 180 días). Las que fallás vuelven hoy mismo.
         </p>
         {due.length ? (
           <button className="btn btn-primary btn-block" onClick={() => setSteps(buildReviewSession(due))}>
@@ -26,6 +26,13 @@ export default function ReviewPage() {
           </button>
         ) : (
           <Link href="/" className="btn btn-block">No hay nada pendiente: volver</Link>
+        )}
+        {due.length > 40 && (
+          <div className="card stack" style={{ textAlign: "left" }}>
+            <b>📚 Tenés {due.length} palabras atrasadas</b>
+            <span className="muted small">Podés repartirlas: 25 hoy (las más atrasadas) y el resto en los días siguientes, 25 por día.</span>
+            <button className="btn" onClick={spreadReviewBacklog}>Repartir en {Math.ceil(due.length / 25)} días</button>
+          </div>
         )}
         <Link href="/nivel" className="card stack" style={{ textAlign: "left", textDecoration: "none", color: "inherit" }}>
           <b>🎯 Test de nivel</b>

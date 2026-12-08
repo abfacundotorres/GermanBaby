@@ -78,3 +78,11 @@ test("el medidor de gasto toma el mayor de cada contador en el mismo mes", () =>
   assert.equal(m.meter.sttSeconds, 40);
   assert.deepEqual(m.meter.claude.chat, { calls: 5, input: 900, output: 600, cost: 0.003 });
 });
+
+test("repaso: por palabra gana la copia repasada más recientemente", () => {
+  const a = base({ updatedAt: 100, srs: { x: { box: 4, due: "2026-04-01", last: "2026-03-05" }, y: { box: 1, due: "2026-03-01" } } });
+  const b = base({ updatedAt: 200, srs: { x: { box: 2, due: "2026-03-08", last: "2026-03-02" }, z: { box: 1, due: "2026-03-01" } } }); // copia más nueva pero con repaso viejo de x
+  const m = mergeProgress(a, b);
+  assert.equal(m.srs.x.box, 4);
+  assert.ok(m.srs.y && m.srs.z);
+});

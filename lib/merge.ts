@@ -40,7 +40,12 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
   }
 
   out.history = maxRecord(a.history, b.history);
+  // Repaso: por palabra gana la copia que la repasó más recientemente; sin fecha, la copia más nueva.
   out.srs = { ...structuredClone(o.srs), ...structuredClone(n.srs) };
+  for (const [de, ov] of Object.entries(o.srs)) {
+    const nv = n.srs[de];
+    if (nv && (ov.last ?? "") > (nv.last ?? "")) out.srs[de] = structuredClone(ov);
+  }
 
   // Racha: la copia con el último día más reciente; a igual día, la más larga.
   const la = a.streak.lastDate ?? "";

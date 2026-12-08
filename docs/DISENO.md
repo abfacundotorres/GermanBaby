@@ -37,7 +37,7 @@ localStorage: XP, racha, lecciones, cajas de repaso, logros
 
 1. **Input antes que output:** cada palabra entra con una tarjeta (emoji, audio, traducción y una nota de gramática o pronunciación), seguida de reconocimiento (opción múltiple) y después producción (armar, escribir, hablar).
 2. **Errores útiles:** un ejercicio fallado vuelve al final de la lección una vez. La precisión cuenta solo el primer intento.
-3. **Repaso espaciado (Leitner):** al terminar una lección, su vocabulario entra en la caja 1. Si acertás, sube de caja (intervalos de 1, 3, 7, 16 y 35 días); si fallás, vuelve a la caja 1 y se repasa hoy.
+3. **Repaso espaciado (Leitner):** al terminar una lección, su vocabulario entra en la caja 1. Si acertás, sube de caja (intervalos de 1, 3, 7, 16, 35, 80 y 180 días; si te acordás con retraso, el intervalo se alarga hasta el doble); si fallás, baja dos cajas (a la 1 si fallaste 4 veces o más) y se repasa hoy. Lo más atrasado va primero. Tras una pausa larga, «Repartir» deja 25 palabras para hoy y reparte el resto, 25 por día. La lógica vive en `lib/srs.ts` (pura, con pruebas) y la fusión entre dispositivos conserva por palabra la copia repasada más recientemente.
 4. **Gramática implícita:** la regla aparece en la tarjeta y en la corrección cuando hace falta (p. ej. `einen` con masculinos en acusativo), no como clase teórica.
 5. **Habla desde el día 1:** cada lección tiene 2 o 3 ejercicios orales, con 70/100 como mínimo para aprobar y consejos específicos para hispanohablantes (ü, ö, ch, r, z, w, v…).
 6. **Uso real:** cada unidad termina en una charla de rol con un personaje (Lena en Berlín, Max en Múnich, Herr Huber en Viena), que corrige cada turno y sugiere respuestas.
