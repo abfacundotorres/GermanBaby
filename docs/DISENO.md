@@ -294,3 +294,7 @@ Además, cada lección incluye hasta 2 palabras vencidas de lecciones anteriores
 
 - **Hoy** (`components/Today.tsx`): en la pantalla de inicio, 3 o 4 pasos de unos 25 minutos: repaso (si hay palabras vencidas), próxima lección, una tarea de producción (escribir o hablar, alterna por día) y una lectura o escucha. Los pasos se marcan en `progress.daily.did` (`markDid`), que viaja con la sincronización y se reinicia cada día.
 - **Sin conexión** (`public/sw.js` + `components/OfflineManager.tsx`): service worker que guarda los archivos estáticos (primero la copia) y las páginas (primero la red; sin red, la última copia). Una vez por día, y solo en producción, precarga las pantallas principales y las próximas 6 lecciones. `/api/*` nunca se guarda: la IA y la voz de Azure necesitan internet, y un aviso lo indica. Para invalidar copias viejas, subí `VERSION` en `sw.js`.
+
+## Copia de seguridad
+
+En `/perfil`: «Guardar archivo» descarga un `.json` con el progreso y los historiales de simulacros y de escritura/oral; «Cargar archivo» (o pegar el texto) lo restaura. Restaurar **fusiona** por defecto con lo que hay en el dispositivo (`mergeProgress`; los historiales se unen por consigna y fecha), así no se pierde nada de ninguno de los dos lados; la casilla «Reemplazar todo» reemplaza en lugar de fusionar. El perfil muestra cuántos días pasaron desde la última copia, y «Hoy» avisa si pasaron 14 días o más sin guardar una y la nube no está activa.
