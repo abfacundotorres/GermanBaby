@@ -4,6 +4,7 @@
 import type { ListenQuestion } from "../curriculum.ts";
 import { EXAMS_A2X } from "./exams-a2x.ts";
 import { EXAMS_B } from "./exams-b.ts";
+import { EXAMS_C } from "./exams-c.ts";
 
 export type ExamText = { title: string; text: string[]; questions: ListenQuestion[] };
 export type ExamAudio = { title: string; setting: string; lines: { who: "f" | "m"; name: string; de: string }[]; questions: ListenQuestion[] };
@@ -1066,4 +1067,5 @@ export const EXAMS: Exam[] = [
   },
   ...EXAMS_A2X,
   ...EXAMS_B,
+  ...EXAMS_C,
 ];
