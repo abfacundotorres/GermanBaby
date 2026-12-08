@@ -7,6 +7,7 @@ import { shuffle } from "@/lib/text";
 import { CATEGORY_EMOJI, type MistakeCategory } from "@/lib/mistakes";
 import { openMistakes, resolveMistakes, useHydrated, useProgress, type Mistake } from "@/lib/progress";
 import { callAi } from "@/lib/ai";
+import { findPatterns } from "@/lib/patterns";
 import { LessonPlayer } from "@/components/LessonPlayer";
 import type { PracticeResult } from "@/app/api/practice/route";
 
@@ -85,6 +86,8 @@ export default function PracticePage() {
   ).sort((a, b) => b[1] - a[1]);
   const max = byCategory[0]?.[1] ?? 1;
   const replay = replaySteps(open);
+  // Errores que se repiten en todo el historial (también los ya resueltos): son los que conviene atacar de raíz.
+  const patterns = findPatterns(p.mistakes);
 
   const generate = async () => {
     setLoading(true);
@@ -133,6 +136,28 @@ export default function PracticePage() {
           <div className="muted small">Errores pendientes de las últimas 2 semanas</div>
         </div>
       </div>
+
+      {patterns.length > 0 && (
+        <div className="card stack" style={{ gap: 8 }}>
+          <b>🔁 Errores que se repiten</b>
+          {patterns.map((pt) => (
+            <div key={pt.id} className="row small" style={{ justifyContent: "space-between", gap: 8 }}>
+              <span>{pt.label} <span className="muted">({pt.count} veces)</span></span>
+              <button
+                className="btn"
+                style={{ minHeight: 40, padding: "6px 12px", fontSize: 14 }}
+                onClick={() => {
+                  const ids = new Set(pt.ids);
+                  const steps = replaySteps(p.mistakes.filter((m) => ids.has(m.id)));
+                  if (steps.length) setSession({ steps, resolveOnPass: [], started: true });
+                }}
+              >
+                Practicar
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
 
       {open.length === 0 ? (
         <div className="card center stack">

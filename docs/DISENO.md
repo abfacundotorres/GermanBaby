@@ -298,3 +298,10 @@ Además, cada lección incluye hasta 2 palabras vencidas de lecciones anteriores
 ## Copia de seguridad
 
 En `/perfil`: «Guardar archivo» descarga un `.json` con el progreso y los historiales de simulacros y de escritura/oral; «Cargar archivo» (o pegar el texto) lo restaura. Restaurar **fusiona** por defecto con lo que hay en el dispositivo (`mergeProgress`; los historiales se unen por consigna y fecha), así no se pierde nada de ninguno de los dos lados; la casilla «Reemplazar todo» reemplaza en lugar de fusionar. El perfil muestra cuántos días pasaron desde la última copia, y «Hoy» avisa si pasaron 14 días o más sin guardar una y la nube no está activa.
+
+## Avisos de ejercicios, versión de datos, patrones y generadores
+
+- **Reportar un ejercicio** (`addReport` en `lib/progress.ts`): en cada ejercicio calificado de lecciones, repaso y repaso mezclado hay un enlace «🚩 Este ejercicio tiene un problema». Guarda el ejercicio (hasta 300 avisos, sin duplicar) y viaja con el progreso y la nube. En `/perfil` se copian como texto para corregirlos en lote. Los simulacros todavía no tienen el botón.
+- **Versión del formato** (`lib/migrate.ts`, `SCHEMA_VERSION`): el progreso guarda su versión; al cargar o restaurar se migra paso a paso. Datos de una versión más nueva no se tocan. Para cambiar el formato: subir la versión, agregar el paso en `MIGRATIONS` y sumar una copia de ejemplo en `tests/fixtures/` (hoy `progress-v1.json`, probada en `tests/migrate.test.ts`).
+- **Errores que se repiten** (`lib/patterns.ts`, en `/practice`): sin IA, detecta la misma confusión (p. ej. «dem» por «den», 3 veces o más) o una categoría que concentra el 35 % de los errores, y deja practicarlos.
+- **Generadores de contenido** (`tools/generators/`, con su README): los scripts y las especificaciones con que se armaron las tandas de B2; son de un solo uso, sirven de plantilla.
