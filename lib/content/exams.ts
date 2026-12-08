@@ -2,6 +2,7 @@
 // del nivel pero con textos propios (no son materiales oficiales). Para sumar un simulacro, agregá una entrada.
 
 import type { ListenQuestion } from "../curriculum.ts";
+import { EXAMS_A1B } from "./exams-a1b.ts";
 import { EXAMS_A2X } from "./exams-a2x.ts";
 import { EXAMS_B } from "./exams-b.ts";
 import { EXAMS_C } from "./exams-c.ts";
@@ -1066,6 +1067,7 @@ export const EXAMS: Exam[] = [
     },
   },
   ...EXAMS_A2X,
+  ...EXAMS_A1B,
   ...EXAMS_B,
   ...EXAMS_C,
 ];
