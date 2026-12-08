@@ -7,7 +7,7 @@ const zero = { calls: 0, input: 0, output: 0, cost: 0 };
 const base = (over: Partial<Progress> = {}): Progress => ({
   updatedAt: 1000, fastMic: true, meter: { month: "2026-11", claude: { correct: { ...zero }, chat: { ...zero }, practice: { ...zero } }, ttsChars: 0, ttsPlays: 0, sttSeconds: 0, sttAttempts: 0, unpriced: false }, xp: 0, gems: 0, freezes: 0, history: {}, sound: true, aiDailyLimit: 60, aiMonthlyBudget: 3,
   ai: { date: "2026-11-09", calls: 0, month: "2026-11", monthCalls: 0, monthIn: 0, monthOut: 0, monthCost: 0, unpriced: false, model: null },
-  daily: { date: "2026-11-09", xp: 0, lessons: 0, correct: 0, claimed: [] }, dailyGoal: 50,
+  daily: { date: "2026-11-09", xp: 0, lessons: 0, correct: 0, claimed: [], did: [] }, dailyGoal: 50,
   streak: { count: 0, lastDate: null }, lessons: {}, srs: {}, achievements: [],
   stats: { bestPron: 0, chats: 0, spoken: 0, bestStreak: 0 }, voice: "de-DE-KatjaNeural", mistakes: [], ...over,
 });
@@ -44,13 +44,14 @@ test("un error resuelto en cualquier copia queda resuelto, y no se duplican", ()
 });
 
 test("racha: gana el último día; el XP del día toma el máximo", () => {
-  const a = base({ streak: { count: 5, lastDate: "2026-11-09" }, daily: { date: "2026-11-09", xp: 40, lessons: 1, correct: 5, claimed: ["xp"] } });
-  const b = base({ streak: { count: 9, lastDate: "2026-11-07" }, daily: { date: "2026-11-09", xp: 70, lessons: 0, correct: 9, claimed: ["lesson"] } });
+  const a = base({ streak: { count: 5, lastDate: "2026-11-09" }, daily: { date: "2026-11-09", xp: 40, lessons: 1, correct: 5, claimed: ["xp"], did: ["review"] } });
+  const b = base({ streak: { count: 9, lastDate: "2026-11-07" }, daily: { date: "2026-11-09", xp: 70, lessons: 0, correct: 9, claimed: ["lesson"], did: ["write"] } });
   const m = mergeProgress(a, b);
   assert.deepEqual(m.streak, { count: 5, lastDate: "2026-11-09" });
   assert.equal(m.daily.xp, 70);
   assert.equal(m.daily.lessons, 1);
   assert.deepEqual([...m.daily.claimed].sort(), ["lesson", "xp"]);
+  assert.deepEqual([...m.daily.did].sort(), ["review", "write"]);
 });
 
 test("fusionar es idempotente y no depende del orden en lo que importa", () => {

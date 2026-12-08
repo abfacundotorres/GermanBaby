@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { buildReviewSession } from "@/lib/session";
-import { dueItems, openMistakes, reviewItem, useProgress } from "@/lib/progress";
+import { dueItems, markDid, openMistakes, reviewItem, useProgress } from "@/lib/progress";
 import { LessonPlayer } from "@/components/LessonPlayer";
 
 export default function ReviewPage() {
@@ -76,7 +76,7 @@ export default function ReviewPage() {
       onStepResult={(step, ok) => {
         if ("vocab" in step && step.vocab) reviewItem(step.vocab.de, ok);
       }}
-      onFinish={() => ({ extraXp: 10 })}
+      onFinish={() => { markDid("review"); return { extraXp: 10 }; }}
     />
   );
 }

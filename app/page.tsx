@@ -8,6 +8,7 @@ import { speak } from "@/lib/speech";
 import { sfx } from "@/lib/sfx";
 import Mascot from "@/components/Mascot";
 import Quests from "@/components/Quests";
+import Today from "@/components/Today";
 import Practice from "@/components/Practice";
 
 const COLORS: [string, string][] = [
@@ -72,6 +73,8 @@ export default function Home() {
         </span>
         <span className="phrase-play">🔊</span>
       </button>
+
+      <Today />
 
       <Quests />
 

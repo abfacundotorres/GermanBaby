@@ -6,7 +6,7 @@ import { SPEAKING, type SpeakingTask } from "@/lib/content/speaking";
 import { WRITING_CRITERIA } from "@/lib/content/writing";
 import type { RubricResult } from "@/app/api/rubric/route";
 import { callAi } from "@/lib/ai";
-import { addXp } from "@/lib/progress";
+import { addXp, markDid } from "@/lib/progress";
 import { assessSpeech, MicError, prewarmSpeech, SpeechNotConfigured, type SpeechResult } from "@/lib/speech";
 import { PronunciationReport } from "@/components/PronunciationReport";
 import { loadWriting, saveWriting, type WritingRecord } from "@/lib/writinghistory";
@@ -51,6 +51,7 @@ export default function SprechenPage() {
       const scores = { task: r.task.score, structure: r.structure.score, vocab: r.vocab.score, grammar: r.grammar.score };
       const total = scores.task + scores.structure + scores.vocab + scores.grammar;
       saveWriting({ id: t.id, at: Date.now(), total, scores });
+      markDid("speak");
       addXp(10 + Math.round(total / 2));
     } catch (e) { setError(`No pude puntuar el contenido (${e instanceof Error ? e.message : "error"}). Igual tenés las medidas de la voz.`); }
     setPhase("idle");

@@ -289,3 +289,8 @@ Además, cada lección incluye hasta 2 palabras vencidas de lecciones anteriores
 - **Auditoría de las unidades 1 a 31 (revisión propia):** se releyó todo el alemán de A1 (unidades 1 a 14) y se revisaron los distractores de todos los quizzes y «completar» de A1, A2 y B1 (unos 270). No se encontraron errores de alemán en A1. Se corrigieron 13 distractores que también eran válidos o que dejaban dudas sobre el sentido pedido (por ejemplo `Weil` en «___ ich Zeit habe, koche ich gern», `sollst` en un consejo con «du», `am` en «Ich bin ___ Park», `Passt's`), se agregaron aclaraciones como «(si)» o «(aunque)» donde la oración sola admitía dos conjunciones, y se reescribió un saludo poco natural («Tschüss! Guten Tag!»).
 - **Límites de esta auditoría:** las pruebas y el bot verifican que el contenido es coherente y resoluble; la corrección del alemán depende de las relecturas descritas arriba.
 
+
+## Plan de hoy y modo sin conexión
+
+- **Hoy** (`components/Today.tsx`): en la pantalla de inicio, 3 o 4 pasos de unos 25 minutos: repaso (si hay palabras vencidas), próxima lección, una tarea de producción (escribir o hablar, alterna por día) y una lectura o escucha. Los pasos se marcan en `progress.daily.did` (`markDid`), que viaja con la sincronización y se reinicia cada día.
+- **Sin conexión** (`public/sw.js` + `components/OfflineManager.tsx`): service worker que guarda los archivos estáticos (primero la copia) y las páginas (primero la red; sin red, la última copia). Una vez por día, y solo en producción, precarga las pantallas principales y las próximas 6 lecciones. `/api/*` nunca se guarda: la IA y la voz de Azure necesitan internet, y un aviso lo indica. Para invalidar copias viejas, subí `VERSION` en `sw.js`.

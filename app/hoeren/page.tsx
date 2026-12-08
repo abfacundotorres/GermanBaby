@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { LISTENING, type ListenPiece } from "@/lib/content/listening";
-import { completeLesson, useProgress } from "@/lib/progress";
+import { completeLesson, markDid, useProgress } from "@/lib/progress";
 import type { Step } from "@/lib/session";
 import { LessonPlayer } from "@/components/LessonPlayer";
 import { shuffle } from "@/lib/text";
@@ -38,6 +38,7 @@ export default function HoerenPage() {
         source="lesson"
         onFinish={({ accuracy }) => {
           const { stars, unlocked } = completeLesson(keyOf(current), accuracy, []);
+          markDid("listen");
           return { extraXp: 10, stars, achievements: unlocked };
         }}
       />

@@ -19,7 +19,7 @@ export type Mistake = MistakeInput & {
   resolved?: boolean;
 };
 
-export type Daily = { date: string; xp: number; lessons: number; correct: number; claimed: string[] };
+export type Daily = { date: string; xp: number; lessons: number; correct: number; claimed: string[]; did: string[] }; // did: pasos del plan de hoy ya hechos
 
 /** Uso de IA (Claude): del día y del mes, con costo estimado a precios de lista. */
 export type AiUsage = {
@@ -91,7 +91,7 @@ const freshAi = (): AiUsage => ({
   date: today(), calls: 0, month: today().slice(0, 7), monthCalls: 0, monthIn: 0, monthOut: 0, monthCost: 0, unpriced: false, model: null,
 });
 
-const freshDaily = (): Daily => ({ date: today(), xp: 0, lessons: 0, correct: 0, claimed: [] });
+const freshDaily = (): Daily => ({ date: today(), xp: 0, lessons: 0, correct: 0, claimed: [], did: [] });
 
 const DEFAULT: Progress = {
   updatedAt: 0,
@@ -134,6 +134,7 @@ function normalize(raw: Partial<Progress>): Progress {
   p.stats = { ...DEFAULT.stats, ...raw.stats };
   p.daily = { ...freshDaily(), ...raw.daily };
   p.daily.claimed ??= [];
+  p.daily.did ??= [];
   if (p.daily.date !== today()) p.daily = freshDaily();
   p.ai = { ...freshAi(), ...raw.ai };
   rollAi(p.ai);
@@ -410,6 +411,15 @@ export function questState(p: Progress) {
   });
   const allClaimed = quests.every((q) => q.claimed);
   return { quests, chest: { reward: CHEST_REWARD, ready: allClaimed && !d.claimed.includes("chest"), claimed: d.claimed.includes("chest") } };
+}
+
+/** Anota que hiciste un paso del plan de hoy («review», «write», «speak», «read», «listen»). */
+export function markDid(id: string) {
+  update((p) => {
+    if (p.daily.date !== today()) p.daily = freshDaily();
+    if (!p.daily.did.includes(id)) p.daily.did.push(id);
+    return p;
+  });
 }
 
 /** Un ejercicio acertado cuenta para la misión «acertá 15». */

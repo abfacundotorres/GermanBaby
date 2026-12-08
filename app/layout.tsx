@@ -3,6 +3,7 @@ import "./globals.css";
 import TopBar from "@/components/TopBar";
 import BottomNav from "@/components/BottomNav";
 import SyncManager from "@/components/SyncManager";
+import OfflineManager from "@/components/OfflineManager";
 
 export const metadata: Metadata = {
   title: "DankeDonkey: alemán desde cero",
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <SyncManager />
+        <OfflineManager />
         <TopBar />
         {children}
         <BottomNav />

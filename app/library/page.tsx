@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { LIBRARY, type LibraryText } from "@/lib/content/library";
-import { completeLesson, useProgress } from "@/lib/progress";
+import { completeLesson, markDid, useProgress } from "@/lib/progress";
 import type { Step } from "@/lib/session";
 import { LessonPlayer } from "@/components/LessonPlayer";
 import { shuffle } from "@/lib/text";
@@ -34,6 +34,7 @@ export default function LibraryPage() {
         source="lesson"
         onFinish={({ accuracy }) => {
           const { stars, unlocked } = completeLesson(keyOf(current), accuracy, []);
+          markDid("read");
           return { extraXp: 10, stars, achievements: unlocked };
         }}
       />

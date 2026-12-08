@@ -55,6 +55,7 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
       lessons: Math.max(a.daily.lessons, b.daily.lessons),
       correct: Math.max(a.daily.correct, b.daily.correct),
       claimed: [...new Set([...a.daily.claimed, ...b.daily.claimed])],
+      did: [...new Set([...(a.daily.did ?? []), ...(b.daily.did ?? [])])],
     };
   } else out.daily = structuredClone(a.daily.date > b.daily.date ? a.daily : b.daily);
 

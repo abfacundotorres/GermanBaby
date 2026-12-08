@@ -5,7 +5,7 @@ import Link from "next/link";
 import { WRITING, WRITING_CRITERIA, type WritingTask } from "@/lib/content/writing";
 import type { RubricResult } from "@/app/api/rubric/route";
 import { callAi } from "@/lib/ai";
-import { addXp } from "@/lib/progress";
+import { addXp, markDid } from "@/lib/progress";
 import { loadWriting, saveWriting, type WritingRecord } from "@/lib/writinghistory";
 
 const wordCount = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
@@ -58,6 +58,7 @@ export default function SchreibenPage() {
       const scores = { task: r.task.score, structure: r.structure.score, vocab: r.vocab.score, grammar: r.grammar.score };
       const total = scores.task + scores.structure + scores.vocab + scores.grammar;
       saveWriting({ id: task.id, at: Date.now(), total, scores });
+      markDid("write");
       addXp(10 + Math.round(total / 2));
     } catch (e) { setErr(e instanceof Error ? e.message : "No pude corregir el texto."); }
     setBusy(false);
