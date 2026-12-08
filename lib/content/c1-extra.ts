@@ -1,4 +1,5 @@
-// C1 extra: 3 lecturas de la biblioteca y 2 escuchas libres. Se suman al final de library.ts y listening.ts.
+// Extras de la biblioteca y la escucha libre: 3 lecturas y 2 escuchas de C1, y 6 escuchas de A1 (LISTENING_A1B).
+// Se suman al final de library.ts y listening.ts.
 
 import type { ListenQuestion, DialogueLine, Speaker } from "../curriculum.ts";
 import type { LibraryText } from "./library.ts";
@@ -7,6 +8,7 @@ import type { ListenPiece } from "./listening.ts";
 const L = (who: Speaker, name: string, de: string, es: string): DialogueLine => ({ who, name, de, es });
 const c = (q: string, options: string[], why: string): ListenQuestion => ({ type: "choice", q, options, answer: options[0], why });
 const tf = (q: string, answer: boolean, why: string): ListenQuestion => ({ type: "tf", q, answer, why });
+const fi = (q: string, answers: string[], why: string): ListenQuestion => ({ type: "fill", q, answers, hint: "un número", why });
 
 export const LIBRARY_C: LibraryText[] = [
   {
@@ -99,6 +101,134 @@ export const LIBRARY_C: LibraryText[] = [
         c("¿Cuál es el problema de justicia que se menciona?", ["Quien tiene poco tiempo o dinero suele estar subrepresentado", "Los voluntarios cobran de más", "Hay demasiados hombres", "Los jóvenes no participan"], "«unterrepräsentiert»."),
         tf("El texto propone que el Estado se retire por completo de la provisión básica.", false, "«Der Staat sichert die Grundversorgung»."),
         c("¿Qué riesgo corre el elogio si los roles se difuminan?", ["Sonar hueco a la larga", "Volverse obligatorio", "Costar más", "Ser ilegal"], "«hohl klingen»."),
+      ],
+    },
+  },
+];
+
+export const LISTENING_A1B: ListenPiece[] = [
+  {
+    id: "a1-steckbrief", level: "A1", kind: "monolog", emoji: "🪪", topic: "Una persona se presenta",
+    dialogue: {
+      title: "Ich stelle mich vor", setting: "Una mujer se presenta ante su clase de alemán",
+      lines: [
+        L("f", "Eva", "Hallo! Ich heiße Eva und ich komme aus Österreich.", "¡Hola! Me llamo Eva y soy de Austria."),
+        L("f", "Eva", "Ich wohne in Wien. Ich bin vierzig Jahre alt.", "Vivo en Viena. Tengo cuarenta años."),
+        L("f", "Eva", "Ich habe einen Bruder und eine Schwester. Meine Eltern wohnen auch in Wien.", "Tengo un hermano y una hermana. Mis padres también viven en Viena."),
+        L("f", "Eva", "Ich arbeite in einem Büro. Am Wochenende koche ich gern.", "Trabajo en una oficina. El fin de semana me gusta cocinar."),
+        L("f", "Eva", "Ich lerne Spanisch. Freut mich!", "Estoy aprendiendo español. ¡Mucho gusto!"),
+      ],
+      questions: [
+        c("¿De dónde es Eva?", ["De Austria", "De Alemania", "De Argentina", "De España"], "«aus Österreich»."),
+        c("¿Dónde vive?", ["En Viena", "En Berlín", "En Madrid", "En Köln"], "«Ich wohne in Wien»."),
+        c("¿Cuántos años tiene?", ["Cuarenta", "Catorce", "Cuarenta y cinco", "Treinta"], "«vierzig Jahre alt»."),
+        tf("Eva tiene dos hermanas.", false, "«einen Bruder und eine Schwester»."),
+        c("¿Qué le gusta hacer el fin de semana?", ["Cocinar", "Jugar al fútbol", "Dormir", "Trabajar"], "«koche ich gern»."),
+      ],
+    },
+  },
+  {
+    id: "a1-supermarkt", level: "A1", kind: "dreier", emoji: "🛒", topic: "En el mercado",
+    dialogue: {
+      title: "Auf dem Markt", setting: "Dos clientas compran en un puesto de frutas",
+      lines: [
+        L("m", "Verkäufer", "Guten Tag! Was möchten Sie?", "¡Buen día! ¿Qué desea?"),
+        L("f", "Frau Klein", "Ich nehme ein Kilo Äpfel und zwei Kilo Tomaten.", "Llevo un kilo de manzanas y dos kilos de tomates."),
+        L("m", "Verkäufer", "Gern. Die Äpfel sind sehr gut heute.", "Con gusto. Las manzanas están muy buenas hoy."),
+        L("f2", "Frau Huber", "Was kosten die Tomaten?", "¿Cuánto cuestan los tomates?"),
+        L("m", "Verkäufer", "Ein Kilo kostet zwei Euro.", "Un kilo cuesta dos euros."),
+        L("f2", "Frau Huber", "Das ist billig! Ich nehme auch zwei Kilo.", "¡Es barato! Yo también llevo dos kilos."),
+        L("m", "Verkäufer", "Das macht vier Euro. Und für Sie, Frau Klein, macht es acht Euro.", "Son cuatro euros. Y para usted, señora Klein, son ocho euros."),
+        L("f", "Frau Klein", "Hier sind zehn Euro. Stimmt so!", "Tome diez euros. ¡Quédese con el cambio!"),
+      ],
+      questions: [
+        c("¿Qué compra Frau Klein?", ["Manzanas y tomates", "Solo tomates", "Pan y leche", "Café"], "«Äpfel und ... Tomaten»."),
+        fi("¿Cuánto cuesta un kilo de tomates (euros)?", ["2", "zwei"], "«zwei Euro»."),
+        tf("Frau Huber piensa que los tomates son caros.", false, "«Das ist billig!»."),
+        fi("¿Cuántos euros paga Frau Klein en total, según el vendedor?", ["8", "acht"], "«acht Euro»."),
+        c("¿Qué dice Frau Klein con «Stimmt so»?", ["Que se quede con el cambio", "Que está bien el precio", "Que quiere más", "Que no tiene dinero"], "«Stimmt so» = quedate con el cambio."),
+      ],
+    },
+  },
+  {
+    id: "a1-wochenende", level: "A1", kind: "dreier", emoji: "📅", topic: "Planes para el fin de semana",
+    dialogue: {
+      title: "Was machen wir am Samstag?", setting: "Tres amigos planean el sábado",
+      lines: [
+        L("f", "Lena", "Hallo, Tom! Hallo, Mia! Habt ihr am Samstag Zeit?", "¡Hola, Tom! ¡Hola, Mia! ¿Tienen tiempo el sábado?"),
+        L("m", "Tom", "Am Samstag habe ich Zeit. Was machen wir?", "El sábado tengo tiempo. ¿Qué hacemos?"),
+        L("f2", "Mia", "Leider nicht. Am Samstag arbeite ich bis drei Uhr.", "Lamentablemente no. El sábado trabajo hasta las tres."),
+        L("f", "Lena", "Dann gehen wir um vier Uhr ins Kino. Geht das?", "Entonces vamos al cine a las cuatro. ¿Va bien?"),
+        L("f2", "Mia", "Ja, super! Und danach essen wir Pizza.", "¡Sí, genial! Y después comemos pizza."),
+        L("m", "Tom", "Gut. Ich koche am Abend nicht. Bis Samstag!", "Bien. A la noche no cocino. ¡Hasta el sábado!"),
+      ],
+      questions: [
+        c("¿Hasta qué hora trabaja Mia el sábado?", ["Hasta las tres", "Hasta las cuatro", "Hasta las cinco", "Hasta las dos"], "«bis drei Uhr»."),
+        c("¿A qué hora van al cine?", ["A las cuatro", "A las tres", "A las seis", "A las ocho"], "«um vier Uhr ins Kino»."),
+        c("¿Qué comen después?", ["Pizza", "Sopa", "Pescado", "Torta"], "«essen wir Pizza»."),
+        tf("Tom no tiene tiempo el sábado.", false, "«Am Samstag habe ich Zeit»."),
+        c("¿Quién propone ir al cine?", ["Lena", "Tom", "Mia", "Nadie"], "Lena: «Dann gehen wir … ins Kino»."),
+      ],
+    },
+  },
+  {
+    id: "a1-bahnhof-ansage", level: "A1", kind: "monolog", emoji: "🚉", topic: "Un anuncio en la estación",
+    dialogue: {
+      title: "Achtung am Bahnhof", setting: "Un anuncio por altoparlante en la estación",
+      lines: [
+        L("f", "Ansage", "Achtung, bitte! Der Zug nach Berlin fährt um zehn Uhr dreißig auf Gleis drei ab.", "¡Atención, por favor! El tren a Berlín sale a las 10:30 de la vía tres."),
+        L("f", "Ansage", "Der Zug nach Wien fährt um elf Uhr auf Gleis fünf ab.", "El tren a Viena sale a las 11:00 de la vía cinco."),
+        L("f", "Ansage", "Der Zug nach Köln ist heute nicht pünktlich. Er kommt um zwölf Uhr.", "El tren a Colonia hoy no está puntual. Llega a las 12:00."),
+        L("f", "Ansage", "Der Zug nach München fährt um dreizehn Uhr auf Gleis zwei ab.", "El tren a Múnich sale a las 13:00 de la vía dos."),
+        L("f", "Ansage", "Danke, dass Sie mit uns fahren. Auf Wiedersehen!", "Gracias por viajar con nosotros. ¡Hasta luego!"),
+      ],
+      questions: [
+        c("¿A qué hora sale el tren a Berlín?", ["A las diez y media", "A las once", "A las doce", "A las diez"], "«zehn Uhr dreißig»."),
+        c("¿De qué vía sale el tren a Viena?", ["De la vía cinco", "De la vía tres", "De la vía cuatro", "De la vía siete"], "«Gleis fünf»."),
+        tf("El tren a Colonia llega puntual.", false, "«nicht pünktlich»."),
+        c("¿A qué hora llega el tren a Colonia?", ["A las doce", "A las once", "A las diez", "A las tres"], "«um zwölf Uhr»."),
+        c("¿De qué vía sale el tren a Múnich?", ["De la vía dos", "De la vía tres", "De la vía cinco", "De la vía ocho"], "«Gleis zwei»."),
+      ],
+    },
+  },
+  {
+    id: "a1-arztpraxis", level: "A1", kind: "dreier", emoji: "🩺", topic: "En el consultorio",
+    dialogue: {
+      title: "In der Arztpraxis", setting: "Un paciente habla con la recepcionista y después con la doctora",
+      lines: [
+        L("f", "Empfang", "Guten Tag! Wie heißen Sie, bitte?", "¡Buen día! ¿Cómo se llama, por favor?"),
+        L("m", "Herr Klein", "Ich heiße Klein. Mein Kopf tut weh.", "Me llamo Klein. Me duele la cabeza."),
+        L("f", "Empfang", "Bitte warten Sie. Die Ärztin kommt gleich.", "Por favor espere. La doctora viene enseguida."),
+        L("f2", "Ärztin", "Guten Tag, Herr Klein. Was tut weh?", "Buen día, señor Klein. ¿Qué le duele?"),
+        L("m", "Herr Klein", "Mein Kopf und mein Hals tun weh. Ich habe Durst.", "Me duelen la cabeza y la garganta. Tengo sed."),
+        L("f2", "Ärztin", "Trinken Sie viel Tee und Wasser. Und kommen Sie am Freitag wieder.", "Tome mucho té y agua. Y vuelva el viernes."),
+      ],
+      questions: [
+        c("¿Qué le duele a Herr Klein?", ["La cabeza y la garganta", "El pie", "La espalda", "El estómago"], "«Kopf und Hals»."),
+        c("¿Qué debe tomar?", ["Té y agua", "Café", "Leche", "Jugo"], "«Tee und Wasser»."),
+        tf("Debe volver el lunes.", false, "«am Freitag wieder»."),
+        c("¿Quién le dice que espere?", ["La recepcionista", "La doctora", "Un amigo", "Nadie"], "«Bitte warten Sie» (Empfang)."),
+        tf("Herr Klein tiene sed.", true, "«Ich habe Durst»."),
+      ],
+    },
+  },
+  {
+    id: "a1-wetter-woche", level: "A1", kind: "monolog", emoji: "⛅", topic: "El tiempo de la semana",
+    dialogue: {
+      title: "Das Wetter heute", setting: "Un pronóstico corto en la radio",
+      lines: [
+        L("m", "Sprecher", "Guten Morgen! Heute ist Montag. Es ist sonnig, aber am Morgen noch kühl.", "¡Buen día! Hoy es lunes. Está soleado, pero a la mañana todavía hace fresco."),
+        L("m", "Sprecher", "Am Nachmittag ist es warm. Es gibt keinen Regen.", "A la tarde hace calor. No hay lluvia."),
+        L("m", "Sprecher", "Morgen ist es windig, und am Mittwoch regnet es. Nehmen Sie einen Regenschirm mit!", "Mañana hay viento y el miércoles llueve. ¡Lleve un paraguas!"),
+        L("m", "Sprecher", "Am Donnerstag und am Freitag ist es wieder sonnig und warm.", "El jueves y el viernes vuelve a estar soleado y cálido."),
+        L("m", "Sprecher", "Einen schönen Tag!", "¡Que tenga un lindo día!"),
+      ],
+      questions: [
+        c("¿Cómo está el tiempo hoy?", ["Soleado", "Lluvioso", "Ventoso", "Con nieve"], "«sonnig»."),
+        c("¿Cómo es el tiempo mañana?", ["Ventoso", "Soleado", "Lluvioso", "Frío"], "«Morgen ist es windig»."),
+        c("¿Qué día llueve?", ["El miércoles", "El martes", "El lunes", "El viernes"], "«am Mittwoch regnet es»."),
+        tf("Recomiendan llevar un paraguas.", true, "«Nehmen Sie einen Regenschirm mit»."),
+        tf("El jueves vuelve el sol.", true, "«am Donnerstag ... sonnig»."),
       ],
     },
   },

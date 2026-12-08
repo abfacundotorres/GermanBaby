@@ -2,7 +2,7 @@
 // Cada una se puede oír lenta, normal o rápida. Para sumar una, agregá una entrada.
 
 import type { Dialogue, DialogueLine, ListenQuestion, Speaker } from "../curriculum.ts";
-import { LISTENING_C } from "./c1-extra.ts";
+import { LISTENING_A1B, LISTENING_C } from "./c1-extra.ts";
 
 export type ListenLevel = "A1" | "A2" | "B1" | "B2" | "C1";
 export type ListenKind = "monolog" | "dreier";
@@ -1070,5 +1070,6 @@ export const LISTENING: ListenPiece[] = [
       ],
     },
   },
+  ...LISTENING_A1B,
   ...LISTENING_C,
 ];
