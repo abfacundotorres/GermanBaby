@@ -40,7 +40,7 @@ Metas: orden de magnitud de las listas de los exámenes del Goethe-Institut (A1,
 2. **Input.** 41 lecturas de unidad, 212 de la biblioteca (54 de A1, 25 de A2, 52 de B1, 78 de B2 y 3 de C1), 33 escuchas largas de unidad y 47 escuchas libres (12 monólogos y 20 conversaciones de tres voces, de A1 a C1, a velocidad lenta, normal o rápida). Volumen acumulado de lectura (lecciones y biblioteca): A1 1.002, A2 3.068, B1 8.018 y B2 20.120 (medido: lecciones + biblioteca) y C1 1.802 palabras, contra los 1.000, 3.000, 8.000 y 20.000 del criterio; y unos 144 minutos de escucha en total. A1, A2, B1 y B2 ya cumplen el criterio de lectura; B2 tiene escucha larga en todas sus unidades.
 3. **Expresión escrita.** Un ejercicio libre por unidad más 24 consignas con rúbrica (A1–C1) (`/schreiben`, cuatro criterios de 0 a 5). Falta sumar consignas.
 4. **Expresión oral.** 20 monólogos A1–C1 (`/sprechen`): Azure mide fluidez y precisión y la rúbrica puntúa el contenido. Los simulacros incluyen una cuarta parte oral opcional (consigna del nivel, 70 % contenido y 30 % voz).
-5. **Medición.** 20 simulacros (2 de A1, 3 de A2, 5 de B1, 5 de B2 y 5 de C1) con lectura, escucha y escritura, y un test de nivel inicial (`/nivel`, hasta 75 preguntas de gramática, vocabulario y escucha (15 por nivel, adaptativo), sin expresión). El test de nivel incluye 3 preguntas de escucha por nivel; no mide expresión.
+5. **Medición.** 22 simulacros (2 de A1, 3 de A2, 5 de B1, 5 de B2 y 7 de C1) con lectura, escucha y escritura, y un test de nivel inicial (`/nivel`, hasta 75 preguntas de gramática, vocabulario y escucha (15 por nivel, adaptativo), sin expresión). El test de nivel incluye 3 preguntas de escucha por nivel; no mide expresión.
 6. **Habla.** Pronunciación con Azure (la unidad de sonidos básicos de A1 más dos de pronunciación avanzada, en A2 y B1) y charla de rol con Claude; ninguno probado en vivo. Es lo primero que hay que validar con uso real.
 
 ## Criterio de «nivel completo» (propuesto)
@@ -90,7 +90,8 @@ Meta: pasar de ~19 h a ~40 h de primera pasada, para que terminar A1 equivalga a
 | B2 ampliado (9): 5 unidades de sustantivos por campo semántico (wirkung-b2, regel-b2, gruppe-b2, sicht-b2, zustand-b2; lib/content/b2-part14.ts y b2o-extras.ts). Las 180 palabras salieron del entrenador de B2 | B2 pasa de 83,3 a 90,7 h | hecho |
 | B2 ampliado (10): 3 unidades con los verbos, conectores y palabras sueltas que quedaban (handeln-b2, geschehen-b2, wahren-b2; lib/content/b2-part15.ts y b2n-extras.ts). Con esta tanda el entrenador de B2 queda vacío. Además se corrigieron 107 ejercicios de escritura de B2 que mostraban la consigna en alemán | B2 pasa de 90,7 a 95,1 h | hecho |
 | Producción B1 y B2: +8 consignas de escritura y +8 orales por nivel (lib/content/production-b.ts) y +2 simulacros por nivel (lib/content/exams-b.ts) | sin horas contadas en report:time | hecho |
-| Producción C1: +8 consignas de escritura y +8 orales (lib/content/production-c.ts) y +2 simulacros (lib/content/exams-c.ts) | sin horas contadas en report:time | hecho |
+| Producción C1: +14 consignas de escritura y +14 orales (lib/content/production-c.ts, 16 y 16 en total) y +4 simulacros (lib/content/exams-c.ts, 7 en total) | sin horas contadas en report:time | hecho |
+| Lectura y escucha C1: +3 lecturas de biblioteca y +2 escuchas libres (lib/content/c1-extra.ts) | sin horas contadas en report:time | hecho |
 | 38 lecturas de biblioteca A1 y 15 escuchas libres | +3,5 | hecho |
 | 5 lecciones temáticas con palabras nuevas (pasatiempos, profesiones, clima, cuerpo, mensajes) | +1,5 | hecho |
 | 20 consignas de escritura y 20 de oral con rúbrica (A1) | +3 | hecho |
