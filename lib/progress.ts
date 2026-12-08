@@ -21,6 +21,9 @@ export type Mistake = MistakeInput & {
   resolved?: boolean;
 };
 
+/** Aviso del usuario sobre un ejercicio dudoso (respuesta ambigua, traducción rara…). Se exporta para corregir en lote. */
+export type Report = { id: string; at: string; where: string; kind: string; text: string };
+
 export type Daily = { date: string; xp: number; lessons: number; correct: number; claimed: string[]; did: string[] }; // did: pasos del plan de hoy ya hechos
 
 /** Uso de IA (Claude): del día y del mes, con costo estimado a precios de lista. */
@@ -72,6 +75,7 @@ export type Progress = {
   stats: { bestPron: number; chats: number; spoken: number; bestStreak: number };
   voice: string;
   mistakes: Mistake[];
+  reports: Report[];
 };
 
 const KEY = "germanbaby.progress.v1";
@@ -116,6 +120,7 @@ const DEFAULT: Progress = {
   stats: { bestPron: 0, chats: 0, spoken: 0, bestStreak: 0 },
   voice: "de-DE-KatjaNeural",
   mistakes: [],
+  reports: [],
 };
 
 let cache: Progress | null = null;
@@ -137,6 +142,7 @@ function normalize(raw: Partial<Progress>): Progress {
   p.daily = { ...freshDaily(), ...raw.daily };
   p.daily.claimed ??= [];
   p.daily.did ??= [];
+  p.reports ??= [];
   if (p.daily.date !== today()) p.daily = freshDaily();
   p.ai = { ...freshAi(), ...raw.ai };
   rollAi(p.ai);
@@ -527,6 +533,27 @@ export function importProgress(text: string, mode: "merge" | "replace" = "merge"
   } catch {
     return false;
   }
+}
+
+const MAX_REPORTS = 300;
+
+/** Guarda un aviso sobre el ejercicio actual (sin duplicar el mismo ejercicio en el mismo lugar). */
+export function addReport(where: string, kind: string, text: string) {
+  update((p) => {
+    const short = text.slice(0, 700);
+    if (p.reports.some((r) => r.where === where && r.text === short)) return p;
+    p.reports = [{ id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, at: new Date().toISOString(), where, kind, text: short }, ...p.reports].slice(0, MAX_REPORTS);
+    return p;
+  });
+}
+
+export function clearReports() {
+  update((p) => { p.reports = []; return p; });
+}
+
+/** Los avisos como texto para pegar y corregir en lote. */
+export function reportsText(p: Progress): string {
+  return p.reports.map((r, i) => `#${i + 1} [${r.where}] (${r.kind}) ${r.at.slice(0, 10)}\n${r.text}`).join("\n\n");
 }
 
 export function resetProgress() {

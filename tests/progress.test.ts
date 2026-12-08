@@ -53,3 +53,15 @@ test("restaurar fusiona por defecto: no pierde lo que ya había; reemplazar sí 
   assert.equal(getProgress().xp, 1);
   assert.equal(getProgress().lessons["z/z"], undefined);
 });
+
+test("avisos: se guardan, no se duplican y se pueden exportar y borrar", async () => {
+  const { addReport, clearReports, getProgress, reportsText } = await import("../lib/progress.ts");
+  clearReports();
+  addReport("lesson/a", "cloze", "uno");
+  addReport("lesson/a", "cloze", "uno");
+  addReport("lesson/b", "quiz", "dos");
+  assert.equal(getProgress().reports.length, 2);
+  assert.ok(reportsText(getProgress()).includes("[lesson/b] (quiz)"));
+  clearReports();
+  assert.equal(getProgress().reports.length, 0);
+});

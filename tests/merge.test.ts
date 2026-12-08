@@ -9,7 +9,7 @@ const base = (over: Partial<Progress> = {}): Progress => ({
   ai: { date: "2026-11-09", calls: 0, month: "2026-11", monthCalls: 0, monthIn: 0, monthOut: 0, monthCost: 0, unpriced: false, model: null },
   daily: { date: "2026-11-09", xp: 0, lessons: 0, correct: 0, claimed: [], did: [] }, dailyGoal: 50,
   streak: { count: 0, lastDate: null }, lessons: {}, srs: {}, achievements: [],
-  stats: { bestPron: 0, chats: 0, spoken: 0, bestStreak: 0 }, voice: "de-DE-KatjaNeural", mistakes: [], ...over,
+  stats: { bestPron: 0, chats: 0, spoken: 0, bestStreak: 0 }, voice: "de-DE-KatjaNeural", mistakes: [], reports: [], ...over,
 });
 const lesson = (stars: number, at = "2026-11-09T10:00:00Z") => ({ stars, bestAccuracy: stars / 3, completedAt: at });
 
@@ -85,4 +85,12 @@ test("repaso: por palabra gana la copia repasada más recientemente", () => {
   const m = mergeProgress(a, b);
   assert.equal(m.srs.x.box, 4);
   assert.ok(m.srs.y && m.srs.z);
+});
+
+test("avisos de ejercicios: se unen por id sin duplicar", () => {
+  const r = (id: string, at: string) => ({ id, at, where: "x/y", kind: "cloze", text: "t" });
+  const a = base({ updatedAt: 100, reports: [r("1", "2026-03-01T00:00:00Z"), r("2", "2026-03-02T00:00:00Z")] });
+  const b = base({ updatedAt: 200, reports: [r("2", "2026-03-02T00:00:00Z"), r("3", "2026-03-03T00:00:00Z")] });
+  const m = mergeProgress(a, b);
+  assert.deepEqual(m.reports.map((x) => x.id), ["3", "2", "1"]);
 });

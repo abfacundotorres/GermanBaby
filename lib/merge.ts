@@ -100,5 +100,10 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
   }
   out.mistakes = [...byId.values()].sort((x, y) => (x.at < y.at ? 1 : x.at > y.at ? -1 : 0)).slice(0, 150);
 
+  // Avisos de ejercicios dudosos: unión por id.
+  const reps = new Map<string, Progress["reports"][number]>();
+  for (const r of [...(a.reports ?? []), ...(b.reports ?? [])]) if (!reps.has(r.id)) reps.set(r.id, structuredClone(r));
+  out.reports = [...reps.values()].sort((x, y) => (x.at < y.at ? 1 : x.at > y.at ? -1 : 0)).slice(0, 300);
+
   return out;
 }

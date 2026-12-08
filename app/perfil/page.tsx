@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import {
-  aiAllowance, ACHIEVEMENTS, FEATURES, type Feature, FREEZE_COST, MAX_FREEZES, buyFreeze, currentStreak, backupAgeDays, exportProgress, importProgress, lastDays, levelFor,
+  aiAllowance, ACHIEVEMENTS, FEATURES, type Feature, FREEZE_COST, MAX_FREEZES, buyFreeze, currentStreak, backupAgeDays, clearReports, exportProgress, reportsText, importProgress, lastDays, levelFor,
   resetProgress, setSetting, useHydrated, useProgress, xpForLevel,
 } from "@/lib/progress";
 import { speak } from "@/lib/speech";
@@ -323,6 +323,17 @@ export default function Perfil() {
           Reemplazar todo en vez de fusionar (por defecto se suma a lo que ya tenés y no se pierde nada)
         </label>
       </section>
+
+      {p.reports.length > 0 && (
+        <section className="card stack">
+          <div className="h2" style={{ margin: 0 }}>🚩 Ejercicios con problemas ({p.reports.length})</div>
+          <div className="muted small">Los que marcaste mientras estudiabas. Copialos y pasámelos para corregirlos en lote.</div>
+          <div className="grid2">
+            <button className="btn" onClick={async () => { try { await navigator.clipboard.writeText(reportsText(p)); note("Copiado."); } catch { setBackup(reportsText(p)); note("Copialo a mano del cuadro de abajo."); } }}>📋 Copiar</button>
+            <button className="btn" onClick={() => { clearReports(); note("Avisos borrados."); }}>🗑️ Borrar</button>
+          </div>
+        </section>
+      )}
 
       <section className="stack">
         <button className="btn btn-block" onClick={update} disabled={updating}>{updating ? "Actualizando…" : "🔄 Buscar actualización"}</button>
