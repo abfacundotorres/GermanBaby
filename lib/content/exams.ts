@@ -770,7 +770,7 @@ export const EXAMS: Exam[] = [
           { who: "f", name: "Frau Lindner", de: "Ab dem ersten Oktober. Wenn Sie die Wohnung nehmen wollen, schicken Sie mir bis Freitag Ihre Unterlagen." },
         ],
         questions: [
-          c("¿En qué piso está el departamento?", ["En el tercero, sin ascensor", "En el segundo, con ascensor", "En la planta baja", "En el cuarto, sin ascensor"], "«dritten Stock ... keinen Aufzug»."),
+          c("¿En qué piso está el departamento?", ["En el tercero, sin ascensor", "En el segundo, con ascensor", "En la planta baja", "En el cuarto, sin ascensor"], "«dritten Stock … einen Aufzug gibt es leider nicht»."),
           fi("¿Cuántos metros cuadrados tiene?", ["70", "siebzig"], "«siebzig Quadratmeter»."),
           fi("¿Cuántos euros cuesta el alquiler con calefacción y agua?", ["920", "neunhundertzwanzig"], "«neunhundertzwanzig Euro warm»."),
           c("¿Cuánto tarda caminando hasta la parada?", ["Cinco minutos", "Diez minutos", "Quince minutos", "Una hora"], "«fünf Minuten zu Fuß»."),

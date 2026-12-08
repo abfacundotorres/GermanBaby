@@ -82,3 +82,58 @@ test("coherencia: la traducción de cada línea de diálogo tiene un largo razon
   }
   assert.deepEqual(bad.slice(0, 20), [], `${bad.length} problemas`);
 });
+
+test("coherencia: en los completar, ninguna otra opción es sinónimo de la correcta (misma traducción en el vocabulario)", () => {
+  const byEs = new Map<string, Set<string>>();
+  for (const { l } of rows) for (const v of l.vocab) {
+    const k = v.es.toLowerCase().trim();
+    if (!byEs.has(k)) byEs.set(k, new Set());
+    byEs.get(k)!.add(v.de);
+  }
+  const key = new Map<string, string>();
+  for (const [es, des] of byEs) if (des.size > 1) for (const d of des) key.set(d, es);
+  const bad: string[] = [];
+  for (const { l, id } of rows) for (const e of l.exercises) {
+    if (e.kind !== "cloze") continue;
+    const k = key.get(e.answer);
+    if (k && e.options.some((o) => o !== e.answer && key.get(o) === k)) bad.push(`${id}: ${e.sentence} → ${e.options.join(" / ")}`);
+  }
+  assert.deepEqual(bad.slice(0, 20), [], `${bad.length} problemas`);
+});
+
+test("coherencia: ninguna lección repite un mismo ejercicio, y una misma frase con hueco no tiene la respuesta de otra entre sus opciones", () => {
+  const bad: string[] = [];
+  const bySentence = new Map<string, { id: string; answer: string; options: string[] }[]>();
+  for (const { l, id } of rows) {
+    const seen = new Set<string>();
+    for (const e of l.exercises) {
+      const k = JSON.stringify(e);
+      if (seen.has(k)) bad.push(`${id}: ejercicio repetido ${k.slice(0, 80)}`);
+      seen.add(k);
+      if (e.kind === "cloze") {
+        const arr = bySentence.get(e.sentence) ?? [];
+        arr.push({ id, answer: e.answer, options: e.options });
+        bySentence.set(e.sentence, arr);
+      }
+    }
+  }
+  for (const [s, arr] of bySentence) for (const a of arr) for (const b of arr)
+    if (a !== b && a.answer !== b.answer && a.options.includes(b.answer)) bad.push(`${a.id}: «${s}» ofrece también la respuesta de ${b.id} (${b.answer})`);
+  assert.deepEqual(bad.slice(0, 20), [], `${bad.length} problemas`);
+});
+
+test("coherencia: en los simulacros, lo citado entre «» en la explicación está en el texto o en el audio", async () => {
+  const { EXAMS } = await import("../lib/content/exams.ts");
+  const toks = (t: string) => t.toLowerCase().match(/\p{L}{5,}/gu) ?? [];
+  const bad: string[] = [];
+  for (const x of EXAMS) {
+    const hay = new Set(toks(x.lesen.flatMap((t) => t.text).join(" ") + " " + x.hoeren.flatMap((a) => a.lines.map((l) => l.de)).join(" ")).map((w) => w.slice(0, 5)));
+    for (const q of [...x.lesen.flatMap((t) => t.questions), ...x.hoeren.flatMap((a) => a.questions)]) {
+      for (const m of (q.why ?? "").matchAll(/«([^»]+)»/g)) {
+        const miss = toks(m[1]).filter((w) => !hay.has(w.slice(0, 5)));
+        if (miss.length) bad.push(`${x.id}: «${m[1]}» no está en el texto (${miss.join(", ")})`);
+      }
+    }
+  }
+  assert.deepEqual(bad.slice(0, 20), [], `${bad.length} problemas`);
+});
