@@ -3,6 +3,7 @@
 
 import type { Reading, ListenQuestion } from "../curriculum.ts";
 import { LIBRARY_C } from "./c1-extra.ts";
+import { LIBRARY_A2B } from "./a2-library.ts";
 
 export type LibraryLevel = "A1" | "A2" | "B1" | "B2" | "C1";
 export type LibraryText = { id: string; level: LibraryLevel; emoji: string; topic: string; reading: Reading };
@@ -5093,4 +5094,5 @@ export const LIBRARY: LibraryText[] = [
     },
   },
   ...LIBRARY_C,
+  ...LIBRARY_A2B,
 ];
