@@ -92,6 +92,7 @@ Meta: pasar de ~19 h a ~40 h de primera pasada, para que terminar A1 equivalga a
 | Producción B1 y B2: +8 consignas de escritura y +8 orales por nivel (lib/content/production-b.ts) y +2 simulacros por nivel (lib/content/exams-b.ts) | sin horas contadas en report:time | hecho |
 | Producción C1: +14 consignas de escritura y +14 orales (lib/content/production-c.ts, 16 y 16 en total) y +4 simulacros (lib/content/exams-c.ts, 7 en total) | sin horas contadas en report:time | hecho |
 | Refuerzo A1: tercera práctica opcional («practica3») en las 8 primeras unidades, lección «ß, ng, pf y el abecedario» en Aussprache, +6 escuchas libres y +2 simulacros (lib/content/a1-boost.ts, c1-extra.ts, exams-a1b.ts) | sin horas contadas en report:time | hecho |
+| Refuerzo A1 (2): práctica extra («practica2»/«practica3») en las 14 unidades A1 restantes (lib/content/a1-boost2.ts) | sin horas contadas en report:time | hecho |
 | Lectura y escucha C1: +3 lecturas de biblioteca y +2 escuchas libres (lib/content/c1-extra.ts) | sin horas contadas en report:time | hecho |
 | 38 lecturas de biblioteca A1 y 15 escuchas libres | +3,5 | hecho |
 | 5 lecciones temáticas con palabras nuevas (pasatiempos, profesiones, clima, cuerpo, mensajes) | +1,5 | hecho |
