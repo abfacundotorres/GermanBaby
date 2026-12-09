@@ -143,7 +143,7 @@ export const LONG_LISTENINGS_A2: Record<string, Lesson> = {
       ["f", "Lena", "Ich frage Papa. Er kennt ihren Geschmack gut und hilft uns sicher.", "Le pregunto a papá. Conoce bien su gusto y seguro nos ayuda."],
       ["m", "Tom", "Und die Party? Wann laden wir die Gäste ein?", "¿Y la fiesta? ¿Cuándo invitamos a los invitados?"],
       ["f", "Lena", "Ich habe ihnen schon eine Einladung geschickt. Die Party beginnt um vier Uhr.", "Ya les mandé una invitación. La fiesta empieza a las cuatro."],
-      ["m", "Tom", "Ich backe einen Kuchen. Das schenke ich ihr auch.", "Yo hago una torta. Eso también se lo regalo."],
+      ["m", "Tom", "Ich backe einen Kuchen. Den schenke ich ihr auch.", "Yo hago una torta. Eso también se lo regalo."],
       ["m", "Tom", "Wie viel Geld haben wir für das Geschenk?", "¿Cuánto dinero tenemos para el regalo?"],
       ["f", "Lena", "Wir haben zwanzig Euro. Das reicht für ein Buch.", "Tenemos veinte euros. Alcanza para un libro."],
       ["m", "Tom", "Dann kaufe ich es morgen.", "Entonces lo compro mañana."],

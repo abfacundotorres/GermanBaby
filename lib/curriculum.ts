@@ -72,6 +72,7 @@ import { PRACTICE_C1 } from "./content/practice-c1.ts";
 import { PRACTICE_A1 } from "./content/practice-a1.ts";
 import { PRACTICE2_A1 } from "./content/practice2-a1.ts";
 import { PRACTICE3_A1 } from "./content/a1-boost.ts";
+import { PRACTICE2_A2 } from "./content/a2-boost.ts";
 import { PRACTICE_A1_EXTRA } from "./content/a1-boost2.ts";
 import { LONG_LISTENINGS } from "./content/long-listening.ts";
 import { LONG_LISTENINGS_A2 } from "./content/long-listening-a2.ts";
@@ -426,7 +427,7 @@ for (const u of UNITS) {
   // Segunda práctica de A1: más frases nuevas con lo ya enseñado.
   const pr2 = PRACTICE2_A1[u.id];
   if (pr2 && !u.lessons.some((l) => l.id === pr2.id)) u.lessons.push(pr2);
-  const pr3 = PRACTICE3_A1[u.id] ?? PRACTICE_A1_EXTRA[u.id];
+  const pr3 = PRACTICE3_A1[u.id] ?? PRACTICE_A1_EXTRA[u.id] ?? PRACTICE2_A2[u.id];
   if (pr3 && !u.lessons.some((l) => l.id === pr3.id)) u.lessons.push(pr3);
   // Escucha larga (B1 a C1): un diálogo de 14 a 16 líneas, después de la práctica.
   const long = LONG_LISTENINGS[u.id] ?? LONG_B2X[u.id] ?? LONG_B2W[u.id] ?? LONG_B2T[u.id] ?? LONG_B2S[u.id] ?? LONG_B2R[u.id] ?? LONG_B2Q[u.id] ?? LONG_B2P[u.id] ?? LONG_B2O[u.id] ?? LONG_B2N[u.id] ?? LONG_B2V[u.id] ?? LONG_B2U[u.id] ?? LONG_LISTENINGS_A2[u.id] ?? LONG_LISTENINGS_A1[u.id] ?? LONG_LISTENINGS_A1X[u.id] ?? LONG_LISTENINGS_A2X[u.id] ?? LONG_LISTENINGS_A2Y[u.id] ?? LONG_LISTENINGS_A2Z[u.id] ?? LONG_LISTENINGS_B1X[u.id] ?? LONG_LISTENINGS_B1Y[u.id] ?? LONG_LISTENINGS_B1Z[u.id] ?? LONG_LISTENINGS_B1W[u.id];

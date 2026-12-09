@@ -1,0 +1,251 @@
+// Refuerzo de A2: «Práctica 2» opcional («bonus») en las 8 unidades con la gramática más dura
+// (pasado, reflexivos e imperativo, adjetivos, weil/dass/wenn, dativo, lugar, comparativo, werden/würde).
+// No enseña vocabulario nuevo: reutiliza lo ya enseñado.
+
+import type { Lesson } from "../curriculum.ts";
+import { practice, cz, qz } from "./practice-a2.ts";
+
+const pn = (...a: Parameters<typeof practice>): Lesson => {
+  const l = practice(...a);
+  return { ...l, id: "practica2", title: l.title.replace("Práctica:", "Práctica 2:"), icon: "🔁" };
+};
+
+const ch = (q: string, options: string[], why: string) => ({ type: "choice" as const, q, options, answer: options[0], why });
+const tf = (q: string, answer: boolean, why: string) => ({ type: "tf" as const, q, answer, why });
+
+/** Clave: id de la unidad. */
+export const PRACTICE2_A2: Record<string, Lesson> = {
+  vergangenheit: pn("el pasado",
+    "Practicar el pasado corto de sein, haben y los modales, el Perfekt y «seit».",
+    [
+      cz("Letzte Woche ___ ich krank.", "La semana pasada estuve enfermo.", ["war", "bin", "habe", "hatte"], "war", "«sein» en pasado corto: ich war."),
+      cz("Er ___ gestern arbeiten.", "Ayer tuvo que trabajar.", ["musste", "muss", "müssen", "musstest"], "musste", "«müssen» en pasado corto: er musste."),
+      cz("Ich habe gestern Fußball ___.", "Ayer jugué al fútbol.", ["gespielt", "spielt", "spielen", "spiele"], "gespielt", "Perfekt: haben + participio (ge-…-t)."),
+      cz("Wir sind nach Berlin ___.", "Fuimos a Berlín.", ["gefahren", "fahren", "fährt", "fahrt"], "gefahren", "Con verbos de movimiento: sein + participio (gefahren)."),
+      qz("¿Qué frase es correcta? (Vivo acá desde hace dos años.)", ["Ich wohne seit zwei Jahren hier.", "Ich wohne vor zwei Jahren hier.", "Ich seit zwei Jahren wohne hier.", "Ich habe zwei Jahren hier wohne."], "Ich wohne seit zwei Jahren hier.", "Algo que sigue hoy: «seit» + dativo, y el verbo en segundo lugar."),
+      { kind: "build", es: "Ayer fui al cine", answer: "Ich bin gestern ins Kino gegangen", extra: ["habe", "gehe"] },
+      { kind: "build", es: "El sábado no tuvimos tiempo", answer: "Am Samstag hatten wir keine Zeit", extra: ["haben", "waren"] },
+      { kind: "write", es: "Ayer tuve que trabajar", references: ["Gestern musste ich arbeiten", "Ich musste gestern arbeiten"] },
+      { kind: "write", es: "Vivo en Berlín desde hace tres años", references: ["Ich wohne seit drei Jahren in Berlin"] },
+      { kind: "dictation", de: "Ich bin gestern nach Hause gegangen", es: "Ayer me fui a casa" },
+      { kind: "speak", de: "Vor zwei Jahren bin ich nach Berlin gekommen", es: "Hace dos años vine a Berlín" },
+    ],
+    "Un sábado difícil", "Paul le pregunta a Eva por el sábado",
+    [
+      ["m", "Paul", "Eva, wo warst du am Samstag?", "Eva, ¿dónde estabas el sábado?"],
+      ["f", "Eva", "Ich war bei meiner Mutter. Sie war krank.", "Estuve con mi mamá. Estaba enferma."],
+      ["m", "Paul", "Oh nein! Seit wann ist sie krank?", "¡Ay no! ¿Desde cuándo está enferma?"],
+      ["f", "Eva", "Seit drei Tagen. Ich musste zu Hause bleiben.", "Desde hace tres días. Tuve que quedarme en casa."],
+      ["m", "Paul", "Ich konnte leider nicht helfen. Ich hatte keine Zeit.", "Lamentablemente no pude ayudar. No tuve tiempo."],
+    ],
+    [
+      ch("¿Con quién estuvo Eva el sábado?", ["Con su mamá", "Con Paul", "Con una amiga", "Sola"], "«bei meiner Mutter»."),
+      ch("¿Desde cuándo está enferma la mamá?", ["Desde hace tres días", "Desde ayer", "Desde hace un mes", "Desde el sábado"], "«Seit drei Tagen»."),
+      tf("Paul pudo ayudar.", false, "«konnte leider nicht helfen»."),
+    ]),
+
+  gesundheit: pn("cuidarse",
+    "Practicar los verbos reflexivos y el imperativo para dar consejos.",
+    [
+      cz("Ich fühle ___ nicht gut.", "No me siento bien.", ["mich", "dich", "sich", "uns"], "mich", "Reflexivo con «ich»: mich."),
+      cz("___ viel Wasser!", "¡Tomá mucha agua!", ["Trink", "Trinkst", "Trinkt", "Getrunken"], "Trink", "Imperativo de «du»: sin -st → Trink."),
+      cz("Bleiben Sie bitte im ___.", "Quédese en la cama, por favor.", ["Bett", "Hals", "Husten", "Fieber"], "Bett", "«im Bett bleiben» = quedarse en la cama."),
+      cz("Wir treffen ___ um neun.", "Nos encontramos a las nueve.", ["uns", "mich", "euch", "sich"], "uns", "Reflexivo con «wir»: uns."),
+      qz("¿Cómo se dice «Levantate» (tú)?", ["Steh auf!", "Stehst auf!", "Du steh auf!", "Aufstehen du!"], "Steh auf!", "Verbo separable: «Steh auf!»."),
+      { kind: "build", es: "Me lavo y me visto", answer: "Ich wasche mich und ziehe mich an", extra: ["dich", "sich"] },
+      { kind: "build", es: "Quedate en la cama", answer: "Bleib im Bett", extra: ["bleibt", "Arzt"] },
+      { kind: "write", es: "Me duele la cabeza y tengo fiebre", references: ["Mein Kopf tut weh und ich habe Fieber"] },
+      { kind: "write", es: "Descansá y tomá mucho té", references: ["Ruh dich aus und trink viel Tee"] },
+      { kind: "dictation", de: "Ich habe seit gestern Husten", es: "Tengo tos desde ayer" },
+      { kind: "speak", de: "Gute Besserung und bleib im Bett", es: "Que te mejores y quedate en la cama" },
+    ],
+    "En el consultorio", "Herr Keller habla con la médica",
+    [
+      ["f", "Ärztin", "Guten Tag, Herr Keller. Wie fühlen Sie sich?", "Buen día, señor Keller. ¿Cómo se siente?"],
+      ["m", "Herr Keller", "Nicht gut. Ich habe Husten und Fieber.", "No muy bien. Tengo tos y fiebre."],
+      ["f", "Ärztin", "Seit wann? Haben Sie auch Kopfschmerzen?", "¿Desde cuándo? ¿Tiene también dolor de cabeza?"],
+      ["m", "Herr Keller", "Seit zwei Tagen. Ja, der Kopf tut weh.", "Desde hace dos días. Sí, me duele la cabeza."],
+      ["f", "Ärztin", "Bleiben Sie im Bett und trinken Sie viel Tee.", "Quédese en la cama y tome mucho té."],
+    ],
+    [
+      ch("¿Qué tiene Herr Keller?", ["Tos y fiebre", "Dolor de espalda", "Una alergia", "Frío"], "«Husten und Fieber»."),
+      ch("¿Desde cuándo está enfermo?", ["Desde hace dos días", "Desde ayer", "Desde hace una semana", "Desde hoy"], "«Seit zwei Tagen»."),
+      tf("La médica le dice que haga deporte.", false, "«Bleiben Sie im Bett»."),
+    ]),
+
+  kleidung: pn("la ropa y los adjetivos",
+    "Practicar las terminaciones del adjetivo después de «ein», «eine» y del artículo.",
+    [
+      cz("Ich möchte eine ___ Jacke.", "Quiero una campera roja.", ["rote", "roter", "rotes", "roten"], "rote", "Femenino con «eine»: -e."),
+      cz("Er trägt einen ___ Pullover.", "Él lleva un suéter azul.", ["blauen", "blaue", "blauer", "blaues"], "blauen", "Masculino en acusativo con «einen»: -en."),
+      cz("Das ist ein ___ Kleid.", "Es un vestido lindo.", ["schönes", "schöne", "schöner", "schönen"], "schönes", "Neutro con «ein»: -es."),
+      cz("Ich nehme die ___ Schuhe.", "Me llevo los zapatos negros.", ["schwarzen", "schwarze", "schwarzer", "schwarz"], "schwarzen", "Plural con «die»: -en."),
+      qz("¿Qué frase es correcta? (Busco un pantalón negro.)", ["Ich suche eine schwarze Hose.", "Ich suche ein schwarze Hose.", "Ich suche einen schwarzen Hose.", "Ich suche schwarzes Hose."], "Ich suche eine schwarze Hose.", "«die Hose» es femenino: eine schwarze Hose."),
+      { kind: "build", es: "Quiero un suéter verde", answer: "Ich möchte einen grünen Pullover", extra: ["grüne", "ein"] },
+      { kind: "build", es: "El vestido es demasiado grande", answer: "Das Kleid ist zu groß", extra: ["klein", "der"] },
+      { kind: "write", es: "Busco una campera azul", references: ["Ich suche eine blaue Jacke"] },
+      { kind: "write", es: "¿Puedo probarme el pantalón negro?", references: ["Kann ich die schwarze Hose anprobieren?", "Darf ich die schwarze Hose anprobieren?"] },
+      { kind: "dictation", de: "Die rote Jacke passt gut", es: "La campera roja me queda bien" },
+      { kind: "speak", de: "Ich nehme den grünen Pullover", es: "Me llevo el suéter verde" },
+    ],
+    "En la tienda", "Un cliente busca ropa",
+    [
+      ["f", "Verkäuferin", "Guten Tag! Suchen Sie etwas?", "¡Buen día! ¿Busca algo?"],
+      ["m", "Kunde", "Ja, eine schwarze Hose und einen blauen Pullover.", "Sí, un pantalón negro y un suéter azul."],
+      ["f", "Verkäuferin", "Hier ist die Hose. Der Pullover kostet fünfzig Euro.", "Acá está el pantalón. El suéter cuesta cincuenta euros."],
+      ["m", "Kunde", "Die Hose passt gut. Aber der Pullover ist zu teuer.", "El pantalón me queda bien. Pero el suéter es demasiado caro."],
+      ["f", "Verkäuferin", "Wir haben auch einen grünen. Er kostet vierzig Euro.", "También tenemos uno verde. Cuesta cuarenta euros."],
+      ["m", "Kunde", "Dann nehme ich den grünen Pullover.", "Entonces me llevo el suéter verde."],
+    ],
+    [
+      ch("¿Cuánto cuesta el suéter verde?", ["Cuarenta euros", "Cincuenta euros", "Treinta euros", "Sesenta euros"], "«vierzig Euro»."),
+      ch("¿Qué le parece mal al cliente?", ["El precio del suéter azul", "El color del pantalón", "El talle del pantalón", "Nada"], "«zu teuer»."),
+      tf("El cliente compra el suéter azul.", false, "«den grünen Pullover»."),
+    ]),
+
+  gruende: pn("dar razones",
+    "Practicar weil, deshalb, dass y wenn con el orden de palabras correcto.",
+    [
+      cz("Ich bleibe zu Hause, ___ ich krank bin.", "Me quedo en casa porque estoy enfermo.", ["weil", "dass", "wenn", "aber"], "weil", "«weil» da la razón y manda el verbo al final."),
+      cz("Ich bin müde, ___ schlafe ich früh.", "Estoy cansado, por eso duermo temprano.", ["deshalb", "weil", "dass", "wenn"], "deshalb", "«deshalb» + verbo en segundo lugar."),
+      cz("Ich glaube, ___ er heute kommt.", "Creo que hoy viene.", ["dass", "weil", "wenn", "deshalb"], "dass", "«dass» abre una frase con verbo al final."),
+      cz("___ ich Zeit habe, koche ich gern.", "Cuando tengo tiempo, me gusta cocinar.", ["Wenn", "Weil", "Dass", "Deshalb"], "Wenn", "«wenn» = cuando / si."),
+      qz("¿Qué frase tiene el orden correcto?", ["Ich lerne Deutsch, weil ich in Berlin arbeite.", "Ich lerne Deutsch, weil ich arbeite in Berlin.", "Ich lerne Deutsch, weil arbeite ich in Berlin.", "Ich lerne Deutsch, weil in Berlin ich arbeite."], "Ich lerne Deutsch, weil ich in Berlin arbeite.", "Después de «weil», el verbo conjugado va al final."),
+      { kind: "build", es: "Estoy cansado porque trabajo mucho", answer: "Ich bin müde, weil ich viel arbeite", extra: ["arbeitet", "denn"] },
+      { kind: "build", es: "Creo que es caro", answer: "Ich glaube, dass es teuer ist", extra: ["weil", "sind"] },
+      { kind: "write", es: "Me quedo en casa porque estoy cansado", references: ["Ich bleibe zu Hause, weil ich müde bin"] },
+      { kind: "write", es: "Cuando estoy enfermo me quedo en la cama", references: ["Wenn ich krank bin, bleibe ich im Bett"] },
+      { kind: "dictation", de: "Ich hoffe, dass du morgen kommst", es: "Espero que mañana vengas" },
+      { kind: "speak", de: "Ich lerne Deutsch, weil ich in Berlin arbeite", es: "Aprendo alemán porque trabajo en Berlín" },
+    ],
+    "Una cara de cansancio", "Tom le pregunta a Lena por qué está cansada",
+    [
+      ["m", "Tom", "Warum bist du heute so müde?", "¿Por qué estás tan cansada hoy?"],
+      ["f", "Lena", "Weil ich bis spät gearbeitet habe.", "Porque trabajé hasta tarde."],
+      ["m", "Tom", "Ich glaube, dass du zu viel arbeitest.", "Creo que trabajás demasiado."],
+      ["f", "Lena", "Ja, deshalb bleibe ich morgen zu Hause.", "Sí, por eso mañana me quedo en casa."],
+      ["m", "Tom", "Gut. Wenn du krank bist, kannst du nicht arbeiten.", "Bien. Si te enfermás, no podés trabajar."],
+    ],
+    [
+      ch("¿Por qué está cansada Lena?", ["Trabajó hasta tarde", "Durmió poco", "Está enferma", "Estudió mucho"], "«bis spät gearbeitet»."),
+      ch("¿Qué hará Lena mañana?", ["Se quedará en casa", "Irá a trabajar", "Viajará", "Irá al médico"], "«bleibe ich morgen zu Hause»."),
+      tf("Tom cree que Lena trabaja poco.", false, "«zu viel arbeitest»."),
+    ]),
+
+  geschenke: pn("el dativo",
+    "Practicar los pronombres y artículos en dativo con helfen, gefallen, schenken y gehören.",
+    [
+      cz("Ich helfe ___ Mutter.", "Ayudo a mi mamá.", ["meiner", "meine", "meinen", "mein"], "meiner", "Dativo femenino: meiner."),
+      cz("Das Buch gehört ___.", "El libro es mío.", ["mir", "mich", "ich", "mein"], "mir", "«gehören» pide dativo: mir."),
+      cz("Ich schenke ___ Bruder ein Buch.", "Le regalo un libro a mi hermano.", ["meinem", "meinen", "meiner", "mein"], "meinem", "Dativo masculino: meinem."),
+      cz("Das Haus gefällt ___ sehr.", "A ella le gusta mucho la casa.", ["ihr", "sie", "ihn", "ihnen"], "ihr", "«gefallen» pide dativo: ihr (a ella)."),
+      qz("¿Qué frase es correcta?", ["Ich gebe dem Kind einen Apfel.", "Ich gebe das Kind einen Apfel.", "Ich gebe dem Kind einem Apfel.", "Ich gebe den Kind einen Apfel."], "Ich gebe dem Kind einen Apfel.", "Persona en dativo (dem Kind), cosa en acusativo (einen Apfel)."),
+      { kind: "build", es: "Le regalo flores a mi hermana", answer: "Ich schenke meiner Schwester Blumen", extra: ["meine", "ihr"] },
+      { kind: "build", es: "El libro te gusta", answer: "Das Buch gefällt dir", extra: ["dich", "du"] },
+      { kind: "write", es: "Te ayudo el sábado", references: ["Ich helfe dir am Samstag"] },
+      { kind: "write", es: "Le regalo un libro a mi amigo", references: ["Ich schenke meinem Freund ein Buch"] },
+      { kind: "dictation", de: "Ich zeige meiner Mutter die Wohnung", es: "Le muestro el departamento a mi mamá" },
+      { kind: "speak", de: "Das gefällt mir sehr", es: "Eso me gusta mucho" },
+    ],
+    "Una idea de regalo", "Mia y Max piensan qué regalarle a la mamá de ella",
+    [
+      ["f", "Mia", "Max, was schenke ich meiner Mutter?", "Max, ¿qué le regalo a mi mamá?"],
+      ["m", "Max", "Was gefällt ihr denn?", "¿Qué le gusta?"],
+      ["f", "Mia", "Bücher und Blumen. Sie hat am Samstag Geburtstag.", "Libros y flores. El sábado cumple años."],
+      ["m", "Max", "Dann schenk ihr ein Buch. Ich helfe dir.", "Entonces regalale un libro. Te ayudo."],
+      ["f", "Mia", "Danke! Das gefällt mir.", "¡Gracias! Me parece bien."],
+    ],
+    [
+      ch("¿Qué le gusta a la mamá de Mia?", ["Libros y flores", "Ropa", "Chocolate", "Viajar"], "«Bücher und Blumen»."),
+      ch("¿Cuándo es el cumpleaños?", ["El sábado", "El domingo", "Hoy", "Mañana"], "«am Samstag»."),
+      tf("Max le sugiere regalar una campera.", false, "«ein Buch»."),
+    ]),
+
+  ort: pn("dónde y adónde",
+    "Practicar in, auf, an, unter, hinter y neben con dativo (dónde) y acusativo (adónde).",
+    [
+      cz("Die Lampe steht ___ Tisch.", "La lámpara está sobre la mesa.", ["auf dem", "auf den", "unter dem", "in den"], "auf dem", "Estado (¿wo?): dativo → auf dem."),
+      cz("Ich hänge das Bild ___ die Wand.", "Cuelgo el cuadro en la pared.", ["an", "in", "auf", "unter"], "an", "Un cuadro va «an die Wand»."),
+      cz("Die Schuhe stehen ___ dem Bett.", "Los zapatos están debajo de la cama.", ["unter", "über", "auf", "an"], "unter", "«unter» = debajo."),
+      cz("Das Buch liegt ___ Schrank.", "El libro está en el armario.", ["im", "ins", "an der", "auf den"], "im", "«in dem» = im (estado)."),
+      qz("¿Qué pregunta busca una dirección (hacia dónde)?", ["Wohin stellst du die Lampe?", "Wo stellst du die Lampe?", "Woher stellst du die Lampe?", "Was stellst du die Lampe?"], "Wohin stellst du die Lampe?", "«Wohin» → acusativo; «wo» → dativo."),
+      { kind: "build", es: "Pongo el libro sobre la mesa", answer: "Ich lege das Buch auf den Tisch", extra: ["dem", "stelle"] },
+      { kind: "build", es: "El cuadro cuelga en la pared", answer: "Das Bild hängt an der Wand", extra: ["die", "hänge"] },
+      { kind: "write", es: "Los zapatos están detrás de la puerta", references: ["Die Schuhe stehen hinter der Tür"] },
+      { kind: "write", es: "Pongo la lámpara al lado de la cama", references: ["Ich stelle die Lampe neben das Bett"] },
+      { kind: "dictation", de: "Der Teppich liegt vor dem Bett", es: "La alfombra está delante de la cama" },
+      { kind: "speak", de: "Ich hänge das Bild an die Wand", es: "Cuelgo el cuadro en la pared" },
+    ],
+    "Ordenar el cuarto", "Anna y Paul ordenan un cuarto",
+    [
+      ["f", "Anna", "Paul, wo ist mein Buch?", "Paul, ¿dónde está mi libro?"],
+      ["m", "Paul", "Es liegt auf dem Tisch, neben der Lampe.", "Está sobre la mesa, al lado de la lámpara."],
+      ["f", "Anna", "Danke. Und wohin stelle ich die Schuhe?", "Gracias. ¿Y adónde pongo los zapatos?"],
+      ["m", "Paul", "Stell sie hinter die Tür.", "Ponelos detrás de la puerta."],
+      ["f", "Anna", "Und das Bild? Wohin hänge ich es?", "¿Y el cuadro? ¿Adónde lo cuelgo?"],
+      ["m", "Paul", "An die Wand, über das Sofa.", "En la pared, sobre el sofá."],
+    ],
+    [
+      ch("¿Dónde está el libro?", ["Sobre la mesa", "En el armario", "Debajo de la cama", "Detrás de la puerta"], "«auf dem Tisch»."),
+      ch("¿Adónde van los zapatos?", ["Detrás de la puerta", "Sobre la mesa", "Al armario", "Debajo del sofá"], "«hinter die Tür»."),
+      tf("El cuadro va sobre el sofá.", true, "«über das Sofa»."),
+    ]),
+
+  reise: pn("comparar y viajar",
+    "Practicar el comparativo y el superlativo, y las frases para reservar.",
+    [
+      cz("Der Zug ist ___ als der Bus.", "El tren es más rápido que el colectivo.", ["schneller", "schnell", "am schnellsten", "schnelle"], "schneller", "Comparativo: -er + «als»."),
+      cz("Das Hotel ist ___ als die Wohnung.", "El hotel es más caro que el departamento.", ["teurer", "teuer", "am teuersten", "teure"], "teurer", "«teuer» → «teurer» (pierde la -e-)."),
+      cz("Im Sommer ist es ___ als im Winter.", "En verano hace más calor que en invierno.", ["wärmer", "warm", "am wärmsten", "warme"], "wärmer", "«warm» → «wärmer» (con diéresis)."),
+      cz("Ich fahre ___ mit dem Zug.", "Lo que más me gusta es viajar en tren.", ["am liebsten", "lieber", "gern", "liebsten"], "am liebsten", "Superlativo de «gern»: am liebsten."),
+      qz("¿Qué frase es correcta?", ["Der Zug ist schneller als der Bus.", "Der Zug ist schneller wie der Bus.", "Der Zug ist mehr schnell als der Bus.", "Der Zug ist schnellste als der Bus."], "Der Zug ist schneller als der Bus.", "Comparativo + «als»."),
+      { kind: "build", es: "El tren es más caro que el colectivo", answer: "Der Zug ist teurer als der Bus", extra: ["wie", "teuer"] },
+      { kind: "build", es: "El hotel es lo mejor", answer: "Das Hotel ist am besten", extra: ["besser", "gut"] },
+      { kind: "write", es: "Reservé una habitación doble para tres noches", references: ["Ich habe ein Doppelzimmer für drei Nächte reserviert"] },
+      { kind: "write", es: "En Argentina hace más calor que en Deutschland", references: ["In Argentinien ist es wärmer als in Deutschland"] },
+      { kind: "dictation", de: "Der Bus ist billiger als der Zug", es: "El colectivo es más barato que el tren" },
+      { kind: "speak", de: "Am liebsten fahre ich mit dem Zug", es: "Lo que más me gusta es viajar en tren" },
+    ],
+    "Bus o tren", "Lena y Tim eligen cómo viajar",
+    [
+      ["f", "Lena", "Tim, wie fahren wir nach Hamburg? Der Bus ist billiger.", "Tim, ¿cómo vamos a Hamburgo? El colectivo es más barato."],
+      ["m", "Tim", "Aber der Zug ist schneller. Fünf Stunden, nicht acht.", "Pero el tren es más rápido. Cinco horas, no ocho."],
+      ["f", "Lena", "Und er ist viel teurer.", "Y es mucho más caro."],
+      ["m", "Tim", "Im Zug schlafe ich am besten. Am liebsten fahre ich mit dem Zug.", "En el tren duermo mejor. Lo que más me gusta es viajar en tren."],
+      ["f", "Lena", "Gut. Dann zahlst du den Kaffee.", "Bueno. Entonces pagás el café."],
+    ],
+    [
+      ch("¿Cuántas horas tarda el tren?", ["Cinco", "Ocho", "Tres", "Diez"], "«Fünf Stunden»."),
+      ch("¿Qué es más barato?", ["El colectivo", "El tren", "El avión", "Los dos igual"], "«Der Bus ist billiger»."),
+      tf("Tim prefiere viajar en colectivo.", false, "«Am liebsten fahre ich mit dem Zug»."),
+    ]),
+
+  arbeit: pn("planes y trabajo",
+    "Practicar werden, würde gern, dürfen y sollen en situaciones de trabajo.",
+    [
+      cz("Nächstes Jahr ___ ich in Berlin arbeiten.", "El año que viene voy a trabajar en Berlín.", ["werde", "wirst", "wird", "werden"], "werde", "Futuro: werden + infinitivo. Con «ich»: werde."),
+      cz("Ich ___ gern Lehrerin werden.", "Me gustaría ser maestra.", ["würde", "werde", "wirst", "will"], "würde", "«würde gern» expresa un deseo cortés."),
+      cz("Hier ___ man nicht rauchen.", "Acá no se puede fumar.", ["darf", "soll", "will", "wird"], "darf", "«nicht dürfen» = estar prohibido."),
+      cz("Du ___ im Bett bleiben, sagt der Arzt.", "Tenés que quedarte en la cama, dice el médico.", ["sollst", "darfst", "willst", "wirst"], "sollst", "«sollen» = deber (por indicación de otro)."),
+      qz("¿Qué significa «Ich würde gern nach Wien fahren»?", ["Me gustaría ir a Viena", "Voy a ir a Viena mañana", "Fui a Viena", "Tengo que ir a Viena"], "Me gustaría ir a Viena", "«würde gern» = me gustaría."),
+      { kind: "build", es: "Me gustaría trabajar como cocinero", answer: "Ich würde gern als Koch arbeiten", extra: ["werde", "Köchin"] },
+      { kind: "build", es: "El año que viene voy a aprender alemán", answer: "Nächstes Jahr werde ich Deutsch lernen", extra: ["wirst", "lerne"] },
+      { kind: "write", es: "Busco un puesto de maestra", references: ["Ich suche eine Stelle als Lehrerin"] },
+      { kind: "write", es: "El domingo no puedo trabajar", references: ["Am Sonntag kann ich nicht arbeiten", "Am Sonntag darf ich nicht arbeiten"] },
+      { kind: "dictation", de: "Ich habe drei Jahre Erfahrung", es: "Tengo tres años de experiencia" },
+      { kind: "speak", de: "Ich würde gern Deutsch lernen", es: "Me gustaría aprender alemán" },
+    ],
+    "Una entrevista", "Frau Kern habla con Herr Braun en una entrevista",
+    [
+      ["m", "Herr Braun", "Guten Tag, Frau Kern. Was sind Sie von Beruf?", "Buen día, señora Kern. ¿Cuál es su profesión?"],
+      ["f", "Frau Kern", "Ich bin Verkäuferin. Ich habe zwei Jahre Erfahrung.", "Soy vendedora. Tengo dos años de experiencia."],
+      ["m", "Herr Braun", "Wann können Sie anfangen?", "¿Cuándo puede empezar?"],
+      ["f", "Frau Kern", "Im Mai. Ich würde gern am Montag anfangen.", "En mayo. Me gustaría empezar un lunes."],
+      ["m", "Herr Braun", "Gut. Sie werden hier viel Deutsch sprechen.", "Bien. Usted va a hablar mucho alemán acá."],
+    ],
+    [
+      ch("¿Cuánta experiencia tiene Frau Kern?", ["Dos años", "Cinco años", "Ninguna", "Un año"], "«zwei Jahre Erfahrung»."),
+      ch("¿Cuándo puede empezar?", ["En mayo", "Mañana", "En julio", "Hoy"], "«Im Mai»."),
+      tf("Frau Kern es cocinera.", false, "«Ich bin Verkäuferin»."),
+    ]),
+};

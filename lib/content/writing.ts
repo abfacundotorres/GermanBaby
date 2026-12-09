@@ -3,6 +3,7 @@
 
 import { WRITING_B } from "./production-b.ts";
 import { WRITING_C, WRITING_C2 } from "./production-c.ts";
+import { WRITING_A2B } from "./production-a2.ts";
 
 export type WritingLevel = "A1" | "A2" | "B1" | "B2" | "C1";
 export type WritingTask = {
@@ -162,6 +163,7 @@ export const WRITING: WritingTask[] = [
   { id: "a2-jahreszeit", level: "A2", emoji: "🍂", title: "Tu estación favorita", genre: "Texto breve", register: "neutral",
     prompt: "Describí tu estación favorita: cómo es el clima, qué paisaje ves, qué ropa usás y qué hacés.",
     points: ["estación", "clima o temperatura", "ropa", "una actividad", "por qué te gusta"], minWords: 50, maxWords: 110, tip: "Meine Lieblingsjahreszeit ist … Dann sind es … Grad. Ich ziehe … an und gehe …" },
+  ...WRITING_A2B,
   ...WRITING_B,
   ...WRITING_C, ...WRITING_C2,
 ];
