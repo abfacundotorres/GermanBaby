@@ -118,3 +118,27 @@ export function alignWords(reference: string, heard: string): WordAlign[] {
   }
   return out.reverse();
 }
+
+export type BasicWord = { word: string; score: number; errorType: string; phonemes: { phoneme: string; score: number }[] };
+
+/**
+ * Puntaje básico sin Azure: compara palabra por palabra lo que reconoció el navegador con la frase de referencia.
+ * No mide fonemas ni fluidez. Sin referencia (charla libre) solo devuelve las palabras escuchadas.
+ */
+export function basicAssessment(reference: string, heard: string) {
+  if (!reference.trim()) {
+    const words: BasicWord[] = heard.split(/\s+/).filter(Boolean).map((word) => ({ word, score: 100, errorType: "None", phonemes: [] }));
+    return { pronScore: 0, accuracy: 0, completeness: 100, words };
+  }
+  const al = alignWords(reference, heard);
+  const words: BasicWord[] = [];
+  let same = 0, said = 0;
+  for (const a of al) {
+    if (a.kind === "same") { same++; said++; words.push({ word: a.ref!, score: 100, errorType: "None", phonemes: [] }); }
+    else if (a.kind === "diff") { said++; words.push({ word: a.ref!, score: 35, errorType: "Mispronunciation", phonemes: [] }); }
+    else if (a.kind === "missing") words.push({ word: a.ref!, score: 0, errorType: "Omission", phonemes: [] });
+  }
+  const n = Math.max(words.length, 1);
+  const accuracy = Math.round((100 * same) / n);
+  return { pronScore: accuracy, accuracy, completeness: Math.round((100 * said) / n), words };
+}

@@ -6,7 +6,7 @@ import {
   resetProgress, setSetting, useHydrated, useProgress, xpForLevel,
 } from "@/lib/progress";
 import { speak } from "@/lib/speech";
-import { AZURE_FREE, azureCost } from "@/lib/pricing";
+import { AZURE_FREE, azureCost, azureQuotaReached } from "@/lib/pricing";
 import { syncNow, useSyncStatus } from "@/lib/sync";
 import { sfx } from "@/lib/sfx";
 import Link from "next/link";
@@ -257,6 +257,12 @@ export default function Perfil() {
                 );
               })}
               <div className="small"><b>Azure Speech</b> (gratis hasta su cuota mensual):</div>
+              {(azureQuotaReached(p.meter).tts || azureQuotaReached(p.meter).stt) && (
+                <div className="notice small">
+                  Llegaste a la cuota gratuita de Azure de este mes ({[azureQuotaReached(p.meter).tts && "voz", azureQuotaReached(p.meter).stt && "micrófono"].filter(Boolean).join(" y ")}).
+                  La app dejó de llamarlo para no generar cargos: la voz y el micrófono usan el navegador (sin puntaje por fonema) hasta el mes que viene.
+                </div>
+              )}
               <div className="row small" style={{ alignItems: "flex-start" }}>
                 <span style={{ flex: 1 }}>🔊 Voz: cuando el burrito te habla<div className="muted">{p.meter.ttsPlays} {p.meter.ttsPlays === 1 ? "reproducción" : "reproducciones"} · {p.meter.ttsChars.toLocaleString("es-AR")} de {AZURE_FREE.ttsChars.toLocaleString("es-AR")} caracteres gratis ({pct(p.meter.ttsChars, AZURE_FREE.ttsChars)})</div></span>
                 <b>{usd(az.tts)}</b>

@@ -53,6 +53,7 @@ Entrá a *Perfil → Probar el micrófono*: revisa paso a paso qué falla y te d
 ### Importante
 - **Sin `ACCESS_CODE`, la publicada rechaza todas las llamadas a Claude y Azure** (devuelve un error 503). Es a propósito, para que nadie gaste tu saldo.
 - **Sin la nube del paso 4, el progreso vive solo en el navegador del celular.** Si borrás los datos del sitio o abrís la app desde otro navegador, empezás de cero. En *Perfil → Copia de seguridad* podés copiar tu progreso a tus notas y restaurarlo.
+- **Azure no puede cobrarte por sorpresa:** la app estima la cuota gratuita del mes y, al llegar al 97 %, deja de llamar a Azure. La voz usa la del navegador y el micrófono pasa a un modo básico (compara palabras, sin puntaje por fonema). Lo mismo pasa si Azure no responde. Usá el nivel **Gratis (F0)** al crear el recurso Speech: sin cuota restante, rechaza llamadas en vez de cobrar.
 - **Cuidá el gasto de Claude**, que es lo único que cuesta (con Haiku, menos de USD 1 por mes):
   - Cargá saldo prepago y **dejá apagada la recarga automática**: cuando se acaba, la API deja de responder y no te cobra de más.
   - En *Perfil → Uso de IA y gasto* ves cuánto gastaste y elegís un límite diario y un tope mensual. Al llegar a uno, la app sigue funcionando sin IA.

@@ -94,8 +94,8 @@ export default function SprechenPage() {
         <div className="h1">{total === null ? "Tu grabación" : `Resultado: ${total}/20`}</div>
         <div className="card stack" style={{ gap: 6 }}>
           <div className="scores">
-            <div className="score"><b>{speech.fluency}</b><span className="small">Fluidez</span></div>
-            <div className="score"><b>{speech.accuracy}</b><span className="small">Precisión</span></div>
+            {!speech.basic && <div className="score"><b>{speech.fluency}</b><span className="small">Fluidez</span></div>}
+            {!speech.basic && <div className="score"><b>{speech.accuracy}</b><span className="small">Precisión</span></div>}
             <div className="score"><b>{speech.wordsPerMinute}</b><span className="small">palabras/min</span></div>
             <div className="score"><b>{speech.seconds}</b><span className="small">segundos</span></div>
           </div>
@@ -117,7 +117,7 @@ export default function SprechenPage() {
           </>
         )}
         {error && <div className="small" style={{ color: "var(--bad, #c0392b)" }}>⚠️ {error}</div>}
-        <PronunciationReport compact result={{ recognized: speech.transcript, pronScore: speech.pronScore, accuracy: speech.accuracy, fluency: speech.fluency, completeness: 100, words: speech.words, audio: speech.audio }} />
+        <PronunciationReport compact result={{ recognized: speech.transcript, pronScore: speech.pronScore, accuracy: speech.accuracy, fluency: speech.fluency, completeness: 100, words: speech.words, audio: speech.audio, basic: speech.basic }} />
         {phase === "idle" && <button className="btn btn-primary btn-block" onClick={back}>Volver a las consignas</button>}
         {phase === "idle" && <button className="btn btn-block" onClick={() => { setSpeech(null); setRubric(null); setError(""); }}>Grabar de nuevo</button>}
       </main>

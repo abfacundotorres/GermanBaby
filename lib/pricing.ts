@@ -33,3 +33,11 @@ export function azureCost(m: { ttsChars: number; sttSeconds: number }) {
   const tts = (Math.max(0, m.ttsChars - AZURE_FREE.ttsChars) / 1_000_000) * AZURE_LIST_APPROX.ttsPerMillionChars;
   return { stt, tts };
 }
+
+/**
+ * ¿Se acabó la cuota gratuita de Azure este mes? Con un margen del 3 % porque el contador es una estimación
+ * hecha en este dispositivo. Al llegar, la app deja de llamar a Azure (y por lo tanto no puede cobrarte).
+ */
+export function azureQuotaReached(m: { ttsChars: number; sttSeconds: number }) {
+  return { tts: m.ttsChars >= AZURE_FREE.ttsChars * 0.97, stt: m.sttSeconds >= AZURE_FREE.sttSeconds * 0.97 };
+}

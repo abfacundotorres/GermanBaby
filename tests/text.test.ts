@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { compareLocal, normalize, tiles } from "../lib/text.ts";
-import { azureCost, costUsd } from "../lib/pricing.ts";
+import { azureCost, azureQuotaReached, costUsd } from "../lib/pricing.ts";
 
 test("la puntuación y la mayúscula inicial no cuentan", () => {
   assert.equal(compareLocal("hallo, guten Abend!", "Hallo, guten Abend"), "correct");
@@ -87,4 +87,23 @@ test("pcmToWav: cabecera WAV correcta y tamaño de los datos", async () => {
   assert.equal(dv.getUint32(24, true), 16000);
   assert.equal(dv.getUint32(40, true), 4800);
   assert.equal(blob.type, "audio/wav");
+});
+
+test("azureQuotaReached: corta antes de pasar la cuota gratuita", () => {
+  assert.deepEqual(azureQuotaReached({ ttsChars: 100, sttSeconds: 100 }), { tts: false, stt: false });
+  assert.deepEqual(azureQuotaReached({ ttsChars: 490_000, sttSeconds: 100 }), { tts: true, stt: false });
+  assert.deepEqual(azureQuotaReached({ ttsChars: 0, sttSeconds: 5 * 3600 }), { tts: false, stt: true });
+});
+
+test("basicAssessment: puntaje por palabras sin Azure", async () => {
+  const { basicAssessment } = await import("../lib/text.ts");
+  const ok = basicAssessment("Ich heiße Anna", "ich heiße anna");
+  assert.equal(ok.pronScore, 100);
+  const mal = basicAssessment("Ich heiße Anna", "ich heiße");
+  assert.equal(mal.completeness, 67);
+  assert.equal(mal.words.find((w) => w.word === "Anna")?.errorType, "Omission");
+  const dist = basicAssessment("Ich heiße Anna", "ich heiße Hanna");
+  assert.equal(dist.words[2].errorType, "Mispronunciation");
+  const libre = basicAssessment("", "guten Tag");
+  assert.equal(libre.words.length, 2);
 });

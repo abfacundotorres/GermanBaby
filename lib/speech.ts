@@ -7,6 +7,8 @@ import { getProgress, recordStt, recordTts } from "./progress";
 import { startCapture, type CaptureEnd } from "./capture";
 import { pcmToWav } from "./pcm";
 import { clipKey, getClip, putClip } from "./audiocache";
+import { azureQuotaReached } from "./pricing";
+import { basicAssessment } from "./text";
 
 type SDK = typeof import("microsoft-cognitiveservices-speech-sdk");
 
@@ -16,6 +18,60 @@ const loadSdk = () => (sdkPromise ??= import("microsoft-cognitiveservices-speech
 let tokenCache: { token: string; region: string; expires: number } | null = null;
 
 export class SpeechNotConfigured extends Error {}
+
+/** ¿Se acabó este mes la cuota gratuita de Azure (voz y/o micrófono)? Estimado con lo que registró esta app. */
+export const azureQuota = () => azureQuotaReached(getProgress().meter);
+
+// ---------------- Respaldo: reconocimiento del navegador (sin Azure) ----------------
+// Se usa cuando Azure no responde o se acabó su cuota gratuita. Solo da la transcripción: se compara palabra
+// por palabra con la frase (sin fonemas ni fluidez) y el resultado queda marcado como «basic».
+
+type BrowserRecognition = {
+  lang: string; continuous: boolean; interimResults: boolean; maxAlternatives: number;
+  onresult: ((e: { results: ArrayLike<{ isFinal: boolean; 0: { transcript: string } }> }) => void) | null;
+  onerror: ((e: { error: string }) => void) | null;
+  onend: (() => void) | null;
+  start(): void; stop(): void; abort(): void;
+};
+const browserRecognitionCtor = (): (new () => BrowserRecognition) | null => {
+  if (typeof window === "undefined") return null;
+  const w = window as unknown as { SpeechRecognition?: new () => BrowserRecognition; webkitSpeechRecognition?: new () => BrowserRecognition };
+  return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
+};
+export const canBrowserListen = () => browserRecognitionCtor() !== null;
+
+/** Escucha con el reconocimiento del navegador. Termina por silencio, con el botón «listo» o al llegar al tope. */
+function listenBrowser(opts: { maxSeconds: number; continuous: boolean }, hooks: RecordHooks): Promise<{ text: string; seconds: number; ended: CaptureEnd }> {
+  const Ctor = browserRecognitionCtor();
+  if (!Ctor) return Promise.reject(new Error("Este navegador no tiene reconocimiento de voz."));
+  return new Promise((resolve, reject) => {
+    const rec = new Ctor();
+    rec.lang = "de-DE";
+    rec.continuous = opts.continuous;
+    rec.interimResults = false;
+    rec.maxAlternatives = 1;
+    const parts: string[] = [];
+    const t0 = Date.now();
+    let ended: CaptureEnd = "manual";
+    let failed: Error | null = null;
+    const timer = setTimeout(() => { ended = "max"; rec.stop(); }, opts.maxSeconds * 1000);
+    rec.onresult = (e) => {
+      for (let i = 0; i < e.results.length; i++) if (e.results[i].isFinal) parts[i] = e.results[i][0].transcript.trim();
+    };
+    rec.onerror = (e) => {
+      if (e.error === "not-allowed" || e.error === "service-not-allowed") failed = new MicError("denied", "El navegador no dejó usar el micrófono para reconocer voz.");
+      else if (e.error !== "no-speech" && e.error !== "aborted") failed = new Error(`El reconocimiento del navegador falló (${e.error}).`);
+    };
+    rec.onend = () => {
+      clearTimeout(timer);
+      hooks.onProcessing?.();
+      if (failed) reject(failed);
+      else resolve({ text: parts.filter(Boolean).join(" ").trim(), seconds: (Date.now() - t0) / 1000, ended });
+    };
+    hooks.registerFinish?.(() => { try { rec.stop(); } catch { /* ya terminó */ } });
+    try { rec.start(); } catch (e) { clearTimeout(timer); reject(e as Error); }
+  });
+}
 
 type TokenInfo = { token: string; region: string; expires: number };
 let tokenInflight: Promise<TokenInfo> | null = null;
@@ -121,6 +177,7 @@ const RATE = (s: SpeakSpeed) => (s === "fast" ? "+15%" : s ? "-35%" : "-5%");
 
 /** Pide el audio a Azure (sin reproducirlo) y devuelve el MP3. */
 async function synthesize(text: string, voice: string, slow: SpeakSpeed): Promise<Blob> {
+  if (azureQuota().tts) throw new Error("Se acabó la cuota gratuita de voz de Azure este mes."); // speak() cae a la voz del navegador
   const { sdk, cfg } = await speechConfig();
   const synth = new sdk.SpeechSynthesizer(cfg, null as unknown as import("microsoft-cognitiveservices-speech-sdk").AudioConfig);
   const ssml =
@@ -246,6 +303,8 @@ export type PronunciationResult = {
   endReason?: CaptureEnd;
   /** Tu grabación (solo en memoria, no se guarda): para escucharte y comparar. Solo en la grabación rápida. */
   audio?: Blob;
+  /** Puntaje básico sin Azure (solo palabras, sin fonemas ni fluidez): por cuota agotada o porque Azure no respondió. */
+  basic?: "cuota" | "sin-azure";
 };
 
 /** Ganchos de la interfaz durante una grabación. */
@@ -267,14 +326,27 @@ type RawWord = {
  */
 export async function assessPronunciation(referenceText: string, hooks: RecordHooks = {}): Promise<PronunciationResult> {
   // 1) El micrófono se pide ya, dentro del toque; el token y el SDK se cargan en paralelo.
-  const cfgPromise = speechConfig();
-  cfgPromise.catch(() => {});
+  const overQuota = azureQuota().stt;
+  const cfgPromise = overQuota ? null : speechConfig();
+  cfgPromise?.catch(() => {});
   const stream = await getMic();
   const started = Date.now();
   let sent = false;
   let secondsSent: number | null = null; // en modo rápido es exacto: bytes de audio enviados
   try {
-    const { sdk, cfg } = await cfgPromise;
+    let azure: Awaited<ReturnType<typeof speechConfig>> | null = null;
+    if (cfgPromise) {
+      try { azure = await cfgPromise; } catch (e) { if (!canBrowserListen()) throw e; }
+    } else if (!canBrowserListen()) {
+      throw new Error("Se acabó la cuota gratuita del micrófono de Azure este mes y este navegador no tiene reconocimiento propio.");
+    }
+    if (!azure) {
+      stopMic(stream);
+      const r = await listenBrowser({ maxSeconds: 15, continuous: false }, hooks);
+      if (!r.text) throw new Error("No te escuché bien. Acercate al micrófono y probá de nuevo.");
+      return { recognized: r.text, fluency: 0, ...basicAssessment(referenceText, r.text), mode: "compatible", basic: overQuota ? "cuota" : "sin-azure" };
+    }
+    const { sdk, cfg } = azure;
     sent = true;
     if (getProgress().fastMic !== false) {
       try {
@@ -501,8 +573,8 @@ export async function diagnoseMic(report: (steps: DiagStep[]) => void): Promise<
     const r = await assessPronunciation("");
     set(i++, {
       label: "Azure te entiende",
-      ok: true,
-      detail: `Escuchó: «${r.recognized}» · modo ${r.mode === "rapido" ? "rápido" : "compatible"}${r.latencyMs != null ? ` · Azure respondió ${(r.latencyMs / 1000).toFixed(1)} s después de que terminaste` : ""}`,
+      ok: r.basic ? false : true,
+      detail: r.basic ? `Azure no se usó (${r.basic === "cuota" ? "cuota gratuita agotada" : "no respondió"}); el navegador escuchó: «${r.recognized}». Funciona en modo básico, sin puntaje por fonema.` : `Escuchó: «${r.recognized}» · modo ${r.mode === "rapido" ? "rápido" : "compatible"}${r.latencyMs != null ? ` · Azure respondió ${(r.latencyMs / 1000).toFixed(1)} s después de que terminaste` : ""}`,
     });
   } catch (e) {
     set(i++, { label: "Azure te entiende", ok: false, detail: (e as Error).message });
@@ -523,6 +595,7 @@ export type SpeechResult = {
   words: WordScore[];
   endReason: CaptureEnd;
   audio?: Blob; // tu grabación, solo en memoria
+  basic?: "cuota" | "sin-azure"; // sin Azure: solo transcripción (sin fonemas ni fluidez)
 };
 
 /**
@@ -530,13 +603,30 @@ export type SpeechResult = {
  * Se corta con el botón «listo», con un silencio largo o al llegar al tope.
  */
 export async function assessSpeech(maxSeconds: number, hooks: RecordHooks = {}): Promise<SpeechResult> {
-  const cfgPromise = speechConfig();
-  cfgPromise.catch(() => {});
+  const overQuota = azureQuota().stt;
+  const cfgPromise = overQuota ? null : speechConfig();
+  cfgPromise?.catch(() => {});
   const stream = await getMic();
   let secondsSent = 0;
   let sent = false;
   try {
-    const { sdk, cfg } = await cfgPromise;
+    let azure: Awaited<ReturnType<typeof speechConfig>> | null = null;
+    if (cfgPromise) {
+      try { azure = await cfgPromise; } catch (e) { if (!canBrowserListen()) throw e; }
+    } else if (!canBrowserListen()) {
+      throw new Error("Se acabó la cuota gratuita del micrófono de Azure este mes y este navegador no tiene reconocimiento propio.");
+    }
+    if (!azure) {
+      stopMic(stream);
+      const r = await listenBrowser({ maxSeconds, continuous: true }, hooks);
+      if (!r.text) throw new Error("No te escuché bien. Acercate al micrófono y probá de nuevo.");
+      const n = r.text.split(/\s+/).length;
+      return {
+        transcript: r.text, seconds: Math.round(r.seconds), wordsPerMinute: r.seconds > 0 ? Math.round((n / r.seconds) * 60) : 0,
+        accuracy: 0, fluency: 0, pronScore: 0, words: [], endReason: r.ended, basic: overQuota ? "cuota" : "sin-azure",
+      };
+    }
+    const { sdk, cfg } = azure;
     sent = true;
     const push = sdk.AudioInputStream.createPushStream(sdk.AudioStreamFormat.getWaveFormatPCM(16000, 16, 1));
     const recognizer = new sdk.SpeechRecognizer(cfg, sdk.AudioConfig.fromStreamInput(push));

@@ -126,7 +126,11 @@ export function ExamRunner({ exam, onExit }: { exam: Exam; onExit: () => void })
     const wp = writing ? (writing.verdict === "correct" && writing.usedFocus ? 100 : writing.verdict === "incorrect" ? 40 : 75) : null;
     // Oral: 70 % contenido (rúbrica sobre 20) y 30 % voz (promedio de fluidez y precisión de Azure).
     const sp = speech && rubric
-      ? Math.round(0.7 * ((rubric.task.score + rubric.structure.score + rubric.vocab.score + rubric.grammar.score) / 20) * 100 + 0.3 * ((speech.fluency + speech.accuracy) / 2))
+      ? (() => {
+          const content = ((rubric.task.score + rubric.structure.score + rubric.vocab.score + rubric.grammar.score) / 20) * 100;
+          // Sin Azure no hay medida de voz: la nota oral es solo el contenido.
+          return Math.round(speech.basic ? content : 0.7 * content + 0.3 * ((speech.fluency + speech.accuracy) / 2));
+        })()
       : null;
     const parts = [lp, hp, ...(wp !== null ? [wp] : []), ...(sp !== null ? [sp] : [])];
     const total = Math.round(parts.reduce((a, b) => a + b, 0) / parts.length);

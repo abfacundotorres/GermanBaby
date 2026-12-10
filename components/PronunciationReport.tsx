@@ -54,11 +54,17 @@ export function PronunciationReport({ result, compact = false, reference }: { re
 
   return (
     <div className="card stack" style={{ textAlign: "left", gap: 10 }}>
+      {result.basic && (
+        <div className="notice small">
+          {result.basic === "cuota" ? "Se acabó la cuota gratuita de Azure de este mes" : "Azure no respondió"}: te escuchó el navegador.
+          Solo comparo palabras (sin fonemas ni fluidez), así que el puntaje es aproximado.
+        </div>
+      )}
       {!compact && (
         <div className="scores">
           <div className="score"><b>{result.pronScore}</b><span className="small">Total</span></div>
-          <div className="score"><b>{result.accuracy}</b><span className="small">Precisión</span></div>
-          <div className="score"><b>{result.fluency}</b><span className="small">Fluidez</span></div>
+          {!result.basic && <div className="score"><b>{result.accuracy}</b><span className="small">Precisión</span></div>}
+          {!result.basic && <div className="score"><b>{result.fluency}</b><span className="small">Fluidez</span></div>}
           <div className="score"><b>{result.completeness}</b><span className="small">Completitud</span></div>
         </div>
       )}
