@@ -4,6 +4,7 @@
 import type { ListenQuestion } from "../curriculum.ts";
 import { EXAMS_A1B } from "./exams-a1b.ts";
 import { EXAMS_A2B } from "./exams-a2b.ts";
+import { EXAMS_BX } from "./exams-b2extra.ts";
 import { EXAMS_A2X } from "./exams-a2x.ts";
 import { EXAMS_B } from "./exams-b.ts";
 import { EXAMS_C } from "./exams-c.ts";
@@ -1070,6 +1071,7 @@ export const EXAMS: Exam[] = [
   ...EXAMS_A2X,
   ...EXAMS_A1B,
   ...EXAMS_A2B,
+  ...EXAMS_BX,
   ...EXAMS_B,
   ...EXAMS_C,
 ];
