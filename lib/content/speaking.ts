@@ -2,6 +2,7 @@
 // con la misma rúbrica que la escritura (/api/rubric), más fluidez y pronunciación medidas por Azure.
 
 import { SPEAKING_B } from "./production-b.ts";
+import { SPEAKING_BX } from "./production-bx.ts";
 import { SPEAKING_C, SPEAKING_C2 } from "./production-c.ts";
 import { SPEAKING_A2B } from "./production-a2.ts";
 
@@ -133,6 +134,7 @@ export const SPEAKING: SpeakingTask[] = [
     prompt: "Contá qué hiciste anteayer, qué hacés hoy y qué vas a hacer pasado mañana, con palabras como zum Glück, leider o endlich.",
     points: ["una actividad de anteayer", "una de hoy", "una de pasado mañana", "una expresión de opinión (zum Glück, leider…)"], minSeconds: 30, maxSeconds: 80, tip: "Vorgestern war ich … Heute … Übermorgen fahre ich …" },
   ...SPEAKING_A2B,
+  ...SPEAKING_BX,
   ...SPEAKING_B,
   ...SPEAKING_C, ...SPEAKING_C2,
 ];

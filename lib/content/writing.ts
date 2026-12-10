@@ -2,6 +2,7 @@
 // La corrección (/api/rubric) puntúa cuatro criterios de 0 a 5. Para sumar una consigna, agregá una entrada.
 
 import { WRITING_B } from "./production-b.ts";
+import { WRITING_BX } from "./production-bx.ts";
 import { WRITING_C, WRITING_C2 } from "./production-c.ts";
 import { WRITING_A2B } from "./production-a2.ts";
 
@@ -164,6 +165,7 @@ export const WRITING: WritingTask[] = [
     prompt: "Describí tu estación favorita: cómo es el clima, qué paisaje ves, qué ropa usás y qué hacés.",
     points: ["estación", "clima o temperatura", "ropa", "una actividad", "por qué te gusta"], minWords: 50, maxWords: 110, tip: "Meine Lieblingsjahreszeit ist … Dann sind es … Grad. Ich ziehe … an und gehe …" },
   ...WRITING_A2B,
+  ...WRITING_BX,
   ...WRITING_B,
   ...WRITING_C, ...WRITING_C2,
 ];
