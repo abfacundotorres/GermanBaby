@@ -3,6 +3,7 @@
 
 import { WRITING_B } from "./production-b.ts";
 import { WRITING_BX } from "./production-bx.ts";
+import { WRITING_CX } from "./production-cx.ts";
 import { WRITING_C, WRITING_C2 } from "./production-c.ts";
 import { WRITING_A2B } from "./production-a2.ts";
 
@@ -166,6 +167,7 @@ export const WRITING: WritingTask[] = [
     points: ["estación", "clima o temperatura", "ropa", "una actividad", "por qué te gusta"], minWords: 50, maxWords: 110, tip: "Meine Lieblingsjahreszeit ist … Dann sind es … Grad. Ich ziehe … an und gehe …" },
   ...WRITING_A2B,
   ...WRITING_BX,
+  ...WRITING_CX,
   ...WRITING_B,
   ...WRITING_C, ...WRITING_C2,
 ];

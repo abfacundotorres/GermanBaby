@@ -5,6 +5,7 @@ import type { Dialogue, DialogueLine, ListenQuestion, Speaker } from "../curricu
 import { LISTENING_A1B, LISTENING_C } from "./c1-extra.ts";
 import { LISTENING_A2B } from "./a2-listening.ts";
 import { LISTENING_BX } from "./b-listening.ts";
+import { LISTENING_CX } from "./c-listening.ts";
 
 export type ListenLevel = "A1" | "A2" | "B1" | "B2" | "C1";
 export type ListenKind = "monolog" | "dreier";
@@ -1075,5 +1076,6 @@ export const LISTENING: ListenPiece[] = [
   ...LISTENING_A1B,
   ...LISTENING_A2B,
   ...LISTENING_BX,
+  ...LISTENING_CX,
   ...LISTENING_C,
 ];
