@@ -117,10 +117,13 @@ Meta: pasar de ~19 h a ~40 h de primera pasada, para que terminar A1 equivalga a
 
 ## Vida en Alemania, vocabulario para hispanohablantes y alemán real (B1–B2)
 
-Paquetes en `lib/content/leben-1.ts` … `leben-4.ts` (cada uno exporta un `Pack`; `leben.ts` los une y `curriculum.ts` los conecta; helpers en `leben-kit.ts`; glosas en `lib/gloss-leben.ts`). Cada unidad trae sus lecciones base y las cuatro bonus (`lesen`, `practica`, `escucha-larga`, `wortschatz`) más una consigna de escritura libre.
+Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack`; `leben.ts` los une y `curriculum.ts` los conecta; helpers en `leben-kit.ts`; glosas en `lib/gloss-leben.ts`). Cada unidad trae sus lecciones base y las cuatro bonus (`lesen`, `practica`, `escucha-larga`, `wortschatz`) más una consigna de escritura libre.
 
 - **Vida en Alemania (B1):** trámites (`behoerden`), alquiler (`wohnen-de`), salud (`gesundheit-de`), banco y correo (`bank-post`), transporte (`verkehr-de`), escuela (`kita-schule`), barrio (`nachbarschaft`).
 - **Vocabulario para hispanohablantes:** género y plural por terminaciones (`genus`) y falsos amigos (`falsche-freunde`), ambos B1; combinaciones fijas verbo+sustantivo (`kollokationen`) y verbos con preposición, parte 2 (`verben-praep2`), ambos B2.
 - **Alemán real (B2):** lengua coloquial y partículas (`umgangssprache`) y variantes de Alemania, Austria y Suiza (`regionen`).
+
+- **Gramática B2 que faltaba (`leben-5.ts`):** conectores dobles (`zweiteilig`), pasiva de estado y con modales (`zustandspassiv`), Konjunktiv II del pasado (`konj2-vergangenheit`) y los usos de «lassen» (`lassen-plus`).
+- **Cultura y actualidad (`leben-6.ts`, B2):** historia desde 1945 (`geschichte-de`), sostenibilidad (`nachhaltig-de`), mundo laboral (`arbeit-de`), medios y desinformación (`desinformation`), política y Europa (`politik-de`).
 
 Para sumar otro paquete: crear `leben-N.ts` que exporte `PACK_LEBEN_N` y agregarlo a `PACKS` en `leben.ts`. Los contenidos solo los revisé yo y los tests; no hubo revisión de un hablante nativo.
