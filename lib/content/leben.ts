@@ -1,0 +1,29 @@
+// «Alemán para vivir en Alemania», vocabulario para hispanohablantes y alemán coloquial:
+// unidades nuevas (B1 y B2) con su lectura, práctica, escucha larga, vocabulario temático y producción libre.
+// Cada archivo parcial exporta los mismos seis grupos; acá se juntan.
+
+import type { Unit, Lesson } from "../curriculum.ts";
+import type { FreePrompt } from "./free-prompts.ts";
+
+export type Pack = {
+  units: Unit[];
+  readings: Record<string, Lesson>;
+  practice: Record<string, Lesson>;
+  long: Record<string, Lesson>;
+  thematic: Record<string, Lesson>;
+  free: Record<string, FreePrompt>;
+};
+
+import { PACK_LEBEN_1 } from "./leben-1.ts";
+
+const PACKS: Pack[] = [PACK_LEBEN_1];
+
+const merge = <T>(k: (p: Pack) => Record<string, T>): Record<string, T> => Object.assign({}, ...PACKS.map(k));
+
+export const UNITS_LEBEN_B1: Unit[] = PACKS.flatMap((p) => p.units).filter((u) => u.level === "B1");
+export const UNITS_LEBEN_B2: Unit[] = PACKS.flatMap((p) => p.units).filter((u) => u.level === "B2");
+export const READINGS_LEBEN = merge((p) => p.readings);
+export const PRACTICE_LEBEN = merge((p) => p.practice);
+export const LONG_LEBEN = merge((p) => p.long);
+export const THEMATIC_LEBEN = merge((p) => p.thematic);
+export const FREE_PROMPTS_LEBEN = merge((p) => p.free);
