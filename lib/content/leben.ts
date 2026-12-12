@@ -16,8 +16,9 @@ export type Pack = {
 
 import { PACK_LEBEN_1 } from "./leben-1.ts";
 import { PACK_LEBEN_2 } from "./leben-2.ts";
+import { PACK_LEBEN_3 } from "./leben-3.ts";
 
-const PACKS: Pack[] = [PACK_LEBEN_1, PACK_LEBEN_2];
+const PACKS: Pack[] = [PACK_LEBEN_1, PACK_LEBEN_2, PACK_LEBEN_3];
 
 const merge = <T>(k: (p: Pack) => Record<string, T>): Record<string, T> => Object.assign({}, ...PACKS.map(k));
 
