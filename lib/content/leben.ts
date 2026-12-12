@@ -18,8 +18,9 @@ import { PACK_LEBEN_1 } from "./leben-1.ts";
 import { PACK_LEBEN_2 } from "./leben-2.ts";
 import { PACK_LEBEN_3 } from "./leben-3.ts";
 import { PACK_LEBEN_4 } from "./leben-4.ts";
+import { PACK_LEBEN_5 } from "./leben-5.ts";
 
-const PACKS: Pack[] = [PACK_LEBEN_1, PACK_LEBEN_2, PACK_LEBEN_3, PACK_LEBEN_4];
+const PACKS: Pack[] = [PACK_LEBEN_1, PACK_LEBEN_2, PACK_LEBEN_3, PACK_LEBEN_4, PACK_LEBEN_5];
 
 const merge = <T>(k: (p: Pack) => Record<string, T>): Record<string, T> => Object.assign({}, ...PACKS.map(k));
 
