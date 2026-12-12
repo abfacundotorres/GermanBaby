@@ -182,3 +182,5 @@ velo
 zmittag
 znüni
 asphaltiert
+brexit
+schengener
