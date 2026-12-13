@@ -76,7 +76,7 @@ import { PRACTICE2_A2 } from "./content/a2-boost.ts";
 import { PRACTICE2_A2B } from "./content/a2-boost2.ts";
 import { PRACTICE2_B } from "./content/b-boost.ts";
 import { PRACTICE2_C } from "./content/c-boost.ts";
-import { UNITS_LEBEN_B1, UNITS_LEBEN_B2, READINGS_LEBEN, PRACTICE_LEBEN, LONG_LEBEN, THEMATIC_LEBEN } from "./content/leben.ts";
+import { UNITS_LEBEN_B1, UNITS_LEBEN_B2, UNITS_LEBEN_C1, READINGS_LEBEN, PRACTICE_LEBEN, LONG_LEBEN, THEMATIC_LEBEN } from "./content/leben.ts";
 import { PRACTICE_A1_EXTRA } from "./content/a1-boost2.ts";
 import { LONG_LISTENINGS } from "./content/long-listening.ts";
 import { LONG_LISTENINGS_A2 } from "./content/long-listening-a2.ts";
@@ -401,10 +401,10 @@ const UNITS_A1_PART1: Unit[] = [
 ];
 
 // C1 va de lo más cercano a B2 a lo más abstracto: primero el puente, después lo que extiende lo ya visto.
-const C1_ORDER = ["bruecke-c1", "akademisch", "konzessiv", "irrealis", "relativ-plus", "wortbildung", "funktionsverben", "vermutung", "redewendungen-c1", "diskussion-c1", "textanalyse", "medien-c1", "technik-c1", "pruefung-c1"];
+const C1_ORDER = ["bruecke-c1", "akademisch", "konzessiv", "irrealis", "relativ-plus", "wortbildung", "funktionsverben", "vermutung", "redewendungen-c1", "diskussion-c1", "textanalyse", "medien-c1", "technik-c1", "literatur-c1", "forschung-c1", "finanzen-c1", "ethik-c1", "pruefung-c1"];
 const orderC1 = (units: Unit[]) => [...units].sort((a, b) => C1_ORDER.indexOf(a.id) - C1_ORDER.indexOf(b.id));
 
-const UNITS_ALL: Unit[] = [...UNITS_A1_PART1, ...UNITS_A1_PART2, ...UNITS_A1_PART3, ...UNITS_A1_PART4, ...UNITS_A1_PART5, ...UNITS_A1_PART7, ...UNITS_A1_PART8, ...UNITS_A1_PART9, ...UNITS_A1_PART6, ...UNITS_A2_PART1, ...UNITS_A2_PART2, ...UNITS_A2_PART3, ...UNITS_A2_PART4, ...UNITS_A2_PART5.filter((u) => u.id !== "pruefung-a2"), ...UNITS_A2_PART6, ...UNITS_A2_PART7, ...UNITS_A2_PART8, ...UNITS_A2_PART5.filter((u) => u.id === "pruefung-a2"), ...UNITS_AUSSPRACHE_2, ...UNITS_B1_PART1, ...UNITS_B1_PART2, ...UNITS_B1_PART3, ...UNITS_B1_PART4.filter((u) => u.id !== "pruefung-b1"), ...UNITS_B1_PART5, ...UNITS_B1_PART6, ...UNITS_B1_PART7, ...UNITS_B1_PART8, ...UNITS_B1_PART9, ...UNITS_LEBEN_B1, ...UNITS_AUSSPRACHE_3, ...UNITS_B1_PART4.filter((u) => u.id === "pruefung-b1"), ...UNITS_B2_PART1, ...UNITS_B2_PART2, ...UNITS_B2_PART3, ...UNITS_B2_PART5, ...UNITS_B2_PART4.filter((u) => u.id !== "pruefung-b2"), ...UNITS_B2_PART6, ...UNITS_B2_PART7, ...UNITS_B2_PART8, ...UNITS_B2_PART9, ...UNITS_B2_PART10, ...UNITS_B2_PART11, ...UNITS_B2_PART12, ...UNITS_B2_PART13, ...UNITS_B2_PART14, ...UNITS_B2_PART15, ...UNITS_LEBEN_B2, ...UNITS_B2_PART4.filter((u) => u.id === "pruefung-b2"), ...orderC1([...UNITS_C1_PART1, ...UNITS_C1_PART2, ...UNITS_C1_PART3, ...UNITS_C1_PART4, ...UNITS_C1_PART5, ...UNITS_C1_PART6])];
+const UNITS_ALL: Unit[] = [...UNITS_A1_PART1, ...UNITS_A1_PART2, ...UNITS_A1_PART3, ...UNITS_A1_PART4, ...UNITS_A1_PART5, ...UNITS_A1_PART7, ...UNITS_A1_PART8, ...UNITS_A1_PART9, ...UNITS_A1_PART6, ...UNITS_A2_PART1, ...UNITS_A2_PART2, ...UNITS_A2_PART3, ...UNITS_A2_PART4, ...UNITS_A2_PART5.filter((u) => u.id !== "pruefung-a2"), ...UNITS_A2_PART6, ...UNITS_A2_PART7, ...UNITS_A2_PART8, ...UNITS_A2_PART5.filter((u) => u.id === "pruefung-a2"), ...UNITS_AUSSPRACHE_2, ...UNITS_B1_PART1, ...UNITS_B1_PART2, ...UNITS_B1_PART3, ...UNITS_B1_PART4.filter((u) => u.id !== "pruefung-b1"), ...UNITS_B1_PART5, ...UNITS_B1_PART6, ...UNITS_B1_PART7, ...UNITS_B1_PART8, ...UNITS_B1_PART9, ...UNITS_LEBEN_B1, ...UNITS_AUSSPRACHE_3, ...UNITS_B1_PART4.filter((u) => u.id === "pruefung-b1"), ...UNITS_B2_PART1, ...UNITS_B2_PART2, ...UNITS_B2_PART3, ...UNITS_B2_PART5, ...UNITS_B2_PART4.filter((u) => u.id !== "pruefung-b2"), ...UNITS_B2_PART6, ...UNITS_B2_PART7, ...UNITS_B2_PART8, ...UNITS_B2_PART9, ...UNITS_B2_PART10, ...UNITS_B2_PART11, ...UNITS_B2_PART12, ...UNITS_B2_PART13, ...UNITS_B2_PART14, ...UNITS_B2_PART15, ...UNITS_LEBEN_B2, ...UNITS_B2_PART4.filter((u) => u.id === "pruefung-b2"), ...orderC1([...UNITS_C1_PART1, ...UNITS_C1_PART2, ...UNITS_C1_PART3, ...UNITS_C1_PART4, ...UNITS_C1_PART5, ...UNITS_C1_PART6, ...UNITS_LEBEN_C1])];
 
 // La unidad de pronunciación va después de «Mi día» (unidad 8), cuando ya hay base de vocabulario.
 const AFTER_UNIT_8 = UNITS_ALL.findIndex((u) => u.id === "alltag") + 1;

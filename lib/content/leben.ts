@@ -20,13 +20,15 @@ import { PACK_LEBEN_3 } from "./leben-3.ts";
 import { PACK_LEBEN_4 } from "./leben-4.ts";
 import { PACK_LEBEN_5 } from "./leben-5.ts";
 import { PACK_LEBEN_6 } from "./leben-6.ts";
+import { PACK_LEBEN_7 } from "./leben-7.ts";
 
-const PACKS: Pack[] = [PACK_LEBEN_1, PACK_LEBEN_2, PACK_LEBEN_3, PACK_LEBEN_4, PACK_LEBEN_5, PACK_LEBEN_6];
+const PACKS: Pack[] = [PACK_LEBEN_1, PACK_LEBEN_2, PACK_LEBEN_3, PACK_LEBEN_4, PACK_LEBEN_5, PACK_LEBEN_6, PACK_LEBEN_7];
 
 const merge = <T>(k: (p: Pack) => Record<string, T>): Record<string, T> => Object.assign({}, ...PACKS.map(k));
 
 export const UNITS_LEBEN_B1: Unit[] = PACKS.flatMap((p) => p.units).filter((u) => u.level === "B1");
 export const UNITS_LEBEN_B2: Unit[] = PACKS.flatMap((p) => p.units).filter((u) => u.level === "B2");
+export const UNITS_LEBEN_C1: Unit[] = PACKS.flatMap((p) => p.units).filter((u) => u.level === "C1");
 export const READINGS_LEBEN = merge((p) => p.readings);
 export const PRACTICE_LEBEN = merge((p) => p.practice);
 export const LONG_LEBEN = merge((p) => p.long);
