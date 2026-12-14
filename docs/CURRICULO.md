@@ -126,6 +126,10 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Gramática B2 que faltaba (`leben-5.ts`):** conectores dobles (`zweiteilig`), pasiva de estado y con modales (`zustandspassiv`), Konjunktiv II del pasado (`konj2-vergangenheit`) y los usos de «lassen» (`lassen-plus`).
 - **Cultura y actualidad (`leben-6.ts`, B2):** historia desde 1945 (`geschichte-de`), sostenibilidad (`nachhaltig-de`), mundo laboral (`arbeit-de`), medios y desinformación (`desinformation`), política y Europa (`politik-de`).
 - **Contenido C1 (`leben-7.ts`):** literatura (`literatur-c1`), método científico (`forschung-c1`), economía y finanzas (`finanzen-c1`), ética y filosofía (`ethik-c1`); entran antes del simulacro de C1.
+- **Contenido C1 (`leben-11.ts`):** arte y arquitectura (`kunst-c1`), derecho (`recht-c1`), lengua y sociedad (`sprache-c1`), psicología (`psychologie-c1`).
+- **Contenido C1 (`leben-12.ts`):** clima y energía (`klima-c1`), sociedad y demografía (`gesellschaft-c1`), trabajo moderno (`arbeit-c1`), economía global (`welthandel-c1`).
 - **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
+- **Contenido A2 (`leben-9.ts`):** médico y farmacia (`arzt-phrasen`), trámites, correo y banco (`amt-phrasen`), restaurante (`restaurant-phrasen`), conocer gente y teléfono (`telefon-phrasen`).
+- **Contenido A2 (`leben-10.ts`):** ropa (`kleidung-phrasen`), hotel (`hotel-phrasen`), citas y planes (`verabredung-phrasen`), trabajo (`arbeit-phrasen`).
 
 Para sumar otro paquete: crear `leben-N.ts` que exporte `PACK_LEBEN_N` y agregarlo a `PACKS` en `leben.ts`. Los contenidos solo los revisé yo y los tests; no hubo revisión de un hablante nativo.
