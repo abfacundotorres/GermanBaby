@@ -189,3 +189,5 @@ epik
 konfidenzintervall
 peer
 utilitarismus
+lara
+osterei

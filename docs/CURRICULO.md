@@ -126,5 +126,6 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Gramática B2 que faltaba (`leben-5.ts`):** conectores dobles (`zweiteilig`), pasiva de estado y con modales (`zustandspassiv`), Konjunktiv II del pasado (`konj2-vergangenheit`) y los usos de «lassen» (`lassen-plus`).
 - **Cultura y actualidad (`leben-6.ts`, B2):** historia desde 1945 (`geschichte-de`), sostenibilidad (`nachhaltig-de`), mundo laboral (`arbeit-de`), medios y desinformación (`desinformation`), política y Europa (`politik-de`).
 - **Contenido C1 (`leben-7.ts`):** literatura (`literatur-c1`), método científico (`forschung-c1`), economía y finanzas (`finanzen-c1`), ética y filosofía (`ethik-c1`); entran antes del simulacro de C1.
+- **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
 
 Para sumar otro paquete: crear `leben-N.ts` que exporte `PACK_LEBEN_N` y agregarlo a `PACKS` en `leben.ts`. Los contenidos solo los revisé yo y los tests; no hubo revisión de un hablante nativo.
