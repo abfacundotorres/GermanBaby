@@ -23,8 +23,9 @@ import { PACK_LEBEN_6 } from "./leben-6.ts";
 import { PACK_LEBEN_7 } from "./leben-7.ts";
 import { PACK_LEBEN_8 } from "./leben-8.ts";
 import { PACK_LEBEN_9 } from "./leben-9.ts";
+import { PACK_LEBEN_10 } from "./leben-10.ts";
 
-const PACKS: Pack[] = [PACK_LEBEN_1, PACK_LEBEN_2, PACK_LEBEN_3, PACK_LEBEN_4, PACK_LEBEN_5, PACK_LEBEN_6, PACK_LEBEN_7, PACK_LEBEN_8, PACK_LEBEN_9];
+const PACKS: Pack[] = [PACK_LEBEN_1, PACK_LEBEN_2, PACK_LEBEN_3, PACK_LEBEN_4, PACK_LEBEN_5, PACK_LEBEN_6, PACK_LEBEN_7, PACK_LEBEN_8, PACK_LEBEN_9, PACK_LEBEN_10];
 
 const merge = <T>(k: (p: Pack) => Record<string, T>): Record<string, T> => Object.assign({}, ...PACKS.map(k));
 

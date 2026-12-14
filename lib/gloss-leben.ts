@@ -443,4 +443,9 @@ export const GLOSS_LEBEN: Record<string, string> = {
   rückruf: "devolución de llamada",
   hinterlässt: "deja",
   schmecken: "gustar (sabor)",
+  kabine: "probador",
+  klemmt: "se traba",
+  ärmel: "manga",
+  aufenthalt: "estadía",
+  bericht: "informe",
 };
