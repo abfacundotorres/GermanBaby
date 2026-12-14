@@ -598,4 +598,13 @@ export const GLOSS_LEBEN: Record<string, string> = {
   toller: "genial",
   ski: "esquí",
   rom: "Roma",
+  krankheitstage: "días de enfermedad",
+  fabriken: "fábricas",
+  fahrradverkehrs: "del tránsito de bicicletas",
+  unfällen: "accidentes",
+  buslinie: "línea de colectivo",
+  vorwürfe: "reproches",
+  hausverwalterin: "administradora",
+  aydin: "Aydin",
+  tagsüber: "de día",
 };
