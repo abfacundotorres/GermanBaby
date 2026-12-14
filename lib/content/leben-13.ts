@@ -1,0 +1,523 @@
+// B1: frases para el examen y la vida real (mails, planes, exposiciones, relatos).
+import type { Lesson } from "../curriculum.ts";
+import { reading } from "./readings.ts";
+import { practice, cz as pcz, qz } from "./practice-a2.ts";
+import { listening } from "./long-listening.ts";
+import { thema, w } from "./thematic.ts";
+import { v, cz, ch, tf, lesson, unit } from "./leben-kit.ts";
+import type { Pack } from "./leben.ts";
+
+const U = [
+  unit("email-b1", "Escribir mails y mensajes", "✉️", "B1", "Fórmulas para escribir a amigos y a desconocidos: saludar, pedir, disculparte y despedirte.", [
+    lesson("b1-em-privat", "Mensajes a amigos", "Escribir un mail informal con las fórmulas correctas.", "💌", [
+      v("Liebe Grüße", "saludos cariñosos", "💌", "Liebe Grüße aus Berlin, deine Anna.", "Saludos cariñosos desde Berlín, tu Anna."),
+      v("Ich melde mich bald.", "Te escribo pronto.", "📨", "Ich melde mich bald. Dann erzähle ich mehr.", "Te escribo pronto. Entonces te cuento más."),
+      v("Ich entschuldige mich für die Verspätung.", "Me disculpo por la demora.", "🙏", "Ich entschuldige mich für die Verspätung. Ich hatte viel zu tun.", "Me disculpo por la demora. Tuve mucho que hacer."),
+      v("Ich habe eine Frage zu deinem Vorschlag.", "Tengo una pregunta sobre tu propuesta.", "❓", "Ich habe eine Frage zu deinem Vorschlag. Wann fängt es an?", "Tengo una pregunta sobre tu propuesta. ¿Cuándo empieza?"),
+      v("Bitte antworte mir bald.", "Por favor respondeme pronto.", "⏰", "Bitte antworte mir bald. Ich muss planen.", "Por favor respondeme pronto. Tengo que planificar."),
+      v("Ich würde mich freuen, wenn du kommst.", "Me alegraría que vengas.", "🎉", "Ich würde mich freuen, wenn du kommst. Es gibt Kuchen.", "Me alegraría que vengas. Hay torta."),
+    ], [
+      cz("___ Grüße aus Hamburg, deine Mia.", "Saludos cariñosos desde Hamburgo, tu Mia.", ["Liebe", "Große", "Gute", "Neue"], "Liebe", "Fórmula de despedida informal."),
+      cz("Ich ___ mich bald. Dann erzähle ich mehr.", "Te escribo pronto. Entonces te cuento más.", ["melde", "rufe", "sehe", "gebe"], "melde", "«sich melden»."),
+      cz("Ich entschuldige mich für die ___.", "Me disculpo por la demora.", ["Verspätung", "Einladung", "Antwort", "Frage"], "Verspätung", "Llegar tarde."),
+      cz("Ich würde mich freuen, ___ du kommst.", "Me alegraría que vengas.", ["wenn", "dass", "weil", "ob"], "wenn", "«sich freuen, wenn»."),
+      { kind: "build", es: "Por favor respondeme pronto", answer: "Bitte antworte mir bald", extra: ["antworten", "Ihnen", "gestern"] },
+      { kind: "write", es: "Decí que te alegraría que venga.", references: ["Ich würde mich freuen, wenn du kommst", "Ich würde mich freuen, wenn du kommen würdest"] },
+      { kind: "dictation", de: "Ich melde mich bald", es: "Te escribo pronto" },
+      { kind: "speak", de: "Ich habe eine Frage zu deinem Vorschlag", es: "Tengo una pregunta sobre tu propuesta" },
+    ], "Un mail corto", "Dos amigos se escriben", [
+      ["f", "Anna", "Hallo Tom, ich habe eine Frage zu deinem Vorschlag. Wann fängt die Party an?", "Hola Tom, tengo una pregunta sobre tu propuesta. ¿Cuándo empieza la fiesta?"],
+      ["m", "Tom", "Um acht. Ich würde mich freuen, wenn du kommst.", "A las ocho. Me alegraría que vengas."],
+      ["f", "Anna", "Gern. Ich entschuldige mich für die Verspätung meiner Antwort.", "Con gusto. Me disculpo por la demora de mi respuesta."],
+      ["m", "Tom", "Kein Problem. Liebe Grüße!", "No hay problema. ¡Saludos cariñosos!"],
+    ], [
+      ch("¿Cuándo empieza la fiesta?", ["A las ocho", "A las seis", "A las diez", "A las doce"], "«Um acht»"),
+      ch("¿De qué se disculpa Anna?", ["De la demora de su respuesta", "De no ir", "De llegar tarde a la fiesta", "De nada"], "«Verspätung meiner Antwort»"),
+      tf("Tom no quiere que Anna venga.", false, "«Ich würde mich freuen»"),
+    ], ["En un mail informal basta con empezar con «Hallo» o «Liebe(r)» y terminar con «Liebe Grüße»."], []),
+    lesson("b1-em-formell", "Mensajes formales", "Escribir a una empresa o a un propietario.", "📄", [
+      v("Ich schreibe Ihnen wegen der Wohnung.", "Le escribo por el departamento.", "🏠", "Ich schreibe Ihnen wegen der Wohnung in der Hauptstraße.", "Le escribo por el departamento de la calle Principal."),
+      v("Vielen Dank im Voraus.", "Muchas gracias de antemano.", "🙏", "Vielen Dank im Voraus. Ich warte auf Ihre Antwort.", "Muchas gracias de antemano. Espero su respuesta."),
+      v("Ich beziehe mich auf Ihre Anzeige.", "Me refiero a su aviso.", "📰", "Ich beziehe mich auf Ihre Anzeige vom Montag.", "Me refiero a su aviso del lunes."),
+      v("Ich würde mich freuen, wenn Sie antworten.", "Me alegraría que usted responda.", "📬", "Ich würde mich freuen, wenn Sie antworten. Es ist dringend.", "Me alegraría que usted responda. Es urgente."),
+      v("Ich bitte Sie um einen Termin.", "Le pido un turno.", "📅", "Ich bitte Sie um einen Termin nächste Woche.", "Le pido un turno la semana próxima."),
+      v("Ich bedanke mich für Ihre Hilfe.", "Le agradezco su ayuda.", "🤝", "Ich bedanke mich für Ihre Hilfe. Das war sehr nett.", "Le agradezco su ayuda. Eso fue muy amable."),
+    ], [
+      cz("Ich schreibe Ihnen ___ der Wohnung.", "Le escribo por el departamento.", ["wegen", "für", "mit", "bei"], "wegen", "«wegen» + genitivo/dativo."),
+      cz("Vielen Dank im ___.", "Muchas gracias de antemano.", ["Voraus", "Haus", "Raum", "Jahr"], "Voraus", "Fórmula fija."),
+      cz("Ich ___ mich auf Ihre Anzeige.", "Me refiero a su aviso.", ["beziehe", "freue", "bitte", "melde"], "beziehe", "«sich beziehen auf»."),
+      cz("Ich ___ Sie um einen Termin.", "Le pido un turno.", ["bitte", "danke", "sehe", "höre"], "bitte", "«bitten um»."),
+      { kind: "build", es: "Le escribo por el departamento", answer: "Ich schreibe Ihnen wegen der Wohnung", extra: ["Dir", "schreibst", "wegen"].filter((x) => x !== "wegen").concat(["Haus"]) },
+      { kind: "write", es: "Decí que te referís a su aviso.", references: ["Ich beziehe mich auf Ihre Anzeige", "Ich beziehe mich auf Ihre Anzeige vom Montag"] },
+      { kind: "dictation", de: "Vielen Dank im Voraus", es: "Muchas gracias de antemano" },
+      { kind: "speak", de: "Ich bitte Sie um einen Termin", es: "Le pido un turno" },
+    ], "Un mail formal", "Una persona escribe a una administración", [
+      ["m", "Herr Said", "Ich schreibe Ihnen wegen der Wohnung. Ich beziehe mich auf Ihre Anzeige.", "Le escribo por el departamento. Me refiero a su aviso."],
+      ["f", "Frau Keller", "Vielen Dank. Möchten Sie die Wohnung besichtigen?", "Muchas gracias. ¿Quiere ver el departamento?"],
+      ["m", "Herr Said", "Ja. Ich bitte Sie um einen Termin. Vielen Dank im Voraus.", "Sí. Le pido un turno. Muchas gracias de antemano."],
+      ["f", "Frau Keller", "Gern. Kommen Sie am Freitag um zehn.", "Con gusto. Venga el viernes a las diez."],
+    ], [
+      ch("¿Por qué escribe el señor?", ["Por un departamento", "Por un trabajo", "Por un curso", "Por un auto"], "«wegen der Wohnung»"),
+      ch("¿Qué pide?", ["Un turno", "Dinero", "Un descuento", "Un plano"], "«um einen Termin»"),
+      tf("El turno es el sábado.", false, "«am Freitag um zehn»"),
+    ], ["En mails formales se usa «Sie» y se cierra con «Mit freundlichen Grüßen»."], []),
+  ], "Sos un/a empleado/a de una administración alemana. Tratás de usted al usuario. Le pedís que redacte un mail breve y formal (motivo, pedido, agradecimiento) y le corregís con paciencia.", "Guten Tag! Schreiben Sie mir bitte kurz, worum es geht und was Sie brauchen.", "¡Buen día! Escríbame brevemente de qué se trata y qué necesita."),
+
+  unit("planen-b1", "Planear y ponerse de acuerdo", "🗓️", "B1", "Proponer, aceptar, rechazar y repartir tareas en una conversación de planificación.", [
+    lesson("b1-pl-vorschlag", "Proponer y reaccionar", "Hacer propuestas y responderlas.", "💡", [
+      v("Wie wäre es, wenn wir ins Kino gehen?", "¿Qué tal si vamos al cine?", "🎬", "Wie wäre es, wenn wir ins Kino gehen? Heute läuft ein neuer Film.", "¿Qué tal si vamos al cine? Hoy pasan una película nueva."),
+      v("Ich schlage vor, dass wir früher anfangen.", "Propongo que empecemos más temprano.", "💡", "Ich schlage vor, dass wir früher anfangen. Dann sind wir schneller fertig.", "Propongo que empecemos más temprano. Así terminamos antes."),
+      v("Das finde ich eine gute Idee.", "Me parece una buena idea.", "👍", "Das finde ich eine gute Idee. Machen wir das!", "Me parece una buena idea. ¡Hagámoslo!"),
+      v("Das passt mir nicht so gut.", "Eso no me viene tan bien.", "🙅", "Das passt mir nicht so gut. Ich habe am Samstag Training.", "Eso no me viene tan bien. El sábado tengo entrenamiento."),
+      v("Hast du einen anderen Vorschlag?", "¿Tenés otra propuesta?", "🤔", "Hast du einen anderen Vorschlag? Ich bin offen.", "¿Tenés otra propuesta? Estoy abierto."),
+      v("Lass uns das morgen besprechen.", "Hablemos de eso mañana.", "🗣️", "Lass uns das morgen besprechen. Heute bin ich müde.", "Hablemos de eso mañana. Hoy estoy cansado."),
+    ], [
+      cz("___ wäre es, wenn wir ins Kino gehen?", "¿Qué tal si vamos al cine?", ["Wie", "Was", "Wo", "Wer"], "Wie", "«Wie wäre es, wenn…»."),
+      cz("Ich schlage ___, dass wir früher anfangen.", "Propongo que empecemos más temprano.", ["vor", "an", "auf", "mit"], "vor", "«vorschlagen» separable."),
+      cz("Das finde ich eine gute ___.", "Me parece una buena idea.", ["Idee", "Frage", "Zeit", "Seite"], "Idee", "Opinión positiva."),
+      cz("Das ___ mir nicht so gut.", "Eso no me viene tan bien.", ["passt", "gefällt", "macht", "geht"], "passt", "«passen»."),
+      { kind: "build", es: "¿Tenés otra propuesta?", answer: "Hast du einen anderen Vorschlag", extra: ["Haben", "andere", "besprechen"] },
+      { kind: "write", es: "Proponé ir al cine.", references: ["Wie wäre es, wenn wir ins Kino gehen", "Wie wäre es, wenn wir ins Kino gehen?"] },
+      { kind: "dictation", de: "Ich schlage vor, dass wir früher anfangen", es: "Propongo que empecemos más temprano" },
+      { kind: "speak", de: "Das passt mir nicht so gut", es: "Eso no me viene tan bien" },
+    ], "Un plan para el sábado", "Dos amigos organizan", [
+      ["f", "Eva", "Wie wäre es, wenn wir ins Kino gehen?", "¿Qué tal si vamos al cine?"],
+      ["m", "Jan", "Das passt mir nicht so gut. Am Samstag habe ich Training.", "Eso no me viene tan bien. El sábado tengo entrenamiento."],
+      ["f", "Eva", "Hast du einen anderen Vorschlag?", "¿Tenés otra propuesta?"],
+      ["m", "Jan", "Ich schlage vor, dass wir am Sonntag gehen.", "Propongo que vayamos el domingo."],
+    ], [
+      ch("¿Qué propone Eva?", ["Ir al cine", "Ir a nadar", "Ir de compras", "Cenar"], "«ins Kino»"),
+      ch("¿Por qué no le viene bien a Jan el sábado?", ["Tiene entrenamiento", "Tiene trabajo", "Está de viaje", "Está enfermo"], "«Training»"),
+      tf("Jan propone el domingo.", true, "«am Sonntag»"),
+    ], ["En el examen oral de B1 se espera que propongas, reacciones y acuerdes con frases así."], []),
+    lesson("b1-pl-aufgaben", "Repartir tareas", "Organizar quién hace qué y cuándo.", "📋", [
+      v("Wer kümmert sich um die Getränke?", "¿Quién se ocupa de las bebidas?", "🥤", "Wer kümmert sich um die Getränke? Ich habe keine Zeit.", "¿Quién se ocupa de las bebidas? Yo no tengo tiempo."),
+      v("Ich übernehme das.", "Yo me encargo de eso.", "✅", "Ich übernehme das. Kein Problem.", "Yo me encargo de eso. No hay problema."),
+      v("Wir sollten rechtzeitig buchen.", "Deberíamos reservar con tiempo.", "⏰", "Wir sollten rechtzeitig buchen. Sonst ist alles voll.", "Deberíamos reservar con tiempo. Si no, todo se llena."),
+      v("Dann machen wir es so.", "Entonces lo hacemos así.", "🤝", "Dann machen wir es so. Alle sind einverstanden.", "Entonces lo hacemos así. Todos están de acuerdo."),
+      v("Bis wann müssen wir das erledigen?", "¿Para cuándo tenemos que resolver eso?", "📆", "Bis wann müssen wir das erledigen? Bis Freitag.", "¿Para cuándo tenemos que resolver eso? Hasta el viernes."),
+      v("Ich bin dafür, dass wir es teilen.", "Estoy a favor de que lo repartamos.", "⚖️", "Ich bin dafür, dass wir es teilen. Das ist fair.", "Estoy a favor de que lo repartamos. Es justo."),
+    ], [
+      cz("Wer ___ sich um die Getränke?", "¿Quién se ocupa de las bebidas?", ["kümmert", "sieht", "macht", "kauft"], "kümmert", "«sich kümmern um»."),
+      cz("Ich ___ das. Kein Problem.", "Yo me encargo de eso. No hay problema.", ["übernehme", "nehme", "gebe", "sehe"], "übernehme", "«übernehmen»."),
+      cz("Wir sollten ___ buchen.", "Deberíamos reservar con tiempo.", ["rechtzeitig", "gestern", "nie", "selten"], "rechtzeitig", "A tiempo."),
+      cz("Bis ___ müssen wir das erledigen?", "¿Para cuándo tenemos que resolver eso?", ["wann", "wer", "wo", "was"], "wann", "«bis wann»."),
+      { kind: "build", es: "Entonces lo hacemos así", answer: "Dann machen wir es so", extra: ["Wenn", "macht", "dort"] },
+      { kind: "write", es: "Decí que te encargás de eso.", references: ["Ich übernehme das", "Das übernehme ich"] },
+      { kind: "dictation", de: "Wir sollten rechtzeitig buchen", es: "Deberíamos reservar con tiempo" },
+      { kind: "speak", de: "Wer kümmert sich um die Getränke", es: "¿Quién se ocupa de las bebidas?" },
+    ], "Antes de una fiesta", "Dos colegas reparten tareas", [
+      ["f", "Frau Lenz", "Wer kümmert sich um die Getränke?", "¿Quién se ocupa de las bebidas?"],
+      ["m", "Herr Brandt", "Ich übernehme das. Und wir sollten rechtzeitig den Saal buchen.", "Yo me encargo de eso. Y deberíamos reservar el salón con tiempo."],
+      ["f", "Frau Lenz", "Bis wann müssen wir das erledigen?", "¿Para cuándo tenemos que resolver eso?"],
+      ["m", "Herr Brandt", "Bis Freitag. Dann machen wir es so.", "Hasta el viernes. Entonces lo hacemos así."],
+    ], [
+      ch("¿Quién se encarga de las bebidas?", ["Herr Brandt", "Frau Lenz", "Nadie", "Un amigo"], "«Ich übernehme das»"),
+      ch("¿Hasta cuándo?", ["Hasta el viernes", "Hasta el lunes", "Hasta mañana", "Hasta el domingo"], "«Bis Freitag»"),
+      tf("Quieren reservar el salón con tiempo.", true, "«rechtzeitig den Saal buchen»"),
+    ], ["Estas frases te sirven en el examen oral de B1, donde se planifica algo en pareja."], []),
+  ], "Sos un/a compañero/a alemán/a que planea algo con el usuario. Tuteás (du). Proponés un plan, preguntás qué opina y repartís tareas con frases cortas.", "Hallo! Wir wollen eine Feier planen. Wie wäre es, wenn wir am Samstag anfangen?", "¡Hola! Queremos planear una fiesta. ¿Qué tal si empezamos el sábado?"),
+
+  unit("vortrag-b1", "Exponer un tema y responder preguntas", "🎤", "B1", "Estructurar una presentación corta y reaccionar a las preguntas del público.", [
+    lesson("b1-vo-aufbau", "Estructura de la exposición", "Abrir, ordenar y cerrar una presentación.", "📊", [
+      v("Ich möchte über das Thema Umwelt sprechen.", "Quisiera hablar sobre el tema del medio ambiente.", "🌱", "Ich möchte über das Thema Umwelt sprechen. Es betrifft uns alle.", "Quisiera hablar sobre el tema del medio ambiente. Nos afecta a todos."),
+      v("Zuerst möchte ich erklären, was das ist.", "Primero quisiera explicar qué es esto.", "1️⃣", "Zuerst möchte ich erklären, was das ist. Dann gebe ich Beispiele.", "Primero quisiera explicar qué es esto. Luego doy ejemplos."),
+      v("Ein wichtiger Punkt ist die Gesundheit.", "Un punto importante es la salud.", "📌", "Ein wichtiger Punkt ist die Gesundheit. Ohne sie geht nichts.", "Un punto importante es la salud. Sin ella no se puede nada."),
+      v("Zum Schluss fasse ich zusammen.", "Al final resumo.", "🏁", "Zum Schluss fasse ich zusammen. Es gibt drei Hauptideen.", "Al final resumo. Hay tres ideas principales."),
+      v("Vielen Dank für Ihre Aufmerksamkeit.", "Muchas gracias por su atención.", "🙏", "Vielen Dank für Ihre Aufmerksamkeit. Gibt es Fragen?", "Muchas gracias por su atención. ¿Hay preguntas?"),
+      v("Gibt es noch Fragen?", "¿Hay más preguntas?", "❓", "Gibt es noch Fragen? Dann antworte ich gern.", "¿Hay más preguntas? Entonces respondo con gusto."),
+    ], [
+      cz("Ich möchte über das ___ Umwelt sprechen.", "Quisiera hablar sobre el tema del medio ambiente.", ["Thema", "Haus", "Jahr", "Buch"], "Thema", "Tema de la charla."),
+      cz("Zuerst möchte ich ___, was das ist.", "Primero quisiera explicar qué es esto.", ["erklären", "essen", "gehen", "laufen"], "erklären", "«erklären»."),
+      cz("Ein wichtiger ___ ist die Gesundheit.", "Un punto importante es la salud.", ["Punkt", "Tag", "Ort", "Raum"], "Punkt", "Punto clave."),
+      cz("Zum ___ fasse ich zusammen.", "Al final resumo.", ["Schluss", "Anfang", "Beispiel", "Glück"], "Schluss", "Cierre."),
+      { kind: "build", es: "Muchas gracias por su atención", answer: "Vielen Dank für Ihre Aufmerksamkeit", extra: ["Danke", "Ihr", "Fragen"] },
+      { kind: "write", es: "Decí que querés hablar sobre el medio ambiente.", references: ["Ich möchte über das Thema Umwelt sprechen", "Ich möchte über Umwelt sprechen"] },
+      { kind: "dictation", de: "Zum Schluss fasse ich zusammen", es: "Al final resumo" },
+      { kind: "speak", de: "Gibt es noch Fragen", es: "¿Hay más preguntas?" },
+    ], "En clase", "Una estudiante presenta", [
+      ["f", "Frau Dietz", "Ich möchte über das Thema Umwelt sprechen. Zuerst möchte ich erklären, was das ist.", "Quisiera hablar sobre el tema del medio ambiente. Primero quisiera explicar qué es esto."],
+      ["m", "Herr Roth", "Sehr interessant. Ein wichtiger Punkt ist doch der Verkehr, oder?", "Muy interesante. Un punto importante es el tránsito, ¿no?"],
+      ["f", "Frau Dietz", "Ja, darüber spreche ich gleich. Zum Schluss fasse ich zusammen.", "Sí, de eso hablo enseguida. Al final resumo."],
+      ["m", "Herr Roth", "Gut. Danach gibt es sicher noch Fragen.", "Bien. Después seguro hay preguntas."],
+    ], [
+      ch("¿Sobre qué tema habla Frau Dietz?", ["El medio ambiente", "La salud", "El trabajo", "La música"], "«Thema Umwelt»"),
+      ch("¿Cuándo resume?", ["Al final", "Al principio", "Nunca", "A la mitad"], "«Zum Schluss»"),
+      tf("Herr Roth cree que el tránsito no es importante.", false, "«ein wichtiger Punkt»"),
+    ], ["Una buena exposición B1 tiene siempre tres partes: introducción, desarrollo y cierre."], []),
+    lesson("b1-vo-fragen", "Responder preguntas", "Reaccionar a preguntas y comentarios.", "🗣️", [
+      v("Das ist eine interessante Frage.", "Es una pregunta interesante.", "🤔", "Das ist eine interessante Frage. Ich überlege kurz.", "Es una pregunta interesante. Lo pienso un momento."),
+      v("Dazu habe ich eine andere Meinung.", "Sobre eso tengo otra opinión.", "💬", "Dazu habe ich eine andere Meinung. Ich sehe das so.", "Sobre eso tengo otra opinión. Yo lo veo así."),
+      v("Das habe ich nicht ganz verstanden.", "No lo entendí del todo.", "🙉", "Das habe ich nicht ganz verstanden. Können Sie es erklären?", "No lo entendí del todo. ¿Puede explicarlo?"),
+      v("Darf ich kurz etwas ergänzen?", "¿Puedo agregar algo brevemente?", "➕", "Darf ich kurz etwas ergänzen? Es gibt noch einen Punkt.", "¿Puedo agregar algo brevemente? Hay todavía un punto."),
+      v("Ich komme gleich darauf zurück.", "Vuelvo a eso enseguida.", "↩️", "Ich komme gleich darauf zurück. Zuerst die andere Frage.", "Vuelvo a eso enseguida. Primero la otra pregunta."),
+      v("Das kann ich leider nicht beantworten.", "Eso lamentablemente no puedo responderlo.", "🙇", "Das kann ich leider nicht beantworten. Ich weiß es nicht.", "Eso lamentablemente no puedo responderlo. No lo sé."),
+    ], [
+      cz("Das ist eine ___ Frage.", "Es una pregunta interesante.", ["interessante", "alte", "kleine", "kalte"], "interessante", "Adjetivo."),
+      cz("Dazu habe ich eine ___ Meinung.", "Sobre eso tengo otra opinión.", ["andere", "alte", "kalte", "neue"], "andere", "Distinta."),
+      cz("Das habe ich nicht ganz ___.", "No lo entendí del todo.", ["verstanden", "gegessen", "gesehen", "gelesen"], "verstanden", "«verstehen»."),
+      cz("Darf ich kurz etwas ___?", "¿Puedo agregar algo brevemente?", ["ergänzen", "essen", "sehen", "kaufen"], "ergänzen", "Añadir."),
+      { kind: "build", es: "Eso lamentablemente no puedo responderlo", answer: "Das kann ich leider nicht beantworten", extra: ["Dazu", "können", "gern"] },
+      { kind: "write", es: "Decí que es una pregunta interesante.", references: ["Das ist eine interessante Frage", "Das ist eine gute Frage"] },
+      { kind: "dictation", de: "Darf ich kurz etwas ergänzen", es: "¿Puedo agregar algo brevemente?" },
+      { kind: "speak", de: "Dazu habe ich eine andere Meinung", es: "Sobre eso tengo otra opinión" },
+    ], "Después de la exposición", "Una estudiante responde preguntas", [
+      ["m", "Herr Hahn", "Das habe ich nicht ganz verstanden. Können Sie es erklären?", "No lo entendí del todo. ¿Puede explicarlo?"],
+      ["f", "Frau Roth", "Das ist eine interessante Frage. Ich komme gleich darauf zurück.", "Es una pregunta interesante. Vuelvo a eso enseguida."],
+      ["m", "Herr Hahn", "Dazu habe ich eine andere Meinung. Darf ich kurz etwas ergänzen?", "Sobre eso tengo otra opinión. ¿Puedo agregar algo brevemente?"],
+      ["f", "Frau Roth", "Natürlich. Das kann ich leider nicht beantworten, aber ich höre zu.", "Por supuesto. Eso lamentablemente no puedo responderlo, pero escucho."],
+    ], [
+      ch("¿Qué no entendió Herr Hahn?", ["Parte de la exposición", "Nada", "Todo", "La pregunta"], "«nicht ganz verstanden»"),
+      ch("¿Qué quiere hacer Herr Hahn?", ["Agregar algo", "Irse", "Callar", "Cerrar"], "«etwas ergänzen»"),
+      tf("Frau Roth responde todo.", false, "«leider nicht beantworten»"),
+    ], ["Saber reaccionar a una pregunta sin saber la respuesta es parte de hablar bien."], []),
+  ], "Sos un/a docente alemán/a que escucha una exposición del usuario. Tratás de usted. Le pedís que presente un tema en tres partes y después le hacés dos preguntas.", "Guten Tag! Bitte halten Sie eine kurze Präsentation. Worüber möchten Sie sprechen?", "¡Buen día! Haga una presentación corta. ¿Sobre qué quiere hablar?"),
+
+  unit("erlebnis-b1", "Contar experiencias", "📖", "B1", "Relatar un viaje, un recuerdo o un susto con conectores de tiempo y emociones.", [
+    lesson("b1-er-bericht", "Un relato en pasado", "Contar algo que viviste con orden y emoción.", "✈️", [
+      v("Letzten Sommer war ich in Italien.", "El verano pasado estuve en Italia.", "🇮🇹", "Letzten Sommer war ich in Italien. Es war wunderschön.", "El verano pasado estuve en Italia. Fue hermosísimo."),
+      v("Als ich klein war, wohnte ich auf dem Land.", "Cuando era chico vivía en el campo.", "🏡", "Als ich klein war, wohnte ich auf dem Land. Wir hatten Tiere.", "Cuando era chico vivía en el campo. Teníamos animales."),
+      v("Am Anfang war ich nervös.", "Al principio estaba nervioso.", "😰", "Am Anfang war ich nervös. Dann wurde es besser.", "Al principio estaba nervioso. Después mejoró."),
+      v("Leider hat es den ganzen Tag geregnet.", "Lamentablemente llovió todo el día.", "🌧️", "Leider hat es den ganzen Tag geregnet. Wir blieben im Hotel.", "Lamentablemente llovió todo el día. Nos quedamos en el hotel."),
+      v("Zum Glück ging alles gut.", "Por suerte todo salió bien.", "🍀", "Zum Glück ging alles gut. Niemand wurde verletzt.", "Por suerte todo salió bien. Nadie se lastimó."),
+      v("Das war ein unvergessliches Erlebnis.", "Fue una experiencia inolvidable.", "⭐", "Das war ein unvergessliches Erlebnis. Ich denke oft daran.", "Fue una experiencia inolvidable. Pienso a menudo en eso."),
+    ], [
+      cz("___ Sommer war ich in Italien.", "El verano pasado estuve en Italia.", ["Letzten", "Nächsten", "Jeden", "Diesen"], "Letzten", "Pasado."),
+      cz("___ ich klein war, wohnte ich auf dem Land.", "Cuando era chico vivía en el campo.", ["Als", "Wenn", "Weil", "Dass"], "Als", "«als» para pasado único."),
+      cz("Leider hat es den ganzen Tag ___.", "Lamentablemente llovió todo el día.", ["geregnet", "gelesen", "gesehen", "gegessen"], "geregnet", "Participio de «regnen»."),
+      cz("Zum ___ ging alles gut.", "Por suerte todo salió bien.", ["Glück", "Schluss", "Beispiel", "Anfang"], "Glück", "«zum Glück»."),
+      { kind: "build", es: "Al principio estaba nervioso", answer: "Am Anfang war ich nervös", extra: ["Zum", "bin", "Glück"] },
+      { kind: "write", es: "Decí que fue una experiencia inolvidable.", references: ["Das war ein unvergessliches Erlebnis", "Es war ein unvergessliches Erlebnis"] },
+      { kind: "dictation", de: "Zum Glück ging alles gut", es: "Por suerte todo salió bien" },
+      { kind: "speak", de: "Letzten Sommer war ich in Italien", es: "El verano pasado estuve en Italia" },
+    ], "Una charla", "Dos colegas hablan de sus vacaciones", [
+      ["f", "Frau Ott", "Letzten Sommer war ich in Italien. Am Anfang war ich nervös, weil ich allein reiste.", "El verano pasado estuve en Italia. Al principio estaba nerviosa porque viajaba sola."],
+      ["m", "Herr Neumann", "Und wie war es?", "¿Y cómo estuvo?"],
+      ["f", "Frau Ott", "Leider hat es einen Tag geregnet, aber zum Glück ging alles gut.", "Lamentablemente llovió un día, pero por suerte todo salió bien."],
+      ["m", "Herr Neumann", "Das klingt nach einem unvergesslichen Erlebnis.", "Suena a una experiencia inolvidable."],
+    ], [
+      ch("¿Dónde estuvo Frau Ott?", ["En Italia", "En España", "En Francia", "En Austria"], "«in Italien»"),
+      ch("¿Por qué estaba nerviosa?", ["Viajaba sola", "Tenía miedo al avión", "No hablaba idioma", "Estaba enferma"], "«allein reiste»"),
+      tf("Todo salió mal en el viaje.", false, "«zum Glück ging alles gut»"),
+    ], ["Un buen relato empieza con el momento, sigue con la emoción y termina con una valoración."], []),
+    lesson("b1-er-wendung", "El giro de la historia", "Contar el momento clave y la reflexión final.", "😲", [
+      v("Plötzlich hörte ich ein Geräusch.", "De repente oí un ruido.", "👂", "Plötzlich hörte ich ein Geräusch. Es kam aus dem Keller.", "De repente oí un ruido. Venía del sótano."),
+      v("Danach waren wir alle erleichtert.", "Después todos estábamos aliviados.", "😮‍💨", "Danach waren wir alle erleichtert. Es war nur eine Katze.", "Después todos estábamos aliviados. Era solo un gato."),
+      v("Ich werde das nie vergessen.", "Nunca voy a olvidar eso.", "🧠", "Ich werde das nie vergessen. Es war so lustig.", "Nunca voy a olvidar eso. Fue muy gracioso."),
+      v("Am Ende hat es sich gelohnt.", "Al final valió la pena.", "🏆", "Am Ende hat es sich gelohnt. Der Weg war lang.", "Al final valió la pena. El camino fue largo."),
+      v("Im Rückblick war es richtig.", "Mirándolo hacia atrás fue lo correcto.", "🔄", "Im Rückblick war es richtig. Ich bereue nichts.", "Mirándolo hacia atrás fue lo correcto. No me arrepiento de nada."),
+      v("Zuerst dachte ich, dass es ein Scherz ist.", "Al principio pensé que era una broma.", "🤨", "Zuerst dachte ich, dass es ein Scherz ist. Aber es war ernst.", "Al principio pensé que era una broma. Pero era en serio."),
+    ], [
+      cz("___ hörte ich ein Geräusch.", "De repente oí un ruido.", ["Plötzlich", "Gestern", "Leider", "Danach"], "Plötzlich", "Sorpresa."),
+      cz("Danach waren wir alle ___.", "Después todos estábamos aliviados.", ["erleichtert", "müde", "krank", "wütend"], "erleichtert", "Alivio."),
+      cz("Ich werde das nie ___.", "Nunca voy a olvidar eso.", ["vergessen", "essen", "sehen", "kaufen"], "vergessen", "Recordar siempre."),
+      cz("Am Ende hat es sich ___.", "Al final valió la pena.", ["gelohnt", "gelacht", "gelesen", "gelegt"], "gelohnt", "«sich lohnen»."),
+      { kind: "build", es: "De repente oí un ruido", answer: "Plötzlich hörte ich ein Geräusch", extra: ["Danach", "hören", "Keller"] },
+      { kind: "write", es: "Decí que nunca vas a olvidar eso.", references: ["Ich werde das nie vergessen", "Das werde ich nie vergessen"] },
+      { kind: "dictation", de: "Am Ende hat es sich gelohnt", es: "Al final valió la pena" },
+      { kind: "speak", de: "Im Rückblick war es richtig", es: "Mirándolo hacia atrás fue lo correcto" },
+    ], "Una anécdota", "Dos amigos recuerdan", [
+      ["m", "Jan", "Plötzlich hörte ich ein Geräusch im Keller. Zuerst dachte ich, dass es ein Scherz ist.", "De repente oí un ruido en el sótano. Al principio pensé que era una broma."],
+      ["f", "Eva", "Und was war es?", "¿Y qué era?"],
+      ["m", "Jan", "Eine Katze! Danach waren wir alle erleichtert.", "¡Un gato! Después todos estábamos aliviados."],
+      ["f", "Eva", "Das vergesse ich nie. Es war ein toller Abend.", "Eso no lo olvido nunca. Fue una noche genial."],
+    ], [
+      ch("¿Qué oyó Jan?", ["Un ruido en el sótano", "Una canción", "Un grito", "Un teléfono"], "«Geräusch im Keller»"),
+      ch("¿Qué era?", ["Un gato", "Un perro", "Un ladrón", "Un amigo"], "«Eine Katze»"),
+      tf("Al final todos estaban alterados.", false, "«erleichtert»"),
+    ], ["Estas frases dan ritmo a una anécdota y hacen que suene natural."], []),
+  ], "Sos un/a amigo/a alemán/a que escucha anécdotas. Tuteás (du). Le pedís al usuario que cuente una experiencia (viaje o susto) en pasado y le hacés preguntas cortas.", "Hallo! Erzähl mal, was war dein schönstes Erlebnis letztes Jahr?", "¡Hola! Contame, ¿cuál fue tu mejor experiencia el año pasado?"),
+];
+
+const R: Record<string, Lesson> = {
+  "email-b1": reading("Zwei Mails", "Leer un mail informal y uno formal.", [], [], "Privat und formell",
+    ["Anna schreibt an ihren Freund Tom: Hallo Tom, ich habe eine Frage zu deinem Vorschlag. Wann fängt die Party an? Ich würde mich freuen, wenn du mir bald antwortest. Ich entschuldige mich für die Verspätung meiner Mail. Liebe Grüße, Anna.", "Am nächsten Tag schreibt sie an eine Vermieterin: Sehr geehrte Frau Keller, ich schreibe Ihnen wegen der Wohnung. Ich beziehe mich auf Ihre Anzeige. Ich bitte Sie um einen Termin. Vielen Dank im Voraus. Mit freundlichen Grüßen, Anna Weber."],
+    ["Anna le escribe a su amigo Tom: Hola Tom, tengo una pregunta sobre tu propuesta. ¿Cuándo empieza la fiesta? Me alegraría que me respondas pronto. Me disculpo por la demora de mi mail. Saludos cariñosos, Anna.", "Al día siguiente le escribe a una propietaria: Estimada señora Keller, le escribo por el departamento. Me refiero a su aviso. Le pido un turno. Muchas gracias de antemano. Atentamente, Anna Weber."],
+    [{ type: "choice", q: "¿A quién escribe el primer mail?", options: ["A un amigo", "A una empresa", "A un médico", "A un jefe"], answer: "A un amigo", why: "«an ihren Freund Tom»" },
+     { type: "choice", q: "¿Por qué escribe el segundo mail?", options: ["Por un departamento", "Por un trabajo", "Por un curso", "Por un viaje"], answer: "Por un departamento", why: "«wegen der Wohnung»" },
+     { type: "choice", q: "¿Qué pide Anna a la propietaria?", options: ["Un turno", "Dinero", "Un contrato", "Una llave"], answer: "Un turno", why: "«einen Termin»" },
+     { type: "tf", q: "El primer mail termina con «Liebe Grüße».", answer: true, why: "«Liebe Grüße, Anna»" },
+     { type: "tf", q: "El mail formal se escribe con «du».", answer: false, why: "«Ihnen / Sie»" },
+     { type: "tf", q: "Anna se disculpa por una demora.", answer: true, why: "«Verspätung meiner Mail»" }]),
+  "planen-b1": reading("Eine Feier planen", "Leer cómo se organiza una fiesta.", [], [], "Wer macht was?",
+    ["Eva und Jan wollen eine Feier planen. Eva schlägt vor, dass sie am Samstag beginnen. Jan sagt: Das passt mir nicht so gut. Dann schlägt er den Sonntag vor. Eva findet das eine gute Idee.", "Danach verteilen sie die Aufgaben. Jan übernimmt die Getränke, und Eva kümmert sich um das Essen. Sie sollten rechtzeitig den Saal buchen, sonst ist alles voll. Bis Freitag muss alles erledigt sein."],
+    ["Eva y Jan quieren planear una fiesta. Eva propone que empiecen el sábado. Jan dice: eso no me viene tan bien. Entonces propone el domingo. A Eva le parece una buena idea.", "Después reparten las tareas. Jan se encarga de las bebidas y Eva se ocupa de la comida. Deberían reservar el salón con tiempo, si no, todo se llena. Hasta el viernes todo debe estar resuelto."],
+    [{ type: "choice", q: "¿Qué día propone Eva primero?", options: ["El sábado", "El domingo", "El lunes", "El viernes"], answer: "El sábado", why: "«am Samstag»" },
+     { type: "choice", q: "¿Quién se encarga de las bebidas?", options: ["Jan", "Eva", "Nadie", "Un amigo"], answer: "Jan", why: "«Jan übernimmt die Getränke»" },
+     { type: "choice", q: "¿Hasta cuándo debe estar todo resuelto?", options: ["Hasta el viernes", "Hasta el lunes", "Hasta el sábado", "Hasta el domingo"], answer: "Hasta el viernes", why: "«Bis Freitag»" },
+     { type: "tf", q: "A Jan le viene bien el sábado.", answer: false, why: "«passt mir nicht so gut»" },
+     { type: "tf", q: "Eva se ocupa de la comida.", answer: true, why: "«kümmert sich um das Essen»" },
+     { type: "tf", q: "Deberían reservar el salón tarde.", answer: false, why: "«rechtzeitig»" }]),
+  "vortrag-b1": reading("Eine gelungene Präsentation", "Leer cómo se estructura una presentación.", [], [], "Vom Anfang bis zum Schluss",
+    ["Frau Dietz hält ein Referat. Sie sagt: Ich möchte über das Thema Umwelt sprechen. Zuerst erklärt sie, was das ist. Dann nennt sie einen wichtigen Punkt: den Verkehr. Sie gibt Beispiele und zeigt Zahlen.", "Zum Schluss fasst sie zusammen und sagt: Vielen Dank für Ihre Aufmerksamkeit. Gibt es noch Fragen? Ein Zuhörer fragt etwas. Sie sagt: Das ist eine interessante Frage. Dann antwortet sie ruhig."],
+    ["La señora Dietz da una exposición. Dice: quisiera hablar sobre el tema del medio ambiente. Primero explica qué es. Luego nombra un punto importante: el tránsito. Da ejemplos y muestra cifras.", "Al final resume y dice: muchas gracias por su atención. ¿Hay más preguntas? Un oyente pregunta algo. Ella dice: es una pregunta interesante. Después responde con calma."],
+    [{ type: "choice", q: "¿Sobre qué tema habla?", options: ["El medio ambiente", "La salud", "La música", "La comida"], answer: "El medio ambiente", why: "«Thema Umwelt»" },
+     { type: "choice", q: "¿Qué punto importante nombra?", options: ["El tránsito", "La comida", "El idioma", "El clima"], answer: "El tránsito", why: "«den Verkehr»" },
+     { type: "choice", q: "¿Qué dice al final?", options: ["Que agradece la atención", "Que se va", "Que no sabe", "Que repite"], answer: "Que agradece la atención", why: "«Vielen Dank für Ihre Aufmerksamkeit»" },
+     { type: "tf", q: "Frau Dietz da ejemplos.", answer: true, why: "«gibt Beispiele»" },
+     { type: "tf", q: "Frau Dietz no responde la pregunta.", answer: false, why: "«antwortet ruhig»" },
+     { type: "tf", q: "Un oyente hace una pregunta.", answer: true, why: "«Ein Zuhörer fragt»" }]),
+  "erlebnis-b1": reading("Ein Erlebnis in Italien", "Leer un relato de viaje.", [], [], "Letzten Sommer",
+    ["Letzten Sommer war Ana in Italien. Am Anfang war sie nervös, weil sie allein reiste. Leider hat es an einem Tag den ganzen Tag geregnet. Plötzlich verpasste sie den Zug, aber zum Glück half ihr ein Mann.", "Danach waren alle erleichtert. Am Ende hat sich die Reise gelohnt. Ana sagt: Das war ein unvergessliches Erlebnis. Im Rückblick war es richtig, allein zu fahren. Das werde ich nie vergessen."],
+    ["El verano pasado Ana estuvo en Italia. Al principio estaba nerviosa porque viajaba sola. Lamentablemente un día llovió todo el día. De repente perdió el tren, pero por suerte la ayudó un señor.", "Después todos estaban aliviados. Al final el viaje valió la pena. Ana dice: fue una experiencia inolvidable. Mirándolo hacia atrás fue lo correcto viajar sola. Eso nunca lo voy a olvidar."],
+    [{ type: "choice", q: "¿Por qué estaba nerviosa Ana?", options: ["Viajaba sola", "Tenía fiebre", "Perdió el pasaporte", "No tenía plata"], answer: "Viajaba sola", why: "«weil sie allein reiste»" },
+     { type: "choice", q: "¿Qué pasó con el clima un día?", options: ["Llovió todo el día", "Hizo calor", "Nevó", "Hubo viento"], answer: "Llovió todo el día", why: "«den ganzen Tag geregnet»" },
+     { type: "choice", q: "¿Quién la ayudó?", options: ["Un señor", "Su amiga", "Un policía", "Nadie"], answer: "Un señor", why: "«ein Mann»" },
+     { type: "tf", q: "Ana perdió el tren.", answer: true, why: "«verpasste sie den Zug»" },
+     { type: "tf", q: "Ana se arrepiente del viaje.", answer: false, why: "«hat sich die Reise gelohnt»" },
+     { type: "tf", q: "Ana viajó con muchas personas.", answer: false, why: "«allein reiste»" }]),
+};
+
+const P: Record<string, Lesson> = {
+  "email-b1": practice("mails", "Repasar fórmulas de mail con situaciones nuevas.", [
+    pcz("___ Dank im Voraus.", "Muchas gracias de antemano.", ["Vielen", "Gute", "Schöne", "Beste"], "Vielen", "Fórmula de agradecimiento."),
+    pcz("Ich ___ Sie um einen Termin.", "Le pido un turno.", ["bitte", "danke", "freue", "melde"], "bitte", "«bitten um»."),
+    pcz("Ich ___ mich bald.", "Te escribo pronto.", ["melde", "rufe", "sehe", "gebe"], "melde", "«sich melden»."),
+    qz("¿Qué significa «Liebe Grüße»?", ["saludos cariñosos", "adiós", "gracias", "perdón"], "saludos cariñosos", "Despedida informal."),
+    { kind: "build", es: "Me refiero a su aviso", answer: "Ich beziehe mich auf Ihre Anzeige", extra: ["Dir", "beziehst", "Antwort"] },
+    { kind: "write", es: "Pedí un turno de manera formal.", references: ["Ich bitte Sie um einen Termin", "Ich möchte um einen Termin bitten"] },
+    { kind: "dictation", de: "Ich würde mich freuen, wenn du kommst", es: "Me alegraría que vengas" },
+    { kind: "speak", de: "Ich bedanke mich für Ihre Hilfe", es: "Le agradezco su ayuda" },
+  ], "Un intercambio de mails", "Una cliente y una empleada", [
+    ["f", "Frau Lenz", "Ich schreibe Ihnen wegen meines Vertrags. Ich bitte Sie um einen Termin.", "Le escribo por mi contrato. Le pido un turno."],
+    ["m", "Herr Frei", "Gern. Passt Ihnen Dienstag um zehn?", "Con gusto. ¿Le viene bien el martes a las diez?"],
+    ["f", "Frau Lenz", "Ja, vielen Dank im Voraus. Ich bedanke mich für Ihre Hilfe.", "Sí, muchas gracias de antemano. Le agradezco su ayuda."],
+    ["m", "Herr Frei", "Gern geschehen. Mit freundlichen Grüßen.", "De nada. Atentamente."],
+  ], [
+    ch("¿Por qué escribe Frau Lenz?", ["Por su contrato", "Por un viaje", "Por una compra", "Por un curso"], "«meines Vertrags»"),
+    ch("¿Qué día propone Herr Frei?", ["El martes", "El lunes", "El jueves", "El viernes"], "«Dienstag»"),
+    tf("Frau Lenz rechaza el turno.", false, "«Ja, vielen Dank»"),
+  ]),
+  "planen-b1": practice("planes", "Repasar frases de planificación con situaciones nuevas.", [
+    pcz("Wie ___ es, wenn wir wandern gehen?", "¿Qué tal si vamos a caminar?", ["wäre", "ist", "war", "wird"], "wäre", "Konjunktiv II."),
+    pcz("Ich ___ das. Kein Problem.", "Yo me encargo de eso. No hay problema.", ["übernehme", "nehme", "gebe", "sehe"], "übernehme", "«übernehmen»."),
+    pcz("Bis ___ müssen wir das erledigen?", "¿Para cuándo tenemos que resolver eso?", ["wann", "wer", "wo", "was"], "wann", "«bis wann»."),
+    qz("¿Qué significa «rechtzeitig»?", ["a tiempo", "tarde", "nunca", "a veces"], "a tiempo", "Con anticipación."),
+    { kind: "build", es: "Propongo que empecemos más temprano", answer: "Ich schlage vor, dass wir früher anfangen", extra: ["Wir", "schlägt", "später"] },
+    { kind: "write", es: "Decí que te parece una buena idea.", references: ["Das finde ich eine gute Idee", "Ich finde das eine gute Idee"] },
+    { kind: "dictation", de: "Lass uns das morgen besprechen", es: "Hablemos de eso mañana" },
+    { kind: "speak", de: "Dann machen wir es so", es: "Entonces lo hacemos así" },
+  ], "Una reunión", "Dos colegas organizan", [
+    ["f", "Frau Beck", "Wie wäre es, wenn wir am Montag anfangen?", "¿Qué tal si empezamos el lunes?"],
+    ["m", "Herr Neumann", "Das finde ich eine gute Idee. Ich übernehme die Einladungen.", "Me parece una buena idea. Yo me encargo de las invitaciones."],
+    ["f", "Frau Beck", "Gut, dann kümmere ich mich um das Programm.", "Bien, entonces yo me ocupo del programa."],
+    ["m", "Herr Neumann", "Bis wann müssen wir das erledigen? Bis Freitag?", "¿Para cuándo tenemos que resolverlo? ¿Hasta el viernes?"],
+  ], [
+    ch("¿Cuándo propone empezar Frau Beck?", ["El lunes", "El viernes", "El sábado", "El domingo"], "«am Montag»"),
+    ch("¿Quién se encarga de las invitaciones?", ["Herr Neumann", "Frau Beck", "Un colega", "Nadie"], "«Ich übernehme die Einladungen»"),
+    tf("Frau Beck se encarga del programa.", true, "«kümmere ich mich um das Programm»"),
+  ]),
+  "vortrag-b1": practice("exposición", "Repasar frases de exposición con situaciones nuevas.", [
+    pcz("Ich möchte über das ___ Sport sprechen.", "Quisiera hablar sobre el tema del deporte.", ["Thema", "Haus", "Jahr", "Buch"], "Thema", "Tema."),
+    pcz("Zum ___ fasse ich zusammen.", "Al final resumo.", ["Schluss", "Anfang", "Glück", "Beispiel"], "Schluss", "Cierre."),
+    pcz("Darf ich kurz etwas ___?", "¿Puedo agregar algo brevemente?", ["ergänzen", "essen", "sehen", "kaufen"], "ergänzen", "Añadir."),
+    qz("¿Qué significa «Gibt es noch Fragen?»", ["¿Hay más preguntas?", "¿Quién habla?", "¿Quién pregunta?", "¿Termina ya?"], "¿Hay más preguntas?", "Cierre de exposición."),
+    { kind: "build", es: "Es una pregunta interesante", answer: "Das ist eine interessante Frage", extra: ["Dazu", "bin", "alte"] },
+    { kind: "write", es: "Decí que tenés otra opinión.", references: ["Dazu habe ich eine andere Meinung", "Ich habe dazu eine andere Meinung"] },
+    { kind: "dictation", de: "Vielen Dank für Ihre Aufmerksamkeit", es: "Muchas gracias por su atención" },
+    { kind: "speak", de: "Ein wichtiger Punkt ist die Gesundheit", es: "Un punto importante es la salud" },
+  ], "En el aula", "Un estudiante y un docente", [
+    ["m", "Herr Roth", "Ich möchte über das Thema Sport sprechen. Zuerst erkläre ich die Regeln.", "Quisiera hablar sobre el tema del deporte. Primero explico las reglas."],
+    ["f", "Frau Dietz", "Das ist ein spannendes Thema. Haben Sie Beispiele?", "Es un tema apasionante. ¿Tiene ejemplos?"],
+    ["m", "Herr Roth", "Ja. Zum Schluss fasse ich alles zusammen.", "Sí. Al final resumo todo."],
+    ["f", "Frau Dietz", "Gut. Danach gibt es sicher noch Fragen.", "Bien. Después seguro hay preguntas."],
+  ], [
+    ch("¿Sobre qué tema habla Herr Roth?", ["El deporte", "La cocina", "La música", "El clima"], "«Thema Sport»"),
+    ch("¿Qué explica primero?", ["Las reglas", "La historia", "Los precios", "Los equipos"], "«die Regeln»"),
+    tf("Frau Dietz piensa que el tema es aburrido.", false, "«spannendes Thema»"),
+  ]),
+  "erlebnis-b1": practice("relato", "Repasar frases de relato con situaciones nuevas.", [
+    pcz("___ ich klein war, wohnte ich in Berlin.", "Cuando era chico vivía en Berlín.", ["Als", "Wenn", "Weil", "Dass"], "Als", "«als» pasado."),
+    pcz("Zum ___ ging alles gut.", "Por suerte todo salió bien.", ["Glück", "Schluss", "Anfang", "Beispiel"], "Glück", "«zum Glück»."),
+    pcz("Am Ende hat es sich ___.", "Al final valió la pena.", ["gelohnt", "gelacht", "gelesen", "gelegt"], "gelohnt", "«sich lohnen»."),
+    qz("¿Qué significa «plötzlich»?", ["de repente", "lentamente", "siempre", "a veces"], "de repente", "Sorpresa."),
+    { kind: "build", es: "Nunca voy a olvidar eso", answer: "Ich werde das nie vergessen", extra: ["Du", "wirst", "immer"] },
+    { kind: "write", es: "Decí que fue una experiencia inolvidable.", references: ["Das war ein unvergessliches Erlebnis", "Es war ein unvergessliches Erlebnis"] },
+    { kind: "dictation", de: "Letzten Sommer war ich in Italien", es: "El verano pasado estuve en Italia" },
+    { kind: "speak", de: "Im Rückblick war es richtig", es: "Mirándolo hacia atrás fue lo correcto" },
+  ], "Una anécdota", "Dos amigos conversan", [
+    ["f", "Lea", "Letzten Winter war ich in den Alpen. Am Anfang war ich nervös.", "El invierno pasado estuve en los Alpes. Al principio estaba nerviosa."],
+    ["m", "Tom", "Warum?", "¿Por qué?"],
+    ["f", "Lea", "Ich konnte noch nicht Ski fahren. Aber zum Glück hat es mir ein Mann gezeigt.", "Todavía no sabía esquiar. Pero por suerte un señor me lo mostró."],
+    ["m", "Tom", "Das war sicher ein unvergessliches Erlebnis.", "Seguro fue una experiencia inolvidable."],
+  ], [
+    ch("¿Dónde estuvo Lea?", ["En los Alpes", "En el mar", "En una ciudad", "En el desierto"], "«in den Alpen»"),
+    ch("¿Por qué estaba nerviosa?", ["No sabía esquiar", "Tenía frío", "Perdió el equipaje", "Estaba sola"], "«nicht Ski fahren»"),
+    tf("Nadie le ayudó.", false, "«hat es mir ein Mann gezeigt»"),
+  ]),
+};
+
+const L: Record<string, Lesson> = {
+  "email-b1": listening("revisar un mail", "Seguir una conversación larga para redactar un mail.", "Redactar un mail", "Una persona y su colega redactan un mail", [
+    ["f", "Frau Aydin", "Ich muss eine Mail an die Vermieterin schreiben. Hilfst du mir?", "Tengo que escribir un mail a la propietaria. ¿Me ayudás?"],
+    ["m", "Herr Brandt", "Natürlich. Wie fängst du an? Mit Sehr geehrte Frau Keller?", "Por supuesto. ¿Cómo empezás? ¿Con Estimada señora Keller?"],
+    ["f", "Frau Aydin", "Ja. Dann schreibe ich: Ich schreibe Ihnen wegen der Wohnung.", "Sí. Luego escribo: Le escribo por el departamento."],
+    ["m", "Herr Brandt", "Gut. Und dann: Ich beziehe mich auf Ihre Anzeige vom Montag.", "Bien. Y luego: Me refiero a su aviso del lunes."],
+    ["f", "Frau Aydin", "Soll ich um einen Termin bitten?", "¿Debo pedir un turno?"],
+    ["m", "Herr Brandt", "Ja, schreib: Ich bitte Sie um einen Termin nächste Woche.", "Sí, escribí: Le pido un turno la semana próxima."],
+    ["f", "Frau Aydin", "Und am Ende? Vielen Dank im Voraus?", "¿Y al final? ¿Muchas gracias de antemano?"],
+    ["m", "Herr Brandt", "Genau. Danach: Ich würde mich freuen, wenn Sie bald antworten.", "Exacto. Después: Me alegraría que usted responda pronto."],
+    ["f", "Frau Aydin", "Passt das? Oder ist es zu lang?", "¿Está bien? ¿O es demasiado largo?"],
+    ["m", "Herr Brandt", "Nein, es ist kurz und höflich. Schließ mit Mit freundlichen Grüßen.", "No, es corto y cortés. Cerrá con Atentamente."],
+    ["f", "Frau Aydin", "Super. Dann schicke ich es gleich ab.", "Genial. Entonces lo envío enseguida."],
+    ["m", "Herr Brandt", "Viel Erfolg. Melde dich, wenn sie antwortet.", "Mucho éxito. Avisame cuando responda."],
+  ], [
+    ch("¿A quién escribe?", ["A la propietaria", "A un médico", "A un jefe", "A un amigo"], "«Vermieterin»"),
+    ch("¿Qué pide en el mail?", ["Un turno", "Dinero", "Un contrato", "Una llave"], "«um einen Termin»"),
+    ch("¿Cómo cierra el mail?", ["Mit freundlichen Grüßen", "Liebe Grüße", "Tschüss", "Bis dann"], "«Mit freundlichen Grüßen»"),
+    ch("¿Cómo es el mail según Herr Brandt?", ["Corto y cortés", "Largo y duro", "Informal", "Confuso"], "«kurz und höflich»"),
+    tf("El mail es informal.", false, "«Sehr geehrte … Ihnen»"),
+    tf("Frau Aydin envía el mail enseguida.", true, "«schicke ich es gleich ab»"),
+  ]),
+  "planen-b1": listening("una planificación larga", "Seguir una conversación larga para planear un evento.", "Planificar una excursión", "Dos amigos planean", [
+    ["f", "Eva", "Wir wollen am Wochenende einen Ausflug machen. Hast du eine Idee?", "Queremos hacer una excursión el fin de semana. ¿Tenés alguna idea?"],
+    ["m", "Jan", "Wie wäre es, wenn wir an den See fahren?", "¿Qué tal si vamos al lago?"],
+    ["f", "Eva", "Das finde ich eine gute Idee. Aber am Samstag regnet es.", "Me parece una buena idea. Pero el sábado llueve."],
+    ["m", "Jan", "Dann schlage ich vor, dass wir am Sonntag fahren.", "Entonces propongo que vayamos el domingo."],
+    ["f", "Eva", "Das passt mir gut. Wer kümmert sich um das Essen?", "Eso me viene bien. ¿Quién se ocupa de la comida?"],
+    ["m", "Jan", "Ich übernehme das. Du kannst die Getränke besorgen.", "Yo me encargo. Vos podés conseguir las bebidas."],
+    ["f", "Eva", "Einverstanden. Müssen wir etwas buchen?", "De acuerdo. ¿Tenemos que reservar algo?"],
+    ["m", "Jan", "Wir sollten rechtzeitig ein Boot reservieren. Sonst ist alles voll.", "Deberíamos reservar un bote con tiempo. Si no, todo se llena."],
+    ["f", "Eva", "Bis wann müssen wir das erledigen?", "¿Para cuándo tenemos que resolver eso?"],
+    ["m", "Jan", "Bis Freitag. Dann machen wir es so.", "Hasta el viernes. Entonces lo hacemos así."],
+    ["f", "Eva", "Und wenn das Wetter schlecht wird? Hast du einen anderen Vorschlag?", "¿Y si el clima empeora? ¿Tenés otra propuesta?"],
+    ["m", "Jan", "Dann gehen wir ins Museum. Lass uns das am Freitag besprechen.", "Entonces vamos al museo. Hablemos de eso el viernes."],
+  ], [
+    ch("¿Adónde quieren ir?", ["Al lago", "A la montaña", "Al cine", "A la ciudad"], "«an den See»"),
+    ch("¿Qué día proponen finalmente?", ["El domingo", "El sábado", "El viernes", "El lunes"], "«am Sonntag»"),
+    ch("¿Quién se ocupa de la comida?", ["Jan", "Eva", "Nadie", "Un amigo"], "«Ich übernehme das»"),
+    ch("¿Qué plan alternativo tienen?", ["Ir al museo", "Quedarse en casa", "Ir de compras", "Viajar"], "«ins Museum»"),
+    tf("El sábado hace buen tiempo.", false, "«am Samstag regnet es»"),
+    tf("Deben reservar un bote con tiempo.", true, "«rechtzeitig ein Boot reservieren»"),
+  ]),
+  "vortrag-b1": listening("una exposición con preguntas", "Seguir una exposición larga y sus preguntas.", "Una clase", "Una estudiante y un docente", [
+    ["f", "Frau Dietz", "Guten Morgen. Ich möchte über das Thema Recycling sprechen.", "Buen día. Quisiera hablar sobre el tema del reciclaje."],
+    ["f", "Frau Dietz", "Zuerst möchte ich erklären, was Recycling bedeutet.", "Primero quisiera explicar qué significa reciclaje."],
+    ["m", "Herr Roth", "Das ist ein wichtiger Punkt für unsere Stadt.", "Es un punto importante para nuestra ciudad."],
+    ["f", "Frau Dietz", "Ein wichtiger Punkt ist die Mülltrennung. Sie spart Ressourcen.", "Un punto importante es la separación de residuos. Ahorra recursos."],
+    ["m", "Herr Roth", "Haben Sie Beispiele aus dem Alltag?", "¿Tiene ejemplos de la vida diaria?"],
+    ["f", "Frau Dietz", "Ja. Papier, Glas und Plastik trennen wir in verschiedene Behälter.", "Sí. Papel, vidrio y plástico los separamos en distintos contenedores."],
+    ["m", "Herr Roth", "Und was kostet das die Bürger?", "¿Y cuánto les cuesta a los ciudadanos?"],
+    ["f", "Frau Dietz", "Das ist eine interessante Frage. Ich komme gleich darauf zurück.", "Es una pregunta interesante. Vuelvo a eso enseguida."],
+    ["f", "Frau Dietz", "Zum Schluss fasse ich zusammen: Recycling schützt die Umwelt und spart Geld.", "Al final resumo: el reciclaje protege el medio ambiente y ahorra dinero."],
+    ["m", "Herr Roth", "Darf ich kurz etwas ergänzen? Manche Städte sind schon weiter.", "¿Puedo agregar algo brevemente? Algunas ciudades están más avanzadas."],
+    ["f", "Frau Dietz", "Gern. Vielen Dank für Ihre Aufmerksamkeit.", "Con gusto. Muchas gracias por su atención."],
+    ["m", "Herr Roth", "Danke. Gibt es noch Fragen aus dem Publikum?", "Gracias. ¿Hay más preguntas del público?"],
+  ], [
+    ch("¿Sobre qué habla Frau Dietz?", ["El reciclaje", "El turismo", "La comida", "El transporte"], "«Recycling»"),
+    ch("¿Qué punto importante menciona?", ["La separación de residuos", "El precio", "La música", "La moda"], "«Mülltrennung»"),
+    ch("¿Qué separan en distintos contenedores?", ["Papel, vidrio y plástico", "Solo comida", "Solo metal", "Nada"], "«Papier, Glas und Plastik»"),
+    ch("¿Qué dice Herr Roth al final?", ["Que algunas ciudades están más avanzadas", "Que no le gustó", "Que se va", "Que no entendió"], "«Manche Städte sind schon weiter»"),
+    tf("Frau Dietz contesta enseguida la pregunta de costos.", false, "«komme gleich darauf zurück»"),
+    tf("Al final agradece la atención.", true, "«Vielen Dank für Ihre Aufmerksamkeit»"),
+  ]),
+  "erlebnis-b1": listening("una anécdota larga", "Seguir una anécdota larga entre amigos.", "Una historia de viaje", "Dos amigos conversan", [
+    ["m", "Herr Neumann", "Erzähl mal, wie war deine Reise nach Italien?", "Contame, ¿cómo fue tu viaje a Italia?"],
+    ["f", "Frau Ott", "Letzten Sommer war ich in Rom. Am Anfang war ich nervös, weil ich allein reiste.", "El verano pasado estuve en Roma. Al principio estaba nerviosa porque viajaba sola."],
+    ["m", "Herr Neumann", "Und wie war das Wetter?", "¿Y cómo estuvo el clima?"],
+    ["f", "Frau Ott", "Leider hat es den ganzen ersten Tag geregnet. Wir blieben im Hotel.", "Lamentablemente llovió todo el primer día. Nos quedamos en el hotel."],
+    ["m", "Herr Neumann", "Und danach?", "¿Y después?"],
+    ["f", "Frau Ott", "Plötzlich verpasste ich den Zug zum Flughafen. Zuerst dachte ich, dass alles verloren ist.", "De repente perdí el tren al aeropuerto. Al principio pensé que todo estaba perdido."],
+    ["m", "Herr Neumann", "Und was hast du gemacht?", "¿Y qué hiciste?"],
+    ["f", "Frau Ott", "Zum Glück half mir ein Taxifahrer. Er fuhr mich schnell hin.", "Por suerte me ayudó un taxista. Me llevó rápido."],
+    ["m", "Herr Neumann", "Wow. Hast du dein Flugzeug noch bekommen?", "Wow. ¿Alcanzaste tu avión?"],
+    ["f", "Frau Ott", "Ja, gerade noch. Danach waren wir alle erleichtert.", "Sí, justo. Después todos estábamos aliviados."],
+    ["m", "Herr Neumann", "Das war sicher ein unvergessliches Erlebnis.", "Seguro fue una experiencia inolvidable."],
+    ["f", "Frau Ott", "Ja. Am Ende hat sich die Reise gelohnt. Das werde ich nie vergessen.", "Sí. Al final el viaje valió la pena. Eso nunca lo voy a olvidar."],
+  ], [
+    ch("¿Dónde estuvo Frau Ott?", ["En Roma", "En Madrid", "En París", "En Viena"], "«in Rom»"),
+    ch("¿Qué pasó con el clima el primer día?", ["Llovió todo el día", "Hizo calor", "Hubo nieve", "Hubo viento"], "«den ganzen ersten Tag geregnet»"),
+    ch("¿Quién la ayudó?", ["Un taxista", "Un policía", "Un amigo", "Nadie"], "«ein Taxifahrer»"),
+    ch("¿Qué dice al final?", ["Que valió la pena", "Que no volverá", "Que fue malo", "Que no recuerda"], "«Reise gelohnt»"),
+    tf("Frau Ott viajaba acompañada.", false, "«allein reiste»"),
+    tf("Alcanzó el avión.", true, "«gerade noch»"),
+  ]),
+};
+
+const T: Record<string, Lesson> = {
+  "email-b1": thema("partes de un mail", "📧", "Sumar palabras de los mails.", ["Estas palabras aparecen en cualquier cliente de mail alemán."], ["Mails."], [
+    w("der Anhang", "el adjunto", "📎", "Im Anhang finden Sie den Vertrag.", "En el adjunto encuentra el contrato."),
+    w("die Grußformel", "la fórmula de despedida", "👋", "Die Grußformel am Ende muss höflich sein.", "La fórmula de despedida al final debe ser cortés."),
+    w("die Anrede", "el saludo inicial", "🙋", "Die Anrede lautet Sehr geehrte Frau Weber.", "El saludo inicial es Estimada señora Weber."),
+  ], [
+    cz("Im ___ finden Sie den Vertrag.", "En el adjunto encuentra el contrato.", ["Anhang", "Anrede", "Grußformel", "Brief"], "Anhang", "Archivo adjunto."),
+    cz("Die ___ am Anfang des Mails ist Sehr geehrte Frau Weber.", "El saludo inicial del mail es Estimada señora Weber.", ["Anrede", "Grußformel", "Anhang", "Antwort"], "Anrede", "Primer renglón."),
+    { kind: "build", es: "La fórmula de despedida debe ser cortés", answer: "Die Grußformel muss höflich sein", extra: ["Anhang", "müssen", "frech"] },
+    { kind: "write", es: "Decí que en el adjunto está el contrato.", references: ["Im Anhang finden Sie den Vertrag", "Im Anhang ist der Vertrag"] },
+    { kind: "dictation", de: "Die Anrede muss höflich sein", es: "El saludo inicial debe ser cortés" },
+  ], "En la oficina", "Dos colegas revisan un mail", [
+    ["f", "Frau Roth", "Die Anrede ist richtig, aber die Grußformel fehlt.", "El saludo inicial está bien, pero falta la fórmula de despedida."],
+    ["m", "Herr Hahn", "Und im Anhang ist der falsche Vertrag.", "Y en el adjunto está el contrato equivocado."],
+    ["f", "Frau Roth", "Dann schicken wir es noch einmal.", "Entonces lo enviamos otra vez."],
+  ], [
+    ch("¿Qué falta?", ["La fórmula de despedida", "El saludo", "El adjunto", "El asunto"], "«Grußformel fehlt»"),
+    ch("¿Qué tiene el adjunto?", ["El contrato equivocado", "Una foto", "Un chiste", "Nada"], "«falsche Vertrag»"),
+    tf("Lo enviarán otra vez.", true, "«noch einmal»"),
+  ]),
+  "planen-b1": thema("organización", "🧩", "Sumar palabras de organización.", ["Estas palabras aparecen al planear algo en grupo."], ["Organización."], [
+    w("die Aufgabenverteilung", "el reparto de tareas", "📋", "Die Aufgabenverteilung ist klar.", "El reparto de tareas es claro."),
+    w("der Zeitplan", "el cronograma", "🗓️", "Der Zeitplan hängt an der Wand.", "El cronograma cuelga de la pared."),
+    w("die Terminabsprache", "la coordinación de fechas", "📍", "Die Terminabsprache war schwierig.", "La coordinación de fechas fue difícil."),
+  ], [
+    cz("Die ___ ist klar: Jeder hat seine Aufgabe.", "El reparto de tareas es claro: cada uno tiene su tarea.", ["Aufgabenverteilung", "Zeitplan", "Terminabsprache", "Idee"], "Aufgabenverteilung", "Quién hace qué."),
+    cz("Der ___ zeigt, wann was passiert.", "El cronograma muestra cuándo pasa qué.", ["Zeitplan", "Terminabsprache", "Aufgabenverteilung", "Vorschlag"], "Zeitplan", "Horarios."),
+    { kind: "build", es: "La coordinación de fechas fue difícil", answer: "Die Terminabsprache war schwierig", extra: ["Zeitplan", "waren", "leicht"] },
+    { kind: "write", es: "Decí que el cronograma cuelga de la pared.", references: ["Der Zeitplan hängt an der Wand", "Der Zeitplan hängt an der Wand."] },
+    { kind: "dictation", de: "Die Aufgabenverteilung ist klar", es: "El reparto de tareas es claro" },
+  ], "En una reunión", "Dos colegas repasan", [
+    ["f", "Frau Keller", "Der Zeitplan ist fertig. Die Aufgabenverteilung auch.", "El cronograma está listo. El reparto de tareas también."],
+    ["m", "Herr Said", "Und die Terminabsprache war schwierig.", "Y la coordinación de fechas fue difícil."],
+    ["f", "Frau Keller", "Gut, dann sind wir bereit.", "Bien, entonces estamos listos."],
+  ], [
+    ch("¿Qué está listo?", ["El cronograma", "El presupuesto", "El plano", "El menú"], "«Zeitplan ist fertig»"),
+    ch("¿Cómo fue la coordinación de fechas?", ["Difícil", "Fácil", "Rápida", "Perfecta"], "«schwierig»"),
+    tf("Aún falta el reparto de tareas.", false, "«Aufgabenverteilung auch»"),
+  ]),
+  "vortrag-b1": thema("material de exposición", "🖥️", "Sumar palabras para presentar.", ["Estas palabras se usan en cualquier presentación."], ["Presentación."], [
+    w("die Folie", "la diapositiva", "🎞️", "Auf der ersten Folie steht der Titel.", "En la primera diapositiva está el título."),
+    w("das Handout", "el material impreso", "📄", "Das Handout liegt auf dem Tisch.", "El material impreso está sobre la mesa."),
+    w("die Gliederung", "la estructura", "🧱", "Die Gliederung ist klar und kurz.", "La estructura es clara y corta."),
+  ], [
+    cz("Auf der ersten ___ steht der Titel.", "En la primera diapositiva está el título.", ["Folie", "Handout", "Gliederung", "Tafel"], "Folie", "Diapositiva."),
+    cz("Das ___ liegt für alle auf dem Tisch.", "El material impreso está para todos sobre la mesa.", ["Handout", "Folie", "Gliederung", "Thema"], "Handout", "Papel resumen."),
+    { kind: "build", es: "La estructura es clara y corta", answer: "Die Gliederung ist klar und kurz", extra: ["Folie", "sind", "lang"] },
+    { kind: "write", es: "Decí que el material impreso está sobre la mesa.", references: ["Das Handout liegt auf dem Tisch", "Das Handout liegt auf dem Tisch."] },
+    { kind: "dictation", de: "Auf der ersten Folie steht der Titel", es: "En la primera diapositiva está el título" },
+  ], "Antes de empezar", "Dos estudiantes preparan", [
+    ["f", "Frau Beck", "Auf der ersten Folie steht der Titel. Das Handout liegt schon bereit.", "En la primera diapositiva está el título. El material impreso ya está listo."],
+    ["m", "Herr Neumann", "Die Gliederung steht auch.", "La estructura también está lista."],
+    ["f", "Frau Beck", "Dann fangen wir an.", "Entonces empezamos."],
+  ], [
+    ch("¿Qué hay en la primera diapositiva?", ["El título", "Una foto", "Un gráfico", "Nada"], "«der Titel»"),
+    ch("¿Qué está listo?", ["El material impreso", "El café", "El cartel", "El video"], "«Handout liegt schon bereit»"),
+    tf("La estructura todavía falta.", false, "«steht auch»"),
+  ]),
+  "erlebnis-b1": thema("sucesos de un viaje", "😲", "Sumar palabras de sucesos y emociones.", ["Estas palabras dan color a un relato."], ["Sucesos."], [
+    w("die Verwunderung", "el asombro", "😲", "Seine Verwunderung war groß.", "Su asombro fue grande."),
+    w("das Missgeschick", "el contratiempo", "🙈", "Das Missgeschick passierte am ersten Tag.", "El contratiempo ocurrió el primer día."),
+    w("die Heimreise", "el viaje de regreso", "🧳", "Die Heimreise war lang.", "El viaje de regreso fue largo."),
+  ], [
+    cz("Seine ___ war groß, als er das Meer sah.", "Su asombro fue grande cuando vio el mar.", ["Verwunderung", "Missgeschick", "Heimreise", "Reise"], "Verwunderung", "Sorpresa positiva."),
+    cz("Das ___ passierte am ersten Tag.", "El contratiempo ocurrió el primer día.", ["Missgeschick", "Verwunderung", "Heimreise", "Ziel"], "Missgeschick", "Algo que sale mal."),
+    { kind: "build", es: "El viaje de regreso fue largo", answer: "Die Heimreise war lang", extra: ["Verwunderung", "waren", "kurz"] },
+    { kind: "write", es: "Decí que el contratiempo ocurrió el primer día.", references: ["Das Missgeschick passierte am ersten Tag", "Das Missgeschick geschah am ersten Tag"] },
+    { kind: "dictation", de: "Die Heimreise war lang", es: "El viaje de regreso fue largo" },
+  ], "Una charla", "Dos amigos comentan", [
+    ["f", "Eva", "Das Missgeschick passierte am ersten Tag.", "El contratiempo ocurrió el primer día."],
+    ["m", "Jan", "Und die Heimreise? War sie auch so schlimm?", "¿Y el viaje de regreso? ¿También fue tan malo?"],
+    ["f", "Eva", "Nein, die Heimreise war lang, aber ruhig.", "No, el viaje de regreso fue largo, pero tranquilo."],
+  ], [
+    ch("¿Cuándo ocurrió el contratiempo?", ["El primer día", "El último día", "En casa", "En el tren"], "«am ersten Tag»"),
+    ch("¿Cómo fue el viaje de regreso?", ["Largo pero tranquilo", "Corto", "Terrible", "Peligroso"], "«lang, aber ruhig»"),
+    tf("El regreso fue tan malo como el principio.", false, "«aber ruhig»"),
+  ]),
+};
+
+const F = {
+  "email-b1": { prompt: "Escribí un mail formal corto: te presentás, explicás el motivo, pedís algo y te despedís.", focus: ["Ich schreibe Ihnen wegen …", "Ich bitte Sie um … / Ich beziehe mich auf …", "Vielen Dank im Voraus / Mit freundlichen Grüßen"], minSentences: 5 },
+  "planen-b1": { prompt: "Escribí un diálogo corto en el que planeás algo con un amigo: proponés, reaccionás y repartís tareas.", focus: ["Wie wäre es, wenn wir …? / Ich schlage vor, dass …", "Das passt mir nicht so gut / Das finde ich eine gute Idee", "Wer kümmert sich um …? / Ich übernehme das"], minSentences: 5 },
+  "vortrag-b1": { prompt: "Escribí el guion de una presentación corta (introducción, un punto importante, cierre) y una respuesta a una pregunta.", focus: ["Ich möchte über das Thema … sprechen", "Zuerst … / Ein wichtiger Punkt ist … / Zum Schluss …", "Das ist eine interessante Frage / Vielen Dank für Ihre Aufmerksamkeit"], minSentences: 5 },
+  "erlebnis-b1": { prompt: "Contá una experiencia que viviste (un viaje o un susto): cómo empezó, qué pasó de repente y cómo terminó.", focus: ["Letzten Sommer … / Als ich klein war …", "Plötzlich … / Leider … / Zum Glück …", "Am Ende hat es sich gelohnt / Das war ein unvergessliches Erlebnis"], minSentences: 6 },
+};
+
+export const PACK_LEBEN_13: Pack = { units: U, readings: R, practice: P, long: L, thematic: T, free: F };
