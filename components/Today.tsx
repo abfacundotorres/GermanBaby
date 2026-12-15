@@ -35,6 +35,8 @@ export default function Today() {
   const sync = useSyncStatus();
   const age = backupAgeDays();
   // Sin nube activa, un aviso suave si hace más de 14 días que no se guarda una copia.
+  // La nube está configurada pero falla: avisar si hace más de un día que no sincroniza.
+  const syncFailing = started && sync.state === "offline" && (sync.at === null || Date.now() - sync.at > 24 * 3600 * 1000);
   const warnBackup = started && sync.state !== "ok" && sync.state !== "syncing" && sync.state !== "starting" && (age === null || age >= 14);
 
   const steps = useMemo<Step[]>(() => {
@@ -78,6 +80,11 @@ export default function Today() {
           <span>›</span>
         </Link>
       ))}
+      {syncFailing && (
+        <Link href="/perfil" className="small" style={{ textDecoration: "none", color: "var(--warn, #b45309)" }}>
+          ⚠️ No se pudo sincronizar con la nube{sync.at ? ` desde hace más de un día` : ""}. Tu progreso sigue en este dispositivo; tocá para revisar o guardar una copia.
+        </Link>
+      )}
       {warnBackup && (
         <Link href="/perfil" className="small muted" style={{ textDecoration: "none" }}>
           💾 {age === null ? "Todavía no guardaste una copia de tu progreso." : `Hace ${age} días que no guardás una copia.`} Tocá para guardar un archivo.
