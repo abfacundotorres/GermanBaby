@@ -636,4 +636,10 @@ export const GLOSS_LEBEN: Record<string, string> = {
   töchter: "hijas",
   montags: "los lunes",
   lieblingssportart: "deporte favorito",
+  stofftasche: "bolsa de tela",
+  feuchtigkeit: "humedad",
+  verspricht: "promete",
+  bildschirm: "pantalla",
+  hauptrolle: "papel principal",
+  überraschend: "sorprendente",
 };

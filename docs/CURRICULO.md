@@ -134,6 +134,7 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Contenido B1 (`leben-16.ts`):** postulación (`bewerbung-b1`), viajes con problemas (`reise-b1`), opinar con matices (`meinung-b1`), llamadas (`telefon-b1`).
 - **Contenido B2 (`leben-17.ts`):** objeciones matizadas (`einwand-b2`), informes (`bericht-b2`), rechazos formales (`absage-b2`), consultas por escrito (`nachfrage-b2`).
 - **Contenido A2 (`leben-18.ts`):** charla casual (`smalltalk-a2`), curso de idiomas (`kurs-a2`), correo y paquetes (`post-a2`), hobbies (`freizeit-a2`).
+- **Contenido B1 (`leben-19.ts`):** medio ambiente (`umwelt-b1`), problemas de alquiler (`mieten-b1`), cambios y garantía (`umtausch-b1`), reseñas de cine (`film-b1`).
 - **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
 - **Contenido A2 (`leben-9.ts`):** médico y farmacia (`arzt-phrasen`), trámites, correo y banco (`amt-phrasen`), restaurante (`restaurant-phrasen`), conocer gente y teléfono (`telefon-phrasen`).
 - **Contenido A2 (`leben-10.ts`):** ropa (`kleidung-phrasen`), hotel (`hotel-phrasen`), citas y planes (`verabredung-phrasen`), trabajo (`arbeit-phrasen`).
