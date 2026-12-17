@@ -607,4 +607,7 @@ export const GLOSS_LEBEN: Record<string, string> = {
   hausverwalterin: "administradora",
   aydin: "Aydin",
   tagsüber: "de día",
+  wort: "palabra",
+  zitrone: "limón",
+  apfelkuchen: "torta de manzana",
 };
