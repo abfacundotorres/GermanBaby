@@ -642,4 +642,11 @@ export const GLOSS_LEBEN: Record<string, string> = {
   bildschirm: "pantalla",
   hauptrolle: "papel principal",
   überraschend: "sorprendente",
+  dramatische: "dramática",
+  dramatisch: "dramático",
+  unbekannter: "desconocido",
+  jobticket: "pase de transporte laboral",
+  aufbau: "estructura",
+  fügt: "agrega",
+  überarbeitung: "revisión",
 };
