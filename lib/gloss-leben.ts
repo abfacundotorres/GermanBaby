@@ -624,4 +624,12 @@ export const GLOSS_LEBEN: Record<string, string> = {
   diktiert: "dicta",
   dr: "doctor",
   vormittag: "mañana (de la)",
+  hahn: "Hahn",
+  zusammenzufassen: "resumir",
+  hauptpunkte: "puntos principales",
+  günstigere: "más barata",
+  variante: "variante",
+  derselbe: "el mismo",
+  bedauerlich: "lamentable",
+  lieferzeiten: "plazos de entrega",
 };
