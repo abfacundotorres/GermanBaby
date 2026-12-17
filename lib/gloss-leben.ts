@@ -632,4 +632,8 @@ export const GLOSS_LEBEN: Record<string, string> = {
   derselbe: "el mismo",
   bedauerlich: "lamentable",
   lieferzeiten: "plazos de entrega",
+  akzent: "acento",
+  töchter: "hijas",
+  montags: "los lunes",
+  lieblingssportart: "deporte favorito",
 };
