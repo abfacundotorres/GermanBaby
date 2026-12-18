@@ -138,6 +138,7 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Contenido B2 (`leben-20.ts`):** lectura crítica de noticias (`medien-kritik-b2`), negociar el sueldo (`gehalt-b2`), dar y recibir feedback (`feedback-b2`).
 - **Contenido A1 (`leben-21.ts`):** mi familia (`familie-a1`), en el restaurante (`essen-a1`), comprar ropa (`preis-a1`); entran antes del simulacro de A1.
 - **Contenido A2 (`leben-22.ts`):** el tiempo y la ropa (`wetter-a2`), preparar las vacaciones (`urlaub-a2`), tareas del hogar (`haushalt-a2`), invitaciones (`einladung-a2`); cada una con lección, lectura, práctica, escucha larga, vocabulario temático y escritura libre.
+- **Contenido B1 (`leben-23.ts`):** conflictos con vecinos (`nachbarn-b1`), formación continua (`weiterbildung-b1`), equilibrio y salud (`wohlbefinden-b1`), derechos del pasajero (`fahrgast-b1`).
 - **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
 - **Contenido A2 (`leben-9.ts`):** médico y farmacia (`arzt-phrasen`), trámites, correo y banco (`amt-phrasen`), restaurante (`restaurant-phrasen`), conocer gente y teléfono (`telefon-phrasen`).
 - **Contenido A2 (`leben-10.ts`):** ropa (`kleidung-phrasen`), hotel (`hotel-phrasen`), citas y planes (`verabredung-phrasen`), trabajo (`arbeit-phrasen`).

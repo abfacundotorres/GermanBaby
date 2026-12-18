@@ -656,4 +656,11 @@ export const GLOSS_LEBEN: Record<string, string> = {
   eimer: "tacho",
   staub: "polvo",
   waschbecken: "pileta",
+  beck: "Beck (apellido)",
+  kopfhörern: "auriculares",
+  wacht: "despierta",
+  ernährst: "alimentás",
+  nutzlos: "inútil",
+  schuld: "culpa",
+  zurückbekommt: "recupera",
 };
