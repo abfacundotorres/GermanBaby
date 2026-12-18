@@ -649,4 +649,5 @@ export const GLOSS_LEBEN: Record<string, string> = {
   aufbau: "estructura",
   fügt: "agrega",
   überarbeitung: "revisión",
+  soll: "debe",
 };
