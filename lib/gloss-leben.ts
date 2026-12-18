@@ -650,4 +650,10 @@ export const GLOSS_LEBEN: Record<string, string> = {
   fügt: "agrega",
   überarbeitung: "revisión",
   soll: "debe",
+  schatten: "sombra",
+  gepackt: "armado (valija)",
+  korb: "cesto",
+  eimer: "tacho",
+  staub: "polvo",
+  waschbecken: "pileta",
 };
