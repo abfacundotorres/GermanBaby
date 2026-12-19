@@ -663,4 +663,13 @@ export const GLOSS_LEBEN: Record<string, string> = {
   nutzlos: "inútil",
   schuld: "culpa",
   zurückbekommt: "recupera",
+  gegensteuern: "corregir el rumbo",
+  effizienter: "más eficiente",
+  liefertermin: "fecha de entrega",
+  notfallplan: "plan de emergencia",
+  lieferzeit: "plazo de entrega",
+  niedrigerer: "más bajo",
+  laufzeit: "plazo de vigencia",
+  vergleichsdaten: "datos de comparación",
+  konzentriert: "concentrado",
 };
