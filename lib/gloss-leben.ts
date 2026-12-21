@@ -672,4 +672,9 @@ export const GLOSS_LEBEN: Record<string, string> = {
   laufzeit: "plazo de vigencia",
   vergleichsdaten: "datos de comparación",
   konzentriert: "concentrado",
+  drin: "adentro",
+  apotheker: "farmacéutico",
+  dosis: "dosis",
+  anzeige: "aviso",
+  briefumschlag: "sobre",
 };
