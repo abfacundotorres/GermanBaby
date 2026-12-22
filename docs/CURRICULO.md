@@ -142,6 +142,7 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Contenido B2 (`leben-24.ts`):** negociar condiciones (`verhandlung-b2`), leer estudios y datos (`studie-b2`), urbanismo y vecinos (`stadt-b2`), gestión de crisis de un proyecto (`projektkrise-b2`).
 - **Contenido A1 (`leben-25.ts`):** mi día (`tagesablauf-a1`), no me siento bien (`arzt-a1`), mi casa (`wohnung-a1`), lo que me gusta (`hobby-a1`); entran antes del simulacro de A1.
 - **Contenido A2 (`leben-26.ts`):** problemas con la tarjeta (`bankkarte-a2`), buscar un departamento (`wohnungssuche-a2`), en la farmacia (`apotheke-a2`), entrevista de trabajo (`vorstellung-a2`).
+- **Contenido B1 (`leben-27.ts`):** un aparato con falla (`defekt-b1`), voluntariado (`ehrenamt-b1`), elegir un seguro (`versicherung-b1`), reclamar un mal servicio (`servicemangel-b1`).
 - **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
 - **Contenido A2 (`leben-9.ts`):** médico y farmacia (`arzt-phrasen`), trámites, correo y banco (`amt-phrasen`), restaurante (`restaurant-phrasen`), conocer gente y teléfono (`telefon-phrasen`).
 - **Contenido A2 (`leben-10.ts`):** ropa (`kleidung-phrasen`), hotel (`hotel-phrasen`), citas y planes (`verabredung-phrasen`), trabajo (`arbeit-phrasen`).

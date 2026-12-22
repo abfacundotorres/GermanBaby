@@ -677,4 +677,11 @@ export const GLOSS_LEBEN: Record<string, string> = {
   dosis: "dosis",
   anzeige: "aviso",
   briefumschlag: "sobre",
+  motiviert: "motiva",
+  fahrtkosten: "gastos de viaje",
+  wasserschäden: "daños por agua",
+  beraterin: "asesora",
+  korrigiere: "corrijo",
+  korrigiert: "corrige",
+  dessert: "postre",
 };
