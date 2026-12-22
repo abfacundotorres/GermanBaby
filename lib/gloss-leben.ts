@@ -738,4 +738,6 @@ export const GLOSS_LEBEN: Record<string, string> = {
   achtest: "prestás atención",
   rückseite: "dorso",
   rucksack: "mochila",
+  wohnungsmarkt: "mercado de vivienda",
+  dreht: "gira",
 };
