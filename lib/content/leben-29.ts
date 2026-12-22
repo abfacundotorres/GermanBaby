@@ -70,7 +70,7 @@ const U = [
       v("Vielen Dank für das Geschenk.", "Muchas gracias por el regalo.", "🙏", "Vielen Dank für das Geschenk. Es ist wunderbar.", "Muchas gracias por el regalo. Es maravilloso."),
       v("Der Kuchen ist lecker.", "La torta es rica.", "🍰", "Der Kuchen ist lecker. Ich nehme noch ein Stück.", "La torta es rica. Tomo otro trozo."),
     ], [
-      cz("Ich habe ___.", "Es mi cumpleaños.", ["Geburtstag", "Hunger", "Fieber", "Zeit"], "Geburtstag", "Fecha especial."),
+      cz("Ich habe heute ___.", "Hoy es mi cumpleaños.", ["Geburtstag", "Schuhe", "Tische", "Hunde"], "Geburtstag", "Fecha especial."),
       cz("Ich ___ dreißig.", "Voy a cumplir treinta.", ["werde", "esse", "gehe", "sehe"], "werde", "«werden»."),
       cz("Wir ___ am Samstag.", "Festejamos el sábado.", ["feiern", "essen", "lesen", "tanzen"], "feiern", "Celebrar."),
       cz("Vielen Dank für das ___.", "Muchas gracias por el regalo.", ["Geschenk", "Fenster", "Auto", "Bett"], "Geschenk", "Regalo."),

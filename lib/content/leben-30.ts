@@ -334,35 +334,35 @@ const T: Record<string, Lesson> = {
   "tisch-a2": thema("palabras del restaurante", "🍽️", "Sumar palabras de restaurante.", ["Estas palabras aparecen en una reserva."], ["Restaurante."], [
     w("das Tagesgericht", "el plato del día", "🍲", "Das Tagesgericht ist heute Fisch.", "El plato del día hoy es pescado."),
     w("der Stammgast", "el cliente habitual", "🙂", "Der Stammgast sitzt am Fenster.", "El cliente habitual se sienta junto a la ventana."),
-    w("das Trinkgeld", "la propina", "💶", "Das Trinkgeld ist nicht Pflicht.", "La propina no es obligatoria."),
+    w("die Tischnummer", "el número de mesa", "🔢", "Die Tischnummer steht auf der Karte.", "El número de mesa figura en la tarjeta."),
   ], [
-    cz("Das ___ ist heute Fisch.", "El plato del día hoy es pescado.", ["Tagesgericht", "Stammgast", "Trinkgeld", "Gabel"], "Tagesgericht", "Menú del día."),
-    cz("Der ___ sitzt am Fenster.", "El cliente habitual se sienta junto a la ventana.", ["Stammgast", "Tagesgericht", "Trinkgeld", "Suppe"], "Stammgast", "Viene siempre."),
-    { kind: "build", es: "La propina no es obligatoria", answer: "Das Trinkgeld ist nicht Pflicht", extra: ["Der", "sind", "immer"] },
+    cz("Das ___ ist heute Fisch.", "El plato del día hoy es pescado.", ["Tagesgericht", "Stammgast", "Tischnummer", "Gabel"], "Tagesgericht", "Menú del día."),
+    cz("Der ___ sitzt am Fenster.", "El cliente habitual se sienta junto a la ventana.", ["Stammgast", "Tagesgericht", "Tischnummer", "Suppe"], "Stammgast", "Viene siempre."),
+    { kind: "build", es: "El número de mesa figura en la tarjeta", answer: "Die Tischnummer steht auf der Karte", extra: ["Der", "stehen", "Tür"] },
     { kind: "write", es: "Decí que el plato del día es pescado.", references: ["Das Tagesgericht ist Fisch", "Das Tagesgericht ist heute Fisch"] },
     { kind: "dictation", de: "Der Stammgast sitzt am Fenster", es: "El cliente habitual se sienta junto a la ventana" },
   ], "En el restaurante", "Dos mozos comentan", [
     ["f", "Frau Beck", "Das Tagesgericht ist heute Fisch.", "El plato del día hoy es pescado."],
-    ["m", "Herr Neumann", "Der Stammgast sitzt am Fenster. Das Trinkgeld ist nicht Pflicht.", "El cliente habitual se sienta junto a la ventana. La propina no es obligatoria."],
-    ["f", "Frau Beck", "Aber er gibt immer etwas.", "Pero él siempre da algo."],
+    ["m", "Herr Neumann", "Der Stammgast sitzt am Fenster. Die Tischnummer steht auf der Karte.", "El cliente habitual se sienta junto a la ventana. El número de mesa figura en la tarjeta."],
+    ["f", "Frau Beck", "Gut, dann bringe ich das Essen.", "Bien, entonces llevo la comida."],
   ], [
     ch("¿Cuál es el plato del día?", ["Pescado", "Carne", "Sopa", "Pasta"], "«Fisch»"),
     ch("¿Dónde se sienta el cliente habitual?", ["Junto a la ventana", "En la barra", "Afuera", "En la cocina"], "«am Fenster»"),
-    tf("La propina es obligatoria.", false, "«nicht Pflicht»"),
+    tf("La mozo se va sin llevar la comida.", false, "«bringe ich das Essen»"),
   ]),
   "umzug-a2": thema("palabras de mudanza", "🧰", "Sumar palabras de mudanza.", ["Estas palabras aparecen al mudarse."], ["Mudanza."], [
-    w("der Nachsendeauftrag", "el servicio de reenvío de correo", "📮", "Der Nachsendeauftrag gilt sechs Monate.", "El servicio de reenvío de correo rige seis meses."),
+    w("der Umzugstermin", "la fecha de la mudanza", "📮", "Der Umzugstermin ist am dreißigsten Juni.", "La fecha de la mudanza es el treinta de junio."),
     w("die Umzugshilfe", "la ayuda de mudanza", "🤝", "Die Umzugshilfe kommt am Samstag.", "La ayuda de mudanza llega el sábado."),
     w("das Klebeband", "la cinta adhesiva", "🧷", "Das Klebeband liegt in der Küche.", "La cinta adhesiva está en la cocina."),
   ], [
-    cz("Der ___ gilt sechs Monate.", "El servicio de reenvío de correo rige seis meses.", ["Nachsendeauftrag", "Umzugshilfe", "Klebeband", "Gabel"], "Nachsendeauftrag", "Correo reenviado."),
-    cz("Das ___ liegt in der Küche.", "La cinta adhesiva está en la cocina.", ["Klebeband", "Nachsendeauftrag", "Umzugshilfe", "Suppe"], "Klebeband", "Para cerrar cajas."),
+    cz("Der ___ ist am dreißigsten Juni.", "La fecha de la mudanza es el treinta de junio.", ["Umzugstermin", "Umzugshilfe", "Klebeband", "Gabel"], "Umzugstermin", "Cuándo es."),
+    cz("Das ___ liegt in der Küche.", "La cinta adhesiva está en la cocina.", ["Klebeband", "Umzugstermin", "Umzugshilfe", "Suppe"], "Klebeband", "Para cerrar cajas."),
     { kind: "build", es: "La ayuda de mudanza llega el sábado", answer: "Die Umzugshilfe kommt am Samstag", extra: ["Der", "kommen", "Montag"] },
     { kind: "write", es: "Decí que la cinta adhesiva está en la cocina.", references: ["Das Klebeband liegt in der Küche", "Das Klebeband liegt in der Küche."] },
-    { kind: "dictation", de: "Der Nachsendeauftrag gilt sechs Monate", es: "El servicio de reenvío de correo rige seis meses" },
+    { kind: "dictation", de: "Der Umzugstermin ist am dreißigsten Juni", es: "La fecha de la mudanza es el treinta de junio" },
   ], "En casa", "Dos amigos empacan", [
     ["f", "Lea", "Das Klebeband liegt in der Küche.", "La cinta adhesiva está en la cocina."],
-    ["m", "Tom", "Die Umzugshilfe kommt am Samstag. Der Nachsendeauftrag gilt sechs Monate.", "La ayuda de mudanza llega el sábado. El servicio de reenvío de correo rige seis meses."],
+    ["m", "Tom", "Die Umzugshilfe kommt am Samstag. Der Umzugstermin ist am dreißigsten Juni.", "La ayuda de mudanza llega el sábado. La fecha de la mudanza es el treinta de junio."],
     ["f", "Lea", "Gut, dann sind wir bereit.", "Bien, entonces estamos listos."],
   ], [
     ch("¿Dónde está la cinta adhesiva?", ["En la cocina", "En el baño", "En el auto", "En el garaje"], "«in der Küche»"),
@@ -391,20 +391,20 @@ const T: Record<string, Lesson> = {
   "fitness-a2": thema("palabras de deporte", "🏆", "Sumar palabras del gimnasio.", ["Estas palabras aparecen en un gimnasio."], ["Gimnasio."], [
     w("die Sporttasche", "el bolso deportivo", "👜", "Die Sporttasche steht im Flur.", "El bolso deportivo está en el pasillo."),
     w("das Probetraining", "el entrenamiento de prueba", "🧪", "Das Probetraining ist kostenlos.", "El entrenamiento de prueba es gratis."),
-    w("der Mitgliedsbeitrag", "la cuota de socio", "💶", "Der Mitgliedsbeitrag wird monatlich bezahlt.", "La cuota de socio se paga por mes."),
+    w("die Kursgebühr", "la tarifa del curso", "💶", "Die Kursgebühr wird monatlich bezahlt.", "La tarifa del curso se paga por mes."),
   ], [
-    cz("Die ___ steht im Flur.", "El bolso deportivo está en el pasillo.", ["Sporttasche", "Probetraining", "Mitgliedsbeitrag", "Gabel"], "Sporttasche", "Para llevar ropa."),
-    cz("Das ___ ist kostenlos.", "El entrenamiento de prueba es gratis.", ["Probetraining", "Sporttasche", "Mitgliedsbeitrag", "Suppe"], "Probetraining", "Para probar."),
-    { kind: "build", es: "La cuota de socio se paga por mes", answer: "Der Mitgliedsbeitrag wird monatlich bezahlt", extra: ["Die", "werden", "jährlich"] },
+    cz("Die ___ steht im Flur.", "El bolso deportivo está en el pasillo.", ["Sporttasche", "Probetraining", "Kursgebühr", "Gabel"], "Sporttasche", "Para llevar ropa."),
+    cz("Das ___ ist kostenlos.", "El entrenamiento de prueba es gratis.", ["Probetraining", "Sporttasche", "Kursgebühr", "Suppe"], "Probetraining", "Para probar."),
+    { kind: "build", es: "La tarifa del curso se paga por mes", answer: "Die Kursgebühr wird monatlich bezahlt", extra: ["Der", "werden", "jährlich"] },
     { kind: "write", es: "Decí que el entrenamiento de prueba es gratis.", references: ["Das Probetraining ist kostenlos", "Das Probetraining ist kostenlos."] },
     { kind: "dictation", de: "Die Sporttasche steht im Flur", es: "El bolso deportivo está en el pasillo" },
   ], "En el gimnasio", "Dos amigos conversan", [
     ["m", "Tom", "Die Sporttasche steht im Flur.", "El bolso deportivo está en el pasillo."],
-    ["f", "Lea", "Das Probetraining ist kostenlos. Der Mitgliedsbeitrag wird monatlich bezahlt.", "El entrenamiento de prueba es gratis. La cuota de socio se paga por mes."],
+    ["f", "Lea", "Das Probetraining ist kostenlos. Die Kursgebühr wird monatlich bezahlt.", "El entrenamiento de prueba es gratis. La tarifa del curso se paga por mes."],
     ["m", "Tom", "Dann probiere ich es aus.", "Entonces lo pruebo."],
   ], [
     ch("¿Dónde está el bolso?", ["En el pasillo", "En el auto", "En el baño", "En la cocina"], "«im Flur»"),
-    ch("¿Cuándo se paga la cuota?", ["Por mes", "Por año", "Nunca", "Hoy"], "«monatlich»"),
+    ch("¿Cuándo se paga la tarifa?", ["Por mes", "Por año", "Nunca", "Hoy"], "«monatlich»"),
     tf("Tom prueba el gimnasio.", true, "«probiere ich es aus»"),
   ]),
 };
