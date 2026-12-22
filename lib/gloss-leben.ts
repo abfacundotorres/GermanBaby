@@ -684,4 +684,12 @@ export const GLOSS_LEBEN: Record<string, string> = {
   korrigiere: "corrijo",
   korrigiert: "corrige",
   dessert: "postre",
+  weiterentwickeln: "desarrollarme más",
+  austritt: "salida (de la empresa)",
+  routinearbeit: "trabajo rutinario",
+  diagnosen: "diagnósticos",
+  absolut: "absolutamente",
+  müllmenge: "cantidad de basura",
+  hörern: "oyentes",
+  bemessen: "calculado",
 };
