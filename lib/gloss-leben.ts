@@ -725,4 +725,10 @@ export const GLOSS_LEBEN: Record<string, string> = {
   frustriert: "frustra",
   schichtdienst: "trabajo por turnos",
   unbesetzt: "vacante",
+  schnitt: "corte",
+  reihe: "fila",
+  erwachsen: "adultos",
+  schiebe: "empujo",
+  ob: "si",
+  repariert: "arreglado",
 };
