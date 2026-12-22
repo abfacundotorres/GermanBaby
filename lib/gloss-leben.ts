@@ -731,4 +731,11 @@ export const GLOSS_LEBEN: Record<string, string> = {
   schiebe: "empujo",
   ob: "si",
   repariert: "arreglado",
+  förderstunde: "hora de apoyo",
+  sommerkurs: "curso de verano",
+  etiketten: "etiquetas",
+  verzichtet: "evita",
+  achtest: "prestás atención",
+  rückseite: "dorso",
+  rucksack: "mochila",
 };
