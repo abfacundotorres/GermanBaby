@@ -146,6 +146,9 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Contenido B2 (`leben-28.ts`):** renunciar con elegancia (`kuendigung-b2`), IA y protección de datos (`ki-ethik-b2`), consumo responsable (`konsum-b2`), presentar una propuesta (`konzept-b2`).
 - **Contenido A1 (`leben-29.ts`):** en el supermercado (`markt-a1`), en la estación (`zug-a1`), mi cumpleaños (`geburtstag-a1`), una llamada (`anruf-a1`); entran antes del simulacro de A1.
 - **Contenido A2 (`leben-30.ts`):** reservar una mesa (`tisch-a2`), mudanza (`umzug-a2`), compras online (`bestellung-a2`), anotarse en el gimnasio (`fitness-a2`).
+- **Contenido B1 (`leben-31.ts`):** llamar a un técnico (`handwerker-b1`), buscar una pasantía (`praktikum-b1`), organizar un evento (`fest-b1`), sin conexión a internet (`internet-b1`).
+- **Contenido B2 (`leben-32.ts`):** trabajo remoto (`homeoffice-b2`), vivir en otro país (`kulturschock-b2`), el sistema de salud (`gesundheitswesen-b2`), educación y oportunidades (`bildung-b2`).
+- **Contenido A1 (`leben-33.ts`):** probarse ropa (`kleidung-a1`), en la biblioteca (`buecherei-a1`), hacer deporte (`sport-a1`), mi pieza (`zimmer-a1`); entran antes del simulacro de A1.
 - **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
 - **Contenido A2 (`leben-9.ts`):** médico y farmacia (`arzt-phrasen`), trámites, correo y banco (`amt-phrasen`), restaurante (`restaurant-phrasen`), conocer gente y teléfono (`telefon-phrasen`).
 - **Contenido A2 (`leben-10.ts`):** ropa (`kleidung-phrasen`), hotel (`hotel-phrasen`), citas y planes (`verabredung-phrasen`), trabajo (`arbeit-phrasen`).
