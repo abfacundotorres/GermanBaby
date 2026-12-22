@@ -718,4 +718,11 @@ export const GLOSS_LEBEN: Record<string, string> = {
   technischer: "técnico",
   verschickt: "enviado",
   telefoniere: "llamo por teléfono",
+  rituale: "rituales",
+  videokonferenzen: "videoconferencias",
+  gelockert: "flexibilizada",
+  schwierigsten: "más difícil",
+  frustriert: "frustra",
+  schichtdienst: "trabajo por turnos",
+  unbesetzt: "vacante",
 };
