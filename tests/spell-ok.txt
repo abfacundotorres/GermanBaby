@@ -213,3 +213,6 @@ jobticket
 bello
 riech
 audioguide
+dopen
+dopt
+geschoren
