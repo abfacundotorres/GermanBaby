@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { currentStreak, levelFor, useProgress } from "@/lib/progress";
-import Mascot from "./Mascot";
 
 export function GoalRing({ value, goal }: { value: number; goal: number }) {
   const pct = Math.min(1, value / goal);
@@ -31,7 +30,7 @@ export default function TopBar() {
     <header className="topbar">
       <div className="topbar-inner">
         <Link href="/" className="brand-mini">
-          <Mascot size={34} animate={false} /> <span>DankeDonkey</span>
+          <img src="/icons/logo-face.png" alt="" width={34} height={34} /> <span>DankeDonkey</span>
         </Link>
         <span className="stat-chip chip-fire" title="Racha de días">🔥 {currentStreak(p)}</span>
         <span className="stat-chip chip-gem" title="Gemas">💎 {p.gems}</span>
