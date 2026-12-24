@@ -220,3 +220,4 @@ mauspad
 stick
 webcam
 shirts
+navi

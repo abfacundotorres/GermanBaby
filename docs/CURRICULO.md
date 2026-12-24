@@ -164,6 +164,8 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Contenido A2 (`leben-46.ts`):** en la óptica (`optiker-a2`), de camping (`camping-a2`), en el lavadero (`waschsalon-a2`), la computadora no anda (`computer-a2`).
 - **Contenido B1 (`leben-47.ts`):** varados en la ruta (`panne-b1`), internado (`krankenhaus-b1`), amigos de verdad (`freundschaft-b1`), cantar en un coro (`chor-b1`).
 - **Contenido B2 (`leben-48.ts`):** una ciudad con menos autos (`verkehrswende-b2`), ¿le creemos a la ciencia? (`wissenschaft-b2`), ¿esto es arte? (`kunst-b2`), moda a tres euros (`mode-b2`).
+- **Contenido A1 (`leben-49.ts`):** en el restaurante (`restaurant-a1`), en la playa (`strand-a1`), en el curso de alemán (`deutschkurs-a1`), el desayuno (`fruehstueck-a1`); entran antes del simulacro de A1.
+- **Contenido A2 (`leben-50.ts`):** un paquete en lo del vecino (`paket-a2`), alquilar un auto (`mietwagen-a2`), clases de baile (`tanzen-a2`), en la plaza con chicos (`spielplatz-a2`).
 - **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
 - **Contenido A2 (`leben-9.ts`):** médico y farmacia (`arzt-phrasen`), trámites, correo y banco (`amt-phrasen`), restaurante (`restaurant-phrasen`), conocer gente y teléfono (`telefon-phrasen`).
 - **Contenido A2 (`leben-10.ts`):** ropa (`kleidung-phrasen`), hotel (`hotel-phrasen`), citas y planes (`verabredung-phrasen`), trabajo (`arbeit-phrasen`).
