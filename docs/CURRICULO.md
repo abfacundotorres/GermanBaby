@@ -177,6 +177,8 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Contenido B1 (`leben-59.ts`):** dormir mal (`schlaf-b1`), pelearse y arreglarse (`streit-b1`), extrañar (`heimweh-b1`), un trabajo extra (`nebenjob-b1`).
 - **Contenido B2 (`leben-60.ts`):** ¿de qué nos podemos reír? (`humor-b2`), mañana empiezo (`aufschieben-b2`), cuando falta el agua (`wasser-b2`), lo que recordamos (`erinnerung-b2`).
 - **Contenido A1 (`leben-61.ts`):** mis vecinos (`nachbar-a1`), en la oficina (`buero-a1`), en bicicleta (`fahrrad-a1`), Navidad (`weihnachten-a1`).
+- **Contenido A2 (`leben-62.ts`):** fotos viejas (`fotos-a2`), ¿en qué tacho va? (`muelltrennung-a2`), noche de juegos (`spieleabend-a2`), se cortó la luz (`stromausfall-a2`).
+- **Contenido B1 (`leben-63.ts`):** cuando era chico (`kindheit-b1`), ropa con historia (`secondhand-b1`), en la comisaría (`polizei-b1`), un bebé en casa (`baby-b1`).
 - **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
 - **Contenido A2 (`leben-9.ts`):** médico y farmacia (`arzt-phrasen`), trámites, correo y banco (`amt-phrasen`), restaurante (`restaurant-phrasen`), conocer gente y teléfono (`telefon-phrasen`).
 - **Contenido A2 (`leben-10.ts`):** ropa (`kleidung-phrasen`), hotel (`hotel-phrasen`), citas y planes (`verabredung-phrasen`), trabajo (`arbeit-phrasen`).
