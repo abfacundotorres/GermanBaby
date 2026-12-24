@@ -10,6 +10,8 @@ const TOOLS = [
   { href: "/hoeren", ico: "🎧", name: "Escuchar" },
   { href: "/library", ico: "📖", name: "Leer" },
   { href: "/words", ico: "📚", name: "Palabras" },
+  { href: "/echt", ico: "🌍", name: "Alemán real" },
+  { href: "/control", ico: "🧪", name: "Control" },
   { href: "/exam", ico: "📝", name: "Simulacros" },
   { href: "/progreso", ico: "📊", name: "Mi nivel" },
 ];

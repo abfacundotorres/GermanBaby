@@ -8,6 +8,7 @@ import type { MistakeInput } from "./mistakes.ts";
 import type { Step } from "./session.ts";
 import { costUsd } from "./pricing.ts";
 import { mergeProgress } from "./merge.ts";
+import { reviewBatch, reviewQuota } from "./checkpoint.ts";
 import { plannedMistakes } from "./replay.ts";
 import { migrate, SCHEMA_VERSION } from "./migrate.ts";
 
@@ -272,7 +273,8 @@ export function grantAchievement(id: string): boolean {
   return isNew;
 }
 
-export function completeLesson(key: string, accuracy: number, vocab: string[]): { stars: number; unlocked: string[] } {
+/** También guarda controles (`control/…`) y alemán real (`echt/…`), con isLesson = false. */
+export function completeLesson(key: string, accuracy: number, vocab: string[], isLesson = true): { stars: number; unlocked: string[] } {
   const stars = accuracy >= 0.95 ? 3 : accuracy >= 0.75 ? 2 : 1;
   const unlocked: string[] = [];
   update((p) => {
@@ -287,7 +289,7 @@ export function completeLesson(key: string, accuracy: number, vocab: string[]): 
       if (!p.srs[de]) p.srs[de] = { box: 1, due: addDays(today(), 1) };
     }
     ensureToday(p);
-    p.daily.lessons += 1;
+    if (isLesson) p.daily.lessons += 1; // controles y alemán real no cuentan como lección nueva
     if (!prev) p.gems += 10 + (accuracy === 1 ? 5 : 0); // repetir una lección no da gemas
     unlock(p, "first_lesson", unlocked);
     if (accuracy === 1) unlock(p, "perfect", unlocked);
@@ -326,6 +328,10 @@ export function recordPronunciation(score: number) {
 export function dueItems(p: Progress): string[] {
   return dueSorted(p.srs, today());
 }
+
+/** Repaso de hoy: cuánto falta y qué palabras van en la próxima sesión. */
+export const todayQuota = (p: Progress) => reviewQuota(p.srs, today());
+export const nextReview = (p: Progress) => reviewBatch(dueItems(p), p.srs, today());
 
 /** Tras una pausa larga: deja 25 palabras para hoy y reparte el resto en los días siguientes. */
 export function spreadReviewBacklog() {
@@ -435,7 +441,7 @@ export function questState(p: Progress) {
   return { quests, chest: { reward: CHEST_REWARD, ready: allClaimed && !d.claimed.includes("chest"), claimed: d.claimed.includes("chest") } };
 }
 
-/** Anota que hiciste un paso del plan de hoy («review», «mistakes», «chat», «write», «speak», «read», «listen»). */
+/** Anota que hiciste un paso del plan de hoy («review», «mistakes», «chat», «write», «speak», «read», «listen», «control», «echt»). */
 export function markDid(id: string) {
   update((p) => {
     if (p.daily.date !== today()) p.daily = freshDaily();

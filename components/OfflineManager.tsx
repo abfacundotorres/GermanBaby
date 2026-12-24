@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { LESSON_ORDER } from "@/lib/curriculum";
 import { useProgress } from "@/lib/progress";
 
-const ROUTES = ["/", "/review", "/schreiben", "/sprechen", "/hoeren", "/library", "/words", "/exam", "/mixed", "/glosario", "/progreso", "/perfil", "/practice", "/temas"];
+const ROUTES = ["/", "/review", "/schreiben", "/sprechen", "/hoeren", "/library", "/words", "/exam", "/mixed", "/glosario", "/progreso", "/perfil", "/practice", "/temas", "/control", "/echt"];
 
 /** Registra el service worker, guarda las pantallas principales y las próximas lecciones, y avisa cuando no hay conexión. */
 export default function OfflineManager() {

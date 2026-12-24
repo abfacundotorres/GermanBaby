@@ -27,7 +27,7 @@ const pageErrors = [];
 page.on("pageerror", (e) => pageErrors.push(e.message));
 
 // 1) Todas las pantallas responden.
-for (const p of ["/", "/review", "/library", "/words", "/exam", "/mixed", "/glosario", "/perfil", "/nivel", "/progreso", "/schreiben", "/sprechen", "/hoeren", "/temas"]) {
+for (const p of ["/", "/review", "/library", "/words", "/exam", "/mixed", "/glosario", "/perfil", "/nivel", "/progreso", "/schreiben", "/sprechen", "/hoeren", "/temas", "/control", "/echt"]) {
   const r = await page.goto(URL + p, { waitUntil: "networkidle" });
   check(r?.status() === 200, `${p} responde 200`);
 }
@@ -146,6 +146,29 @@ await page.goto(URL + "/chat/hallo", { waitUntil: "networkidle" });
 for (let n = 0; n < 4; n++) { await page.fill("input.input", "Tschüss!"); await page.getByRole("button", { name: "➤" }).click(); await page.waitForFunction((k) => document.querySelectorAll(".bubble.bot").length >= k && !document.querySelector(".bubble .spinner"), n + 2); }
 check((await visible(page.getByText("Charla de hoy hecha"))) && (await visible(page.getByText("✅ Tschüss"))), "la charla corta se completa y marca las palabras usadas");
 check(await page.evaluate(() => { const p = JSON.parse(localStorage.getItem("germanbaby.progress.v1")); return p.daily.did.includes("chat") && p.srs["Tschüss"].box === 4; }), "usar una palabra vencida en la charla cuenta como repaso");
+
+// 9c) Control, alemán real, repaso desbordado y avisos.
+await page.getByRole("button", { name: /Algo está mal en este turno/ }).first().click();
+check(await visible(page.getByText("🚩 Anotado")), "se puede marcar un turno de la charla");
+await page.evaluate(() => {
+  const day = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return d; };
+  const lessons = {};
+  for (const [u, ls] of Object.entries({ hallo: ["gruesse", "vorstellen", "wie-gehts"], cafe: ["getraenke", "bestellen", "bezahlen"] })) for (const l of ls) lessons[`${u}/${l}`] = { stars: 2, bestAccuracy: 0.8, completedAt: day(-20).toISOString() };
+  const p = JSON.parse(localStorage.getItem("germanbaby.progress.v1"));
+  p.lessons = lessons;
+  p.srs = Object.fromEntries(Array.from({ length: 60 }, (_, i) => [`palabra ${i}`, { box: 2, due: day(-1).toLocaleDateString("sv-SE") }]));
+  localStorage.setItem("germanbaby.progress.v1", JSON.stringify(p));
+});
+await page.goto(URL + "/", { waitUntil: "networkidle" });
+check((await visible(page.getByText("Repasá 40 palabras"))) && (await visible(page.getByText(/Hoy va sin lección nueva/))), "con 60 palabras vencidas el plan pide repasar y no suma lección");
+await page.goto(URL + "/echt", { waitUntil: "networkidle" });
+const link = await page.getByRole("link", { name: /Abrir/ }).getAttribute("href");
+await page.getByRole("button", { name: /Ya lo escuché/ }).click();
+check(link?.startsWith("https://") && (await visible(page.getByText("Escribí con tus palabras"))), "alemán real enlaza un programa y después pide escribir");
+await page.goto(URL + "/perfil", { waitUntil: "networkidle" });
+await page.getByPlaceholder(/Anotá algo confuso/).fill("prueba");
+await page.getByRole("button", { name: /Agregar nota/ }).click();
+check(await visible(page.getByText("🚩 Avisos (2)")), "el perfil junta la nota y el turno marcado");
 
 check(pageErrors.length === 0, `sin errores de JavaScript (${pageErrors.length})`);
 await browser.close();

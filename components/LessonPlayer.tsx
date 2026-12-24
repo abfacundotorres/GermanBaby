@@ -177,6 +177,8 @@ function Session({
   const [summary, setSummary] = useState<{
     accuracy: number; xp: number; stars?: number; gems: number; levelUp: number | null; streak: number; correct: number; total: number;
   } | null>(null);
+  // En el repaso y la práctica no hay corazones: reiniciar volvería a calificar palabras ya respondidas.
+  const lives = source === "lesson";
   const levelBefore = useRef(levelFor(getProgress().xp));
 
   // Se guarda al pasar de ejercicio (sin feedback abierto), no durante la corrección.
@@ -218,7 +220,7 @@ function Session({
     if (!s) return;
     const { fromReview: _f, mistakeId: _m, ...plain } = s as Step;
     void _f; void _m;
-    addReport(resumeKey ?? title, s.kind, JSON.stringify(plain));
+    addReport(resumeKey ?? title, s.kind, (feedback?.answer !== undefined ? `respondí «${feedback.answer.slice(0, 200)}», resultado ${feedback.status}, esperado «${(feedback.expected ?? "").slice(0, 200)}» · ` : "") + JSON.stringify(plain));
     setReported((r) => new Set(r).add(index));
   };
 
@@ -246,7 +248,7 @@ function Session({
     } else if (o.status === "bad") {
       newCombo = 0;
       setCombo(0);
-      if (o.gaveUp) sfx.almost(); else { sfx.wrong(); setHearts((h) => Math.max(0, h - 1)); }
+      if (o.gaveUp) sfx.almost(); else { sfx.wrong(); if (lives) setHearts((h) => Math.max(0, h - 1)); }
       // El ejercicio vuelve al final de la lección (una sola vez).
       if (firstTry) {
         setQueue((q) => [...q, step]);
@@ -276,7 +278,7 @@ function Session({
   const next = () => {
     const wasBad = feedback?.status === "bad";
     setFeedback(null);
-    if (wasBad && hearts === 0) {
+    if (lives && wasBad && hearts === 0) {
       sfx.heartLost();
       setDead(true);
       return;
@@ -401,7 +403,7 @@ function Session({
         <div className="lesson-top">
           <button className="btn btn-round" aria-label="Salir" style={{ width: 44, height: 44, fontSize: 18 }} onClick={() => setConfirmExit(true)}>✕</button>
           <div className="progress big"><div style={{ width: `${progress * 100}%` }} /></div>
-          <Hearts n={hearts} />
+          {lives && <Hearts n={hearts} />}
         </div>
         <div className="step-in" key={key}>{body}</div>
         {isGraded(step) && (

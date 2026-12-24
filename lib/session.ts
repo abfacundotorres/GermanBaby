@@ -183,7 +183,7 @@ export function buildLessonSession(lesson: Lesson, unitVocab: Vocab[], dueVocab:
 }
 
 /** Repaso: un ejercicio por palabra vencida, de reconocer o de producir según su caja. Hasta 4 de hablar. */
-export function buildReviewSession(dueDe: string[], srs: Record<string, SrsItem> = {}, limit = 12): Step[] {
+export function buildReviewSession(dueDe: string[], srs: Record<string, SrsItem> = {}, limit = 20): Step[] {
   const items = dueDe
     .slice(0, limit)
     .map((de) => ALL_VOCAB.find((v) => v.de === de) ?? CORE_VOCAB.find((v) => v.de === de))

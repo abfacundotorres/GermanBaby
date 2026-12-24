@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { buildReviewSession, isRecognition } from "@/lib/session";
-import { dueItems, markDid, openMistakes, reviewItem, spreadReviewBacklog, useProgress } from "@/lib/progress";
+import { dueItems, getProgress, markDid, nextReview, openMistakes, todayQuota, reviewItem, spreadReviewBacklog, useProgress } from "@/lib/progress";
 import { LessonPlayer } from "@/components/LessonPlayer";
 
 export default function ReviewPage() {
@@ -11,6 +11,8 @@ export default function ReviewPage() {
   const [steps, setSteps] = useState<ReturnType<typeof buildReviewSession> | null>(null);
   const due = dueItems(p);
   const mistakes = openMistakes(p).length;
+  const quota = todayQuota(p);
+  const batch = nextReview(p);
 
   if (!steps) {
     return (
@@ -21,11 +23,16 @@ export default function ReviewPage() {
           Las palabras que sabés bien vuelven cada vez más espaciadas (1, 3, 7, 16, 35, 80 y 180 días). Las que fallás vuelven hoy mismo. Al principio alcanza con reconocerlas; desde la tercera vez hay que escribirlas o decirlas de memoria.
         </p>
         {due.length ? (
-          <button className="btn btn-primary btn-block" onClick={() => setSteps(buildReviewSession(due, p.srs))}>
-            Repasar {Math.min(due.length, 12)} palabras
+          <button className="btn btn-primary btn-block" onClick={() => setSteps(buildReviewSession(batch, p.srs))}>
+            Repasar {batch.length} palabra{batch.length === 1 ? "" : "s"}
           </button>
         ) : (
           <Link href="/" className="btn btn-block">No hay nada pendiente: volver</Link>
+        )}
+        {quota.reviewed + quota.left > 0 && (
+          <div className="muted small">
+            {quota.left > 0 ? `Hoy: ${quota.reviewed} de ${quota.reviewed + quota.left} palabras.` : "✅ Ya cumpliste el repaso de hoy. Lo que queda es extra."}
+          </div>
         )}
         {due.length > 40 && (
           <div className="card stack" style={{ textAlign: "left" }}>
@@ -83,7 +90,7 @@ export default function ReviewPage() {
       onStepResult={(step, result) => {
         if ("vocab" in step && step.vocab) reviewItem(step.vocab.de, result, isRecognition(step));
       }}
-      onFinish={() => { markDid("review"); return { extraXp: 10 }; }}
+      onFinish={() => { if (todayQuota(getProgress()).left === 0) markDid("review"); return { extraXp: 10 }; }}
     />
   );
 }
