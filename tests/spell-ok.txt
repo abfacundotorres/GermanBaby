@@ -216,3 +216,7 @@ audioguide
 dopen
 dopt
 geschoren
+mauspad
+stick
+webcam
+shirts
