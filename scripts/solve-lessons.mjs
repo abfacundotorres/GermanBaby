@@ -17,7 +17,7 @@
 
 import { execSync } from "node:child_process";
 import { createRequire } from "node:module";
-import { UNITS, LESSON_ORDER, BONUS_PREV, lessonKey } from "../lib/curriculum.ts";
+import { UNITS, BONUS_PREV, lessonKey } from "../lib/curriculum.ts";
 
 const require = createRequire(import.meta.url);
 
@@ -68,7 +68,7 @@ async function openContext(browser, key) {
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   // Progreso sembrado: todas las lecciones del camino principal completadas, menos la que se prueba.
-  const done = LESSON_ORDER.filter((k) => k !== key);
+  const done = UNITS.flatMap((u) => u.lessons.filter((l) => !l.bonus).map((l) => lessonKey(u.id, l.id))).filter((k) => k !== key);
   await page.goto(URL + "/login").catch(() => {});
   await page.evaluate((keys) => {
     const lessons = {};

@@ -38,8 +38,8 @@ export default function MixedPage() {
       steps={steps}
       title="Repaso mezclado"
       source="review"
-      onStepResult={(step, ok) => {
-        if ("vocab" in step && step.vocab && (step.kind === "choice" || step.kind === "listen")) reviewItem(step.vocab.de, ok);
+      onStepResult={(step, result) => {
+        if ("vocab" in step && step.vocab && (step.kind === "choice" || step.kind === "listen")) reviewItem(step.vocab.de, result, true);
       }}
       onFinish={() => ({ extraXp: 15 })}
     />

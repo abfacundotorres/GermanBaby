@@ -4,6 +4,7 @@
 
 import type { MistakeCategory } from "./mistakes.ts";
 import type { Level } from "./level.ts";
+import { TOPIC_GATE, TRUNK_IDS } from "./trunk.ts";
 import { UNITS_A1_PART2 } from "./content/a1-part2.ts";
 import { A1_DIALOGUES } from "./content/a1-dialogues.ts";
 import { READINGS } from "./content/readings.ts";
@@ -461,8 +462,24 @@ export function getLesson(unitId: string, lessonId: string) {
 
 export const lessonKey = (unitId: string, lessonId: string) => `${unitId}/${lessonId}`;
 
-/** Orden global de lecciones, para desbloquear de a una. */
-export const LESSON_ORDER: string[] = UNITS.flatMap((u) => u.lessons.filter((l) => !l.bonus).map((l) => lessonKey(u.id, l.id)));
+/** true = unidad del camino corto; false = tema opcional (ver lib/trunk.ts). */
+export const isTrunk = (unitId: string) => TRUNK_IDS.has(unitId);
+
+const coreKeys = (u: Unit) => u.lessons.filter((l) => !l.bonus).map((l) => lessonKey(u.id, l.id));
+
+/** Lecciones del camino, en orden: solo el tronco. Se desbloquean de a una. */
+export const LESSON_ORDER: string[] = UNITS.filter((u) => isTrunk(u.id)).flatMap(coreKeys);
+
+/**
+ * Lección de un tema opcional → la que la abre: la anterior del mismo tema o, si es la primera,
+ * la última lección de la unidad del tronco que habilita los temas de ese nivel.
+ */
+export const TOPIC_PREV: Record<string, string> = Object.fromEntries(
+  UNITS.filter((u) => !isTrunk(u.id)).flatMap((u) => {
+    const gate = coreKeys(UNITS.find((x) => x.id === TOPIC_GATE[u.level ?? "A1"])!).at(-1)!;
+    return coreKeys(u).map((k, i, all) => [k, all[i - 1] ?? gate] as [string, string]);
+  }),
+);
 
 /** Lección bonus → la última lección principal de su unidad, que la desbloquea (las bonus no se encadenan). */
 export const BONUS_PREV: Record<string, string> = Object.fromEntries(

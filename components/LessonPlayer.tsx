@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { isGraded, isReadOnly, type Step } from "@/lib/session";
+import { isGraded, isReadOnly, isRecognition, type Step } from "@/lib/session";
 import {
   ACHIEVEMENTS, addXp, currentStreak, getProgress, levelFor, logMistakes, markVocabWeak,
   addReport, resolveMistakes, reviewItem, tickCorrect, type Mistake,
@@ -124,7 +124,7 @@ type PlayerProps = {
   /** Resumen de lo aprendido, que se muestra en la pantalla final. */
   recap?: ReactNode;
   onFinish: (info: FinishInfo) => { extraXp?: number; stars?: number; achievements?: string[] };
-  onStepResult?: (step: Step, ok: boolean) => void;
+  onStepResult?: (step: Step, result: "ok" | "hold" | "bad") => void;
 };
 
 export function LessonPlayer(props: PlayerProps) {
@@ -201,7 +201,8 @@ function Session({
   }, [comboBanner]);
 
   const recordMistake = (s: Step, o: Outcome) => {
-    if ("vocab" in s && s.vocab && o.status === "bad") markVocabWeak(s.vocab.de);
+    // En el repaso la palabra ya se calificó (reviewItem): no hay que castigarla dos veces.
+    if ("vocab" in s && s.vocab && o.status === "bad" && source !== "review" && !s.fromReview) markVocabWeak(s.vocab.de);
     // Un ejercicio repetido que se vuelve a fallar no se duplica en el registro.
     if (s.mistakeId) return;
     const prompt = s.kind === "listenq" || s.kind === "readq" ? s.question.q : s.kind === "cloze" ? s.es : s.kind === "free" ? s.prompt : "es" in s ? s.es : "question" in s ? s.question : "vocab" in s && s.vocab ? s.vocab.es : undefined;
@@ -264,8 +265,9 @@ function Session({
     // Para la precisión cuenta solo el primer intento.
     if (firstTry && o.status !== "skip") {
       setResults((r) => [...r, { step, ok: o.status !== "bad" }]);
-      onStepResult?.(step, o.status === "ok");
-      if (step.fromReview && "vocab" in step && step.vocab) reviewItem(step.vocab.de, o.status === "ok");
+      const result = o.status === "bad" ? "bad" : o.status === "almost" || o.aided ? "hold" : "ok";
+      onStepResult?.(step, result);
+      if (step.fromReview && "vocab" in step && step.vocab) reviewItem(step.vocab.de, result, isRecognition(step));
       if (step.mistakeId && o.status === "ok") resolveMistakes(step.mistakeId.split(","));
       if (o.status === "bad" || o.status === "almost") recordMistake(step, o);
     }

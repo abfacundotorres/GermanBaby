@@ -17,11 +17,27 @@ export const daysBetween = (a: string, b: string) =>
   Math.round((new Date(`${b}T12:00:00`).getTime() - new Date(`${a}T12:00:00`).getTime()) / 86400000);
 
 /**
+ * Hasta esta caja se llega reconociendo (elegir entre opciones). De acá en más hay que producir la palabra
+ * (escribirla o decirla de memoria): reconocerla no la hace avanzar.
+ */
+export const RECOGNIZE_MAX = 3;
+/** ¿A esta palabra ya le toca escribirse o decirse? */
+export const mustProduce = (item: SrsItem | undefined) => (item?.box ?? 1) >= RECOGNIZE_MAX;
+
+/** Se queda en la misma caja y vuelve en la mitad del intervalo: casi bien, con ayuda, o solo reconocida. */
+export function holdItem(item: SrsItem | undefined, today: string): SrsItem {
+  const it: SrsItem = item ?? { box: 1, due: today };
+  return { ...it, due: addDays(today, Math.max(1, Math.floor(INTERVALS[it.box] / 2))), last: today };
+}
+
+/**
  * Resultado de repasar una palabra.
  * Acierto: sube una caja; si se acordó tarde (atrasada), el intervalo se alarga hasta el doble.
  * Fallo: baja dos cajas (a la 1 si es una palabra problemática) y vuelve hoy.
+ * `recognized`: el acierto fue eligiendo entre opciones; no pasa de RECOGNIZE_MAX.
  */
-export function gradeItem(item: SrsItem | undefined, correct: boolean, today: string): SrsItem {
+export function gradeItem(item: SrsItem | undefined, correct: boolean, today: string, recognized = false): SrsItem {
+  if (correct && recognized && mustProduce(item)) return holdItem(item, today);
   const it: SrsItem = item ?? { box: 1, due: today };
   const lapses = it.lapses ?? 0;
   if (!correct) {

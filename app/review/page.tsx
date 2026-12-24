@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { buildReviewSession } from "@/lib/session";
+import { buildReviewSession, isRecognition } from "@/lib/session";
 import { dueItems, markDid, openMistakes, reviewItem, spreadReviewBacklog, useProgress } from "@/lib/progress";
 import { LessonPlayer } from "@/components/LessonPlayer";
 
@@ -18,10 +18,10 @@ export default function ReviewPage() {
         <div className="mascot">🔁</div>
         <div className="h1">Repaso espaciado</div>
         <p className="muted">
-          Las palabras que sabés bien vuelven cada vez más espaciadas (1, 3, 7, 16, 35, 80 y 180 días). Las que fallás vuelven hoy mismo.
+          Las palabras que sabés bien vuelven cada vez más espaciadas (1, 3, 7, 16, 35, 80 y 180 días). Las que fallás vuelven hoy mismo. Al principio alcanza con reconocerlas; desde la tercera vez hay que escribirlas o decirlas de memoria.
         </p>
         {due.length ? (
-          <button className="btn btn-primary btn-block" onClick={() => setSteps(buildReviewSession(due))}>
+          <button className="btn btn-primary btn-block" onClick={() => setSteps(buildReviewSession(due, p.srs))}>
             Repasar {Math.min(due.length, 12)} palabras
           </button>
         ) : (
@@ -80,8 +80,8 @@ export default function ReviewPage() {
       title="Repaso"
       source="review"
       resumeKey="review"
-      onStepResult={(step, ok) => {
-        if ("vocab" in step && step.vocab) reviewItem(step.vocab.de, ok);
+      onStepResult={(step, result) => {
+        if ("vocab" in step && step.vocab) reviewItem(step.vocab.de, result, isRecognition(step));
       }}
       onFinish={() => { markDid("review"); return { extraXp: 10 }; }}
     />

@@ -2,13 +2,15 @@
 
 import Link from "next/link";
 import { useMemo } from "react";
-import { LESSON_ORDER, UNITS } from "@/lib/curriculum";
+import { LESSON_ORDER, TOPIC_PREV, UNITS, getUnit } from "@/lib/curriculum";
+import { pickChatUnit } from "@/lib/chatplan";
+import { PLAN_MISTAKES } from "@/lib/replay";
 import { LISTENING } from "@/lib/content/listening";
 import { LIBRARY } from "@/lib/content/library";
 import { SPEAKING } from "@/lib/content/speaking";
 import { WRITING } from "@/lib/content/writing";
 import { levelFromProgress } from "@/lib/level";
-import { backupAgeDays, dueItems, useProgress } from "@/lib/progress";
+import { aiAllowance, backupAgeDays, dueItems, planMistakes, useProgress } from "@/lib/progress";
 import { useSyncStatus } from "@/lib/sync";
 
 const ORDER = ["A1", "A2", "B1", "B2", "C1"] as const;
@@ -25,12 +27,19 @@ function pick<T extends { level: string }>(items: T[], level: Lv, day: number): 
 
 type Step = { id: string; ico: string; title: string; sub: string; min: number; href: string; done: boolean };
 
-/** «Hoy»: un plan corto (unos 25 minutos) que combina repaso, una lección nueva, producción y lectura o escucha. */
+/**
+ * «Hoy»: un plan corto (unos 30 minutos). Siempre: repaso, errores de días anteriores y una lección nueva.
+ * Además rota cada cuatro días escribir, leer, hablar en monólogo y escuchar; hay charla todos los días menos el del monólogo.
+ */
 export default function Today() {
   const p = useProgress();
   const day = Math.floor(Date.now() / 86400000);
   const did = p.daily.did ?? [];
   const due = dueItems(p).length;
+  const mistakes = Math.min(planMistakes(p).length, PLAN_MISTAKES);
+  const turn = day % 4; // 0 escribir, 1 leer, 2 hablar, 3 escuchar
+  const chatDay = turn !== 2 && aiAllowance(p).limit !== 0;
+  const topicsOpen = Object.values(TOPIC_PREV).some((k) => p.lessons[k]);
   const started = Object.keys(p.lessons).length > 0;
   const sync = useSyncStatus();
   const age = backupAgeDays();
@@ -42,8 +51,12 @@ export default function Today() {
   const steps = useMemo<Step[]>(() => {
     const lv: Lv = levelFromProgress(p.lessons);
     const out: Step[] = [];
+    const chatId = pickChatUnit(p.lessons, day);
+    const chatUnit = chatId ? getUnit(chatId) : undefined;
     if (due > 0 || did.includes("review"))
-      out.push({ id: "review", ico: "🔁", title: due > 0 ? `Repasá ${due} palabra${due === 1 ? "" : "s"}` : "Repaso hecho", sub: "Repaso espaciado, sin IA", min: Math.min(8, Math.max(3, Math.ceil(due / 4))), href: "/review", done: did.includes("review") });
+      out.push({ id: "review", ico: "🔁", title: due > 0 ? `Repasá ${due} palabra${due === 1 ? "" : "s"}` : "Repaso hecho", sub: "Reconocer, escribir y decir", min: Math.min(6, Math.max(2, Math.ceil(due / 2))), href: "/review", done: did.includes("review") });
+    if (mistakes > 0 || did.includes("mistakes"))
+      out.push({ id: "mistakes", ico: "🎯", title: did.includes("mistakes") ? "Errores repasados" : `Rehacé ${mistakes} error${mistakes === 1 ? "" : "es"}`, sub: "Lo que fallaste en días anteriores", min: 3, href: did.includes("mistakes") ? "/practice" : "/practice?plan=1", done: did.includes("mistakes") });
     const key = LESSON_ORDER.find((k) => !p.lessons[k]);
     if (key) {
       const [uid, lid] = key.split("/");
@@ -51,14 +64,19 @@ export default function Today() {
       const lesson = unit?.lessons.find((l) => l.id === lid);
       out.push({ id: "lesson", ico: "📘", title: lesson ? lesson.title : "Próxima lección", sub: unit ? `Lección nueva · ${unit.title}` : "Lección nueva", min: 12, href: `/lesson/${uid}/${lid}`, done: p.daily.lessons > 0 });
     }
-    const write = day % 2 === 0;
-    const task = write ? pick(WRITING, lv, day) : pick(SPEAKING, lv, day);
-    if (task) out.push({ id: write ? "write" : "speak", ico: task.emoji, title: task.title, sub: write ? "Escribir y que te corrija la IA" : "Hablar y que te puntúe la IA", min: 8, href: write ? "/schreiben" : "/sprechen", done: did.includes(write ? "write" : "speak") });
-    const read = Math.floor(day / 2) % 2 === 0;
-    const item = read ? pick(LIBRARY, lv, day) : pick(LISTENING, lv, day);
-    if (item) out.push({ id: read ? "read" : "listen", ico: item.emoji, title: item.topic, sub: read ? "Lectura con preguntas" : "Escucha libre", min: 6, href: read ? "/library" : "/hoeren", done: did.includes(read ? "read" : "listen") });
+    if (chatUnit && (chatDay || did.includes("chat")))
+      out.push({ id: "chat", ico: "💬", title: `Charla: ${chatUnit.chat.title}`, sub: "Cuatro respuestas, con palabras que estás repasando", min: 5, href: `/chat/${chatUnit.id}`, done: did.includes("chat") });
+    if (turn === 0 || turn === 2) {
+      const write = turn === 0;
+      const task = write ? pick(WRITING, lv, day) : pick(SPEAKING, lv, day);
+      if (task) out.push({ id: write ? "write" : "speak", ico: task.emoji, title: task.title, sub: write ? "Escribir y que te corrija la IA" : "Hablar y que te puntúe la IA", min: 8, href: write ? "/schreiben" : "/sprechen", done: did.includes(write ? "write" : "speak") });
+    } else {
+      const read = turn === 1;
+      const item = read ? pick(LIBRARY, lv, day) : pick(LISTENING, lv, day);
+      if (item) out.push({ id: read ? "read" : "listen", ico: item.emoji, title: item.topic, sub: read ? "Lectura con preguntas" : "Escucha libre", min: 6, href: read ? "/library" : "/hoeren", done: did.includes(read ? "read" : "listen") });
+    }
     return out;
-  }, [p.lessons, p.daily.lessons, did.join(","), due, day]);
+  }, [p.lessons, p.daily.lessons, did.join(","), due, mistakes, chatDay, turn, day]);
 
   if (!started || steps.length === 0) return null;
   const left = steps.filter((s) => !s.done);
@@ -80,6 +98,7 @@ export default function Today() {
           <span>›</span>
         </Link>
       ))}
+      {topicsOpen && <Link href="/temas" className="small" style={{ textDecoration: "underline", color: "inherit" }}>🧭 ¿Querés más? Elegí un tema que te interese</Link>}
       {syncFailing && (
         <Link href="/perfil" className="small" style={{ textDecoration: "none", color: "var(--warn, #b45309)" }}>
           ⚠️ No se pudo sincronizar con la nube{sync.at ? ` desde hace más de un día` : ""}. Tu progreso sigue en este dispositivo; tocá para revisar o guardar una copia.

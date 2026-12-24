@@ -33,7 +33,7 @@ export default function ProgresoPage() {
   return (
     <main className="container stack" style={{ paddingTop: 20 }}>
       <div className="h1">📊 Mi nivel</div>
-      <p className="muted">Cuánto completaste de cada nivel, medido sobre lo que la app ofrece en él. Un nivel se da por completo cuando se cumplen las siete condiciones.</p>
+      <p className="muted">Cuánto te falta de cada nivel. Un nivel se da por completo cuando se cumplen todas las condiciones: terminar el camino y sumar palabras, lectura y escucha, que podés sacar de los temas que elijas.</p>
       {LEVELS.map((lv) => {
         const s = stats.find((x) => x.level === lv)!;
         const okCount = s.checks.filter((c) => c.ok).length;
@@ -42,9 +42,9 @@ export default function ProgresoPage() {
           <section key={lv} className="card stack" style={{ gap: 8, textAlign: "left", outline: lv === current ? "2px solid var(--primary, #d99a14)" : undefined }}>
             <button className="row" style={{ justifyContent: "space-between", background: "none", border: 0, font: "inherit", padding: 0, cursor: "pointer", textAlign: "left" }} onClick={() => setOpen(isOpen ? null : lv)} aria-expanded={isOpen}>
               <span><b style={{ fontSize: 18 }}>{lv}</b> {s.complete ? "✅ Completo" : lv === current ? "· tu nivel actual" : ""}</span>
-              <span className="small muted">{okCount}/7 {isOpen ? "▾" : "▸"}</span>
+              <span className="small muted">{okCount}/{s.checks.length} {isOpen ? "▾" : "▸"}</span>
             </button>
-            <Bar label="Lecciones" pct={s.lessons.pct} detail={`${s.lessons.done} de ${s.lessons.total}`} />
+            <Bar label="Lecciones del camino" pct={s.lessons.pct} detail={`${s.lessons.done} de ${s.lessons.total}`} />
             {isOpen && (
               <>
                 <Bar label="Palabras aprendidas" pct={s.words.pct} detail={`${s.words.done} de ${s.words.total}`} />
@@ -58,6 +58,7 @@ export default function ProgresoPage() {
                 </div>
                 <div className="row" style={{ gap: 6, flexWrap: "wrap" }}>
                   <Link href="/" className="btn">Lecciones</Link>
+                  <Link href={`/temas?nivel=${lv}`} className="btn">Temas</Link>
                   <Link href="/words" className="btn">Palabras</Link>
                   <Link href="/library" className="btn">Leer</Link>
                   <Link href="/hoeren" className="btn">Escuchar</Link>

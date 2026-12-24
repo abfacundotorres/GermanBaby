@@ -3,15 +3,16 @@
 // Progreso local (un solo usuario): se guarda en localStorage.
 
 import { useSyncExternalStore } from "react";
-import { BONUS_PREV, LESSON_ORDER } from "./curriculum.ts";
+import { BONUS_PREV, LESSON_ORDER, TOPIC_PREV, getUnit, lessonKey } from "./curriculum.ts";
 import type { MistakeInput } from "./mistakes.ts";
 import type { Step } from "./session.ts";
 import { costUsd } from "./pricing.ts";
 import { mergeProgress } from "./merge.ts";
+import { plannedMistakes } from "./replay.ts";
 import { migrate, SCHEMA_VERSION } from "./migrate.ts";
 
 export type { SrsItem } from "./srs.ts";
-import { dueSorted, gradeItem, spreadBacklog, type SrsItem } from "./srs.ts";
+import { dueSorted, gradeItem, holdItem, spreadBacklog, type SrsItem } from "./srs.ts";
 
 export type Mistake = MistakeInput & {
   id: string;
@@ -291,7 +292,7 @@ export function completeLesson(key: string, accuracy: number, vocab: string[]): 
     unlock(p, "first_lesson", unlocked);
     if (accuracy === 1) unlock(p, "perfect", unlocked);
     const unitId = key.split("/")[0];
-    const unitLessons = LESSON_ORDER.filter((k) => k.startsWith(unitId + "/"));
+    const unitLessons = (getUnit(unitId)?.lessons ?? []).filter((l) => !l.bonus).map((l) => lessonKey(unitId, l.id));
     if (unitLessons.length > 0 && unitLessons.every((k) => p.lessons[k])) unlock(p, "unit_done", unlocked);
     return p;
   });
@@ -299,8 +300,9 @@ export function completeLesson(key: string, accuracy: number, vocab: string[]): 
 }
 
 export function isUnlocked(p: Progress, key: string) {
-  const bonusPrev = BONUS_PREV[key];
-  if (bonusPrev) return Boolean(p.lessons[bonusPrev]);
+  if (p.lessons[key]) return true; // lo hecho nunca se vuelve a cerrar
+  const prev = BONUS_PREV[key] ?? TOPIC_PREV[key];
+  if (prev) return Boolean(p.lessons[prev]);
   const i = LESSON_ORDER.indexOf(key);
   return i <= 0 || Boolean(p.lessons[LESSON_ORDER[i - 1]]);
 }
@@ -338,11 +340,18 @@ export function learnWords(des: string[]) {
   });
 }
 
-export function reviewItem(de: string, correct: boolean) {
+/** «hold»: casi bien o con ayuda (no sube ni baja). `recognized`: se acertó eligiendo entre opciones. */
+export function reviewItem(de: string, result: "ok" | "hold" | "bad", recognized = false) {
   update((p) => {
-    p.srs[de] = gradeItem(p.srs[de], correct, today());
+    p.srs[de] = result === "hold" ? holdItem(p.srs[de], today()) : gradeItem(p.srs[de], result === "ok", today(), recognized);
     return p;
   });
+}
+
+/** Palabra usada bien en la charla: si ya tocaba repasarla, cuenta como repaso. Si no, no se adelanta. */
+export function creditWord(de: string) {
+  const it = load().srs[de];
+  if (it && it.due <= today()) reviewItem(de, "ok");
 }
 
 /** Racha vigente: si no practicaste ni hoy ni ayer, vuelve a 0. */
@@ -381,10 +390,15 @@ export function openMistakes(p: Progress, days = 14) {
   return p.mistakes.filter((m) => !m.resolved && Date.parse(m.at) >= since);
 }
 
+/** Los errores que tocan hoy en el plan. */
+export function planMistakes(p: Progress) {
+  return plannedMistakes(openMistakes(p), today(), (iso) => new Date(iso).toLocaleDateString("sv-SE"));
+}
+
 /** Una palabra fallada vuelve a la caja 1 y se repasa hoy. */
 export function markVocabWeak(de: string) {
   update((p) => {
-    p.srs[de] = { box: 1, due: today() };
+    p.srs[de] = { ...p.srs[de], box: 1, due: today() };
     return p;
   });
 }
@@ -421,7 +435,7 @@ export function questState(p: Progress) {
   return { quests, chest: { reward: CHEST_REWARD, ready: allClaimed && !d.claimed.includes("chest"), claimed: d.claimed.includes("chest") } };
 }
 
-/** Anota que hiciste un paso del plan de hoy («review», «write», «speak», «read», «listen»). */
+/** Anota que hiciste un paso del plan de hoy («review», «mistakes», «chat», «write», «speak», «read», «listen»). */
 export function markDid(id: string) {
   update((p) => {
     if (p.daily.date !== today()) p.daily = freshDaily();

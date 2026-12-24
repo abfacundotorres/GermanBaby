@@ -1,4 +1,5 @@
 import { ALL_VOCAB, type Dialogue, type GrammarRule, type HandExercise, type ListenQuestion, type Lesson, type Reading, type Vocab } from "./curriculum.ts";
+import { mustProduce, type SrsItem } from "./srs.ts";
 import { levenshtein, shuffle, tiles } from "./text.ts";
 import { tokenize } from "./gloss.ts";
 import { CORE_VOCAB } from "./content/core-vocab.ts";
@@ -14,12 +15,16 @@ type BaseStep =
   | { kind: "explain"; title: string; goal: string; paras: string[]; words: { de: string; es: string }[]; rules: string[] }
   /** Divisor entre partes de la lección («Ahora, a practicar», «Mini examen»). */
   | { kind: "section"; emoji: string; title: string; text: string }
-  | (HandExercise & { vocab?: Vocab });
+  /** Decirla de memoria: se ve solo el español. */
+  | { kind: "speak"; de: string; es: string; vocab: Vocab; recall: true }
+  | (HandExercise & { vocab?: Vocab; recall?: undefined });
 
 /** fromReview: palabra vencida intercalada en una lección. mistakeId: repetición de un error. exam: parte del mini examen. */
 export type Step = BaseStep & { fromReview?: boolean; mistakeId?: string; exam?: boolean };
 
 const READ_ONLY = new Set<Step["kind"]>(["intro", "rule", "explain", "section"]);
+/** Ejercicios en los que se elige entre opciones: alcanzan para las primeras cajas del repaso, no para las altas. */
+export const isRecognition = (s: Step) => s.kind === "choice" || s.kind === "listen";
 export const isGraded = (s: Step) => !READ_ONLY.has(s.kind);
 /** Pasos que solo se leen: se avanzan con «Entendido». */
 export const isReadOnly = (s: Step) => READ_ONLY.has(s.kind);
@@ -84,6 +89,15 @@ const speakWord = (v: Vocab): Step => ({ kind: "speak", de: v.de, es: v.es, voca
 const dictateWord = (v: Vocab): Step => ({ kind: "dictation", de: v.de, es: v.es, vocab: v });
 
 /**
+ * Ejercicio de repaso según lo que sabés de la palabra: en las primeras cajas se reconoce (elegir, escuchar);
+ * desde RECOGNIZE_MAX se produce (escribirla o decirla a partir del español).
+ */
+function reviewStep(v: Vocab, item: SrsItem | undefined, pool: Vocab[], canSpeak = true): Step {
+  if (!mustProduce(item)) return Math.random() < 0.5 ? choice(v, pool) : listen(v, pool);
+  return canSpeak && Math.random() < 0.35 ? { kind: "speak", de: v.de, es: v.es, vocab: v, recall: true } : writeWord(v);
+}
+
+/**
  * Lección, de la más a la menos guiada:
  *  1. Explicación previa (qué vas a aprender) y reglas de gramática.
  *  2. Palabras nuevas, con ejemplo, intercaladas con reconocimiento.
@@ -92,7 +106,7 @@ const dictateWord = (v: Vocab): Step => ({ kind: "dictation", de: v.de, es: v.es
  *  5. Mini examen sin ayudas, con lo visto.
  * Incluye hasta 2 palabras vencidas de lecciones anteriores.
  */
-export function buildLessonSession(lesson: Lesson, unitVocab: Vocab[], dueVocab: Vocab[] = []): Step[] {
+export function buildLessonSession(lesson: Lesson, unitVocab: Vocab[], dueVocab: Vocab[] = [], srs: Record<string, SrsItem> = {}): Step[] {
   const pool = unitVocab.length >= 4 ? unitVocab : ALL_VOCAB;
   const out: Step[] = [];
   const rules: Step[] = (lesson.grammar ?? []).map((rule, i, all) => ({ kind: "rule", rule, n: i + 1, total: all.length }));
@@ -131,7 +145,7 @@ export function buildLessonSession(lesson: Lesson, unitVocab: Vocab[], dueVocab:
     ...vocab.slice(0, 5).map(writeWord),
     ...vocab.slice(2, 6).map(dictateWord),
     ...vocab.slice(0, 3).map(speakWord),
-    ...dueVocab.slice(0, 2).map((v): Step => ({ ...choice(v, ALL_VOCAB), fromReview: true })),
+    ...dueVocab.slice(0, 2).map((v): Step => ({ ...reviewStep(v, srs[v.de], ALL_VOCAB), fromReview: true })),
   ]);
   if (practice.length) {
     out.push({ kind: "section", emoji: "🏋️", title: "A practicar", text: "Ahora usás lo que viste: escuchar, escribir y decir las palabras y las frases." });
@@ -168,25 +182,19 @@ export function buildLessonSession(lesson: Lesson, unitVocab: Vocab[], dueVocab:
   return out;
 }
 
-/** Repaso: un ejercicio por palabra vencida, alternando tipos. */
-export function buildReviewSession(dueDe: string[], limit = 12): Step[] {
+/** Repaso: un ejercicio por palabra vencida, de reconocer o de producir según su caja. Hasta 4 de hablar. */
+export function buildReviewSession(dueDe: string[], srs: Record<string, SrsItem> = {}, limit = 12): Step[] {
   const items = dueDe
     .slice(0, limit)
     .map((de) => ALL_VOCAB.find((v) => v.de === de) ?? CORE_VOCAB.find((v) => v.de === de))
     .filter((v): v is (typeof ALL_VOCAB)[number] => Boolean(v));
-  return items.map((v, i): Step => {
+  let speaks = 0;
+  return items.map((v): Step => {
     // Las palabras del entrenador se repasan entre ellas: mezclarlas con frases del currículo daría opciones raras.
     const pool = v.unitId === "core" ? CORE_VOCAB : ALL_VOCAB;
-    switch (i % 4) {
-      case 0:
-        return choice(v, pool);
-      case 1:
-        return listen(v, pool);
-      case 2:
-        return { kind: "speak", de: v.de, es: v.es, vocab: v };
-      default:
-        return { kind: "write", es: v.es, references: [v.de], vocab: v };
-    }
+    const s = reviewStep(v, srs[v.de], pool, speaks < 4);
+    if (s.kind === "speak") speaks++;
+    return s;
   });
 }
 

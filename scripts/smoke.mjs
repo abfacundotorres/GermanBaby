@@ -27,7 +27,7 @@ const pageErrors = [];
 page.on("pageerror", (e) => pageErrors.push(e.message));
 
 // 1) Todas las pantallas responden.
-for (const p of ["/", "/review", "/library", "/words", "/exam", "/mixed", "/glosario", "/perfil", "/nivel", "/progreso", "/schreiben", "/sprechen", "/hoeren"]) {
+for (const p of ["/", "/review", "/library", "/words", "/exam", "/mixed", "/glosario", "/perfil", "/nivel", "/progreso", "/schreiben", "/sprechen", "/hoeren", "/temas"]) {
   const r = await page.goto(URL + p, { waitUntil: "networkidle" });
   check(r?.status() === 200, `${p} responde 200`);
 }
@@ -75,8 +75,10 @@ check(await visible(page.locator("button.option").first()), "la biblioteca abre 
 
 // 7) «No me acuerdo»: en una lección con escritura se puede ver la respuesta sin corrección.
 let gaveUp = false;
-// Se elige siempre la primera opción, así que a veces se agotan los corazones antes de llegar a un ejercicio de escribir: se reintenta.
-for (let attempt = 0; attempt < 4 && !gaveUp; attempt++) {
+// Las opciones se contestan bien cuando se puede (así no se agotan los corazones). Si aparece antes un ejercicio
+// de hablar (sin micrófono no se puede pasar) o se acaban los corazones, se empieza de nuevo: el orden es al azar.
+const PAIRS = [["Hallo", "Hola"], ["Guten Morgen", "Buenos días"], ["Guten Tag", "Buen día / Buenas tardes"], ["Guten Abend", "Buenas noches (al llegar)"], ["Tschüss", "Chau"], ["Auf Wiedersehen", "Adiós / Hasta luego (formal)"]];
+for (let attempt = 0; attempt < 8 && !gaveUp; attempt++) {
   await page.goto(URL + "/lesson/hallo/gruesse", { waitUntil: "networkidle" });
   for (let n = 0; n < 60 && !gaveUp; n++) {
     if (await page.getByText("No me acuerdo").count()) {
@@ -85,9 +87,14 @@ for (let attempt = 0; attempt < 4 && !gaveUp; attempt++) {
       break;
     }
     const next = page.getByRole("button", { name: /continuar|entendido|siguiente|empezar|ver el texto/i }).first();
+    if (await page.getByText("Sin corazones").count()) break;
     if (await next.count()) await next.click({ timeout: 1500 }).catch(() => {});
-    else if (await page.locator("button.option").count()) await page.locator("button.option").first().click({ timeout: 1500 }).catch(() => {});
-    else if (await page.getByText(/Volver|Salir/).count() && (await page.getByText(/corazones|Sin vidas|Se acabaron/i).count())) break;
+    else if (await page.locator("button.option").count()) {
+      const shown = await page.locator(".step-in").innerText();
+      const options = await page.locator("button.option").allInnerTexts();
+      const right = options.findIndex((o) => PAIRS.some(([de, es]) => (o.trim() === de && shown.includes(es)) || (o.trim() === es && shown.includes(de))));
+      await page.locator("button.option").nth(Math.max(right, 0)).click({ timeout: 1500 }).catch(() => {});
+    } else if (await page.getByLabel("Grabar").count()) break;
     await page.waitForTimeout(100);
   }
 }
@@ -115,6 +122,30 @@ check((await visible(page.getByText("Mi nivel").first())) && (await page.getByTe
 // 9) Inicio: la sección Practicar está.
 await page.goto(URL + "/", { waitUntil: "networkidle" });
 check(await visible(page.getByText("Escribir").first()), "el inicio muestra los atajos de práctica");
+
+// 9b) Plan de hoy con progreso guardado: errores de ayer, charla y repaso que pide escribir o decir.
+await page.evaluate(() => {
+  const day = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return d; };
+  const iso = (n) => day(n).toISOString(), ymd = (n) => day(n).toLocaleDateString("sv-SE");
+  localStorage.setItem("germanbaby.progress.v1", JSON.stringify({
+    version: 2, xp: 50, updatedAt: Date.now(),
+    lessons: { "hallo/gruesse": { stars: 2, bestAccuracy: 0.8, completedAt: iso(-2) } },
+    srs: { "Guten Morgen": { box: 4, due: ymd(-1) }, "Tschüss": { box: 3, due: ymd(0) } },
+    mistakes: [{ id: "m1", at: iso(-1), source: "lesson", category: "gramática", wrong: "Ich heißt Ana", right: "Ich heiße Ana", prompt: "Me llamo Ana" }],
+  }));
+});
+await page.goto(URL + "/", { waitUntil: "networkidle" });
+check((await visible(page.getByText("Rehacé 1 error"))) && (await visible(page.getByText(/^Temas de A1/).first())), "el plan de hoy trae los errores de ayer y el camino termina en los temas");
+await page.getByText("Rehacé 1 error").click();
+check(await visible(page.getByText(/cuál es la forma correcta/)), "los errores del plan se abren directo en el ejercicio");
+await page.goto(URL + "/review", { waitUntil: "networkidle" });
+await page.getByRole("button", { name: /Repasar 2 palabras/ }).click();
+check(await visible(page.getByText(/Traducí al alemán|Decilo de memoria/).first()), "una palabra avanzada se repasa escribiendo o hablando");
+await page.route("**/api/chat", (r) => r.fulfill({ json: { correction: { hasErrors: false, corrected: "", explanation: "", errors: [] }, reply_de: "Schön!", reply_es: "¡Qué lindo!", used_targets: ["Tschüss"], suggestions: [], _usage: { input: 1, output: 1, model: "claude-haiku-5-5" } } }));
+await page.goto(URL + "/chat/hallo", { waitUntil: "networkidle" });
+for (let n = 0; n < 4; n++) { await page.fill("input.input", "Tschüss!"); await page.getByRole("button", { name: "➤" }).click(); await page.waitForFunction((k) => document.querySelectorAll(".bubble.bot").length >= k && !document.querySelector(".bubble .spinner"), n + 2); }
+check((await visible(page.getByText("Charla de hoy hecha"))) && (await visible(page.getByText("✅ Tschüss"))), "la charla corta se completa y marca las palabras usadas");
+check(await page.evaluate(() => { const p = JSON.parse(localStorage.getItem("germanbaby.progress.v1")); return p.daily.did.includes("chat") && p.srs["Tschüss"].box === 4; }), "usar una palabra vencida en la charla cuenta como repaso");
 
 check(pageErrors.length === 0, `sin errores de JavaScript (${pageErrors.length})`);
 await browser.close();

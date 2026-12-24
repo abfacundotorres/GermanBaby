@@ -27,6 +27,7 @@ export type Outcome = {
   detail?: ReactNode;
   bonusXp?: number;
   achievement?: string;
+  aided?: boolean; // salió bien después de ver la respuesta: en el repaso la palabra no avanza
   gaveUp?: boolean; // «no me acuerdo»: se muestra la respuesta, vuelve al final, pero no resta un corazón
   // Para el registro de errores:
   answer?: string;
@@ -481,7 +482,11 @@ export function Speak({ step, locked, onResult }: Props<StepOf<"speak">>) {
   const [error, setError] = useState<string | null>(null);
   const [notConfigured, setNotConfigured] = useState(false);
   const [attempts, setAttempts] = useState(0);
+  const [typing, setTyping] = useState(false);
   useEffect(() => prewarmSpeech(), []);
+  // De memoria: el alemán aparece recién después del primer intento.
+  const hidden = Boolean(step.recall) && !result && !locked;
+  if (typing) return <Write step={{ kind: "write", es: step.es, references: [step.de], vocab: step.vocab }} locked={locked} onResult={onResult} />;
 
   const record = async () => {
     setPhase("listening");
@@ -502,6 +507,7 @@ export function Speak({ step, locked, onResult }: Props<StepOf<"speak">>) {
           bonusXp: r.pronScore >= 90 ? 5 : 0,
           achievement: newBadge ? "pron90" : undefined,
           detail: <>Pronunciación: <b>{r.pronScore}/100</b></>,
+          aided: Boolean(step.recall) && attempts > 0,
         });
       }
     } catch (e) {
@@ -518,10 +524,14 @@ export function Speak({ step, locked, onResult }: Props<StepOf<"speak">>) {
 
   return (
     <div className="stack center">
-      <div className="prompt-label">Decilo en voz alta</div>
-      <div className="big-word" lang="de">{step.de}</div>
-      <div className="muted">{step.es}</div>
-      <AudioButtons text={step.de} />
+      <div className="prompt-label">{step.recall ? "¿Cómo se dice en alemán? Decilo de memoria" : "Decilo en voz alta"}</div>
+      {hidden ? <div className="big-word">{step.es}</div> : (
+        <>
+          <div className="big-word" lang="de">{step.de}</div>
+          <div className="muted">{step.es}</div>
+          <AudioButtons text={step.de} />
+        </>
+      )}
       {notConfigured ? (
         <div className="notice" style={{ textAlign: "left" }}>
           La evaluación de pronunciación necesita Azure Speech. Configurá <code>AZURE_SPEECH_KEY</code> y{" "}
@@ -546,6 +556,15 @@ export function Speak({ step, locked, onResult }: Props<StepOf<"speak">>) {
           <div className="muted small">
             {phase === "listening" ? "Te escucho… se corta solo cuando terminás, o tocá ✓" : phase === "processing" ? "Analizando tu pronunciación…" : "Tocá el micrófono y decí la frase"}
           </div>
+        </>
+      )}
+      {hidden && phase === "idle" && (
+        <>
+          <button className="btn" onClick={() => setTyping(true)}>⌨️ Prefiero escribirla</button>
+          <GiveUp disabled={false} onGiveUp={() => onResult({
+            status: "bad", gaveUp: true, title: "Así se dice",
+            detail: <>Se dice: <b>{step.de}</b></>, answer: "", expected: step.de, category: "vocabulario",
+          })} />
         </>
       )}
       {error && !locked && (

@@ -1,7 +1,7 @@
 // «Mi nivel»: qué parte de cada nivel completaste, medido sobre lo que la app ofrece en ese nivel.
 // Es una función pura (recibe el progreso y los historiales) para poder probarla.
 
-import { LESSON_ORDER, UNITS, lessonKey } from "./curriculum.ts";
+import { LESSON_ORDER, UNITS, isTrunk, lessonKey } from "./curriculum.ts";
 import { CORE_VOCAB } from "./content/core-vocab.ts";
 import { LIBRARY } from "./content/library.ts";
 import { LISTENING } from "./content/listening.ts";
@@ -39,7 +39,13 @@ const measure = (done: number, total: number): Measure => ({ done, total, pct: t
 const levelOfUnit = (id: string): Lv => (UNITS.find((u) => u.id === id)?.level ?? "A1") as Lv;
 
 /** Condiciones para dar un nivel por completo. `exams` y `tasks` son mínimos (se acotan a lo que el nivel ofrece). */
-export const PASS = { lessons: 100, words: 80, reading: 70, listening: 70, exam: 70, exams: 2, rubric: 12, tasks: 3, consolidated: 60, overdue: 15 };
+export const PASS = { lessons: 100, words: 100, reading: 70, listening: 70, exam: 70, exams: 2, rubric: 12, tasks: 3, consolidated: 60, overdue: 15 };
+
+/**
+ * Palabras de cada nivel que se piden (no acumuladas). Hasta B2 salen de las metas de docs/CURRICULO.md
+ * (650, 1.300, 2.400 y 4.000 acumuladas); C1 no tiene referencia y es una cifra propia.
+ */
+export const WORD_GOAL: Record<Lv, number> = { A1: 650, A2: 650, B1: 1100, B2: 1600, C1: 900 };
 
 const srsItem = (v: unknown): { box: number; due: string | null } => {
   const o = (typeof v === "object" && v ? v : {}) as { box?: unknown; due?: unknown };
@@ -63,8 +69,10 @@ export function levelStats(input: LevelInput): LevelStats[] {
     let readTotal = 0, readDone = 0, listenTotal = 0, listenDone = 0;
     for (const u of units) for (const l of u.lessons) {
       const done = Boolean(input.lessons[lessonKey(u.id, l.id)]);
-      if (l.reading) { const n = words(l.reading.text); readTotal += n; if (done) readDone += n; }
-      if (l.dialogue) { const n = words(l.dialogue.lines.map((x) => x.de)); listenTotal += n; if (done) listenDone += n; }
+      // La meta es lo del camino más la biblioteca; lo que leés o escuchás en los temas opcionales también suma.
+      const core = isTrunk(u.id);
+      if (l.reading) { const n = words(l.reading.text); if (core) readTotal += n; if (done) readDone += n; }
+      if (l.dialogue) { const n = words(l.dialogue.lines.map((x) => x.de)); if (core) listenTotal += n; if (done) listenDone += n; }
     }
     for (const t of LIBRARY.filter((x) => x.level === lv)) { const n = words(t.reading.text); readTotal += n; if (input.lessons[`library/${t.id}`]) readDone += n; }
     for (const t of LISTENING.filter((x) => x.level === lv)) { const n = words(t.dialogue.lines.map((x) => x.de)); listenTotal += n; if (input.lessons[`hoeren/${t.id}`]) listenDone += n; }
@@ -89,14 +97,14 @@ export function levelStats(input: LevelInput): LevelStats[] {
     const sNeeded = Math.min(PASS.tasks, sAvail);
 
     const lessons = measure(doneLessons, lessonKeys.length);
-    const wordsM = measure(learned, vocabSet.size);
+    const wordsM = measure(learned, WORD_GOAL[lv]);
     const reading = measure(readDone, readTotal);
     const listening = measure(Math.round(listenDone / 150), Math.round(listenTotal / 150));
     const checks = [
       { id: "lessons", label: "Todas las lecciones del camino", ok: lessons.pct >= PASS.lessons },
-      { id: "words", label: `Palabras aprendidas (${PASS.words} %)`, ok: wordsM.pct >= PASS.words },
-      { id: "reading", label: `Lectura (${PASS.reading} % de lo disponible)`, ok: reading.pct >= PASS.reading },
-      { id: "listening", label: `Escucha (${PASS.listening} % de lo disponible)`, ok: listening.pct >= PASS.listening },
+      { id: "words", label: `${WORD_GOAL[lv].toLocaleString("es-AR")} palabras del nivel aprendidas`, ok: wordsM.pct >= PASS.words },
+      { id: "reading", label: `Lectura (${PASS.reading} % de la meta)`, ok: reading.pct >= PASS.reading },
+      { id: "listening", label: `Escucha (${PASS.listening} % de la meta)`, ok: listening.pct >= PASS.listening },
       { id: "retention", label: `Repaso sostenido: ${PASS.consolidated} % de tus palabras consolidadas y no más de ${PASS.overdue} % vencidas`, ok: learned > 0 && Math.round((consolidated / learned) * 100) >= PASS.consolidated && Math.round((overdue / learned) * 100) <= PASS.overdue },
       { id: "exam", label: `${examsNeeded === 1 ? "Un simulacro" : `${examsNeeded} simulacros distintos`} con ${PASS.exam} % o más`, ok: examsNeeded > 0 && passedExams >= examsNeeded },
       { id: "writing", label: `Escritura: ${wNeeded} consignas con ${PASS.rubric}/20 de promedio`, ok: wNeeded > 0 && w.tasks >= wNeeded && (w.avg ?? 0) >= PASS.rubric },

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { LESSON_ORDER, UNITS, lessonKey, type Vocab } from "@/lib/curriculum";
+import { LESSON_ORDER, UNITS, isTrunk, lessonKey, type Vocab } from "@/lib/curriculum";
 import { isUnlocked, levelFor, useHydrated, useProgress, xpForLevel } from "@/lib/progress";
 import { speak } from "@/lib/speech";
 import { sfx } from "@/lib/sfx";
@@ -10,6 +10,9 @@ import Mascot from "@/components/Mascot";
 import Quests from "@/components/Quests";
 import Today from "@/components/Today";
 import Practice from "@/components/Practice";
+import { TopicsCard } from "@/components/Topics";
+
+const PATH_UNITS = UNITS.filter((u) => isTrunk(u.id));
 
 const COLORS: [string, string][] = [
   ["#d99a14", "#a8730a"], ["#3b9ae1", "#2672b0"], ["#9b6bdf", "#7b4cc0"], ["#e0597a", "#b83d5e"],
@@ -80,7 +83,7 @@ export default function Home() {
 
       <Practice />
 
-      {UNITS.map((unit, ui) => {
+      {PATH_UNITS.map((unit, ui) => {
         const [uc, ucd] = COLORS[ui % COLORS.length];
         const core = unit.lessons.filter((l) => !l.bonus);
         const done = core.filter((l) => p.lessons[lessonKey(unit.id, l.id)]).length;
@@ -93,10 +96,10 @@ export default function Home() {
         ];
         return (
           <section key={unit.id} style={style}>
-            {ui > 0 && (unit.level ?? "A1") !== (UNITS[ui - 1].level ?? "A1") && (
+            {ui > 0 && (unit.level ?? "A1") !== (PATH_UNITS[ui - 1].level ?? "A1") && (
               <div className="level-divider anim-in">
                 <span>🎓 Nivel {unit.level ?? "A1"}</span>
-                <small>{isUnlocked(p, lessonKey(unit.id, unit.lessons[0].id)) ? `¡Terminaste ${UNITS[ui - 1].level ?? "A1"}! ` : `Se abre al terminar ${UNITS[ui - 1].level ?? "A1"}. `}{(unit.level ?? "A1") === "C1" ? "Precisión y matices: suposiciones, relativos avanzados, irrealidad y estilo académico." : (unit.level ?? "A1") === "B2" ? "Alemán más formal y abstracto: discurso indirecto, participios, nominalización." : (unit.level ?? "A1") === "B1" ? "Estructuras más complejas: relativos, pasiva, Konjunktiv." : "Más gramática y diálogos más largos."}</small>
+                <small>{isUnlocked(p, lessonKey(unit.id, unit.lessons[0].id)) ? `¡Terminaste el camino de ${PATH_UNITS[ui - 1].level ?? "A1"}! ` : `Se abre al terminar el camino de ${PATH_UNITS[ui - 1].level ?? "A1"}. `}{(unit.level ?? "A1") === "C1" ? "Precisión y matices: suposiciones, relativos avanzados, irrealidad y estilo académico." : (unit.level ?? "A1") === "B2" ? "Alemán más formal y abstracto: discurso indirecto, participios, nominalización." : (unit.level ?? "A1") === "B1" ? "Estructuras más complejas: relativos, pasiva, Konjunktiv." : "Más gramática y diálogos más largos."}</small>
               </div>
             )}
             <div className="unit-banner anim-in">
@@ -174,6 +177,7 @@ export default function Home() {
                 );
               })}
             </div>
+            {(PATH_UNITS[ui + 1]?.level ?? "A1") !== (unit.level ?? "A1") || ui === PATH_UNITS.length - 1 ? <TopicsCard level={unit.level ?? "A1"} /> : null}
           </section>
         );
       })}

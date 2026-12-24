@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { addDays, dueSorted, gradeItem, INTERVALS, LEECH_LAPSES, leeches, MAX_BOX, spreadBacklog, type SrsItem } from "../lib/srs.ts";
+import { addDays, dueSorted, gradeItem, holdItem, INTERVALS, LEECH_LAPSES, leeches, MAX_BOX, mustProduce, RECOGNIZE_MAX, spreadBacklog, type SrsItem } from "../lib/srs.ts";
 
 const T = "2026-03-10";
 
@@ -55,4 +55,21 @@ test("repartir atrasadas: 25 hoy, el resto de a 25 por día, sin tocar lo que no
   assert.equal(out.futuro.due, addDays(T, 5));
   assert.ok(dueSorted(out, T).includes("w0"), "las más atrasadas quedan para hoy");
   assert.equal(srs.w59.due, addDays(T, -41), "no modifica el original");
+});
+
+test("reconocer no alcanza: sube hasta la caja de corte y de ahí solo se avanza produciendo", () => {
+  let it: SrsItem = { box: 1, due: T };
+  for (let i = 0; i < 10; i++) it = gradeItem(it, true, T, true);
+  assert.equal(it.box, RECOGNIZE_MAX);
+  assert.ok(it.due > T, "igual se posterga: no queda trabada en hoy");
+  assert.equal(gradeItem(it, true, T).box, RECOGNIZE_MAX + 1, "escribirla sí la hace avanzar");
+  assert.equal(gradeItem({ box: 6, due: T }, true, T, true).box, 6, "una palabra alta no baja por reconocerla");
+  assert.equal(gradeItem({ box: 5, due: T }, false, T, true).box, 3, "fallar baja igual");
+  assert.ok(!mustProduce(undefined) && !mustProduce({ box: 2, due: T }) && mustProduce({ box: 3, due: T }));
+});
+
+test("casi bien: no sube ni baja, no cuenta como fallo y vuelve antes de lo normal", () => {
+  const h = holdItem({ box: 4, due: T, lapses: 1 }, T);
+  assert.deepEqual([h.box, h.lapses, h.due], [4, 1, addDays(T, INTERVALS[4] / 2)]);
+  assert.equal(holdItem({ box: 1, due: T }, T).due, addDays(T, 1));
 });

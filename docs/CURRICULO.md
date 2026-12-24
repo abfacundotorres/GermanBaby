@@ -45,6 +45,8 @@ Metas: orden de magnitud de las listas de los exámenes del Goethe-Institut (A1,
 
 ## Criterio de «nivel completo» (propuesto)
 
+El camino obligatorio es corto (`lib/trunk.ts`) y trae la gramática, pero no alcanza solo para la meta de palabras: el resto sale de los temas opcionales y del entrenador. «Mi nivel» pide 650 palabras de A1, 650 de A2, 1.100 de B1, 1.600 de B2 y 900 de C1 (esta última, cifra propia).
+
 La app lo mide en `/progreso` («Mi nivel») sobre lo que ofrece en cada nivel; las cifras de abajo son la referencia de contenido, no del alumno.
 
 Un nivel se da por completo cuando cumple todo:

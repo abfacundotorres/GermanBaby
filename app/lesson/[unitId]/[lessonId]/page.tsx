@@ -19,7 +19,7 @@ export default function LessonPage({ params }: { params: Promise<{ unitId: strin
   }
   if (!hydrated) return null;
   if (!isUnlocked(p, lessonKey(unitId, lessonId))) {
-    return <main className="container"><p>🔒 Completá la lección anterior primero. <Link href="/">Volver</Link></p></main>;
+    return <main className="container"><p>🔒 Todavía no está abierta: completá antes la lección anterior del camino. <Link href="/">Volver</Link></p></main>;
   }
   return <Lesson found={found} />;
 }
@@ -34,7 +34,7 @@ function Lesson({ found }: { found: NonNullable<ReturnType<typeof getLesson>> })
       .filter((de) => !own.has(de))
       .map((de) => ALL_VOCAB.find((v) => v.de === de))
       .filter((v) => v !== undefined);
-    return buildLessonSession(found.lesson, found.unit.lessons.flatMap((l) => l.vocab), due);
+    return buildLessonSession(found.lesson, found.unit.lessons.flatMap((l) => l.vocab), due, p.srs);
   });
 
   return (

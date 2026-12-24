@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useProgress } from "@/lib/progress";
 
 const TOOLS = [
+  { href: "/temas", ico: "🧭", name: "Temas" },
   { href: "/schreiben", ico: "✍️", name: "Escribir" },
   { href: "/sprechen", ico: "🗣️", name: "Hablar" },
   { href: "/hoeren", ico: "🎧", name: "Escuchar" },

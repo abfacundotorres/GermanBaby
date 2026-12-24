@@ -4,8 +4,9 @@ import { use, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { getUnit } from "@/lib/curriculum";
 import { assessPronunciation, MicError, prewarmSpeech, SpeechNotConfigured, speak, type PronunciationResult } from "@/lib/speech";
-import { addXp, aiAllowance, grantAchievement, logMistakes, update, useProgress } from "@/lib/progress";
+import { addXp, aiAllowance, creditWord, getProgress, grantAchievement, logMistakes, markDid, update, useProgress } from "@/lib/progress";
 import { callAi } from "@/lib/ai";
+import { CHAT_TURNS, pickTargets } from "@/lib/chatplan";
 import { PronunciationReport } from "@/components/PronunciationReport";
 import { AchievementToast } from "@/components/LessonPlayer";
 import type { ChatTurn } from "@/app/api/chat/route";
@@ -31,6 +32,8 @@ export default function ChatPage({ params }: { params: Promise<{ unitId: string 
   const finishRef = useRef<(() => void) | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [showEs, setShowEs] = useState(false);
+  const [targets, setTargets] = useState<{ de: string; es: string }[]>([]);
+  const [used, setUsed] = useState<string[]>([]);
   const [toasts, setToasts] = useState<string[]>([]);
   const bottom = useRef<HTMLDivElement>(null);
 
@@ -39,6 +42,8 @@ export default function ChatPage({ params }: { params: Promise<{ unitId: string 
   }, [msgs, loading]);
 
   useEffect(() => {
+    // Se eligen al entrar y no cambian durante la charla.
+    setTargets(pickTargets(getProgress().srs, unitId, new Date().toLocaleDateString("sv-SE")));
     prewarmSpeech();
     if (unit) void speak(unit.chat.opener, { voice }).catch(() => {});
     // solo al entrar
@@ -57,7 +62,10 @@ export default function ChatPage({ params }: { params: Promise<{ unitId: string 
     setMsgs(history);
     setLoading(true);
     try {
-      const turn = await callAi<ChatTurn>("/api/chat", { unitId, history: history.map((m) => ({ role: m.role, text: m.text })) }, "chat");
+      const turn = await callAi<ChatTurn>("/api/chat", { unitId, history: history.map((m) => ({ role: m.role, text: m.text })), targets: targets.filter((t) => !used.includes(t.de)).map((t) => t.de) }, "chat");
+      const hits = turn.used_targets ?? [];
+      hits.forEach(creditWord);
+      if (hits.length) setUsed((u) => [...new Set([...u, ...hits])]);
       setMsgs((m) => {
         const copy = [...m];
         const last = copy[copy.length - 1];
@@ -82,6 +90,7 @@ export default function ChatPage({ params }: { params: Promise<{ unitId: string 
       }
       const unlocked = addXp(turn.correction.hasErrors ? 4 : 8);
       const userTurns = history.filter((m) => m.role === "user").length;
+      if (userTurns === CHAT_TURNS) markDid("chat");
       if (userTurns === 3) {
         update((p) => ({ ...p, stats: { ...p.stats, chats: p.stats.chats + 1 } }));
         if (grantAchievement("first_chat")) unlocked.push("first_chat");
@@ -120,6 +129,7 @@ export default function ChatPage({ params }: { params: Promise<{ unitId: string 
   };
 
   const last = msgs[msgs.length - 1];
+  const turns = msgs.filter((m) => m.role === "user").length - (loading ? 1 : 0);
 
   return (
     <main className="container" style={{ paddingBottom: 20 }}>
@@ -137,6 +147,15 @@ export default function ChatPage({ params }: { params: Promise<{ unitId: string 
           </div>
         </div>
       </div>
+
+      {targets.length > 0 && (
+        <div className="card small" style={{ padding: 12, marginBottom: 12 }}>
+          <b>Tratá de usar estas palabras que estás repasando:</b>
+          <div className="row" style={{ flexWrap: "wrap", gap: 6, marginTop: 6 }}>
+            {targets.map((t) => <span key={t.de} className="tag">{used.includes(t.de) ? "✅ " : ""}<b lang="de">{t.de}</b> · {t.es}</span>)}
+          </div>
+        </div>
+      )}
 
       <div className="chat">
         {msgs.map((m, i) =>
@@ -170,6 +189,9 @@ export default function ChatPage({ params }: { params: Promise<{ unitId: string 
       </div>
 
       <div className="chat-input stack" style={{ marginTop: 14 }}>
+        {turns >= CHAT_TURNS
+          ? <div className="small">✅ Charla de hoy hecha. Podés seguir o <Link href="/" style={{ textDecoration: "underline" }}>volver al plan</Link>.</div>
+          : turns > 0 && <div className="small muted">{turns} de {CHAT_TURNS} respuestas para completar la charla de hoy</div>}
         {error && <div className="notice">{error}</div>}
         {last.role === "assistant" && last.suggestions?.length ? (
           <div className="row" style={{ flexWrap: "wrap" }}>

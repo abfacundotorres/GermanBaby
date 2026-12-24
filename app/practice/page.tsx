@@ -1,60 +1,18 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { Step } from "@/lib/session";
 import { shuffle } from "@/lib/text";
 import { CATEGORY_EMOJI, type MistakeCategory } from "@/lib/mistakes";
-import { openMistakes, resolveMistakes, useHydrated, useProgress, type Mistake } from "@/lib/progress";
+import { getProgress, markDid, openMistakes, planMistakes, resolveMistakes, useHydrated, useProgress } from "@/lib/progress";
+import { PLAN_MISTAKES, replaySteps } from "@/lib/replay";
 import { callAi } from "@/lib/ai";
 import { findPatterns } from "@/lib/patterns";
 import { LessonPlayer } from "@/components/LessonPlayer";
 import type { PracticeResult } from "@/app/api/practice/route";
 
-type Session = { steps: Step[]; focus?: string; resolveOnPass: string[]; started: boolean };
-
-const stepKey = (s: Step) => JSON.stringify({ ...s, mistakeId: undefined, fromReview: undefined });
-
-/**
- * Ejercicio para rehacer un error. Si se guardó el original (lecciones y repaso) se usa ese; si no
- * (errores de la charla o secundarios), se arma uno con lo registrado: lo que escribiste y lo correcto.
- */
-function stepForMistake(m: Mistake): Step | null {
-  if (m.step && m.step.kind !== "intro") return m.step;
-  const right = m.right?.trim();
-  if (!right) return null;
-  if (m.category === "pronunciación") return { kind: "speak", de: right, es: m.prompt ?? "Decilo en voz alta" };
-  if (m.category === "comprensión auditiva") return { kind: "dictation", de: right, es: m.prompt ?? right };
-  const wrong = m.wrong?.trim();
-  if (wrong && wrong.toLowerCase() !== right.toLowerCase()) {
-    return {
-      kind: "quiz",
-      question: m.source === "chat" ? "En la charla: ¿cuál es la forma correcta?" : m.prompt ? `${m.prompt}: ¿cuál es la forma correcta?` : "¿Cuál es la forma correcta?",
-      options: shuffle([right, wrong]),
-      answer: right,
-      explanation: m.explanation ?? `Lo correcto es «${right}».`,
-      category: m.category,
-    };
-  }
-  return { kind: "write", es: m.prompt ?? "Escribí la forma correcta", references: [right], hint: m.explanation };
-}
-
-/** Ejercicios para rehacer los errores, con el id del error para resolverlo al acertar. */
-function replaySteps(open: Mistake[], limit = 10): Step[] {
-  // Agrupa errores del mismo ejercicio: acertarlo una vez los resuelve a todos.
-  const groups = new Map<string, { step: Step; ids: string[] }>();
-  for (const m of open) {
-    const step = stepForMistake(m);
-    if (!step) continue;
-    const k = m.step ? stepKey(step) : `m:${m.id}`;
-    const g = groups.get(k);
-    if (g) g.ids.push(m.id);
-    else groups.set(k, { step, ids: [m.id] });
-  }
-  return shuffle(
-    [...groups.values()].slice(0, limit).map(({ step, ids }) => ({ ...step, mistakeId: ids.join(","), fromReview: false })),
-  );
-}
+type Session = { steps: Step[]; focus?: string; resolveOnPass: string[]; started: boolean; plan?: boolean };
 
 export default function PracticePage() {
   const hydrated = useHydrated();
@@ -63,6 +21,13 @@ export default function PracticePage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [showAll, setShowAll] = useState(false);
+
+  // Desde el plan de hoy (/practice?plan=1) se entra directo a los ejercicios.
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("plan") !== "1") return;
+    const steps = replaySteps(planMistakes(getProgress()), PLAN_MISTAKES);
+    if (steps.length) setSession({ steps, resolveOnPass: [], started: true, plan: true });
+  }, []);
 
   if (!hydrated) return null;
 
@@ -73,6 +38,7 @@ export default function PracticePage() {
         title="Mis errores"
         source="practice"
         onFinish={({ accuracy }) => {
+          if (session.plan) markDid("mistakes");
           if (accuracy >= 0.8) resolveMistakes(session.resolveOnPass);
           return { extraXp: 15 };
         }}
@@ -96,7 +62,8 @@ export default function PracticePage() {
     try {
       const r = await callAi<PracticeResult>("/api/practice", {
         mistakes: sent.map(({ category, wrong, right, explanation, prompt }) => ({ category, wrong, right, explanation, prompt })),
-        studied: Object.keys(p.lessons),
+        // El servidor acepta 100: van las últimas.
+        studied: Object.entries(p.lessons).sort((a, b) => (a[1].completedAt < b[1].completedAt ? 1 : -1)).slice(0, 100).map(([k]) => k),
       }, "practice");
       const steps: Step[] = shuffle([
         ...r.build.map((b): Step => ({ kind: "build", ...b })),

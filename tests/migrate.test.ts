@@ -47,7 +47,7 @@ test("progreso real de la versión 1: carga y sigue funcionando", async () => {
   assert.equal(p.version, SCHEMA_VERSION);
   assert.equal(p.xp, 1340);
   assert.ok(dueItems(p).includes("Tisch"));
-  reviewItem("Hallo", true);
+  reviewItem("Hallo", "ok");
   assert.equal(getProgress().srs.Hallo.box, 4);
   assert.equal(JSON.parse(exportProgress()).version, SCHEMA_VERSION);
 });
