@@ -168,6 +168,9 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Contenido A2 (`leben-50.ts`):** un paquete en lo del vecino (`paket-a2`), alquilar un auto (`mietwagen-a2`), clases de baile (`tanzen-a2`), en la plaza con chicos (`spielplatz-a2`).
 - **Contenido B1 (`leben-51.ts`):** llegar a fin de mes (`sparen-b1`), pintar el living (`renovieren-b1`), grupo de teatro (`theater-b1`), caminata en la montaña (`wandern-b1`).
 - **Contenido B2 (`leben-52.ts`):** ¿siempre la verdad? (`luegen-b2`), viajes espaciales (`weltraum-b2`), ideales de belleza (`schoenheit-b2`), un idioma que cambia (`sprache-b2`).
+- **Contenido A1 (`leben-53.ts`):** en el zoológico (`zoo-a1`), en el supermercado (`supermarkt-a1`), película en casa (`filmabend-a1`), en el jardín (`garten-a1`).
+- **Contenido A2 (`leben-54.ts`):** en el veterinario (`tierarzt-a2`), en la ferretería (`baumarkt-a2`), cuidar a los chicos (`babysitter-a2`), un picnic (`picknick-a2`).
+- **Contenido B1 (`leben-55.ts`):** nervios antes del examen (`pruefungsangst-b1`), curso de cocina (`kochkurs-b1`), el partido del domingo (`fussball-b1`), malas costumbres (`gewohnheiten-b1`).
 - **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
 - **Contenido A2 (`leben-9.ts`):** médico y farmacia (`arzt-phrasen`), trámites, correo y banco (`amt-phrasen`), restaurante (`restaurant-phrasen`), conocer gente y teléfono (`telefon-phrasen`).
 - **Contenido A2 (`leben-10.ts`):** ropa (`kleidung-phrasen`), hotel (`hotel-phrasen`), citas y planes (`verabredung-phrasen`), trabajo (`arbeit-phrasen`).
