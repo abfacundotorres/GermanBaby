@@ -24,7 +24,7 @@ export default function Login() {
 
   return (
     <main className="container center stack" style={{ paddingTop: 48 }}>
-      <img src="/icons/logo-512.png" alt="" width={200} height={200} style={{ alignSelf: "center" }} />
+      <img src="/icons/donki-512.png" alt="" width={200} height={200} style={{ alignSelf: "center" }} />
       <div className="h1">DankeDonkey</div>
       <p className="muted">Escribí tu código de acceso para entrar.</p>
       <input
