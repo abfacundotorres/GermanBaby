@@ -221,3 +221,5 @@ stick
 webcam
 shirts
 navi
+challengen
+sale
