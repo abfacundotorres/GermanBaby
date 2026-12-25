@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { minutesOn } from "@/lib/goal";
 import { currentStreak, levelFor, useProgress } from "@/lib/progress";
 
 export function GoalRing({ value, goal }: { value: number; goal: number }) {
@@ -9,7 +10,7 @@ export function GoalRing({ value, goal }: { value: number; goal: number }) {
   const r = 12;
   const c = 2 * Math.PI * r;
   return (
-    <svg className="ring" viewBox="0 0 30 30" aria-label={`Meta diaria: ${value}/${goal} XP`}>
+    <svg className="ring" viewBox="0 0 30 30" aria-label={`Meta de hoy: ${value} de ${goal} minutos`}>
       <circle cx="15" cy="15" r={r} fill="none" stroke="var(--surface-2)" strokeWidth="4" />
       <circle
         cx="15" cy="15" r={r} fill="none" stroke="var(--primary)" strokeWidth="4" strokeLinecap="round"
@@ -25,7 +26,7 @@ export default function TopBar() {
   const p = useProgress();
   const path = usePathname();
   if (path.startsWith("/login")) return null;
-  const todayXp = p.daily.date === new Date().toLocaleDateString("sv-SE") ? p.daily.xp : 0;
+  const minutes = minutesOn(p.study, new Date().toLocaleDateString("sv-SE"));
   return (
     <header className="topbar">
       <div className="topbar-inner">
@@ -35,7 +36,7 @@ export default function TopBar() {
         <span className="stat-chip chip-fire" title="Racha de días">🔥 {currentStreak(p)}</span>
         <span className="stat-chip chip-gem" title="Gemas">💎 {p.gems}</span>
         <Link href="/perfil" className="stat-chip chip-xp" title="Nivel">Lv {levelFor(p.xp)}</Link>
-        <GoalRing value={todayXp} goal={p.dailyGoal} />
+        <Link href="/meta" aria-label="Mi meta" style={{ display: "flex" }}><GoalRing value={minutes} goal={p.minutesGoal} /></Link>
       </div>
     </header>
   );

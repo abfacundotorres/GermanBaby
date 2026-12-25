@@ -5,7 +5,7 @@ import Link from "next/link";
 import { REAL_SOURCES, REAL_TASKS, type RealSource } from "@/lib/content/echt";
 import { realState } from "@/lib/checkpoint";
 import { levelFromProgress, type Level } from "@/lib/level";
-import { completeLesson, markDid, useHydrated, useProgress } from "@/lib/progress";
+import { addStudy, completeLesson, markDid, useHydrated, useProgress } from "@/lib/progress";
 import { LessonPlayer } from "@/components/LessonPlayer";
 
 const LEVELS: Level[] = ["A1", "A2", "B1", "B2", "C1"];
@@ -33,6 +33,7 @@ export default function EchtPage() {
         onFinish={({ accuracy }) => {
           const { unlocked } = completeLesson(`echt/${today}`, accuracy, [], false);
           markDid("echt");
+          addStudy(10 * 60); // lo que escuchaste afuera, que el contador no ve
           return { extraXp: 20, achievements: unlocked };
         }}
       />

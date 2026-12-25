@@ -41,6 +41,7 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
   }
 
   out.history = maxRecord(a.history, b.history);
+  out.study = maxRecord(a.study ?? {}, b.study ?? {});
   // Repaso: por palabra gana la copia que la repasó más recientemente; sin fecha, la copia más nueva.
   out.srs = { ...structuredClone(o.srs), ...structuredClone(n.srs) };
   for (const [de, ov] of Object.entries(o.srs)) {

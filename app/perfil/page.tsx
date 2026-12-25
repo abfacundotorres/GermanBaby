@@ -5,6 +5,7 @@ import {
   addReport, aiAllowance, ACHIEVEMENTS, FEATURES, type Feature, FREEZE_COST, MAX_FREEZES, buyFreeze, currentStreak, backupAgeDays, clearReports, exportProgress, reportsText, importProgress, lastDays, levelFor,
   resetProgress, setSetting, useHydrated, useProgress, xpForLevel,
 } from "@/lib/progress";
+import { minutesOn } from "@/lib/goal";
 import { speak } from "@/lib/speech";
 import { AZURE_FREE, azureCost, azureQuotaReached } from "@/lib/pricing";
 import { syncNow, useSyncStatus } from "@/lib/sync";
@@ -52,8 +53,8 @@ export default function Perfil() {
   const from = xpForLevel(level);
   const to = xpForLevel(level + 1);
   const week = lastDays(p, 7);
-  const maxXp = Math.max(...week.map((d) => d.xp), p.dailyGoal);
-  const lessonsDone = Object.keys(p.lessons).length;
+  const maxMin = Math.max(...week.map((d) => minutesOn(p.study, d.date)), p.minutesGoal);
+  const lessonsDone = Object.keys(p.lessons).filter((k) => !/^(control|echt|voz|persona)\//.test(k)).length;
   const ai = aiAllowance(p);
   const monthNow = new Date().toLocaleDateString("sv-SE").slice(0, 7);
   const m = p.ai.month === monthNow ? p.ai : { monthCalls: 0, monthIn: 0, monthOut: 0, monthCost: 0, unpriced: false, model: p.ai.model };
@@ -139,15 +140,15 @@ export default function Perfil() {
       <section className="card">
         <div className="h2">Esta semana</div>
         <div className="week">
-          {week.map((d, i) => (
+          {week.map((d) => ({ date: d.date, min: minutesOn(p.study, d.date) })).map((d, i) => (
             <div key={d.date} className="col">
-              <span className="muted">{d.xp || ""}</span>
-              <div className={`bar ${d.xp ? "" : "empty"}`} style={{ height: `${Math.max(4, (d.xp / maxXp) * 72)}px`, background: d.xp >= p.dailyGoal ? "var(--ok)" : undefined }} />
+              <span className="muted">{d.min || ""}</span>
+              <div className={`bar ${d.min ? "" : "empty"}`} style={{ height: `${Math.max(4, (d.min / maxMin) * 72)}px`, background: d.min >= p.minutesGoal ? "var(--ok)" : undefined }} />
               <span className={i === 6 ? "today" : "muted"}>{DAY[new Date(d.date + "T12:00:00").getDay()]}</span>
             </div>
           ))}
         </div>
-        <div className="muted small" style={{ marginTop: 8 }}>Verde = meta diaria cumplida ({p.dailyGoal} XP).</div>
+        <div className="muted small" style={{ marginTop: 8 }}>Minutos de estudio. Verde = meta cumplida ({p.minutesGoal} min).</div>
       </section>
 
       <section className="card">
@@ -185,12 +186,10 @@ export default function Perfil() {
           <span>🔊 Sonidos y vibración</span>
           <input type="checkbox" checked={p.sound} onChange={(e) => setSetting("sound", e.target.checked)} style={{ width: 24, height: 24 }} />
         </label>
-        <label className="switch">
-          <span>🎯 Meta diaria</span>
-          <select className="select" value={p.dailyGoal} onChange={(e) => setSetting("dailyGoal", Number(e.target.value))}>
-            {[20, 50, 100].map((n) => <option key={n} value={n}>{n} XP{n === 20 ? " (relajada)" : n === 50 ? " (normal)" : " (intensa)"}</option>)}
-          </select>
-        </label>
+        <Link href="/meta" className="switch" style={{ textDecoration: "none", color: "inherit" }}>
+          <span>🎯 Mi meta</span>
+          <span className="muted">{p.minutesGoal} min por día ›</span>
+        </Link>
         <label className="switch">
           <span>⚡ Grabación rápida<div className="muted small">Corta apenas dejás de hablar. Si falla, apagala.</div></span>
           <input type="checkbox" checked={p.fastMic} onChange={(e) => setSetting("fastMic", e.target.checked)} style={{ width: 24, height: 24 }} />

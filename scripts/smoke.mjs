@@ -27,7 +27,7 @@ const pageErrors = [];
 page.on("pageerror", (e) => pageErrors.push(e.message));
 
 // 1) Todas las pantallas responden.
-for (const p of ["/", "/review", "/library", "/words", "/exam", "/mixed", "/glosario", "/perfil", "/nivel", "/progreso", "/schreiben", "/sprechen", "/hoeren", "/temas", "/control", "/echt"]) {
+for (const p of ["/", "/review", "/library", "/words", "/exam", "/mixed", "/glosario", "/perfil", "/nivel", "/progreso", "/schreiben", "/sprechen", "/hoeren", "/temas", "/control", "/echt", "/meta", "/voz"]) {
   const r = await page.goto(URL + p, { waitUntil: "networkidle" });
   check(r?.status() === 200, `${p} responde 200`);
 }
@@ -169,6 +169,19 @@ await page.goto(URL + "/perfil", { waitUntil: "networkidle" });
 await page.getByPlaceholder(/Anotá algo confuso/).fill("prueba");
 await page.getByRole("button", { name: /Agregar nota/ }).click();
 check(await visible(page.getByText("🚩 Avisos (2)")), "el perfil junta la nota y el turno marcado");
+
+// 9d) Mi meta: proyección, minutos medidos, registro de charla con una persona y fecha.
+await page.goto(URL + "/meta", { waitUntil: "networkidle" });
+await page.getByRole("button", { name: "40", exact: true }).click();
+check((await visible(page.getByText(/unas 20 horas por mes/))) && (await visible(page.getByText(/5 meses/).first())), "la meta de 40 minutos muestra a dónde lleva");
+await page.getByRole("button", { name: "Hoy hablé media hora" }).click();
+check(await visible(page.getByText(/Hoy: 3\d de 40 min/)), "la charla con una persona suma al día");
+await page.getByLabel("Fecha del examen").fill("2099-01-01");
+check(await visible(page.getByText("Con tu meta llegás")), "la fecha de examen calcula los minutos necesarios");
+await page.goto(URL + "/library", { waitUntil: "networkidle" });
+await page.waitForTimeout(5600);
+await page.goto(URL + "/", { waitUntil: "networkidle" });
+check(await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("germanbaby.progress.v1")).study)[0] >= 1805), "el contador mide el tiempo de estudio");
 
 check(pageErrors.length === 0, `sin errores de JavaScript (${pageErrors.length})`);
 await browser.close();

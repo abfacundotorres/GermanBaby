@@ -3,6 +3,7 @@ import "./globals.css";
 import TopBar from "@/components/TopBar";
 import BottomNav from "@/components/BottomNav";
 import SyncManager from "@/components/SyncManager";
+import StudyTimer from "@/components/StudyTimer";
 import OfflineManager from "@/components/OfflineManager";
 
 export const metadata: Metadata = {
@@ -34,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <SyncManager />
         <OfflineManager />
+        <StudyTimer />
         <TopBar />
         {children}
         <BottomNav />

@@ -302,6 +302,8 @@ Además, cada lección incluye hasta 2 palabras vencidas de lecciones anteriores
 
 ## Plan de hoy y modo sin conexión
 
+- **Mi meta** (`/meta`, `lib/goal.ts`): 20, 40 (por defecto) o 60 minutos por día, que cambian el largo del plan. `StudyTimer` mide el estudio real (`progress.study`, segundos por día): pantalla de estudio, visible y con actividad en los últimos 90 s. Proyecta los meses hasta cada nivel con horas aproximadas (A1 100, A2 200, B1 400, B2 600, C1 800), con la meta y con el promedio real. También guarda una fecha de examen y las charlas con personas (`lessons["persona/<fecha>"]`).
+- **Mi voz** (`/voz`, `lib/recordings.ts`): un minuto por mes con la misma consigna. El audio queda solo en el dispositivo.
 - **Repaso a medida** (`lib/checkpoint.ts`, `reviewQuota`): la meta diaria es lo vencido, con tope de 30 palabras, en tandas de 20. Con más de 45 en un día, el tope sube a 40 y el plan no propone lección nueva (se puede abrir igual). Las que fallás vuelven pero no alargan la meta. En el repaso y la práctica no hay corazones.
 - **Control** (`/control`): cada 15 lecciones hechas, unos 15 ejercicios de lecciones de hace dos semanas o más, casi todos de producir. Ese día va en lugar de la lección. Lo fallado vuelve al plan y al repaso. Se guarda en `lessons["control/<n>"]`.
 - **Alemán real** (`/echt`, `lib/content/echt.ts`): una vez por semana, desde la octava lección, un programa externo por nivel y una producción escrita corregida. Se guarda en `lessons["echt/<fecha>"]`. Los videos enlazan a búsquedas para que no se rompan.

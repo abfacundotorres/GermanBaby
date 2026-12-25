@@ -10,6 +10,7 @@ import { LIBRARY } from "@/lib/content/library";
 import { SPEAKING } from "@/lib/content/speaking";
 import { WRITING } from "@/lib/content/writing";
 import { levelFromProgress } from "@/lib/level";
+import { minutesOn, reminders } from "@/lib/goal";
 import { controlState, realState } from "@/lib/checkpoint";
 import { aiAllowance, backupAgeDays, planMistakes, todayQuota, useProgress } from "@/lib/progress";
 import { useSyncStatus } from "@/lib/sync";
@@ -41,6 +42,10 @@ export default function Today() {
   const control = controlState(p.lessons).due;
   // El alemán real ocupa el lugar de la lectura o la escucha del día, una vez por semana.
   const real = realState(p.lessons, new Date().toLocaleDateString("sv-SE")).due;
+  const todayStr = new Date().toLocaleDateString("sv-SE");
+  const remind = reminders(p.lessons, todayStr);
+  const minutes = minutesOn(p.study, todayStr);
+  const goal = p.minutesGoal;
   const mistakes = Math.min(planMistakes(p).length, PLAN_MISTAKES);
   const turn = day % 4; // 0 escribir, 1 leer, 2 hablar, 3 escuchar
   const chatDay = turn !== 2 && aiAllowance(p).limit !== 0;
@@ -74,6 +79,9 @@ export default function Today() {
       const lesson = unit?.lessons.find((l) => l.id === lid);
       out.push({ id: "lesson", ico: "📘", title: lesson ? lesson.title : "Próxima lección", sub: unit ? `Lección nueva · ${unit.title}` : "Lección nueva", min: 12, href: `/lesson/${uid}/${lid}`, done: p.daily.lessons > 0 });
     }
+    if (remind.voice || did.includes("voz"))
+      out.push({ id: "voz", ico: "🎙️", title: "Grabá tu minuto del mes", sub: "Para comparar con el mes que viene", min: 2, href: "/voz", done: did.includes("voz") });
+    if (goal <= 20) return out; // plan corto: lo que no conviene saltear
     if (chatUnit && (chatDay || did.includes("chat")))
       out.push({ id: "chat", ico: "💬", title: `Charla: ${chatUnit.chat.title}`, sub: "Cuatro respuestas, con palabras que estás repasando", min: 5, href: `/chat/${chatUnit.id}`, done: did.includes("chat") });
     if (turn === 0 || turn === 2) {
@@ -87,8 +95,10 @@ export default function Today() {
       const item = read ? pick(LIBRARY, lv, day) : pick(LISTENING, lv, day);
       if (item) out.push({ id: read ? "read" : "listen", ico: item.emoji, title: item.topic, sub: read ? "Lectura con preguntas" : "Escucha libre", min: 6, href: read ? "/library" : "/hoeren", done: did.includes(read ? "read" : "listen") });
     }
+    if (goal >= 60 && topicsOpen && !overloaded)
+      out.push({ id: "topic", ico: "🧭", title: "Un tema a elección", sub: "El que más te interese", min: 12, href: "/temas", done: p.daily.lessons > 1 });
     return out;
-  }, [p.lessons, p.daily.lessons, did.join(","), due, overloaded, control, real, mistakes, chatDay, turn, day]);
+  }, [p.lessons, p.daily.lessons, did.join(","), due, overloaded, control, real, remind.voice, goal, topicsOpen, mistakes, chatDay, turn, day]);
 
   if (!started || steps.length === 0) return null;
   const left = steps.filter((s) => !s.done);
@@ -100,6 +110,11 @@ export default function Today() {
         <b>📅 Tu plan de hoy</b>
         <span className="small muted">{left.length === 0 ? "¡Completo! 🎉" : `${steps.length - left.length}/${steps.length} · unos ${mins} min`}</span>
       </div>
+      <Link href="/meta" className="row small" style={{ gap: 8, textDecoration: "none", color: "inherit" }}>
+        <div className="progress" style={{ height: 8, flex: 1 }}><div style={{ width: `${Math.min(100, (minutes / goal) * 100)}%` }} /></div>
+        <span>{minutes >= goal ? "✅ " : ""}{minutes} de {goal} min</span>
+      </Link>
+      <span className="small muted">🔊 Decí todo en voz alta, también lo que escribís.</span>
       {steps.map((s) => (
         <Link key={s.id} href={s.href} className="row" style={{ textDecoration: "none", color: "inherit", textAlign: "left", gap: 10, opacity: s.done ? 0.55 : 1 }}>
           <span style={{ fontSize: 24 }}>{s.done ? "✅" : s.ico}</span>
@@ -113,6 +128,10 @@ export default function Today() {
       {overloaded && p.daily.lessons === 0 && (
         <div className="small muted">Hoy va sin lección nueva: {fresh > 0 ? `tenés ${fresh} palabras vencidas y ` : ""}sumar más haría que se te olviden. Si igual querés, abrila desde el camino.</div>
       )}
+      {steps.length > 0 && steps.every((x) => x.done) && minutes < goal && (
+        <span className="small">Terminaste el plan y te quedan {goal - minutes} min: hacé <Link href="/practice" style={{ textDecoration: "underline" }}>práctica</Link>, <Link href="/hoeren" style={{ textDecoration: "underline" }}>escuchá</Link> o seguí con otra lección del camino.</span>
+      )}
+      {remind.person && <Link href="/meta" className="small" style={{ textDecoration: "underline", color: "inherit" }}>🧑‍🤝‍🧑 Esta semana todavía no hablaste con una persona</Link>}
       {topicsOpen && !overloaded && <Link href="/temas" className="small" style={{ textDecoration: "underline", color: "inherit" }}>🧭 ¿Querés más? Elegí un tema que te interese</Link>}
       <Link href="/perfil#avisos" className="small muted" style={{ textDecoration: "underline" }}>🚩 Anotar algo que no anduvo o no se entendió</Link>
       {syncFailing && (

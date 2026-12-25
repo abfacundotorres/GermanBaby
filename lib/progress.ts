@@ -4,6 +4,7 @@
 
 import { useSyncExternalStore } from "react";
 import { BONUS_PREV, LESSON_ORDER, TOPIC_PREV, getUnit, lessonKey } from "./curriculum.ts";
+import type { Level } from "./level.ts";
 import type { MistakeInput } from "./mistakes.ts";
 import type { Step } from "./session.ts";
 import { costUsd } from "./pricing.ts";
@@ -72,6 +73,9 @@ export type Progress = {
   sound: boolean;
   daily: Daily;
   dailyGoal: number;
+  minutesGoal: number; // meta de estudio por día, en minutos
+  study: Record<string, number>; // segundos de estudio por día (YYYY-MM-DD)
+  examGoal: { level: Level; date: string } | null;
   streak: { count: number; lastDate: string | null };
   lessons: Record<string, { stars: number; bestAccuracy: number; completedAt: string }>;
   srs: Record<string, SrsItem>;
@@ -118,6 +122,9 @@ const DEFAULT: Progress = {
   sound: true,
   daily: freshDaily(),
   dailyGoal: 50,
+  minutesGoal: 40,
+  study: {},
+  examGoal: null,
   streak: { count: 0, lastDate: null },
   lessons: {},
   srs: {},
@@ -149,6 +156,7 @@ function normalize(input: Partial<Progress>): Progress {
   p.daily.claimed ??= [];
   p.daily.did ??= [];
   p.reports ??= [];
+  p.study ??= {};
   if (p.daily.date !== today()) p.daily = freshDaily();
   p.ai = { ...freshAi(), ...raw.ai };
   rollAi(p.ai);
@@ -450,6 +458,11 @@ export function markDid(id: string) {
   });
 }
 
+/** Suma tiempo de estudio al día de hoy. */
+export function addStudy(seconds: number) {
+  update((p) => { p.study[today()] = (p.study[today()] ?? 0) + seconds; return p; });
+}
+
 /** Un ejercicio acertado cuenta para la misión «acertá 15». */
 export function tickCorrect() {
   update((p) => {
@@ -495,7 +508,7 @@ export function buyFreeze(): "ok" | "poor" | "max" {
 
 // ---------- Ajustes y copia de seguridad ----------
 
-export function setSetting<K extends "sound" | "voice" | "dailyGoal" | "aiDailyLimit" | "aiMonthlyBudget" | "fastMic">(key: K, value: Progress[K]) {
+export function setSetting<K extends "sound" | "voice" | "dailyGoal" | "minutesGoal" | "examGoal" | "aiDailyLimit" | "aiMonthlyBudget" | "fastMic">(key: K, value: Progress[K]) {
   update((p) => {
     p[key] = value;
     return p;
