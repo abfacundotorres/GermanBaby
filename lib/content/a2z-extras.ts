@@ -68,8 +68,8 @@ export const READINGS_A2Z: Record<string, Lesson> = {
     "Leer una descripción con adjetivos de forma, estado y opinión.",
     [], [],
     "Mi ciudad y mi viaje",
-    ["Meine Stadt ist nicht groß, aber sie ist ganz anders als Berlin. Die Straßen sind schmal und die Häuser sind bunt. Am Fluss ist der Weg flach und breit. Die Berge im Süden sind steil und das Wasser im See ist tief. Ich bin vegetarisch und esse gern frisches Gemüse. Eine fremde Stadt ist für mich immer ein Erlebnis. Eine Reise ist nicht nötig, aber unmöglich ist sie auch nicht."],
-    ["Mi ciudad no es grande, pero es muy distinta de Berlín. Las calles son angostas y las casas son coloridas. Junto al río el camino es plano y ancho. Las montañas del sur son empinadas y el agua del lago es profunda. Soy vegetariano y me gusta la verdura fresca. Una ciudad extraña es siempre una vivencia para mí. Un viaje no es necesario, pero tampoco es imposible."],
+    ["Meine Stadt ist nicht groß, aber sie ist ganz anders als Berlin. Die Straßen sind schmal und die Häuser sind bunt. Am Fluss ist der Weg flach und breit. Die Berge im Süden sind steil und das Wasser im See ist tief. Ich esse vegetarisch und mag frisches Gemüse. Eine fremde Stadt ist für mich immer ein Erlebnis. Eine Reise ist nicht nötig, aber unmöglich ist sie auch nicht."],
+    ["Mi ciudad no es grande, pero es muy distinta de Berlín. Las calles son angostas y las casas son coloridas. Junto al río el camino es plano y ancho. Las montañas del sur son empinadas y el agua del lago es profunda. Como vegetariano y me gusta la verdura fresca. Una ciudad extraña es siempre una vivencia para mí. Un viaje no es necesario, pero tampoco es imposible."],
     [
       { type: "choice", q: "¿Cómo son las calles?", options: ["Angostas", "Anchas", "Empinadas", "Oscuras"], answer: "Angostas", why: "«schmal»" },
       { type: "choice", q: "¿Cómo son las casas?", options: ["Coloridas", "Grises", "Altas", "Viejas"], answer: "Coloridas", why: "«bunt»" },

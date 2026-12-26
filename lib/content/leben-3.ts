@@ -216,11 +216,11 @@ const R: Record<string, Lesson> = {
     ]),
   "falsche-freunde": reading("Un viaje y sus malentendidos", "Leer un viaje en el que tres palabras casi arruinan el día.", [], [], "Ein Missverständnis nach dem anderen",
     [
-      "Tom und Sara machen Urlaub in Österreich. Im Hotel sagt Tom zur Kellnerin, er brauche eine Mappe für die Karte. Sie versteht nicht: Eine Mappe ist eine Papiermappe, keine Landkarte. Sara lacht und erklärt, dass er die Karte meint.",
+      "Tom und Sara machen Urlaub in Österreich. Im Hotel sagt Tom zur Kellnerin, er brauche eine Mappe von der Stadt. Sie versteht nicht: Eine Mappe ist für Papiere und keine Landkarte. Sara lacht und erklärt, dass er die Karte meint.",
       "Später kaufen sie im Laden einen Hut und eine Konserve. Tom will ein Geschenk für seine Mutter und sagt „Gift“. Die Verkäuferin schaut ihn erschrocken an. Zum Glück erklärt Sara noch einmal, dass „Gift“ im Deutschen ein gefährlicher Stoff ist und dass man „Geschenk“ sagt, wenn man etwas schenkt. Am Abend lachen alle drei zusammen.",
     ],
     [
-      "Tom y Sara están de vacaciones en Austria. En el hotel Tom le dice a la camarera que necesita una Mappe para el mapa. Ella no entiende: una Mappe es una carpeta de papeles, no un mapa. Sara se ríe y explica que él se refiere a la Karte.",
+      "Tom y Sara están de vacaciones en Austria. En el hotel Tom le dice a la camarera que necesita una Mappe de la ciudad. Ella no entiende: una Mappe es una carpeta para papeles, no un mapa. Sara se ríe y explica que él se refiere a la Karte.",
       "Más tarde compran en una tienda un sombrero y una conserva. Tom quiere un regalo para su madre y dice «Gift». La vendedora lo mira asustada. Por suerte Sara explica de nuevo que «Gift» en alemán significa veneno y que «Geschenk» es la palabra para regalo. A la noche los tres se ríen juntos.",
     ],
     [

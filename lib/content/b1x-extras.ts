@@ -36,7 +36,7 @@ export const READINGS_B1X: Record<string, Lesson> = {
     "Leer sobre un nuevo trabajo: contrato, reuniones, tareas y capacitación.",
     [], [],
     "Mi primer mes en la empresa",
-    ["Vor einem Monat habe ich meinen neuen Arbeitsplatz angetreten. Nach dem Vorstellungsgespräch habe ich den Arbeitsvertrag unterschrieben, und seitdem arbeite ich mit einem netten Team zusammen. Meine Arbeitszeit ist flexibel, aber jeden Montag nehme ich an der Sitzung teil. Die Tagesordnung bekomme ich immer am Freitag vorher, damit ich mich gut vorbereiten kann. Letzte Woche habe ich zum ersten Mal ein Projekt übernommen und die Kosten überprüft. Wenn ich nicht weiterkomme, unterstützen mich meine Kollegen. Im Herbst beginne ich außerdem eine Weiterbildung, die die Firma bezahlt."],
+    ["Vor einem Monat habe ich an meinem neuen Arbeitsplatz angefangen. Nach dem Vorstellungsgespräch habe ich den Arbeitsvertrag unterschrieben, und seitdem arbeite ich mit einem netten Team zusammen. Meine Arbeitszeit ist flexibel, aber jeden Montag nehme ich an der Sitzung teil. Die Tagesordnung bekomme ich immer am Freitag vorher, damit ich mich gut vorbereiten kann. Letzte Woche habe ich zum ersten Mal ein Projekt übernommen und die Kosten überprüft. Wenn ich nicht weiterkomme, unterstützen mich meine Kollegen. Im Herbst beginne ich außerdem eine Weiterbildung, die die Firma bezahlt."],
     ["Hace un mes empecé en mi nuevo puesto de trabajo. Después de la entrevista firmé el contrato de trabajo y desde entonces trabajo con un equipo simpático. Mi horario de trabajo es flexible, pero todos los lunes participo en la reunión. El orden del día lo recibo siempre el viernes anterior, para poder prepararme bien. La semana pasada asumí por primera vez un proyecto y revisé los costos. Cuando no avanzo, mis colegas me apoyan. En otoño además empiezo una capacitación que paga la empresa."],
     [
       { type: "choice", q: "¿Cuándo empezó en el nuevo puesto?", options: ["Hace un mes", "Hace una semana", "Hace un año", "Ayer"], answer: "Hace un mes", why: "«Vor einem Monat»" },
@@ -53,7 +53,7 @@ export const READINGS_B1X: Record<string, Lesson> = {
     [], [],
     "Una discusión en la oficina",
     ["Gestern gab es in der Sitzung eine lange Diskussion. Mein Kollege Max behauptet, dass wir mehr Personal brauchen, aber er kann es nicht beweisen. Ich habe ihm widersprochen und gesagt, dass die Zahlen eine andere Tatsache zeigen. Meiner Ansicht nach ist seine Annahme nicht richtig. Trotzdem muss ich zugeben, dass sein Argument interessant ist. Unsere Chefin hat beide Standpunkte verglichen und erwähnt, dass es auch Gemeinsamkeiten gibt. Am Ende haben wir einem Kompromiss zugestimmt, und niemand hat ihn abgelehnt."],
-    ["Ayer hubo en la reunión una discusión larga. Mi colega Max afirma que necesitamos más personal, pero no puede demostrarlo. Yo lo contradije y dije que los números muestran otro hecho. En mi opinión su suposición no es correcta. Aun así tengo que admitir que su argumento es interesante. Nuestra jefa comparó ambos puntos de vista y mencionó que también hay cosas en común. Al final aceptamos un compromiso y nadie lo rechazó."],
+    ["Ayer hubo en la reunión una discusión larga. Mi colega Max afirma que necesitamos más personal, pero no puede demostrarlo. Yo lo contradije y dije que los números muestran otro hecho. En mi opinión su suposición no es correcta. Aun así tengo que admitir que su argumento es interesante. Nuestra jefa comparó ambos puntos de vista y mencionó que también hay cosas en común. Al final aceptamos un punto medio y nadie lo rechazó."],
     [
       { type: "choice", q: "¿Qué afirma Max?", options: ["Que necesitan más personal", "Que hay que reducir gastos", "Que hay que cerrar", "Que todo está bien"], answer: "Que necesitan más personal", why: "«mehr Personal brauchen»" },
       { type: "choice", q: "¿Qué hizo la autora?", options: ["Lo contradijo", "Lo apoyó sin dudar", "Se fue", "No dijo nada"], answer: "Lo contradijo", why: "«Ich habe ihm widersprochen»" },
@@ -119,7 +119,7 @@ export const PRACTICE_B1X: Record<string, Lesson> = {
     "Repasar contratos, reuniones y tareas con frases nuevas y una escucha más.",
     [
       cz("Ich möchte einen Termin für das Vorstellungsgespräch ___.", "Quiero acordar una fecha para la entrevista de trabajo.", ["vereinbaren", "überprüfen", "ersetzen", "schaffen"], "vereinbaren", "«einen Termin vereinbaren» = acordar una cita."),
-      cz("Bis zur ___ müssen wir den Vertrag unterschreiben.", "Hasta el plazo tenemos que firmar el contrato.", ["Frist", "Sitzung", "Tagesordnung", "Weiterbildung"], "Frist", "«die Frist» = el plazo."),
+      cz("Vor Ende der ___ müssen wir den Vertrag unterschreiben.", "Tenemos que firmar el contrato antes de que venza el plazo.", ["Frist", "Sitzung", "Tagesordnung", "Weiterbildung"], "Frist", "«die Frist» = el plazo."),
       cz("Wer ___ die Verantwortung für das neue Projekt?", "¿Quién asume la responsabilidad del nuevo proyecto?", ["übernimmt", "ersetzt", "überprüft", "plant"], "übernimmt", "«übernehmen» con «wer»: übernimmt."),
       qz("¿Qué palabra significa «el aviso de enfermedad»?", ["die Krankmeldung", "die Arbeitszeit", "der Ruhestand", "der Lehrling"], "die Krankmeldung", "«die Krankmeldung» = el aviso de enfermedad."),
       { kind: "build", es: "Participamos en la reunión", answer: "Wir nehmen an der Sitzung teil", extra: ["teilnehmen", "nimmt"] },
@@ -240,7 +240,7 @@ export const PRACTICE_B1X: Record<string, Lesson> = {
     [
       cz("Ohne gültiges ___ darf ich nicht einreisen.", "Sin una visa válida no puedo entrar al país.", ["Visum", "Fahrplan", "Souvenir", "Schild"], "Visum", "«das Visum» = la visa."),
       cz("Das ___ am Eingang zeigt: Hunde verboten.", "El cartel de la entrada muestra: prohibidos los perros.", ["Schild", "Visum", "Souvenir", "Fahrplan"], "Schild", "«das Schild» = el cartel."),
-      cz("Die ___ ist fünfzig Kilometer lang, wir brauchen eine Stunde.", "La distancia es de cincuenta kilómetros, necesitamos una hora.", ["Entfernung", "Währung", "Reservierung", "Erlaubnis"], "Entfernung", "«die Entfernung» = la distancia."),
+      cz("Die ___ beträgt fünfzig Kilometer, wir brauchen eine Stunde.", "La distancia es de cincuenta kilómetros, necesitamos una hora.", ["Entfernung", "Währung", "Reservierung", "Erlaubnis"], "Entfernung", "«die Entfernung» = la distancia."),
       qz("¿Qué palabra significa «el desvío»?", ["die Umleitung", "die Richtung", "der Zugang", "der Verkehr"], "die Umleitung", "«die Umleitung» = el desvío."),
       { kind: "build", es: "El viaje de ida dura tres horas", answer: "Die Hinfahrt dauert drei Stunden", extra: ["Rückfahrt", "dauern"] },
       { kind: "write", es: "Compré un souvenir en el centro.", references: ["Ich habe im Zentrum ein Souvenir gekauft"] },

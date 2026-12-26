@@ -99,23 +99,23 @@ const U = [
     lesson("a2-au-zug", "Un viaje con problemas", "Preguntar por otra conexión y por el reembolso.", "📢", [
       v("Mein Zug ist ausgefallen.", "Mi tren fue cancelado.", "❌", "Mein Zug ist ausgefallen. Ich muss nach Hause.", "Mi tren fue cancelado. Tengo que volver a casa."),
       v("Gibt es eine andere Verbindung?", "¿Hay otra conexión?", "🔀", "Gibt es eine andere Verbindung? Ich habe einen Termin.", "¿Hay otra conexión? Tengo una cita."),
-      v("Kann ich mein Ticket erstatten lassen?", "¿Puedo hacerme reembolsar el pasaje?", "💶", "Kann ich mein Ticket erstatten lassen? Ich fahre morgen.", "¿Puedo hacerme reembolsar el pasaje? Viajo mañana."),
+      v("Kann ich mir mein Ticket erstatten lassen?", "¿Puedo hacerme reembolsar el pasaje?", "💶", "Kann ich mir mein Ticket erstatten lassen? Ich fahre morgen.", "¿Puedo hacerme reembolsar el pasaje? Viajo mañana."),
       v("Die Durchsage war nicht zu verstehen.", "No se entendía el aviso por altavoz.", "📢", "Die Durchsage war nicht zu verstehen. Was hat er gesagt?", "No se entendía el aviso por altavoz. ¿Qué dijo?"),
       v("Der nächste Zug fährt in einer Stunde.", "El próximo tren sale en una hora.", "⏰", "Der nächste Zug fährt in einer Stunde. Wir warten im Café.", "El próximo tren sale en una hora. Esperamos en el café."),
       v("Vielen Dank für Ihre Geduld.", "Muchas gracias por su paciencia.", "🙏", "Vielen Dank für Ihre Geduld. Wir helfen Ihnen gern.", "Muchas gracias por su paciencia. Con gusto le ayudamos."),
     ], [
       cz("Mein Zug ist ___.", "Mi tren fue cancelado.", ["ausgefallen", "ausgeschlafen", "ausgemalt", "ausgezogen"], "ausgefallen", "No sale."),
       cz("Gibt es eine ___ Verbindung?", "¿Hay otra conexión?", ["andere", "blaue", "süße", "kalte"], "andere", "Distinta."),
-      cz("Kann ich mein Ticket ___ lassen?", "¿Puedo hacerme reembolsar el pasaje?", ["erstatten", "essen", "baden", "malen"], "erstatten", "Devolver dinero."),
+      cz("Kann ich mir mein Ticket ___ lassen?", "¿Puedo hacerme reembolsar el pasaje?", ["erstatten", "essen", "baden", "malen"], "erstatten", "Devolver dinero."),
       cz("Die ___ war nicht zu verstehen.", "No se entendía el aviso por altavoz.", ["Durchsage", "Gabel", "Tasche", "Jacke"], "Durchsage", "Anuncio."),
       { kind: "build", es: "El próximo tren sale en una hora", answer: "Der nächste Zug fährt in einer Stunde", extra: ["Die", "fahren", "Tag"] },
       { kind: "write", es: "Preguntá si hay otra conexión.", references: ["Gibt es eine andere Verbindung", "Gibt es eine andere Verbindung?"] },
       { kind: "dictation", de: "Mein Zug ist ausgefallen", es: "Mi tren fue cancelado" },
-      { kind: "speak", de: "Kann ich mein Ticket erstatten lassen", es: "¿Puedo hacerme reembolsar el pasaje?" },
+      { kind: "speak", de: "Kann ich mir mein Ticket erstatten lassen", es: "¿Puedo hacerme reembolsar el pasaje?" },
     ], "En la estación", "Un viajero y una empleada", [
       ["m", "Herr Neumann", "Entschuldigung. Mein Zug ist ausgefallen. Gibt es eine andere Verbindung?", "Disculpe. Mi tren fue cancelado. ¿Hay otra conexión?"],
       ["f", "Frau Dietz", "Der nächste Zug fährt in einer Stunde. Vielen Dank für Ihre Geduld.", "El próximo tren sale en una hora. Muchas gracias por su paciencia."],
-      ["m", "Herr Neumann", "Kann ich mein Ticket erstatten lassen?", "¿Puedo hacerme reembolsar el pasaje?"],
+      ["m", "Herr Neumann", "Kann ich mir mein Ticket erstatten lassen?", "¿Puedo hacerme reembolsar el pasaje?"],
       ["f", "Frau Dietz", "Ja, am Schalter.", "Sí, en la ventanilla."],
     ], [
       ch("¿Qué pasó con el tren?", ["Fue cancelado", "Llegó temprano", "Se rompió el techo", "Cambió de color"], "«ausgefallen»"),
@@ -225,7 +225,7 @@ const P: Record<string, Lesson> = {
   "ausfall-a2": practice("cancelación", "Repasar trenes cancelados con situaciones nuevas.", [
     pcz("Mein Zug ist ___.", "Mi tren fue cancelado.", ["ausgefallen", "ausgeschlafen", "ausgemalt", "ausgezogen"], "ausgefallen", "No sale."),
     pcz("Gibt es eine ___ Verbindung?", "¿Hay otra conexión?", ["andere", "blaue", "süße", "kalte"], "andere", "Distinta."),
-    pcz("Kann ich mein Ticket ___ lassen?", "¿Puedo hacerme reembolsar el pasaje?", ["erstatten", "essen", "baden", "malen"], "erstatten", "Devolver dinero."),
+    pcz("Kann ich mir mein Ticket ___ lassen?", "¿Puedo hacerme reembolsar el pasaje?", ["erstatten", "essen", "baden", "malen"], "erstatten", "Devolver dinero."),
     qz("¿Qué significa «Durchsage»?", ["aviso por altavoz", "pasaje", "andén", "equipaje"], "aviso por altavoz", "Anuncio."),
     { kind: "build", es: "Muchas gracias por su paciencia", answer: "Vielen Dank für Ihre Geduld", extra: ["Viele", "Ihr", "Zeit"] },
     { kind: "write", es: "Decí que no se entendía el aviso por altavoz.", references: ["Die Durchsage war nicht zu verstehen", "Die Durchsage war nicht verständlich"] },
@@ -234,7 +234,7 @@ const P: Record<string, Lesson> = {
   ], "En el andén", "Una viajera y un empleado", [
     ["f", "Eva", "Entschuldigung. Mein Zug ist ausgefallen. Gibt es eine andere Verbindung?", "Disculpe. Mi tren fue cancelado. ¿Hay otra conexión?"],
     ["m", "Herr Said", "Der nächste Zug fährt in einer Stunde.", "El próximo tren sale en una hora."],
-    ["f", "Eva", "Kann ich mein Ticket erstatten lassen?", "¿Puedo hacerme reembolsar el pasaje?"],
+    ["f", "Eva", "Kann ich mir mein Ticket erstatten lassen?", "¿Puedo hacerme reembolsar el pasaje?"],
     ["m", "Herr Said", "Ja, am Schalter. Vielen Dank für Ihre Geduld.", "Sí, en la ventanilla. Muchas gracias por su paciencia."],
   ], [
     ch("¿Qué pasó con el tren de Eva?", ["Fue cancelado", "Llegó tarde", "Se incendió", "Cambió de destino"], "«ausgefallen»"),
@@ -315,7 +315,7 @@ const L: Record<string, Lesson> = {
     ["m", "Herr Neumann", "Die Durchsage war nicht zu verstehen. Gibt es eine andere Verbindung?", "No se entendía el aviso por altavoz. ¿Hay otra conexión?"],
     ["f", "Frau Dietz", "Der nächste Zug fährt in einer Stunde.", "El próximo tren sale en una hora."],
     ["m", "Herr Neumann", "Das ist zu spät. Ich habe einen Termin um zwölf.", "Es demasiado tarde. Tengo una cita a las doce."],
-    ["f", "Frau Dietz", "Dann können Sie Ihr Ticket erstatten lassen.", "Entonces puede hacerse reembolsar el pasaje."],
+    ["f", "Frau Dietz", "Dann können Sie sich Ihr Ticket erstatten lassen.", "Entonces puede hacerse reembolsar el pasaje."],
     ["m", "Herr Neumann", "Wo geht das?", "¿Dónde se hace?"],
     ["f", "Frau Dietz", "Am Schalter eins, gleich hier links.", "En la ventanilla uno, aquí a la izquierda."],
     ["m", "Herr Neumann", "Vielen Dank für die Hilfe.", "Muchas gracias por la ayuda."],
@@ -413,7 +413,7 @@ const F = {
   "friseur-a2": { prompt: "Escribí una llamada o un mensaje a la peluquería: pedí turno, explicá qué corte querés y preguntá el precio.", focus: ["Ich möchte einen Termin beim Friseur", "Nur die Spitzen, bitte / Können Sie die Haare kürzer machen?", "Was kostet ein Haarschnitt? / Das gefällt mir sehr gut"], minSentences: 4 },
   "kino-a2": { prompt: "Escribí qué decís en la boletería del cine: cuántas entradas, la hora, el lugar y si la película es apta para tu edad.", focus: ["Ich möchte … Karten für den Film", "Wann beginnt die Vorstellung? / Ich hätte gern einen Platz in der Mitte", "Ist der Film ab … ? / Der Film dauert …"], minSentences: 4 },
   "fahrrad-a2": { prompt: "Escribí qué le decís a un mecánico de bicicletas: qué falla, cuándo la necesitás y cuánto cuesta.", focus: ["Der Reifen ist platt / Die Bremsen funktionieren nicht richtig", "Ich brauche einen neuen Schlauch / Das Licht geht nicht mehr", "Können Sie das Fahrrad bis Freitag reparieren?"], minSentences: 4 },
-  "ausfall-a2": { prompt: "Escribí qué le decís a un empleado de estación cuando tu tren fue cancelado: preguntá por otra conexión, por el próximo tren y por el reembolso.", focus: ["Mein Zug ist ausgefallen / Gibt es eine andere Verbindung?", "Der nächste Zug fährt in … / Die Durchsage war nicht zu verstehen", "Kann ich mein Ticket erstatten lassen? / Vielen Dank für Ihre Geduld"], minSentences: 4 },
+  "ausfall-a2": { prompt: "Escribí qué le decís a un empleado de estación cuando tu tren fue cancelado: preguntá por otra conexión, por el próximo tren y por el reembolso.", focus: ["Mein Zug ist ausgefallen / Gibt es eine andere Verbindung?", "Der nächste Zug fährt in … / Die Durchsage war nicht zu verstehen", "Kann ich mir mein Ticket erstatten lassen? / Vielen Dank für Ihre Geduld"], minSentences: 4 },
 };
 
 export const PACK_LEBEN_34: Pack = { units: U, readings: R, practice: P, long: L, thematic: T, free: F };

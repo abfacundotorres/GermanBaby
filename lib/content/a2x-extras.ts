@@ -100,7 +100,7 @@ export const READINGS_A2X: Record<string, Lesson> = {
     "Leer sobre el campo, las estaciones y los animales.",
     [], [],
     "Un fin de semana en el campo",
-    ["Im Frühling fahren wir oft aufs Land. Im Norden von der Stadt gibt es eine große Wiese mit Kühen, Schafen und einem Schwein. Ein kleiner Fluss fließt unter einer alten Brücke. Der Himmel ist blau und die Sonne scheint, aber die Kälte am Morgen ist noch stark: Die Temperatur ist nur fünf Grad. Im Sommer ist die Hitze oft furchtbar, deshalb mögen wir den Frühling und den Herbst lieber."],
+    ["Im Frühling fahren wir oft aufs Land. Im Norden der Stadt gibt es eine große Wiese mit Kühen, Schafen und einem Schwein. Ein kleiner Fluss fließt unter einer alten Brücke. Der Himmel ist blau und die Sonne scheint, aber die Kälte am Morgen ist noch stark: Die Temperatur ist nur fünf Grad. Im Sommer ist die Hitze oft furchtbar, deshalb mögen wir den Frühling und den Herbst lieber."],
     ["En primavera vamos seguido al campo. Al norte de la ciudad hay un prado grande con vacas, ovejas y un cerdo. Un río chico corre bajo un puente viejo. El cielo es azul y brilla el sol, pero el frío de la mañana todavía es fuerte: la temperatura es de solo cinco grados. En verano el calor suele ser terrible, por eso nos gustan más la primavera y el otoño."],
     [
       { type: "choice", q: "¿Cuándo van al campo?", options: ["En primavera", "En verano", "En invierno", "En otoño"], answer: "En primavera", why: "«Im Frühling»" },

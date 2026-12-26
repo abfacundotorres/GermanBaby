@@ -351,7 +351,7 @@ export const THEMATIC_B2U: Record<string, Lesson> = {
     ],
     [
       cz("Wer keine ___ hat, darf die Kasse nicht öffnen.", "Quien no tiene la facultad no puede abrir la caja.", ["Befugnis", "Verjährung", "Willkür", "Verbindlichkeit"], "Befugnis", "«die Befugnis» = facultad."),
-      cz("Eine ___ bedeutet, dass der Staat ohne klare Regeln und nach Laune entscheidet.", "Una arbitrariedad significa que el Estado decide sin reglas claras y según su humor.", ["Willkür", "Vorschrift", "Vorgabe", "Auflage"], "Willkür", "«die Willkür» = arbitrariedad."),
+      cz("___ bedeutet, dass der Staat ohne klare Regeln und nach Laune entscheidet.", "Arbitrariedad significa que el Estado decide sin reglas claras y según su humor.", ["Willkür", "Vorschrift", "Vorgabe", "Auflage"], "Willkür", "«die Willkür» = arbitrariedad."),
       { kind: "write", es: "la prescripción", references: ["die Verjährung"] },
       { kind: "write", es: "la norma", references: ["die Vorschrift"] },
     ],

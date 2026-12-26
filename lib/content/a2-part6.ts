@@ -160,7 +160,7 @@ export const UNITS_A2_PART6: Unit[] = [
           { de: "der Stau", es: "el embotellamiento", example: { de: "Auf der Autobahn gibt es einen Stau.", es: "En la autopista hay un embotellamiento." } },
         ],
         exercises: [
-          cz("An der ___ ist es rot. Wir müssen warten.", "En el semáforo está en rojo. Tenemos que esperar.", ["Ampel", "Kurve", "Stau", "Kreuzung"], "Ampel", "«die Ampel» = el semáforo."),
+          cz("Die ___ ist rot. Wir müssen warten.", "El semáforo está en rojo. Tenemos que esperar.", ["Ampel", "Kurve", "Stau", "Kreuzung"], "Ampel", "«die Ampel» = el semáforo."),
           cz("Fahren Sie ___ und dann links.", "Siga derecho y después a la izquierda.", ["geradeaus", "anhalten", "abbiegen", "Kurve"], "geradeaus", "«geradeaus» = todo recto."),
           cz("Heute gibt es einen langen ___ auf der Straße.", "Hoy hay un embotellamiento largo en la calle.", ["Stau", "Ampel", "Wegweiser", "Kurve"], "Stau", "«der Stau» = el embotellamiento (masculino: «einen Stau»)."),
           { kind: "write", es: "Doble a la derecha.", references: ["Biegen Sie rechts ab", "Bieg rechts ab"] },

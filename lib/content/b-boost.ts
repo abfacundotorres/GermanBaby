@@ -241,9 +241,9 @@ export const PRACTICE2_B: Record<string, Lesson> = {
   "indirekte-rede": pn("estilo indirecto",
     "Repasar el subjuntivo I («sei», «habe», «komme», «werde») para repetir lo que dijeron otros.",
     [
-      cz("Er sagt, er ___ krank.", "Dice que está enfermo.", ["sei", "ist", "wäre", "war"], "sei", "Estilo indirecto: Konjunktiv I de «sein»: sei."),
-      cz("Sie sagt, sie ___ keine Zeit.", "Dice que no tiene tiempo.", ["habe", "hat", "hätte", "hatte"], "habe", "Konjunktiv I de «haben»: habe."),
-      cz("Sie erklärte, sie ___ morgen.", "Explicó que viene mañana.", ["komme", "kommt", "kam", "käme"], "komme", "Konjunktiv I de «kommen»: komme."),
+      cz("Er sagt, er ___ krank.", "Dice que está enfermo. (Konjunktiv I)", ["sei", "ist", "wäre", "war"], "sei", "Estilo indirecto: Konjunktiv I de «sein»: sei."),
+      cz("Sie sagt, sie ___ keine Zeit.", "Dice que no tiene tiempo. (Konjunktiv I)", ["habe", "hat", "hätte", "hatte"], "habe", "Konjunktiv I de «haben»: habe."),
+      cz("Sie erklärte, sie ___ morgen.", "Explicó que viene mañana. (Konjunktiv I)", ["komme", "kommt", "kam", "käme"], "komme", "Konjunktiv I de «kommen»: komme."),
       cz("Er fragte, ___ ich Zeit habe.", "Preguntó si tengo tiempo.", ["ob", "dass", "wenn", "weil"], "ob", "Pregunta sí/no indirecta: «ob»."),
       qz("¿Cuál es correcta?", ["Er sagte, ich solle warten.", "Er sagte, ich sollst warten.", "Er sagte, ich warten sollte du.", "Er sagt, ich soll gewartet."], "Er sagte, ich solle warten.", "Orden indirecto: Konjunktiv I de «sollen»: solle."),
       { kind: "build", es: "Dice que no sabe nada", answer: "Er sagt, er wisse nichts", extra: ["weiß", "wusste"] },

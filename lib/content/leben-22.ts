@@ -370,17 +370,17 @@ const T: Record<string, Lesson> = {
     tf("Lea se queda todo el día.", true, "«den ganzen Tag»"),
   ]),
   "haushalt-a2": thema("palabras del hogar", "🧴", "Sumar palabras de limpieza y orden.", ["Estas palabras aparecen en las tareas de la casa."], ["Hogar."], [
-    w("die Haushaltsarbeit", "la tarea doméstica", "🧹", "Die Haushaltsarbeit nimmt viel Zeit.", "La tarea doméstica lleva mucho tiempo."),
+    w("die Haushaltsarbeit", "la tarea doméstica", "🧹", "Die Haushaltsarbeit kostet viel Zeit.", "La tarea doméstica lleva mucho tiempo."),
     w("der Kleiderschrank", "el placard", "👔", "Der Kleiderschrank ist ganz voll.", "El placard está completamente lleno."),
     w("das Putzmittel", "el producto de limpieza", "🧴", "Das Putzmittel steht unter dem Waschbecken.", "El producto de limpieza está debajo de la pileta."),
   ], [
-    cz("Die ___ nimmt viel Zeit.", "La tarea doméstica lleva mucho tiempo.", ["Haushaltsarbeit", "Putzmittel", "Kleiderschrank", "Gabel"], "Haushaltsarbeit", "Quehaceres."),
+    cz("Die ___ kostet viel Zeit.", "La tarea doméstica lleva mucho tiempo.", ["Haushaltsarbeit", "Putzmittel", "Kleiderschrank", "Gabel"], "Haushaltsarbeit", "Quehaceres."),
     cz("Der ___ ist ganz voll.", "El placard está completamente lleno.", ["Kleiderschrank", "Putzmittel", "Haushaltsarbeit", "Löffel"], "Kleiderschrank", "Ropa."),
     { kind: "build", es: "El producto de limpieza está debajo de la pileta", answer: "Das Putzmittel steht unter dem Waschbecken", extra: ["Der", "stehen", "auf"] },
     { kind: "write", es: "Decí que el placard está lleno.", references: ["Der Kleiderschrank ist ganz voll", "Der Kleiderschrank ist voll"] },
     { kind: "dictation", de: "Die Haushaltsarbeit nimmt viel Zeit", es: "La tarea doméstica lleva mucho tiempo" },
   ], "En casa", "Dos compañeros ordenan", [
-    ["m", "Tom", "Die Haushaltsarbeit nimmt viel Zeit.", "La tarea doméstica lleva mucho tiempo."],
+    ["m", "Tom", "Die Haushaltsarbeit kostet viel Zeit.", "La tarea doméstica lleva mucho tiempo."],
     ["f", "Lea", "Der Kleiderschrank ist ganz voll. Das Putzmittel steht unter dem Waschbecken.", "El placard está completamente lleno. El producto de limpieza está debajo de la pileta."],
     ["m", "Tom", "Dann fangen wir mit dem Schrank an.", "Entonces empezamos por el placard."],
   ], [

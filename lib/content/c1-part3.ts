@@ -20,7 +20,7 @@ export const UNITS_C1_PART3: Unit[] = [
           { de: "Viele Menschen fühlen sich überfordert", es: "Muchas personas se sienten sobrepasadas", emoji: "😵", note: "«überfordert» = sobrepasado, exigido de más." },
           { de: "Es wird oft behauptet, dass früher alles besser war", es: "A menudo se afirma que antes todo era mejor", emoji: "🕰️", note: "Pasiva impersonal con «es wird»: no importa quién lo afirma." },
           { de: "Die Debatte darüber wird kontrovers geführt", es: "El debate al respecto se lleva adelante de forma polémica", emoji: "🗣️", note: "«kontrovers» = polémico. «eine Debatte führen» = llevar adelante un debate." },
-          { de: "Laut dem Bericht sei die Lage ernst", es: "Según el informe, la situación sería grave", emoji: "📰", note: "Konjunktiv I («sei») para marcar que lo dice una fuente. «die Lage» = la situación." },
+          { de: "Im Bericht heißt es, die Lage sei ernst", es: "En el informe se dice que la situación es grave", emoji: "📰", note: "Konjunktiv I («sei») para marcar que lo dice una fuente. Con «laut» no hace falta: «Laut dem Bericht ist die Lage ernst». «die Lage» = la situación." },
           { de: "Das Problem lässt sich nicht einfach lösen", es: "El problema no se puede resolver así nomás", emoji: "🔓", note: "«sich lassen» + infinitivo = se puede. Es una alternativa a la pasiva." },
         ],
         exercises: [
@@ -29,8 +29,8 @@ export const UNITS_C1_PART3: Unit[] = [
           { kind: "build", es: "A menudo se afirma que antes todo era mejor", answer: "Es wird oft behauptet, dass früher alles besser war", extra: ["wurde", "ob", "ist"] },
           { kind: "write", es: "El debate al respecto se lleva adelante de forma polémica", references: ["Die Debatte darüber wird kontrovers geführt"] },
           { kind: "write", es: "El problema no se puede resolver así nomás", references: ["Das Problem lässt sich nicht einfach lösen"] },
-          { kind: "dictation", de: "Laut dem Bericht sei die Lage ernst", es: "Según el informe, la situación sería grave" },
-          { kind: "quiz", question: "¿Por qué «Laut dem Bericht sei die Lage ernst» usa «sei» y no «ist»?", options: ["Para marcar que lo dice una fuente (Konjunktiv I)", "Porque es un deseo", "Porque es el pasado", "Porque es una pregunta"], answer: "Para marcar que lo dice una fuente (Konjunktiv I)", explanation: "El Konjunktiv I se usa en el discurso indirecto, para citar lo que dice otro.", category: "gramática" },
+          { kind: "dictation", de: "Im Bericht heißt es, die Lage sei ernst", es: "En el informe se dice que la situación es grave" },
+          { kind: "quiz", question: "¿Por qué «Im Bericht heißt es, die Lage sei ernst» usa «sei» y no «ist»?", options: ["Para marcar que lo dice una fuente (Konjunktiv I)", "Porque es un deseo", "Porque es el pasado", "Porque es una pregunta"], answer: "Para marcar que lo dice una fuente (Konjunktiv I)", explanation: "El Konjunktiv I se usa en el discurso indirecto, para citar lo que dice otro.", category: "gramática" },
         ],
         dialogue: {
           title: "¿Antes era todo mejor?",
@@ -197,7 +197,7 @@ export const UNITS_C1_PART3: Unit[] = [
           { kind: "quiz", question: "¿Cuál es la palabra más formal?", options: ["rasch", "schnell", "flott", "fix"], answer: "rasch", explanation: "«rasch» es más formal que «schnell».", category: "vocabulario" },
           { kind: "build", es: "Muchas personas se sienten sobrepasadas", answer: "Viele Menschen fühlen sich überfordert", extra: ["fühlt", "mich", "überfordern"] },
           { kind: "write", es: "Decí que el cambio climático es uno de los mayores desafíos.", references: ["Der Klimawandel ist eine der größten Herausforderungen", "Der Klimawandel ist eine der größten Herausforderungen unserer Zeit"] },
-          { kind: "write", es: "Decí que según el informe, la situación sería grave.", references: ["Laut dem Bericht sei die Lage ernst", "Dem Bericht zufolge sei die Lage ernst"] },
+          { kind: "write", es: "Decí que en el informe se dice que la situación es grave. (Konjunktiv I)", references: ["Im Bericht heißt es, die Lage sei ernst", "In dem Bericht heißt es, die Lage sei ernst"] },
           { kind: "speak", de: "Das Problem lässt sich nicht einfach lösen", es: "El problema no se puede resolver así nomás" },
           { kind: "dictation", de: "Wer sich bewusst ernährt, trägt zum Schutz des Klimas bei", es: "Quien se alimenta de forma consciente contribuye a proteger el clima" },
         ],

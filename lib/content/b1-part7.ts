@@ -68,7 +68,7 @@ export const UNITS_B1_PART7: Unit[] = [
         ],
         exercises: [
           cz("Die ___ in Großstädten ist oft schwierig und teuer.", "La búsqueda de vivienda en las grandes ciudades suele ser difícil y cara.", ["Wohnungssuche", "Reparatur", "Hausordnung", "Wohngemeinschaft"], "Wohnungssuche", "«die Wohnungssuche» = la búsqueda de vivienda."),
-          cz("Nach 22 Uhr müssen alle ___ leise sein.", "Después de las 22 todos los habitantes tienen que estar en silencio.", ["Bewohner", "Hausmeister", "Haushalt", "Reparatur"], "Bewohner", "«der Bewohner» = el habitante; plural «die Bewohner»."),
+          cz("Nach 22 Uhr müssen alle ___ leise sein.", "Después de las 22 todos los vecinos del edificio tienen que hacer silencio.", ["Bewohner", "Hausmeister", "Haushalt", "Reparatur"], "Bewohner", "«der Bewohner» = el habitante; plural «die Bewohner»."),
           cz("Der ___ repariert den Aufzug.", "El encargado del edificio arregla el ascensor.", ["Hausmeister", "Bewohner", "Haushalt", "Vermieter"], "Hausmeister", "«der Hausmeister» = el encargado del edificio."),
           { kind: "write", es: "Quiero alquilar un departamento.", references: ["Ich möchte eine Wohnung mieten"] },
           { kind: "speak", de: "Wir leben in einer Wohngemeinschaft", es: "Vivimos en un departamento compartido" },

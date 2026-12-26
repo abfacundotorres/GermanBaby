@@ -325,7 +325,7 @@ const U = [
       v("das Kanzleramt", "la cancillería", "🏢", "Das Kanzleramt steht in Berlin.", "La cancillería está en Berlín."),
     ], [
       cz("Der ___ vertritt die Interessen der Länder in Berlin.", "El Consejo Federal representa los intereses de los estados en Berlín.", ["Bundesrat", "Bundespräsident", "Föderalismus", "Landtag"], "Bundesrat", "Cámara de los estados."),
-      cz("Im ___ haben Bund und Länder eigene Aufgaben.", "En el federalismo el Estado y los estados tienen tareas propias.", ["Föderalismus", "Bundesrat", "Kanzleramt", "Algorithmus"], "Föderalismus", "Reparto de poder."),
+      cz("Im ___ haben Bund und Länder eigene Aufgaben.", "En el federalismo la Federación y los estados tienen tareas propias.", ["Föderalismus", "Bundesrat", "Kanzleramt", "Algorithmus"], "Föderalismus", "Reparto de poder."),
       cz("Die ___ trennt Gesetzgebung, Regierung und Gerichte.", "La separación de poderes distingue legislación, gobierno y tribunales.", ["Gewaltenteilung", "Wahlbeteiligung", "Pressemitteilung", "Energiewende"], "Gewaltenteilung", "Principio democrático."),
       cz("Bayern ist das größte ___ nach Fläche.", "Baviera es el estado federado más grande por superficie.", ["Bundesland", "Kanzleramt", "Bundesrat", "Föderalismus"], "Bundesland", "16 en total."),
       { kind: "build", es: "Alemania consta de dieciséis estados federados", answer: "Deutschland besteht aus sechzehn Bundesländern", extra: ["Bundesrat", "bestehen", "zwölf"] },
@@ -381,7 +381,7 @@ const R: Record<string, Lesson> = {
     ],
     [
       "Después de 1945 Berlín fue dividida en cuatro zonas de ocupación. En 1961 empezó la construcción del Muro y la ciudad quedó separada durante casi treinta años. Quien quería cruzar la frontera tenía que usar un paso fronterizo. El Telón de Acero no solo separaba Berlín, sino toda Europa.",
-      "En el otoño de 1989 hubo manifestaciones de los lunes y la Revolución Pacífica logró su objetivo: el 9 de noviembre cayó el Muro. Desde el giro, Berlín es la capital de la República Federal. Hoy monumentos y sitios de memoria recuerdan la época de la división.",
+      "En el otoño de 1989 hubo manifestaciones de los lunes y la Revolución Pacífica logró su objetivo: el 9 de noviembre cayó el Muro. Desde la caída del Muro y la reunificación, Berlín es la capital de la República Federal. Hoy monumentos y sitios de memoria recuerdan la época de la división.",
     ],
     [
       { type: "choice", q: "¿Cuántas zonas de ocupación tenía Berlín?", options: ["Cuatro", "Dos", "Tres", "Seis"], answer: "Cuatro", why: "«vier Besatzungszonen»" },
@@ -393,7 +393,7 @@ const R: Record<string, Lesson> = {
     ]),
   "nachhaltig-de": reading("Eine Familie wird nachhaltiger", "Leer un texto sobre una familia que cambia sus hábitos.", [], [], "Grün leben",
     [
-      "Familie Schulz will klimaneutral leben. Auf dem Dach ist jetzt eine Solaranlage, und die alte Heizung wurde durch eine Wärmepumpe ersetzt. Dank besserer Dämmung sinkt der Strompreis, den sie bezahlen. Seit Kurzem beziehen sie Ökostrom.",
+      "Familie Schulz will klimaneutral leben. Auf dem Dach ist jetzt eine Solaranlage, und die alte Heizung wurde durch eine Wärmepumpe ersetzt. Dank besserer Dämmung sinken ihre Stromkosten. Seit Kurzem beziehen sie Ökostrom.",
       "Beim Einkaufen achten sie auf das Pfandsystem: Sie kaufen Mehrwegflaschen und bringen leere Pfandflaschen zurück. Alte Geräte geben sie auf dem Recyclinghof ab. Für das Elektroauto plant die Familie eine Ladesäule an der Garage. So wollen sie das Klimaziel auch privat erreichen.",
     ],
     [
@@ -464,7 +464,7 @@ const R: Record<string, Lesson> = {
 // ───────────────────────── Prácticas
 const P: Record<string, Lesson> = {
   "geschichte-de": practice("historia de Alemania", "Repasar el vocabulario histórico con frases nuevas.", [
-    pcz("Der ___ fiel am 9. November 1989.", "El Muro cayó el 9 de noviembre de 1989.", ["Mauerfall", "Mauerbau", "Eiserne Vorhang", "Ostblock"], "Mauerfall", "Fecha clave."),
+    pcz("Der ___ war am 9. November 1989.", "La caída del Muro fue el 9 de noviembre de 1989.", ["Mauerfall", "Mauerbau", "Eiserne Vorhang", "Ostblock"], "Mauerfall", "Fecha clave."),
     pcz("Die ___ begannen in Leipzig und waren friedlich.", "Las manifestaciones empezaron en Leipzig y fueron pacíficas.", ["Montagsdemonstrationen", "Besatzungszonen", "Gedenkstätten", "Grenzübergänge"], "Montagsdemonstrationen", "Origen de la revolución."),
     pcz("Das ___ steht für den Aufschwung der fünfziger Jahre.", "El milagro económico representa el auge de los años cincuenta.", ["Wirtschaftswunder", "Denkmal", "Mauerfall", "Wende"], "Wirtschaftswunder", "Crecimiento posguerra."),
     qz("¿Qué significa «die Wende»?", ["el giro político de 1989/90", "una construcción", "un partido", "una moneda"], "el giro político de 1989/90", "«Wende» = giro."),
@@ -734,7 +734,7 @@ const T: Record<string, Lesson> = {
     w("die Recherche", "la investigación periodística", "🕵️", "Die Recherche dauerte mehrere Monate.", "La investigación periodística duró varios meses."),
     w("der Informant", "el informante", "🤫", "Der Informant blieb anonym.", "El informante permaneció anónimo."),
   ], [
-    cz("Der ___ ist eine wichtige Regel in einer Demokratie.", "El código de prensa es una regla importante para las redacciones.", ["Pressekodex", "Recherche", "Quellenkritik", "Wahlbeteiligung"], "Pressekodex", "Regla."),
+    cz("Der ___ enthält wichtige Regeln für Journalisten.", "El código de prensa contiene reglas importantes para los periodistas.", ["Pressekodex", "Recherche", "Quellenkritik", "Wahlbeteiligung"], "Pressekodex", "Regla."),
     cz("Die ___ für den Artikel dauerte Monate.", "La investigación para el artículo duró meses.", ["Recherche", "Pressekodex", "Schlagzeile", "Falschmeldung"], "Recherche", "Trabajo periodístico."),
     cz("Der ___ wollte seinen Namen nicht nennen.", "El informante no quiso dar su nombre.", ["Informant", "Journalist", "Wähler", "Lehrling"], "Informant", "Fuente anónima."),
     { kind: "build", es: "El código de prensa es una regla", answer: "Der Pressekodex ist eine Regel", extra: ["Recherche", "sind", "Pflicht"] },
@@ -754,7 +754,7 @@ const T: Record<string, Lesson> = {
     w("die Regierungserklärung", "la declaración de gobierno", "🎤", "Die Regierungserklärung dauerte eine Stunde.", "La declaración de gobierno duró una hora."),
   ], [
     cz("Die ___ verteidigt die Pläne im Parlament.", "El partido de gobierno defiende los planes en el parlamento.", ["Regierungspartei", "Regierung", "Gewaltenteilung", "Wahlbeteiligung"], "Regierungspartei", "Contrapeso."),
-    cz("Der ___ legt fest, wie viel Geld der Staat ausgibt.", "El presupuesto fija cuánto dinero gasta el Estado.", ["Bundeshaushalt", "Bundesrat", "Binnenmarkt", "Strompreis"], "Bundeshaushalt", "Finanzas públicas."),
+    cz("Der ___ legt fest, wie viel Geld der Staat ausgibt.", "El presupuesto federal fija cuánto dinero gasta el Estado.", ["Bundeshaushalt", "Bundesrat", "Binnenmarkt", "Strompreis"], "Bundeshaushalt", "Finanzas públicas."),
     cz("In der ___ erklärt der Kanzler seine Ziele.", "En la declaración de gobierno el canciller explica sus objetivos.", ["Regierungserklärung", "Pressemitteilung", "Schlagzeile", "Zweitstimme"], "Regierungserklärung", "Discurso."),
     { kind: "build", es: "El partido de gobierno defiende el presupuesto", answer: "Die Regierungspartei verteidigt den Bundeshaushalt", extra: ["Regierung", "kritisieren", "Plan"] },
     { kind: "write", es: "Decí que el presupuesto se aprueba en otoño.", references: ["Der Bundeshaushalt wird im Herbst beschlossen", "Der Bundeshaushalt wird im Herbst verabschiedet"] },

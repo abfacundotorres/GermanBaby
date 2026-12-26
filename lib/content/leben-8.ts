@@ -275,11 +275,11 @@ const R: Record<string, Lesson> = {
     ]),
   "wohnung-phrasen": reading("Eine neue Wohnung", "Leer un relato sencillo de búsqueda de departamento.", [], [], "Die Wohnungssuche",
     [
-      "Lara sucht eine Wohnung. Sie ruft an und fragt: Ist die Wohnung noch frei? Wie hoch ist die Miete? Die Miete ist sechshundert Euro. Die Küche ist möbliert, und es gibt einen kleinen Balkon.",
+      "Lara sucht eine Wohnung. Sie ruft an und fragt: Ist die Wohnung noch frei? Wie hoch ist die Miete? Die Miete ist sechshundert Euro. Die Wohnung ist möbliert, und es gibt einen kleinen Balkon.",
       "Lara besichtigt die Wohnung am Dienstag. Sie ist schön, aber die Heizung funktioniert nicht. Der Vermieter sagt: Der Techniker kommt morgen. Lara kann ab dem ersten Mai einziehen. Sie unterschreibt den Vertrag.",
     ],
     [
-      "Lara busca un departamento. Llama y pregunta: ¿el departamento todavía está libre? ¿De cuánto es el alquiler? El alquiler es de seiscientos euros. La cocina está amueblada y hay un pequeño balcón.",
+      "Lara busca un departamento. Llama y pregunta: ¿el departamento todavía está libre? ¿De cuánto es el alquiler? El alquiler es de seiscientos euros. El departamento está amueblado y hay un pequeño balcón.",
       "Lara va a ver el departamento el martes. Es lindo, pero la calefacción no funciona. El propietario dice: el técnico viene mañana. Lara puede mudarse desde el uno de mayo. Firma el contrato.",
     ],
     [

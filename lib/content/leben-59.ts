@@ -189,7 +189,7 @@ const P: Record<string, Lesson> = {
     tf("Jan admite que ronca.", false, "«Das war ich nicht»"),
   ]),
   "streit-b1": practice("conflictos", "Repasar peleas y disculpas con situaciones nuevas.", [
-    pcz("Hör ___ bitte gut zu, Kinder!", "¡Escúchenla bien, chicos!", ["ihr", "sie", "ihre", "sich"], "ihr", "«zuhören» + dativo femenino."),
+    pcz("Hört ___ bitte gut zu, Kinder!", "¡Escúchenla bien, chicos!", ["ihr", "sie", "ihre", "sich"], "ihr", "«zuhören» + dativo femenino."),
     pcz("Wir müssen ___ sprechen, so geht es nicht weiter.", "Tenemos que hablar de eso, así no se puede seguir.", ["darüber", "darauf", "daran", "dafür"], "darüber", "«sprechen über»."),
     pcz("Die Brüder haben ___ wieder vertragen.", "Los hermanos se reconciliaron.", ["sich", "ihnen", "uns", "sie"], "sich", "3.ª persona: «sich»."),
     qz("Dijiste algo que cayó mal sin querer. ¿Qué decís?", ["So habe ich das nicht gemeint.", "Du hörst nie zu.", "Mach du den ersten Schritt.", "Das ist dein Problem."], "So habe ich das nicht gemeint.", "Aclara la intención."),

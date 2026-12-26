@@ -353,7 +353,7 @@ const R: Record<string, Lesson> = {
       { type: "choice", q: "¿Dónde atienden a los vecinos?", options: ["En un contenedor", "En la plaza", "En otro edificio", "No atienden"], answer: "En un contenedor", why: "«in einem Container … geöffnet»" },
       { type: "tf", q: "El techo todavía no fue reparado.", answer: false, why: "«ist schon repariert worden»" },
       { type: "tf", q: "El ascensor se construye antes de la calefacción.", answer: false, why: "«erst danach gebaut werden»" },
-      { type: "tf", q: "Las obras terminarán en el otoño.", answer: true, why: "«Bis zum Herbst»" },
+      { type: "tf", q: "Hasta el otoño queda mucho por hacer.", answer: true, why: "«Bis zum Herbst»" },
     ]),
   "konj2-vergangenheit": reading("Una historia con «si hubiera…»", "Leer un texto con Konjunktiv II del pasado.", [], [], "Wenn ich das gewusst hätte",
     [
@@ -367,7 +367,7 @@ const R: Record<string, Lesson> = {
     [
       { type: "choice", q: "¿Cuándo se habría mudado Peter a Berlín?", options: ["Hace tres años", "Hace un año", "El mes pasado", "Mañana"], answer: "Hace tres años", why: "«schon vor drei Jahren»" },
       { type: "choice", q: "¿Qué le reprocha su hermana?", options: ["No haber empezado", "Haberse mudado", "Haber viajado", "Haber estudiado de más"], answer: "No haber empezado", why: "«hättest einfach anfangen sollen»" },
-      { type: "choice", q: "¿Qué hace Peter ahora?", options: ["Se anota en un curso", "Viaja", "Renuncia", "Se muda"], answer: "Se anota en un curso", why: "«neuen Kurs»" },
+      { type: "choice", q: "¿Qué hace Peter ahora?", options: ["Va a empezar un curso", "Viaja", "Renuncia", "Se muda"], answer: "Va a empezar un curso", why: "«neuen Kurs»" },
       { type: "tf", q: "Peter aprovechó la oportunidad.", answer: false, why: "«nicht genutzt»" },
       { type: "tf", q: "Su hermana cree que practicar a diario habría sido mejor.", answer: true, why: "«jeden Tag zu üben»" },
       { type: "tf", q: "Peter promete empezar tarde la próxima vez.", answer: false, why: "«sofort an»" },

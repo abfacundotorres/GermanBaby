@@ -72,7 +72,7 @@ export const READINGS_B2W: Record<string, Lesson> = {
       { type: "choice", q: "¿Contra qué enfermedad se probó la terapia?", options: ["Depresión", "Gripe", "Diabetes", "Alergia"], answer: "Depresión", why: "«gegen Depression»" },
       { type: "choice", q: "¿Qué plantearon los científicos?", options: ["Que combinar dos métodos funciona mejor", "Que los medicamentos no sirven", "Que basta con descansar", "Que hay que operar"], answer: "Que combinar dos métodos funciona mejor", why: "«besser wirkt als jede der beiden Methoden allein»" },
       { type: "choice", q: "¿Por qué la muestra fue menor que lo planeado?", options: ["Algunos participantes abandonaron", "Faltó dinero", "Hubo un error", "Se perdieron datos"], answer: "Algunos participantes abandonaron", why: "«einige Teilnehmer aufgaben»" },
-      { type: "choice", q: "¿Qué pidieron proteger los investigadores?", options: ["Su innovación con una patente", "Su laboratorio", "Sus pacientes", "Sus datos personales"], answer: "Su innovación con una patente", why: "«als Patent angemeldet»" },
+      { type: "choice", q: "¿Qué hicieron los investigadores para proteger su método?", options: ["Su innovación con una patente", "Su laboratorio", "Sus pacientes", "Sus datos personales"], answer: "Su innovación con una patente", why: "«als Patent angemeldet»" },
       { type: "tf", q: "Algunos pacientes desarrollaron una dependencia.", answer: false, why: "«keiner entwickelte eine Abhängigkeit»" },
       { type: "tf", q: "Los expertos piden prevención y no solo métodos nuevos.", answer: true, why: "«mehr Prävention, nicht nur neue Methoden»" },
     ],

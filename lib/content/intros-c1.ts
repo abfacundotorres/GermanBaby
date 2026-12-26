@@ -189,11 +189,11 @@ export const INTROS_C1: Record<string, LessonNotes> = {
   "bruecke-c1/gesellschaft": {
     intro: [
       "Esta unidad es un puente: no trae estructuras nuevas, sino textos más largos y vocabulario más abstracto con la gramática de B2. Los diálogos tienen 8 líneas y hablan de la sociedad, el trabajo y el clima, como en la radio o en un informe.",
-      "En esta lección vas a ver tres cosas que ya conocés de B2 funcionando juntas: la pasiva impersonal («Es wird behauptet…»), el Konjunktiv I para citar una fuente («Laut dem Bericht sei…») y «sich lassen» («Das lässt sich nicht lösen»).",
+      "En esta lección vas a ver tres cosas que ya conocés de B2 funcionando juntas: la pasiva impersonal («Es wird behauptet…»), el Konjunktiv I para citar una fuente («Im Bericht heißt es, … sei…») y «sich lassen» («Das lässt sich nicht lösen»).",
     ],
     summary: [
       "«Es wird behauptet, dass…» = se afirma que… (pasiva impersonal).",
-      "«Laut dem Bericht sei…» = según el informe, … (Konjunktiv I).",
+      "«Im Bericht heißt es, … sei…» = en el informe se dice que… (Konjunktiv I).",
       "«lässt sich» + infinitivo = se puede.",
     ],
   },

@@ -231,8 +231,8 @@ const U = [
 
 const R: Record<string, Lesson> = {
   "arzt-phrasen": reading("Beim Arzt", "Leer una visita al médico sencilla.", [], [], "Ein Tag mit Kopfschmerzen",
-    ["Karl hat seit drei Tagen Kopfschmerzen. Er ruft in der Praxis an und fragt: Ich brauche einen Termin. Die Arzthelferin sagt: Kommen Sie heute um vier Uhr.", "Beim Arzt sagt Karl: Mir ist auch schlecht. Der Arzt fragt: Wo tut es weh? Dann gibt er ihm ein Rezept. In der Apotheke fragt Karl: Wie oft muss ich das nehmen? Die Antwort: Dreimal täglich. Gute Besserung!"],
-    ["Karl tiene dolor de cabeza desde hace tres días. Llama al consultorio y pregunta: necesito un turno. La asistente dice: venga hoy a las cuatro.", "Con el médico Karl dice: también tengo náuseas. El médico pregunta: ¿dónde le duele? Después le da una receta. En la farmacia Karl pregunta: ¿cuántas veces tengo que tomarlo? La respuesta: tres veces por día. ¡Que se mejore!"],
+    ["Karl hat seit drei Tagen Kopfschmerzen. Er ruft in der Praxis an und sagt: Ich brauche einen Termin. Die Arzthelferin sagt: Kommen Sie heute um vier Uhr.", "Beim Arzt sagt Karl: Mir ist auch schlecht. Der Arzt fragt: Wo tut es weh? Dann gibt er ihm ein Rezept. In der Apotheke fragt Karl: Wie oft muss ich das nehmen? Die Antwort: Dreimal täglich. Gute Besserung!"],
+    ["Karl tiene dolor de cabeza desde hace tres días. Llama al consultorio y dice: necesito un turno. La asistente dice: venga hoy a las cuatro.", "Con el médico Karl dice: también tengo náuseas. El médico pregunta: ¿dónde le duele? Después le da una receta. En la farmacia Karl pregunta: ¿cuántas veces tengo que tomarlo? La respuesta: tres veces por día. ¡Que se mejore!"],
     [{ type: "choice", q: "¿Desde cuándo le duele la cabeza a Karl?", options: ["Desde hace tres días", "Desde ayer", "Desde hoy", "Desde un mes"], answer: "Desde hace tres días", why: "«seit drei Tagen»" },
      { type: "choice", q: "¿A qué hora es el turno?", options: ["A las cuatro", "A las dos", "A las ocho", "A las diez"], answer: "A las cuatro", why: "«um vier Uhr»" },
      { type: "choice", q: "¿Cuántas veces por día lo toma?", options: ["Tres", "Una", "Cinco", "Dos"], answer: "Tres", why: "«Dreimal täglich»" },
@@ -480,13 +480,13 @@ const T: Record<string, Lesson> = {
   "restaurant-phrasen": thema("en el restaurante", "🍴", "Sumar palabras de la carta.", ["En una carta alemana vas a ver estas palabras."], ["Carta."], [
     w("die Tageskarte", "la carta del día", "📋", "Die Tageskarte hängt an der Tür.", "La carta del día cuelga en la puerta."),
     w("der Hauptgang", "el plato principal", "🍖", "Als Hauptgang nehme ich den Fisch.", "De plato principal tomo el pescado."),
-    w("das Gedeck", "el cubierto", "🍽️", "Ein Gedeck für zwei Personen, bitte.", "Un cubierto para dos personas, por favor."),
+    w("das Gedeck", "el cubierto", "🍽️", "Noch ein Gedeck für unseren Gast, bitte.", "Un cubierto más para nuestro invitado, por favor."),
     w("das Besteck", "los cubiertos (cuchillo y tenedor)", "🍴", "Das Besteck liegt neben dem Teller.", "Los cubiertos están junto al plato."),
     w("die Weinkarte", "la carta de vinos", "🍷", "Die Weinkarte, bitte.", "La carta de vinos, por favor."),
   ], [
     cz("Als ___ nehme ich den Fisch.", "De plato principal tomo el pescado.", ["Hauptgang", "Weinkarte", "Tageskarte", "Gedeck"], "Hauptgang", "Plato principal."),
     cz("Die ___ hängt an der Tür.", "La carta del día cuelga en la puerta.", ["Tageskarte", "Hauptgang", "Weinkarte", "Besteck"], "Tageskarte", "Carta del día."),
-    cz("Ein ___ für zwei Personen, bitte.", "Un cubierto para dos personas, por favor.", ["Gedeck", "Hauptgang", "Weinkarte", "Tageskarte"], "Gedeck", "Cubierto."),
+    cz("Noch ein ___ für unseren Gast, bitte.", "Un cubierto más para nuestro invitado, por favor.", ["Gedeck", "Hauptgang", "Weinkarte", "Tageskarte"], "Gedeck", "Cubierto."),
     { kind: "build", es: "La carta de vinos, por favor", answer: "Die Weinkarte, bitte", extra: ["Hauptgang", "Der", "gibt"] },
     { kind: "write", es: "Decí que los cubiertos están junto al plato.", references: ["Das Besteck liegt neben dem Teller", "Das Besteck ist neben dem Teller"] },
   ], "En el restaurante", "Una pareja mira la carta", [

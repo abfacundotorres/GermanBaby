@@ -188,7 +188,7 @@ export const UNITS_C1_PART1: Unit[] = [
         ],
         exercises: [
           { kind: "quiz", question: "Er ___ krank sein. (casi seguro)", options: ["muss", "soll", "will", "darf"], answer: "muss", explanation: "«müssen» expresa casi certeza.", category: "gramática" },
-          { kind: "quiz", question: "Das ___ nicht stimmen. (imposible)", options: ["kann", "muss", "soll", "dürfte"], answer: "kann", explanation: "«kann nicht» = es imposible.", category: "gramática" },
+          { kind: "quiz", question: "Das ___ nicht stimmen. (imposible)", options: ["kann", "muss", "soll", "will"], answer: "kann", explanation: "«kann nicht» = es imposible.", category: "gramática" },
           { kind: "quiz", question: "Er ___ sehr reich sein. (dicen que)", options: ["soll", "muss", "will", "kann"], answer: "soll", explanation: "«sollen» = dicen que (un rumor).", category: "gramática" },
           { kind: "quiz", question: "Er ___ es nicht gewusst haben. (él afirma)", options: ["will", "soll", "muss", "dürfte"], answer: "will", explanation: "«wollen» = el propio sujeto afirma algo dudoso.", category: "gramática" },
           { kind: "quiz", question: "Sie muss gestern angekommen ___. (infinitivo perfecto)", options: ["sein", "haben", "worden", "gewesen"], answer: "sein", explanation: "«ankommen» usa «sein»: «angekommen sein».", category: "gramática" },

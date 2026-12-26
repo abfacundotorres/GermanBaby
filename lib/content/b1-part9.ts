@@ -548,7 +548,7 @@ export const UNITS_B1_PART9: Unit[] = [
         exercises: [
           cz("Dieses Hotel ist für Familien mit Kindern sehr ___.", "Este hotel es muy adecuado para familias con chicos.", ["geeignet", "streng", "übrig", "nachdenklich"], "geeignet", "«geeignet» = adecuado."),
           cz("Der Lehrer ist ___, aber gerecht.", "El docente es estricto, pero justo.", ["streng", "mäßig", "riesig", "modern"], "streng", "«streng» = estricto."),
-          cz("Wir haben noch einen ___ Platz im Auto.", "Todavía tenemos un lugar sobrante en el auto.", ["übrigen", "gesamten", "modernen", "mäßigen"], "übrigen", "«übrig» = restante; con «einen … Platz» (acusativo): übrigen."),
+          cz("Im Auto ist noch ein Platz ___.", "En el auto todavía sobra un lugar.", ["übrig", "gesamt", "modern", "mäßig"], "übrig", "«übrig sein» = sobrar, quedar."),
           { kind: "write", es: "La casa es enorme.", references: ["Das Haus ist riesig"] },
           { kind: "speak", de: "Die Gesamtkosten sind mäßig", es: "Los costos totales son moderados" },
         ],

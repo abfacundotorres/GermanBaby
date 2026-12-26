@@ -10,7 +10,7 @@ export const PRACTICE_C1: Record<string, Lesson> = {
     "Repasar los modales para suponer (muss, dürfte, kann, soll, will) y el infinitivo perfecto con frases nuevas.",
     [
       cz("Er ___ sehr müde sein, er hat die ganze Nacht gearbeitet.", "Seguro que está muy cansado, trabajó toda la noche.", ["muss", "soll", "will", "darf"], "muss", "«muss» expresa casi certeza."),
-      cz("Das ___ nicht stimmen, ich war doch dort.", "Eso no puede ser verdad, yo estuve ahí.", ["kann", "muss", "soll", "dürfte"], "kann", "«kann nicht» = es imposible."),
+      cz("Das ___ nicht stimmen, ich war doch dort.", "Eso no puede ser verdad, yo estuve ahí.", ["kann", "muss", "soll", "will"], "kann", "«kann nicht» = es imposible."),
       cz("Sie ___ sehr gut kochen, sagt man.", "Dicen que cocina muy bien.", ["soll", "muss", "will", "kann"], "soll", "«soll» = dicen que."),
       qz("¿Cuál es la oración más segura?", ["Er muss zu Hause sein", "Er dürfte zu Hause sein", "Er ist wohl zu Hause", "Er könnte zu Hause sein"], "Er muss zu Hause sein", "«muss» expresa casi certeza."),
       { kind: "build", es: "Seguro que llegó ayer", answer: "Sie muss gestern angekommen sein", extra: ["soll", "will", "ist"] },
@@ -69,7 +69,7 @@ export const PRACTICE_C1: Record<string, Lesson> = {
     "irrealidad",
     "Repasar «als ob», deseos irreales y «beinahe» / «ohne dass» con frases nuevas.",
     [
-      cz("Er tut so, als ob er alles ___.", "Hace como si supiera todo.", ["wüsste", "weiß", "wusste", "wisse"], "wüsste", "«als ob» pide Konjunktiv II: «wüsste»."),
+      cz("Er tut so, als ob er alles ___.", "Hace como si supiera todo.", ["wüsste", "weiß", "wusste", "wissen"], "wüsste", "«als ob» pide Konjunktiv II: «wüsste»."),
       cz("Wenn ich nur reich ___!", "¡Si tan solo fuera rico!", ["wäre", "bin", "war", "sei"], "wäre", "Deseo irreal: «wäre»."),
       cz("Ich ___ beinahe den Bus verpasst.", "Casi pierdo el colectivo.", ["hätte", "wäre", "habe", "bin"], "hätte", "«verpassen» usa «haben»: «hätte verpasst»."),
       qz("¿Cuál expresa un deseo irreal del pasado?", ["Hätte ich doch mehr gelernt!", "Ich lerne mehr", "Ich habe mehr gelernt", "Ich würde mehr lernen"], "Hätte ich doch mehr gelernt!", "«Hätte… doch» + participio."),
@@ -100,7 +100,7 @@ export const PRACTICE_C1: Record<string, Lesson> = {
     "Repasar preposiciones formales, conectores y verbos de investigación con frases nuevas.",
     [
       cz("___ der Kosten gibt es keine Probleme.", "En cuanto a los costos, no hay problemas.", ["Hinsichtlich", "Mittels", "Zufolge", "Entgegen"], "Hinsichtlich", "«hinsichtlich» + genitivo."),
-      cz("Der Studie ___ hat die Zahl zugenommen.", "Según el estudio, el número aumentó.", ["zufolge", "anhand", "gemäß", "mittels"], "zufolge", "«zufolge» después del sustantivo."),
+      cz("Der Studie ___ hat die Zahl zugenommen.", "Según el estudio, el número aumentó.", ["zufolge", "anhand", "trotz", "mittels"], "zufolge", "«zufolge» después del sustantivo."),
       cz("Die Studie ___, dass die Methode funktioniert.", "El estudio demuestra que el método funciona.", ["belegt", "legt", "liegt", "hängt"], "belegt", "«belegen» = demostrar."),
       qz("¿Cuál expresa «por lo tanto»?", ["demnach", "insbesondere", "sowie", "entgegen"], "demnach", "«demnach» = por lo tanto."),
       { kind: "build", es: "Con motivo del aniversario hay una fiesta", answer: "Anlässlich des Jubiläums gibt es ein Fest", extra: ["Gemäß", "dem", "geben"] },
@@ -132,7 +132,7 @@ export const PRACTICE_C1: Record<string, Lesson> = {
     [
       cz("Es muss mehr für die Bildung getan ___.", "Hay que hacer más por la educación.", ["werden", "sein", "haben", "worden"], "werden", "Pasiva con modal."),
       cz("Das Problem ___ sich nicht einfach lösen.", "El problema no se puede resolver así nomás.", ["lässt", "lasst", "lassen", "ließ"], "lässt", "«sich lassen» + infinitivo."),
-      cz("Laut dem Bericht ___ die Zahl gestiegen.", "Según el informe, el número habría subido.", ["sei", "ist", "wäre", "war"], "sei", "Konjunktiv I para citar una fuente."),
+      cz("Der Bericht behauptet, die Zahl ___ gestiegen.", "El informe afirma que el número subió. (Konjunktiv I)", ["sei", "ist", "wäre", "war"], "sei", "Konjunktiv I para citar una fuente."),
       qz("¿Cuál es más formal?", ["Die Preise sind rasch gestiegen", "Die Preise sind schnell gestiegen", "Die Preise sind flott gestiegen", "Die Preise sind fix gestiegen"], "Die Preise sind rasch gestiegen", "«rasch» es más formal que «schnell»."),
       { kind: "build", es: "Muchos empleados desean más autonomía", answer: "Viele Beschäftigte wünschen sich mehr Selbstbestimmung", extra: ["wünscht", "dich", "Selbstbestimmungen"] },
       { kind: "write", es: "Decí que se afirma a menudo que antes era mejor.", references: ["Es wird oft behauptet, dass früher alles besser war", "Es wird oft behauptet, dass früher alles besser war."] },

@@ -186,7 +186,7 @@ const U = [
       cz("Vor der Einnahme lesen Sie bitte den ___.", "Antes de tomarlo lea el prospecto, por favor.", ["Beipackzettel", "Arztbrief", "Notdienst", "Röntgenbild"], "Beipackzettel", "El prospecto trae dosis y efectos."),
       cz("Das Medikament gibt es ___ in der Apotheke.", "El remedio se consigue en la farmacia sin receta.", ["rezeptfrei", "beglaubigt", "bewilligt", "abgelehnt"], "rezeptfrei", "«rezeptfrei» = sin receta."),
       cz("Am Sonntag hilft der ärztliche ___.", "El domingo ayuda la guardia médica.", ["Notdienst", "Beipackzettel", "Medikamentenplan", "Impfpass"], "Notdienst", "La guardia atiende cuando el consultorio está cerrado."),
-      cz("Die ___ muss man nüchtern machen.", "La extracción de sangre hay que hacerla en ayunas.", ["Blutabnahme", "Kostenübernahme", "Notdienst", "Attest"], "Blutabnahme", "«Blut» = sangre."),
+      cz("Zur ___ muss man nüchtern kommen.", "A la extracción de sangre hay que ir en ayunas.", ["Blutabnahme", "Kostenübernahme", "Notdienst", "Attest"], "Blutabnahme", "«Blut» = sangre."),
       { kind: "build", es: "El radiografía no muestra ninguna fractura", answer: "Das Röntgenbild zeigt keinen Bruch", extra: ["zeigen", "kein", "Arztbrief"] },
       { kind: "write", es: "Preguntá si el medicamento se vende sin receta.", references: ["Gibt es das Medikament rezeptfrei", "Ist das Medikament rezeptfrei", "Bekomme ich das Medikament rezeptfrei"] },
       { kind: "dictation", de: "Der Notdienst ist rund um die Uhr erreichbar", es: "La guardia se puede contactar las veinticuatro horas" },
@@ -209,11 +209,11 @@ const U = [
 const R: Record<string, Lesson> = {
   behoerden: reading("Mi primer trámite", "Leer el relato de alguien que se registra en una ciudad alemana.", [], [], "Mein erster Termin",
     [
-      "Vor zwei Wochen bin ich nach Leipzig gezogen. Der Vermieter hat mir die Wohnungsgeberbestätigung gegeben. Dann habe ich online einen Termin im Bürgeramt gebucht. Das war gar nicht so leicht, denn die Terminvergabe ist sehr gefragt.",
+      "Vor zwei Wochen bin ich nach Leipzig gezogen. Der Vermieter hat mir die Wohnungsgeberbestätigung gegeben. Dann habe ich online einen Termin im Bürgeramt gebucht. Das war gar nicht so leicht, denn bei der Terminvergabe muss man schnell sein.",
       "Im Amt habe ich meinen Personalausweis vorgelegt und die Papiere abgegeben. Die Beamtin war freundlich und hat mir alles erklärt. Nach zehn Minuten hatte ich meine Meldebescheinigung. Jetzt kann ich ein Konto eröffnen und einen Handyvertrag abschließen.",
     ],
     [
-      "Hace dos semanas me mudé a Leipzig. El propietario me dio la constancia. Después reservé un turno por internet en la oficina ciudadana. No fue tan fácil, porque la asignación de turnos tiene mucha demanda.",
+      "Hace dos semanas me mudé a Leipzig. El propietario me dio la constancia. Después reservé un turno por internet en la oficina ciudadana. No fue tan fácil, porque en la asignación de turnos hay que ser rápido.",
       "En la oficina presenté mi documento y entregué los papeles. La empleada fue amable y me explicó todo. A los diez minutos tenía mi certificado de domicilio. Ahora puedo abrir una cuenta y contratar un plan de celular.",
     ],
     [
@@ -452,7 +452,7 @@ const T: Record<string, Lesson> = {
     w("der Rettungswagen", "la ambulancia", "🚨", "Der Rettungswagen fuhr mit Blaulicht.", "La ambulancia fue con las luces encendidas."),
   ], [
     cz("Der ___ kam nach acht Minuten ans Ziel.", "La ambulancia llegó a su destino a los ocho minutos.", ["Rettungswagen", "Fieberthermometer", "Blutbild", "Krankenschein"], "Rettungswagen", "«retten» = salvar; «der Wagen» = vehículo."),
-    cz("Ich lasse eine ___ machen, bevor ich mich operieren lasse.", "Me hago pedir una segunda opinión antes de operarme.", ["Zweitmeinung", "Auffrischung", "Blutbild", "Fieberthermometer"], "Zweitmeinung", "«zweit» = segundo."),
+    cz("Ich hole eine ___ ein, bevor ich mich operieren lasse.", "Pido una segunda opinión antes de operarme.", ["Zweitmeinung", "Auffrischung", "Blutbild", "Fieberthermometer"], "Zweitmeinung", "«zweit» = segundo."),
     cz("Die Impfung braucht nach zehn Jahren eine ___.", "La vacuna necesita un refuerzo después de diez años.", ["Auffrischung", "Zweitmeinung", "Blutbild", "Krankentransport"], "Auffrischung", "Un refuerzo para renovar la protección."),
     { kind: "build", es: "Mi termómetro está roto", answer: "Mein Fieberthermometer ist kaputt", extra: ["sind", "Blutbild", "meine"] },
     { kind: "write", es: "Decí que querés un chequeo preventivo.", references: ["Ich möchte eine Vorsorgeuntersuchung machen", "Ich möchte eine Vorsorgeuntersuchung", "Ich will eine Vorsorgeuntersuchung machen"] },

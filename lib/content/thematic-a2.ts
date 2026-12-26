@@ -125,7 +125,7 @@ export const THEMATIC_A2: Record<string, Lesson> = {
     ],
     [
       cz("Ich habe ___ vor der Prüfung.", "Tengo miedo del examen.", ["Angst", "Freude", "Gefühl", "Ärger"], "Angst", "«Angst haben vor» = tener miedo de."),
-      cz("Wir ___ uns auf den Urlaub.", "Nos alegramos por las vacaciones.", ["freuen", "ärgern", "fürchten", "sorgen"], "freuen", "«sich freuen auf» + acusativo."),
+      cz("Wir ___ uns auf den Urlaub.", "Tenemos muchas ganas de que lleguen las vacaciones.", ["freuen", "ärgern", "fürchten", "sorgen"], "freuen", "«sich freuen auf» + acusativo."),
       cz("Er ___ sich über den Lärm.", "Se enoja por el ruido.", ["ärgert", "freut", "fürchtet", "sorgt"], "ärgert", "«sich ärgern über»."),
       { kind: "build", es: "Tengo miedo a los perros", answer: "Ich habe Angst vor Hunden", extra: ["Freude", "über", "hat"] },
       { kind: "write", es: "Estoy sorprendido de que hayas venido", references: ["Ich bin überrascht, dass du gekommen bist"] },
@@ -271,7 +271,7 @@ export const THEMATIC_A2: Record<string, Lesson> = {
     [
       cz("Ich muss dieses ___ nach Wien schicken.", "Tengo que mandar este paquete a Viena.", ["Paket", "Formular", "Unterschrift", "Anmeldung"], "Paket", "Algo que se manda por correo es un «Paket»."),
       cz("Bitte ___ Sie hier.", "Por favor, firme acá.", ["unterschreiben", "einzahlen", "anmelden", "füllen"], "unterschreiben", "Firmar es «unterschreiben»."),
-      cz("Für den Brief brauche ich eine ___.", "Para la carta necesito un sello.", ["Briefmarke", "Sendung", "Unterschrift", "Anmeldung"], "Briefmarke", "El sello es la «Briefmarke»."),
+      cz("Für den Brief brauche ich eine ___.", "Para la carta necesito una estampilla.", ["Briefmarke", "Sendung", "Unterschrift", "Anmeldung"], "Briefmarke", "El sello es la «Briefmarke»."),
       { kind: "build", es: "Por favor, complete el formulario", answer: "Bitte füllen Sie das Formular aus", extra: ["ausfüllen", "Unterschrift", "ein"] },
       { kind: "write", es: "Quiero depositar dinero en mi cuenta", references: ["Ich möchte Geld auf mein Konto einzahlen"] },
     ],

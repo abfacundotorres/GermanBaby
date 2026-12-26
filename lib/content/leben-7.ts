@@ -76,7 +76,7 @@ const U = [
       v("die Fehlerquote", "la tasa de error", "⚠️", "Die Fehlerquote lag bei zwei Prozent.", "La tasa de error fue del dos por ciento."),
     ], [
       cz("Die ___ bekommt keine Behandlung und dient dem Vergleich.", "El grupo de control no recibe tratamiento y sirve de comparación.", ["Kontrollgruppe", "Replikation", "Fehlerquote", "Signifikanz"], "Kontrollgruppe", "Grupo de comparación."),
-      cz("Zwischen Eis und Sonnenbrand besteht eine ___, aber keine Ursache.", "Entre helado y quemadura solar hay una correlación, pero no una causa.", ["Korrelation", "Kausalzusammenhang", "Replikation", "Methodik"], "Korrelation", "Relación estadística."),
+      cz("Zwischen Eis und Sonnenbrand besteht eine ___, aber Eis ist nicht die Ursache.", "Entre el helado y la quemadura solar hay una correlación, pero el helado no es la causa.", ["Korrelation", "Kausalzusammenhang", "Replikation", "Methodik"], "Korrelation", "Relación estadística."),
       cz("Erst eine ___ zeigt, ob das Ergebnis verlässlich ist.", "Recién una replicación muestra si el resultado es confiable.", ["Replikation", "Fehlerquote", "Kontrollgruppe", "Strophe"], "Replikation", "Repetir el estudio."),
       cz("Eine hohe ___ bedeutet, dass der Zufall unwahrscheinlich ist.", "Una alta significancia significa que el azar es improbable.", ["Signifikanz", "Metapher", "Pointe", "Kausalität"], "Signifikanz", "Probabilidad."),
       { kind: "build", es: "Una correlación todavía no prueba una causa", answer: "Eine Korrelation beweist noch keine Ursache", extra: ["Kausalität", "beweisen", "keinen"] },
@@ -97,14 +97,14 @@ const U = [
     lesson("c1-fo-methode", "Método y datos", "Describir cómo se obtuvieron y se analizaron los datos.", "🧮", [
       v("die Methodik", "la metodología", "🛠️", "Die Methodik der Arbeit ist klar beschrieben.", "La metodología del trabajo está claramente descripta."),
       v("die Datenerhebung", "la recolección de datos", "📋", "Die Datenerhebung dauerte ein ganzes Jahr.", "La recolección de datos duró un año entero."),
-      v("die Peer-Review", "la revisión por pares", "👥", "Nach der Peer-Review wurde der Artikel veröffentlicht.", "Después de la revisión por pares el artículo fue publicado."),
+      v("das Peer-Review", "la revisión por pares", "👥", "Nach dem Peer-Review wurde der Artikel veröffentlicht.", "Después de la revisión por pares el artículo fue publicado."),
       v("das Konfidenzintervall", "el intervalo de confianza", "📐", "Das Konfidenzintervall zeigt die Unsicherheit der Schätzung.", "El intervalo de confianza muestra la incertidumbre de la estimación."),
       v("die Variable", "la variable", "🔢", "Die abhängige Variable wurde zweimal gemessen.", "La variable dependiente se midió dos veces."),
       v("der Mittelwert", "el promedio", "➗", "Der Mittelwert liegt bei zweiundvierzig.", "El promedio es de cuarenta y dos."),
     ], [
       cz("Die ___ beschreibt, wie die Forscher vorgegangen sind.", "La metodología describe cómo procedieron los investigadores.", ["Methodik", "Variable", "Pointe", "Kontrollgruppe"], "Methodik", "Cómo se hizo."),
       cz("Bei der ___ wurden zweitausend Personen befragt.", "En la recolección de datos se encuestó a dos mil personas.", ["Datenerhebung", "Peer-Review", "Metapher", "Strophe"], "Datenerhebung", "Obtener datos."),
-      cz("Nach der ___ prüfen Fachleute den Artikel vor der Veröffentlichung.", "Después de la revisión por pares, especialistas examinan el artículo antes de publicarlo.", ["Peer-Review", "Methodik", "Variable", "Signifikanz"], "Peer-Review", "Control de calidad."),
+      cz("Beim ___ prüfen Fachleute den Artikel vor der Veröffentlichung.", "En la revisión por pares, especialistas examinan el artículo antes de publicarlo.", ["Peer-Review", "Methodik", "Variable", "Signifikanz"], "Peer-Review", "Control de calidad."),
       cz("Der ___ aller Messwerte beträgt dreißig.", "El promedio de todas las mediciones es treinta.", ["Mittelwert", "Konfidenzintervall", "Fehlerquote", "Gattung"], "Mittelwert", "Promedio."),
       { kind: "build", es: "La recolección de datos duró un año", answer: "Die Datenerhebung dauerte ein Jahr", extra: ["Methodik", "dauern", "Monat"] },
       { kind: "write", es: "Decí que el promedio es de cuarenta y dos.", references: ["Der Mittelwert liegt bei zweiundvierzig", "Der Mittelwert beträgt zweiundvierzig", "Der Mittelwert ist zweiundvierzig"] },
@@ -114,11 +114,11 @@ const U = [
       ["f", "Frau Ibsen", "Die Methodik ist beschrieben. Jetzt fehlt die Datenerhebung im Detail.", "La metodología está descripta. Ahora falta la recolección de datos en detalle."],
       ["m", "Herr Dahl", "Der Mittelwert und das Konfidenzintervall stehen in der Tabelle.", "El promedio y el intervalo de confianza están en la tabla."],
       ["f", "Frau Ibsen", "Die abhängige Variable ist klar definiert, oder?", "La variable dependiente está claramente definida, ¿no?"],
-      ["m", "Herr Dahl", "Ja. Nun schicken wir alles zur Peer-Review.", "Sí. Ahora mandamos todo a revisión por pares."],
+      ["m", "Herr Dahl", "Ja. Nun schicken wir alles zum Peer-Review.", "Sí. Ahora mandamos todo a revisión por pares."],
     ], [
       ch("¿Qué falta describir?", ["La recolección de datos", "La portada", "El autor", "El presupuesto"], "«fehlt die Datenerhebung»"),
       ch("¿Dónde están el promedio y el intervalo?", ["En la tabla", "En la portada", "En el prólogo", "En el apéndice"], "«in der Tabelle»"),
-      tf("Mandan el artículo a revisión por pares.", true, "«zur Peer-Review»"),
+      tf("Mandan el artículo a revisión por pares.", true, "«zum Peer-Review»"),
     ], ["Con este vocabulario ya podés leer un artículo científico y entender cómo se llegó a sus conclusiones."], []),
   ], "Sos un investigador alemán que charla con el usuario sobre un estudio. Tuteás al usuario (du). Le preguntás por el método, el grupo de control y la significancia y le explicás con paciencia las palabras nuevas.", "Hallo! Du hast eine Studie gelesen. Gab es eine Kontrollgruppe?", "¡Hola! Leíste un estudio. ¿Había un grupo de control?"),
 
@@ -259,7 +259,7 @@ const R: Record<string, Lesson> = {
   "forschung-c1": reading("Vorsicht bei Studien", "Leer un texto sobre cómo leer estudios con cuidado.", [], [], "Korrelation ist nicht Kausalität",
     [
       "Nachrichten über neue Studien klingen oft eindeutig, doch bei genauem Hinsehen ist Vorsicht nötig. Eine Korrelation zeigt nur, dass zwei Dinge gemeinsam auftreten, nicht dass das eine das andere verursacht. Echte Kausalität lässt sich meist nur mit einer Kontrollgruppe nachweisen.",
-      "Wichtig sind außerdem die Methodik, die Datenerhebung und die Signifikanz der Ergebnisse. Eine Replikation durch andere Forscher erhöht das Vertrauen, und die Peer-Review filtert grobe Fehler. Wer so liest, wird Schlagzeilen künftig kritischer prüfen.",
+      "Wichtig sind außerdem die Methodik, die Datenerhebung und die Signifikanz der Ergebnisse. Eine Replikation durch andere Forscher erhöht das Vertrauen, und das Peer-Review filtert grobe Fehler. Wer so liest, wird Schlagzeilen künftig kritischer prüfen.",
     ],
     [
       "Las noticias sobre nuevos estudios suenan a menudo concluyentes, pero mirando de cerca hace falta cautela. Una correlación solo muestra que dos cosas aparecen juntas, no que una cause la otra. La verdadera causalidad suele poder demostrarse solo con un grupo de control.",
@@ -331,11 +331,11 @@ const P: Record<string, Lesson> = {
     tf("Jan explicará el tema mañana.", true, "«morgen im Referat»"),
   ]),
   "forschung-c1": practice("método científico", "Repasar el vocabulario de investigación con frases nuevas.", [
-    pcz("Eine ___ vergleicht die Behandlung mit keiner Behandlung.", "Un grupo de control compara el tratamiento con ningún tratamiento.", ["Kontrollgruppe", "Methodik", "Variable", "Replikation"], "Kontrollgruppe", "Comparación."),
+    pcz("Die ___ zeigt, was ohne Behandlung passiert.", "El grupo de control muestra qué pasa sin tratamiento.", ["Kontrollgruppe", "Methodik", "Variable", "Replikation"], "Kontrollgruppe", "Comparación."),
     pcz("Die ___ liegt bei fünf Prozent.", "La tasa de error es del cinco por ciento.", ["Fehlerquote", "Kausalität", "Signifikanz", "Peer-Review"], "Fehlerquote", "Error."),
-    pcz("Ein hoher ___ wurde aus allen Werten berechnet.", "Se calculó un promedio alto con todos los valores.", ["Mittelwert", "Reim", "Konfidenzintervall", "Strophe"], "Mittelwert", "Promedio."),
+    pcz("Der ___ wurde aus allen Werten berechnet.", "El promedio se calculó con todos los valores.", ["Mittelwert", "Reim", "Konfidenzintervall", "Strophe"], "Mittelwert", "Promedio."),
     qz("¿Qué significa «Replikation»?", ["repetir un estudio", "borrar datos", "inventar datos", "publicar un libro"], "repetir un estudio", "Verificación."),
-    { kind: "build", es: "La revisión por pares es obligatoria", answer: "Die Peer-Review ist Pflicht", extra: ["Kontrollgruppe", "sind", "Variable"] },
+    { kind: "build", es: "La revisión por pares es obligatoria", answer: "Das Peer-Review ist Pflicht", extra: ["Kontrollgruppe", "sind", "Variable"] },
     { kind: "write", es: "Decí que la metodología está claramente descripta.", references: ["Die Methodik ist klar beschrieben", "Die Methodik ist deutlich beschrieben"] },
     { kind: "dictation", de: "Die Datenerhebung dauerte drei Monate", es: "La recolección de datos duró tres meses" },
     { kind: "speak", de: "Die Signifikanz des Ergebnisses ist hoch", es: "La significancia del resultado es alta" },
@@ -343,7 +343,7 @@ const P: Record<string, Lesson> = {
     ["f", "Frau Keller", "Die Fehlerquote ist niedrig, die Signifikanz hoch.", "La tasa de error es baja, la significancia alta."],
     ["m", "Herr Amir", "Aber wir brauchen noch eine Replikation.", "Pero necesitamos todavía una replicación."],
     ["f", "Frau Keller", "Die Kontrollgruppe war groß genug.", "El grupo de control era suficientemente grande."],
-    ["m", "Herr Amir", "Gut. Dann beginnen wir mit der Peer-Review.", "Bien. Entonces empezamos con la revisión por pares."],
+    ["m", "Herr Amir", "Gut. Dann beginnen wir mit dem Peer-Review.", "Bien. Entonces empezamos con la revisión por pares."],
   ], [
     ch("¿Cómo es la tasa de error?", ["Baja", "Alta", "Imposible de saber", "Cero"], "«niedrig»"),
     ch("¿Qué necesitan todavía?", ["Una replicación", "Un título", "Un permiso", "Un auto"], "«eine Replikation»"),
@@ -422,7 +422,7 @@ const L: Record<string, Lesson> = {
     ["f", "Frau Keller", "Sie haben auch ein Konfidenzintervall angegeben.", "También indicaron un intervalo de confianza."],
     ["m", "Herr Amir", "Gut. Der Mittelwert liegt wo?", "Bien. ¿Dónde está el promedio?"],
     ["f", "Frau Keller", "Bei zweiundvierzig. Die Fehlerquote beträgt zwei Prozent.", "En cuarenta y dos. La tasa de error es del dos por ciento."],
-    ["m", "Herr Amir", "Das ist akzeptabel. Gab es eine Peer-Review?", "Es aceptable. ¿Hubo revisión por pares?"],
+    ["m", "Herr Amir", "Das ist akzeptabel. Gab es ein Peer-Review?", "Es aceptable. ¿Hubo revisión por pares?"],
     ["f", "Frau Keller", "Ja, aber eine Replikation fehlt noch.", "Sí, pero todavía falta una replicación."],
     ["m", "Herr Amir", "Dann bleibe ich skeptisch, bis andere das bestätigen.", "Entonces sigo escéptico hasta que otros lo confirmen."],
   ], [

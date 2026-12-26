@@ -158,8 +158,8 @@ const R: Record<string, Lesson> = {
     ["La señora Aydin escribe: me comunico por este asunto. Quisiera consultar si la oferta sigue vigente. ¿Podría enviarme más información, por favor? Le agradecería que lo revisara para el lunes.", "También pregunta: ¿para cuándo puedo contar con una respuesta? El señor Neumann responde: la oferta vale hasta fin de mes. Recibirá la información para el viernes. La señora Aydin agradece sus esfuerzos."],
     [{ type: "choice", q: "¿Qué consulta Frau Aydin?", options: ["Si la oferta sigue vigente", "Un precio", "Un horario", "Una dirección"], answer: "Si la oferta sigue vigente", why: "«ob das Angebot noch gilt»" },
      { type: "choice", q: "¿Hasta cuándo vale la oferta?", options: ["Hasta fin de mes", "Hasta el lunes", "Hasta el viernes", "Hasta mañana"], answer: "Hasta fin de mes", why: "«Ende des Monats»" },
-     { type: "choice", q: "¿Cuándo recibirá la información?", options: ["Hasta el viernes", "Hoy", "El lunes", "Nunca"], answer: "Hasta el viernes", why: "«bis Freitag»" },
-     { type: "tf", q: "Frau Aydin pide una respuesta urgente.", answer: true, why: "«bis Montag prüfen»" },
+     { type: "choice", q: "¿Para cuándo recibirá la información?", options: ["Para el viernes", "Para hoy", "Para el lunes", "Para fin de mes"], answer: "Para el viernes", why: "«bis Freitag»" },
+     { type: "tf", q: "Frau Aydin quiere que lo revisen para el lunes.", answer: true, why: "«bis Montag prüfen»" },
      { type: "tf", q: "Herr Neumann rechaza la consulta.", answer: false, why: "«antwortet»" },
      { type: "tf", q: "Frau Aydin agradece.", answer: true, why: "«bedankt sich»" }]),
 };

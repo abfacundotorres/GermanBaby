@@ -343,7 +343,7 @@ export const UNITS_C1_PART6: Unit[] = [
         ],
         exercises: [
           { kind: "quiz", question: "Er ___ krank sein. (seguro que)", options: ["muss", "soll", "will", "kann nicht"], answer: "muss", explanation: "«muss» = casi seguro.", category: "gramática" },
-          { kind: "quiz", question: "Er tut so, als ob er krank ___.", options: ["wäre", "ist", "sei", "war"], answer: "wäre", explanation: "«als ob» + Konjunktiv II.", category: "gramática" },
+          { kind: "quiz", question: "Er tut so, als ob er krank ___.", options: ["wäre", "ist", "wird", "war"], answer: "wäre", explanation: "«als ob» + Konjunktiv II.", category: "gramática" },
           { kind: "quiz", question: "Obgleich es regnete, ___ wir spazieren.", options: ["gingen", "gehen", "gegangen", "ging"], answer: "gingen", explanation: "Subordinada: el verbo de la principal viene después de la coma.", category: "gramática" },
           { kind: "quiz", question: "Das ist der Mann, ___ Auto gestohlen wurde.", options: ["dessen", "deren", "den", "dem"], answer: "dessen", explanation: "Masculino: «dessen».", category: "gramática" },
           { kind: "quiz", question: "Der Studie ___ sind die Preise gestiegen.", options: ["zufolge", "anhand", "mittels", "gemäß"], answer: "zufolge", explanation: "«zufolge» después del sustantivo.", category: "gramática" },

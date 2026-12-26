@@ -175,7 +175,7 @@ export const UNITS_B2_PART14: Unit[] = [
           { de: "der Spielraum", es: "el margen", example: { de: "Wir haben wenig Spielraum.", es: "Tenemos poco margen." } },
           { de: "der Zwang", es: "la obligación / la coacción", example: { de: "Es gibt keinen Zwang.", es: "No hay obligación." } }],
         exercises: [
-          cz("Für diese Stelle sind die ___ hoch: Man braucht Erfahrung und gute Sprachkenntnisse.", "Para este puesto los requisitos son altos: se necesita experiencia y buenos conocimientos de idiomas.", ["Anforderung", "Ausnahme", "Zwang", "Rahmen"], "Anforderung", "«Anforderung» = el requisito / la exigencia."),
+          cz("Für diese Stelle sind die ___ hoch: Man braucht Erfahrung und gute Sprachkenntnisse.", "Para este puesto los requisitos son altos: se necesita experiencia y buenos conocimientos de idiomas.", ["Anforderungen", "Ausnahmen", "Zwänge", "Rahmen"], "Anforderungen", "«die Anforderung» = el requisito / la exigencia; acá, en plural."),
           cz("Jeder Arbeitnehmer hat einen ___ auf Urlaub.", "Todo empleado tiene derecho a vacaciones.", ["Zwang", "Prinzip", "Anspruch", "Rahmen"], "Anspruch", "«Anspruch» = el derecho / la pretensión."),
           cz("Die Regel gilt für alle, es gibt keine ___.", "La regla vale para todos, no hay excepción.", ["Ausnahme", "Anspruch", "Rahmen", "Zwang"], "Ausnahme", "«Ausnahme» = la excepción."),
           cz("Mein ___ lautet: Erst zuhören, dann entscheiden.", "Mi principio es: primero escuchar, después decidir.", ["Grundsatz", "Ausnahme", "Spielraum", "Anspruch"], "Grundsatz", "«Grundsatz» = el principio."),

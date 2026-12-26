@@ -307,7 +307,7 @@ const R: Record<string, Lesson> = {
     ]),
   "kita-schule": reading("El primer día de clases", "Leer cómo una familia vive el ingreso a primer grado.", [], [], "Ein großer Tag",
     [
-      "Im September ist unsere Tochter zur Schule gekommen. Die Einschulung war ein großes Fest. Jedes Kind hat eine Schultüte bekommen, und die Eltern haben Fotos gemacht. Die Schulanmeldung hatten wir schon im Herbst davor erledigt.",
+      "Im September ist unsere Tochter in die Schule gekommen. Die Einschulung war ein großes Fest. Jedes Kind hat eine Schultüte bekommen, und die Eltern haben Fotos gemacht. Die Schulanmeldung hatten wir schon im Herbst davor erledigt.",
       "Jetzt geht sie in die Ganztagsschule, wo es auch Hausaufgabenbetreuung gibt. Am ersten Elternabend hat die Klassenlehrerin den Stundenplan erklärt. Wir haben auch den Elternbeirat gewählt. Ich bin sicher, dass unsere Tochter dort viel lernen wird.",
     ],
     [
@@ -324,11 +324,11 @@ const R: Record<string, Lesson> = {
     ]),
   nachbarschaft: reading("Mi primer mes en el barrio", "Leer cómo alguien se integra en su barrio alemán.", [], [], "Neu im Viertel",
     [
-      "Vor einem Monat bin ich in ein neues Viertel gezogen. Am Anfang kannte ich niemanden. Dann hat mich eine Nachbarin zum Stammtisch eingeladen, und ich habe ihn jeden Freitag besucht. Dort habe ich viele Leute kennengelernt.",
+      "Vor einem Monat bin ich in ein neues Viertel gezogen. Am Anfang kannte ich niemanden. Dann hat mich eine Nachbarin zum Stammtisch eingeladen, und seitdem gehe ich jeden Freitag hin. Dort habe ich viele Leute kennengelernt.",
       "Am Samstag war ein Flohmarkt im Hof, und ich habe einen alten Tisch gekauft. Diese Woche habe ich zum ersten Mal Kehrwoche. Ich werde auch Mitglied im Verein, denn die Nachbarschaftshilfe gefällt mir. Hier ist es leicht, sich zu Hause zu fühlen.",
     ],
     [
-      "Hace un mes me mudé a un barrio nuevo. Al principio no conocía a nadie. Después una vecina me invitó al encuentro regular, y fui todos los viernes. Ahí conocí a mucha gente.",
+      "Hace un mes me mudé a un barrio nuevo. Al principio no conocía a nadie. Después una vecina me invitó al encuentro regular, y desde entonces voy todos los viernes. Ahí conocí a mucha gente.",
       "El sábado hubo una feria de pulgas en el patio y compré una mesa vieja. Esta semana me toca por primera vez la limpieza del edificio. También me voy a hacer socio de la asociación, porque me gusta la ayuda entre vecinos. Acá es fácil sentirse como en casa.",
     ],
     [

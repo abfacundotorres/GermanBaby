@@ -101,7 +101,7 @@ export const READINGS_A2Y: Record<string, Lesson> = {
     [], [],
     "Un día y una semana",
     ["Neulich war ich im Kino, und vorgestern habe ich meine Freunde besucht. Gestern Abend habe ich bis spät gearbeitet. Meistens stehe ich früh auf, aber plötzlich war der Wecker kaputt. Zum Glück bin ich nicht zu spät gekommen. Übermorgen fahre ich endlich in den Urlaub. Eigentlich wollte ich allein fahren, aber jetzt kommen ein paar Freunde mit. Das ist auf jeden Fall besser."],
-    ["El otro día estuve en el cine y anteayer visité a mis amigos. Anoche trabajé hasta tarde. Casi siempre me levanto temprano, pero de golpe el despertador estaba roto. Por suerte no llegué tarde. Pasado mañana por fin me voy de vacaciones. En realidad quería ir solo, pero ahora vienen unos amigos. Eso es, sí o sí, mejor."],
+    ["El otro día estuve en el cine y anteayer visité a mis amigos. Anoche trabajé hasta tarde. Casi siempre me levanto temprano, pero de golpe el despertador estaba roto. Por suerte no llegué tarde. Pasado mañana por fin me voy de vacaciones. En realidad quería ir solo, pero ahora vienen unos amigos. Eso es mejor, sin duda."],
     [
       { type: "choice", q: "¿Cuándo visitó a sus amigos?", options: ["Anteayer", "Ayer", "Hoy", "Mañana"], answer: "Anteayer", why: "«vorgestern»" },
       { type: "choice", q: "¿Qué hizo anoche?", options: ["Trabajó hasta tarde", "Fue al cine", "Durmió", "Viajó"], answer: "Trabajó hasta tarde", why: "«Gestern Abend … bis spät gearbeitet»" },
@@ -240,7 +240,7 @@ export const PRACTICE_A2Y: Record<string, Lesson> = {
     [
       cz("Ich esse ___ um zwölf Uhr zu Mittag.", "Casi siempre almuerzo a las doce.", ["meistens", "nie mehr", "übermorgen", "plötzlich"], "meistens", "«meistens» = casi siempre."),
       cz("Das Konzert war ___ schön. Wir waren begeistert.", "El concierto fue realmente lindo.", ["wirklich", "nirgends", "niemand", "vorgestern"], "wirklich", "«wirklich» = realmente."),
-      cz("Er hat ___ gesagt, dass er kommt, aber er ist nicht da.", "Seguro dijo que viene, pero no está.", ["bestimmt", "sondern", "nirgends", "zweimal"], "bestimmt", "«bestimmt» = seguramente."),
+      cz("Er kommt ___, er hat es mir gesagt.", "Seguro que viene, me lo dijo.", ["bestimmt", "sondern", "nirgends", "zweimal"], "bestimmt", "«bestimmt» = seguramente."),
       qz("¿Qué palabra significa «por fin»?", ["endlich", "leider", "plötzlich", "eigentlich"], "endlich", "«endlich» = por fin."),
       { kind: "build", es: "Voy a venir sin falta", answer: "Ich komme auf jeden Fall", extra: ["jede", "nirgends"] },
       { kind: "write", es: "No lo encuentro en ningún lado.", references: ["Ich finde es nirgends"] },

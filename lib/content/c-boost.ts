@@ -17,7 +17,7 @@ export const PRACTICE2_C: Record<string, Lesson> = {
   "bruecke-c1": pn("temas de sociedad",
     "Repasar el estilo indirecto, el pasivo con modal y el irreal en temas de trabajo y clima.",
     [
-      cz("Laut dem Bericht ___ die Lage ernst.", "Según el informe, la situación es seria.", ["sei", "ist", "wäre", "war"], "sei", "Estilo indirecto: Konjunktiv I de «sein»."),
+      cz("Der Bericht behauptet, die Lage ___ ernst.", "El informe afirma que la situación es seria. (Konjunktiv I)", ["sei", "ist", "wäre", "war"], "sei", "Estilo indirecto: Konjunktiv I de «sein»."),
       cz("Es muss mehr für den Umweltschutz getan ___.", "Hay que hacer más por el medio ambiente.", ["werden", "wird", "worden", "wurde"], "werden", "Modal + participio + werden."),
       cz("___ die Löhne höher, würden mehr Menschen diesen Beruf ergreifen.", "Si los sueldos fueran más altos, más gente elegiría esta profesión.", ["Wären", "Wenn", "Wurden", "Sind"], "Wären", "Condicional sin «wenn»: verbo al comienzo."),
       cz("___ des Fachkräftemangels suchen die Firmen im Ausland.", "Ante la falta de personal calificado, las empresas buscan en el exterior.", ["Angesichts", "Trotz", "Statt", "Ohne"], "Angesichts", "«angesichts» + genitivo."),
@@ -45,7 +45,7 @@ export const PRACTICE2_C: Record<string, Lesson> = {
   akademisch: pn("lenguaje académico",
     "Repasar las preposiciones de registro académico: «zufolge», «hinsichtlich», «anhand», «gemäß», «mittels».",
     [
-      cz("Der Studie ___ sind die Preise gestiegen.", "Según el estudio, los precios subieron.", ["zufolge", "gemäß", "mittels", "anlässlich"], "zufolge", "«zufolge» va después del sustantivo en dativo."),
+      cz("Der Studie ___ sind die Preise gestiegen.", "Según el estudio, los precios subieron.", ["zufolge", "anhand", "mittels", "anlässlich"], "zufolge", "«zufolge» va después del sustantivo en dativo."),
       cz("___ der Kosten gibt es keine Probleme.", "Respecto de los costos no hay problemas.", ["Hinsichtlich", "Entgegen", "Anhand", "Mithin"], "Hinsichtlich", "«hinsichtlich» + genitivo."),
       cz("___ dieser Zahlen lässt sich das beweisen.", "Con estas cifras se puede demostrar.", ["Anhand", "Gemäß", "Zufolge", "Bezüglich"], "Anhand", "«anhand» + genitivo = a partir de."),
       cz("___ dem Gesetz ist das verboten.", "Según la ley está prohibido.", ["Gemäß", "Anhand", "Anlässlich", "Insbesondere"], "Gemäß", "«gemäß» + dativo."),
@@ -101,8 +101,8 @@ export const PRACTICE2_C: Record<string, Lesson> = {
   irrealis: pn("irreal y deseos",
     "Repasar «als ob / als», los deseos irreales y «beinahe / fast».",
     [
-      cz("Er tut so, als ob er krank ___.", "Hace como si estuviera enfermo.", ["wäre", "ist", "war", "sei"], "wäre", "«als ob» + Konjunktiv II."),
-      cz("Sie sieht aus, als ___ sie nicht geschlafen.", "Parece que no durmió.", ["hätte", "habe", "hat", "hatte"], "hätte", "«als» + verbo conjugado, Konjunktiv II."),
+      cz("Er tut so, als ob er krank ___.", "Hace como si estuviera enfermo.", ["wäre", "ist", "war", "wird"], "wäre", "«als ob» + Konjunktiv II."),
+      cz("Sie sieht aus, als ___ sie nicht geschlafen.", "Parece que no durmió.", ["hätte", "wäre", "hat", "hatte"], "hätte", "«als» + verbo conjugado, Konjunktiv II."),
       cz("Wenn ich nur mehr Zeit ___!", "¡Si tuviera más tiempo!", ["hätte", "habe", "hatte", "hab"], "hätte", "Deseo irreal con «wenn ... nur»."),
       cz("Ich ___ beinahe gestürzt.", "Casi me caigo.", ["wäre", "hätte", "bin", "werde"], "wäre", "«beinahe» + wäre + participio."),
       qz("¿Cuál expresa un deseo irreal del pasado?", ["Hätte ich doch früher angefangen!", "Fange ich früher an!", "Ich fange früher an.", "Hätte ich früher angefangen."], "Hätte ich doch früher angefangen!", "«doch» o «nur» refuerzan el deseo."),
@@ -383,7 +383,7 @@ export const PRACTICE2_C: Record<string, Lesson> = {
     [
       cz("Ich möchte Ihnen heute einen ___ über das Thema geben.", "Hoy quiero darles un panorama del tema.", ["Überblick", "Ausgangslage", "Fazit", "Aspekt"], "Überblick", "«einen Überblick geben»."),
       cz("Zunächst gehe ich auf die Ausgangslage ___.", "Primero abordo la situación de partida.", ["ein", "an", "aus", "auf"], "ein", "«auf etwas eingehen»."),
-      cz("Zum ___ möchte ich ein Fazit ziehen.", "Para terminar quiero sacar una conclusión.", ["Abschluss", "Anfang", "Beispiel", "Schluss"], "Abschluss", "«Zum Abschluss»."),
+      cz("Zum ___ möchte ich ein Fazit ziehen.", "Para terminar quiero sacar una conclusión.", ["Abschluss", "Anfang", "Beispiel", "Glück"], "Abschluss", "«Zum Abschluss»."),
       cz("___ Sie weitere Unterlagen benötigen, lasse ich sie Ihnen gern zukommen.", "Si necesitara más documentos, se los envío con gusto.", ["Sollten", "Wenn", "Falls", "Würden"], "Sollten", "Condicional con «sollten» al comienzo."),
       qz("¿Cuál es un cierre formal?", ["Mit freundlichen Grüßen", "Tschüss", "Bis später", "Alles Gute, Ciao"], "Mit freundlichen Grüßen", "Cierre estándar de carta formal."),
       { kind: "build", es: "En mi opinión predominan las ventajas", answer: "Meines Erachtens überwiegen die Vorteile", extra: ["Meiner", "Nachteile"] },

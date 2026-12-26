@@ -613,8 +613,8 @@ export const READINGS: Record<string, Lesson> = {
       { kind: "write", es: "amable", references: ["freundlich"] },
     ],
     "Meine Nachbarin",
-    ["Das ist meine Nachbarin, die im dritten Stock wohnt. Sie ist eine Frau, die immer freundlich ist. Gestern hat sie mir ein Buch geschenkt, das ich schon lange suche. Das ist ein Geschenk, über das ich mich sehr freue."],
-    ["Esta es mi vecina, que vive en el tercer piso. Es una mujer que siempre es amable. Ayer me regaló un libro que busco desde hace mucho. Es un regalo por el que estoy muy contento."],
+    ["Das ist meine Nachbarin, die im dritten Stock wohnt. Sie ist eine Frau, die immer freundlich ist. Gestern hat sie mir ein Buch geschenkt, das ich schon lange gesucht habe. Das ist ein Geschenk, über das ich mich sehr freue."],
+    ["Esta es mi vecina, que vive en el tercer piso. Es una mujer que siempre es amable. Ayer me regaló un libro que buscaba desde hace mucho. Es un regalo por el que estoy muy contento."],
     [
       { type: "choice", q: "¿Dónde vive la vecina?", options: ["En el tercer piso", "En el segundo piso", "En otro edificio", "En la planta baja"], answer: "En el tercer piso", why: "«im dritten Stock»." },
       { type: "choice", q: "¿Qué le regaló?", options: ["Un libro que buscaba hace tiempo", "Flores", "Una torta", "Una película"], answer: "Un libro que buscaba hace tiempo", why: "«ein Buch, das ich schon lange suche»." },
@@ -634,7 +634,7 @@ export const READINGS: Record<string, Lesson> = {
       { kind: "write", es: "el ayuntamiento", references: ["das Rathaus"] },
     ],
     "Unsere Stadt",
-    ["In unserer Stadt wird viel gebaut. Das alte Rathaus wurde letztes Jahr renoviert. Jetzt wird ein neuer Park gemacht. Das Museum ist montags geschlossen. Hier darf nicht geraucht werden."],
+    ["In unserer Stadt wird viel gebaut. Das alte Rathaus wurde letztes Jahr renoviert. Jetzt wird ein neuer Park gebaut. Das Museum ist montags geschlossen. Hier darf nicht geraucht werden."],
     ["En nuestra ciudad se construye mucho. El viejo ayuntamiento se renovó el año pasado. Ahora se está haciendo un parque nuevo. El museo está cerrado los lunes. Acá no se puede fumar."],
     [
       { type: "choice", q: "¿Qué se renovó el año pasado?", options: ["El ayuntamiento", "El museo", "El parque", "La estación"], answer: "El ayuntamiento", why: "«Das alte Rathaus wurde letztes Jahr renoviert»." },
@@ -694,7 +694,7 @@ export const READINGS: Record<string, Lesson> = {
       { de: "die Umwelt", es: "el medio ambiente", emoji: "🌍" },
     ],
     [
-      cz("Das Auto ist ___ bequem, aber es braucht viel Geld.", "El auto sí es cómodo, pero necesita mucho dinero.", ["zwar", "obwohl", "denn", "weil"], "zwar", "«zwar… aber…»."),
+      cz("Das Auto ist ___ bequem, aber es kostet viel Geld.", "El auto es cómodo, sí, pero cuesta mucha plata.", ["zwar", "obwohl", "denn", "weil"], "zwar", "«zwar… aber…»."),
       cz("Ich weiß nicht, ___ jeder ein Fahrrad kaufen kann.", "No sé si todos pueden comprar una bicicleta.", ["ob", "dass", "weil", "damit"], "ob", "Pregunta indirecta: ob."),
       { kind: "write", es: "la bicicleta", references: ["das Fahrrad"] },
     ],
@@ -801,8 +801,8 @@ export const READINGS: Record<string, Lesson> = {
       { de: "bestätigen", es: "confirmar", emoji: "✔️", note: "«Niemand hat die Nachricht bestätigt» = nadie confirmó la noticia." },
     ],
     [
-      cz("Die Zeitung berichtet, der Minister ___ krank.", "El diario informa que el ministro está enfermo.", ["sei", "ist", "wäre", "war"], "sei", "Discurso indirecto: «sein» → «er sei»."),
-      cz("Die Sprecherin sagt, er ___ morgen wieder arbeiten.", "La vocera dice que mañana va a volver a trabajar.", ["werde", "wird", "wurde", "würde"], "werde", "Futuro en Konjunktiv I: «er werde»."),
+      cz("Die Zeitung berichtet, der Minister ___ krank.", "El diario informa que el ministro está enfermo. (Konjunktiv I)", ["sei", "ist", "wäre", "war"], "sei", "Discurso indirecto: «sein» → «er sei»."),
+      cz("Die Sprecherin sagt, er ___ morgen wieder arbeiten.", "La vocera dice que mañana va a volver a trabajar. (Konjunktiv I)", ["werde", "wird", "wurde", "würde"], "werde", "Futuro en Konjunktiv I: «er werde»."),
       { kind: "write", es: "la fuente", references: ["die Quelle"] },
     ],
     "Der kranke Minister",
@@ -878,8 +878,8 @@ export const READINGS: Record<string, Lesson> = {
       { kind: "write", es: "la obra", references: ["die Baustelle"] },
     ],
     "Auf der Baustelle",
-    ["Auf der Baustelle wird seit Monaten gearbeitet. Das Dach ist schon repariert worden, und die Fenster werden nächste Woche gemacht werden. Die Genehmigung ist vor einem Jahr gegeben worden. Man sagt, das Haus sei bald fertig, und das Problem mit dem Lärm lässt sich lösen. Die Straße vor dem Haus wurde letzte Woche gesperrt, weil schwere Maschinen gebraucht wurden. Am Abend darf nicht mehr gearbeitet werden, und die Arbeiter müssen um sechs Uhr aufhören.", "Früher mussten die Pläne mehrmals geändert werden, bis die Stadt zugestimmt hat. Jetzt kann das Gebäude bald benutzt werden. Die Fenster sind leicht zu öffnen, die Wände lassen sich gut streichen, und das Haus ist mit dem Bus sehr gut erreichbar. Einige Probleme sind nicht mehr zu ändern, zum Beispiel die kleine Küche. Der Besitzer sagt, nach dem Einzug werde zuerst einmal gefeiert, und die Nachbarn sollen auch eingeladen werden. Bis zum Sommer soll auch der Garten angelegt werden, und die Straße wird dann wieder geöffnet. Das Ergebnis kann sich sehen lassen."],
-    ["En la obra se trabaja desde hace meses. El techo ya se reparó, y las ventanas se harán la semana que viene. El permiso se dio hace un año. Dicen que la casa estará lista pronto, y el problema del ruido se puede resolver. La calle frente a la casa se cortó la semana pasada porque se necesitaban máquinas pesadas. Por la noche ya no se puede trabajar, y los obreros tienen que parar a las seis.", "Antes había que cambiar los planos varias veces hasta que la ciudad dio su aprobación. Ahora el edificio pronto se podrá usar. Las ventanas se abren fácilmente, las paredes se pintan bien y a la casa se llega muy bien en colectivo. Algunos problemas ya no se pueden cambiar, por ejemplo la cocina chica. El dueño dice que después de la mudanza primero se va a festejar, y que también se va a invitar a los vecinos. Hasta el verano también se hará el jardín, y la calle volverá a abrirse. El resultado es digno de verse."],
+    ["Auf der Baustelle wird seit Monaten gearbeitet. Das Dach ist schon repariert worden, und die Fenster werden nächste Woche eingebaut werden. Die Genehmigung ist vor einem Jahr erteilt worden. Man sagt, das Haus sei bald fertig, und das Problem mit dem Lärm lässt sich lösen. Die Straße vor dem Haus wurde letzte Woche gesperrt, weil schwere Maschinen gebraucht wurden. Am Abend darf nicht mehr gearbeitet werden, und die Arbeiter müssen um sechs Uhr aufhören.", "Früher mussten die Pläne mehrmals geändert werden, bis die Stadt zugestimmt hat. Jetzt kann das Gebäude bald benutzt werden. Die Fenster sind leicht zu öffnen, die Wände lassen sich gut streichen, und das Haus ist mit dem Bus sehr gut erreichbar. Einige Probleme sind nicht mehr zu ändern, zum Beispiel die kleine Küche. Der Besitzer sagt, nach dem Einzug werde zuerst einmal gefeiert, und die Nachbarn sollen auch eingeladen werden. Bis zum Sommer soll auch der Garten angelegt werden, und die Straße wird dann wieder geöffnet. Das Ergebnis kann sich sehen lassen."],
+    ["En la obra se trabaja desde hace meses. El techo ya se reparó, y las ventanas se colocarán la semana que viene. El permiso se dio hace un año. Dicen que la casa estará lista pronto, y el problema del ruido se puede resolver. La calle frente a la casa se cortó la semana pasada porque se necesitaban máquinas pesadas. Por la noche ya no se puede trabajar, y los obreros tienen que parar a las seis.", "Antes había que cambiar los planos varias veces hasta que la ciudad dio su aprobación. Ahora el edificio pronto se podrá usar. Las ventanas se abren fácilmente, las paredes se pintan bien y a la casa se llega muy bien en colectivo. Algunos problemas ya no se pueden cambiar, por ejemplo la cocina chica. El dueño dice que después de la mudanza primero se va a festejar, y que también se va a invitar a los vecinos. Hasta el verano también se hará el jardín, y la calle volverá a abrirse. El resultado es digno de verse."],
     [
       {"type": "choice", "q": "¿Qué ya se hizo?", "options": ["Se reparó el techo", "Se hicieron las ventanas", "Se pintó la casa", "Se vendió la casa"], "answer": "Se reparó el techo", "why": "«Das Dach ist schon repariert worden»."},
       {"type": "tf", "q": "Las ventanas ya están hechas.", "answer": false, "why": "«werden nächste Woche gemacht werden»."},

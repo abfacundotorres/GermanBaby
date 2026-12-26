@@ -365,7 +365,7 @@ export const UNITS_B1_PART8: Unit[] = [
         exercises: [
           cz("Er lernt ein ___ und wird Tischler.", "Aprende un oficio y se va a hacer carpintero.", ["Handwerk", "Mitarbeit", "Absicherung", "Unterstützung"], "Handwerk", "«das Handwerk» = el oficio."),
           cz("Als ___ Unternehmerin kann sie ihre Zeit selbst einteilen.", "Como empresaria independiente puede organizar su tiempo sola.", ["selbstständige", "zuverlässige", "ehemalige", "finanzielle"], "selbstständige", "«selbstständig» = independiente / autónomo."),
-          cz("Wir brauchen eine gute ___ für die Kinder, wenn wir arbeiten.", "Necesitamos un buen cuidado para los chicos mientras trabajamos.", ["Kinderbetreuung", "Absicherung", "Mitarbeit", "Unterstützung"], "Kinderbetreuung", "«die Kinderbetreuung» = el cuidado de niños."),
+          cz("Wir brauchen eine gute ___, wenn wir arbeiten.", "Necesitamos un buen cuidado para los chicos mientras trabajamos.", ["Kinderbetreuung", "Absicherung", "Mitarbeit", "Unterstützung"], "Kinderbetreuung", "«die Kinderbetreuung» = el cuidado de niños."),
           { kind: "write", es: "Agradezco su apoyo.", references: ["Ich danke Ihnen für Ihre Unterstützung", "Ich bedanke mich für Ihre Unterstützung"] },
           { kind: "speak", de: "Der neue Kollege ist zuverlässig", es: "El colega nuevo es confiable" },
         ],

@@ -219,7 +219,7 @@ const U = [
     ], [
       cs("Der Film war ___ gut!", "¡La película estuvo súper buena!", ["mega", "nee", "halt", "mal"], "mega", "«mega» = súper (informal)."),
       cs("___, das glaube ich nicht!", "¡Tonterías, eso no lo creo!", ["Quatsch", "mega", "echt", "krass"], "Quatsch", "«Quatsch» = tonterías."),
-      cs("___ hast du das alles allein gemacht?", "¿De verdad hiciste todo eso solo?", ["Echt", "Quatsch", "Nee", "Tja"], "Echt", "«echt?» = ¿en serio?"),
+      cs("___? Hast du das alles allein gemacht?", "¿De verdad hiciste todo eso solo?", ["Echt", "Quatsch", "Nee", "Tja"], "Echt", "«echt?» = ¿en serio?"),
       cs("___, was für ein Wetter!", "¡Caramba, qué clima!", ["Mannomann", "Quatsch", "Nee", "Na ja"], "Mannomann", "«Mannomann» = ¡caramba!"),
       { kind: "build", es: "Bueno, no estuvo mal", answer: "Na ja, es war nicht schlecht", extra: ["Tja", "ist", "gut"] },
       { kind: "write", es: "Reaccioná con asombro: «¡Es una locura cuánta gente había!»", references: ["Wahnsinn, wie viele Leute da waren", "Wahnsinn, wie viele Leute da waren!", "Das ist Wahnsinn, wie viele Leute da waren"] },
@@ -250,7 +250,7 @@ const U = [
       cs("Am Wochenende will ich nur ___ und nichts tun.", "El fin de semana quiero solo descansar y no hacer nada.", ["chillen", "zocken", "meckern", "labern"], "chillen", "«chillen» = relajarse."),
       cs("Er ___ den ganzen Abend am Computer.", "Juega videojuegos toda la noche en la computadora.", ["zockt", "chillt", "kapiert", "meckert"], "zockt", "«zocken» = jugar videojuegos."),
       cs("Hast du die Aufgabe ___?", "¿Entendiste la tarea?", ["kapiert", "gezockt", "gechillt", "gelabert"], "kapiert", "«kapieren» = entender."),
-      cs("Mein ___ hat mir sein Auto geliehen.", "Mi compañero me prestó su auto.", ["Kumpel", "Knete", "Quatsch", "Wahnsinn"], "Kumpel", "«der Kumpel» = amigo."),
+      cs("Mein ___ hat mir sein Auto geliehen.", "Mi amigo me prestó su auto.", ["Kumpel", "Knete", "Quatsch", "Wahnsinn"], "Kumpel", "«der Kumpel» = amigo."),
       { kind: "build", es: "No entendí nada", answer: "Ich habe nichts gecheckt", extra: ["hat", "kapieren", "alles"] },
       { kind: "write", es: "Decí que el domingo descansás en casa.", references: ["Am Sonntag chille ich zu Hause", "Am Sonntag chille ich daheim", "Sonntags chille ich zu Hause"] },
       { kind: "dictation", de: "Er meckert den ganzen Tag", es: "Se queja todo el día" },

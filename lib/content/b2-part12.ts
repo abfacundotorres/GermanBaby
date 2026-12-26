@@ -319,7 +319,7 @@ export const UNITS_B2_PART12: Unit[] = [
           cz("Das Paket soll Bücher, Hefte und Stifte ___.", "El paquete debe contener libros, cuadernos y lápices.", ["beinhalten", "gliedern", "verankern", "eintragen"], "beinhalten", "«beinhalten» = incluir / implicar."),
           cz("Man sollte den Aufsatz in drei Teile ___.", "Se debería dividir el ensayo en tres partes.", ["beinhalten", "gliedern", "übertragen", "ausweisen"], "gliedern", "«gliedern» = estructurar."),
           cz("Die Zahlen sollen die Lage der Firma gut ___.", "Las cifras deben reflejar bien la situación de la empresa.", ["voraussetzen", "widerspiegeln", "aufführen", "eintragen"], "widerspiegeln", "«widerspiegeln» = reflejar."),
-          cz("Das Programm kann Texte auf andere Sprachen ___.", "El programa puede traducir textos a otros idiomas.", ["gliedern", "übertragen", "verankern", "voraussetzen"], "übertragen", "«übertragen» = transmitir / trasladar."),
+          cz("Das Programm kann Texte in andere Sprachen ___.", "El programa puede traducir textos a otros idiomas.", ["gliedern", "übertragen", "verankern", "voraussetzen"], "übertragen", "«übertragen» = transmitir / trasladar."),
           cz("Das Recht auf Bildung soll im Gesetz ___ werden.", "El derecho a la educación debe quedar fijado en la ley.", ["gegliedert", "verankert", "eingetragen", "übertragen"], "verankert", "«verankern» = anclar / consagrar."),
           cz("Der Kurs kann gute Deutschkenntnisse nicht ___.", "El curso no puede presuponer buenos conocimientos de alemán.", ["voraussetzen", "beinhalten", "eintragen", "aufführen"], "voraussetzen", "«voraussetzen» = presuponer."),
           cz("Das Dokument soll alle Kosten genau ___.", "El documento debe indicar todos los costos con exactitud.", ["verankern", "gliedern", "ausweisen", "voraussetzen"], "ausweisen", "«ausweisen» = identificarse / expulsar."),
@@ -598,7 +598,7 @@ export const UNITS_B2_PART12: Unit[] = [
           { de: "beenden", es: "terminar", example: { de: "Wir wollen die Sitzung beenden.", es: "Queremos terminar la reunión." } },
           { de: "andauern", es: "persistir", example: { de: "Der Streit kann noch lange andauern.", es: "La disputa puede persistir mucho tiempo." } }],
         exercises: [
-          cz("Die Stadt will die alte Brücke bis zum Sommer ___.", "La ciudad quiere renovar el viejo puente hasta el verano.", ["verschlechtern", "erneuern", "beenden", "abbrechen"], "erneuern", "«erneuern» = renovar."),
+          cz("Die Stadt will die alte Brücke bis zum Sommer ___.", "La ciudad quiere renovar el viejo puente antes del verano.", ["verschlechtern", "erneuern", "beenden", "abbrechen"], "erneuern", "«erneuern» = renovar."),
           cz("Die Schule will ihr Angebot um Sprachkurse ___.", "La escuela quiere ampliar su oferta con cursos de idiomas.", ["verschlechtern", "erweitern", "andauern", "beenden"], "erweitern", "«erweitern» = ampliar."),
           cz("Durch den Streit könnte sich das Klima im Team ___.", "Por la pelea el clima en el equipo podría empeorar.", ["erneuern", "erweitern", "fortführen", "verschlechtern"], "verschlechtern", "«verschlechtern» = empeorar."),
           cz("Nach dem Tod des Vaters will die Tochter das Geschäft ___.", "Tras la muerte del padre la hija quiere continuar el negocio.", ["fortschreiten", "andauern", "fortführen", "beenden"], "fortführen", "«fortführen» = continuar."),

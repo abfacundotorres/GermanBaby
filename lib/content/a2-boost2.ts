@@ -164,7 +164,7 @@ export const PRACTICE2_A2B: Record<string, Lesson> = {
     [
       cz("Der Lehrer schreibt das Wort an die ___.", "El maestro escribe la palabra en el pizarrón.", ["Tafel", "Heft", "Stift", "Mathe"], "Tafel", "«die Tafel» = pizarrón."),
       cz("Hast du die ___ gemacht?", "¿Hiciste la tarea?", ["Hausaufgabe", "Tafel", "Gelegenheit", "Lohn"], "Hausaufgabe", "«die Hausaufgabe» = tarea."),
-      cz("Morgen schreiben wir einen ___.", "Mañana escribimos un examen.", ["Test", "Stift", "Wort", "Heft"], "Test", "«einen Test schreiben» = tener un examen."),
+      cz("Morgen schreiben wir einen ___.", "Mañana tenemos una prueba.", ["Test", "Stift", "Wort", "Heft"], "Test", "«einen Test schreiben» = tener un examen."),
       cz("Handys sind im Kurs ___.", "Los celulares están prohibidos en el curso.", ["verboten", "fertig", "schwer", "leise"], "verboten", "«verboten» = prohibido."),
       qz("¿Con qué escribís en el cuaderno?", ["Mit einem Stift", "Mit einem Wörterbuch", "Mit der Tafel", "Mit einem Test"], "Mit einem Stift", "«der Stift» = lapicera."),
       { kind: "build", es: "Tengo una pregunta sobre la tarea", answer: "Ich habe eine Frage zur Aufgabe", extra: ["Übung", "der"] },

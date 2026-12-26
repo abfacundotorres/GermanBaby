@@ -29,7 +29,7 @@ export const UNITS_C1_PART2: Unit[] = [
           { kind: "build", es: "Se ríe como si no hubiera pasado nada", answer: "Sie lacht, als ob nichts passiert wäre", extra: ["ist", "hätte", "wurde"] },
           { kind: "write", es: "Parece que va a llover", references: ["Es sieht aus, als ob es regnen würde"] },
           { kind: "write", es: "Parece que no hubiera dormido", references: ["Sie sieht aus, als hätte sie nicht geschlafen"] },
-          { kind: "cloze", sentence: "Er tut so, als ob er krank ___.", es: "Hace como si estuviera enfermo.", options: ["wäre", "ist", "war", "sei"], answer: "wäre", explanation: "«als ob» pide Konjunktiv II: «wäre».", category: "gramática" },
+          { kind: "cloze", sentence: "Er tut so, als ob er krank ___.", es: "Hace como si estuviera enfermo.", options: ["wäre", "ist", "war", "wird"], answer: "wäre", explanation: "«als ob» pide Konjunktiv II: «wäre».", category: "gramática" },
           { kind: "dictation", de: "Das klingt, als hätte er recht", es: "Suena como si tuviera razón" },
         ],
         dialogue: {
@@ -182,7 +182,7 @@ export const UNITS_C1_PART2: Unit[] = [
           },
         ],
         exercises: [
-          { kind: "quiz", question: "Er tut so, als ob er krank ___.", options: ["wäre", "ist", "sei", "war"], answer: "wäre", explanation: "«als ob» pide Konjunktiv II.", category: "gramática" },
+          { kind: "quiz", question: "Er tut so, als ob er krank ___.", options: ["wäre", "ist", "wird", "war"], answer: "wäre", explanation: "«als ob» pide Konjunktiv II.", category: "gramática" },
           { kind: "quiz", question: "Er tut so, als ___ er krank.", options: ["wäre", "ob", "wenn", "dass"], answer: "wäre", explanation: "Con «als» solo, el verbo conjugado va enseguida.", category: "gramática" },
           { kind: "quiz", question: "Sie lacht, als ob nichts passiert ___.", options: ["wäre", "hätte", "ist", "wurde"], answer: "wäre", explanation: "«passieren» usa «sein»: «wäre passiert».", category: "gramática" },
           { kind: "quiz", question: "___ ich doch früher angefangen!", options: ["Hätte", "Habe", "Hatte", "Wäre"], answer: "Hätte", explanation: "«anfangen» usa «haben»: «Hätte ich doch… angefangen».", category: "gramática" },
@@ -388,7 +388,7 @@ export const UNITS_C1_PART2: Unit[] = [
           },
         ],
         exercises: [
-          { kind: "quiz", question: "Der Studie ___ sind die Preise gestiegen.", options: ["zufolge", "anhand", "gemäß", "mittels"], answer: "zufolge", explanation: "«zufolge» se pone después del sustantivo.", category: "gramática" },
+          { kind: "quiz", question: "Der Studie ___ sind die Preise gestiegen.", options: ["zufolge", "anhand", "trotz", "mittels"], answer: "zufolge", explanation: "«zufolge» se pone después del sustantivo.", category: "gramática" },
           { kind: "quiz", question: "Gemäß ___ Gesetz ist das verboten.", options: ["dem", "des", "den", "der"], answer: "dem", explanation: "«gemäß» + dativo.", category: "gramática" },
           { kind: "quiz", question: "Hinsichtlich ___ Kosten gibt es keine Probleme.", options: ["der", "den", "dem", "die"], answer: "der", explanation: "«hinsichtlich» + genitivo: «der Kosten».", category: "gramática" },
           { kind: "quiz", question: "Anlässlich ___ Jubiläums gibt es ein Fest.", options: ["des", "dem", "das", "den"], answer: "des", explanation: "«anlässlich» + genitivo.", category: "gramática" },

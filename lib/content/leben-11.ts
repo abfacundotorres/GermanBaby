@@ -103,7 +103,7 @@ const U = [
       v("Recht sprechen", "impartir justicia", "👨‍⚖️", "Die Richter müssen unabhängig Recht sprechen.", "Los jueces deben impartir justicia de manera independiente."),
     ], [
       cz("Wer sich ungerecht behandelt fühlt, kann vor Gericht eine ___ erheben.", "Quien se siente tratado injustamente puede presentar una demanda ante el tribunal.", ["Klage", "Zeugenaussage", "Berufung", "Rechtsgrundlage"], "Klage", "Primer paso."),
-      cz("Gegen das Urteil legte der Anwalt eine ___ ein.", "Contra la sentencia el abogado presentó una apelación.", ["Berufung", "Klage", "Zeugenaussage", "Freispruch"], "Berufung", "Segunda instancia."),
+      cz("Gegen das Urteil legte der Anwalt ___ ein.", "Contra la sentencia el abogado presentó una apelación.", ["Berufung", "Klage", "Zeugenaussage", "Freispruch"], "Berufung", "Segunda instancia."),
       cz("Die wichtige ___ half dem Gericht bei der Entscheidung.", "El importante testimonio ayudó al tribunal en la decisión.", ["Zeugenaussage", "Berufung", "Klage", "Beweislast"], "Zeugenaussage", "Declaración de un testigo."),
       cz("Wer gegen das Gesetz ___, muss mit einer Strafe rechnen.", "Quien infringe la ley debe contar con una pena.", ["verstößt", "erhebt", "fordert", "legt"], "verstößt", "Verbo: infringir."),
       { kind: "build", es: "Quiere presentar una demanda contra la empresa", answer: "Er will gegen die Firma Klage erheben", extra: ["Berufung", "wollen", "Zeuge"] },
@@ -133,7 +133,7 @@ const U = [
       v("der Fachjargon", "la jerga técnica", "🧑‍🔬", "Der Fachjargon der Ärzte ist für Laien schwer.", "La jerga técnica de los médicos es difícil para los legos."),
     ], [
       cz("Der ___ verändert Wörter und Grammatik über Jahrzehnte.", "El cambio lingüístico modifica palabras y gramática a lo largo de décadas.", ["Sprachwandel", "Fachjargon", "Lehnwort", "Mundart"], "Sprachwandel", "Evolución."),
-      cz("Im Dorf spricht man noch die alte ___.", "En el pueblo se habla todavía el antiguo habla regional.", ["Mundart", "Sprachpolitik", "Fachjargon", "Sprachwandel"], "Mundart", "Dialecto."),
+      cz("Im Dorf spricht man noch die alte ___.", "En el pueblo se habla todavía el habla regional antigua.", ["Mundart", "Sprachpolitik", "Fachjargon", "Sprachwandel"], "Mundart", "Dialecto."),
       cz("Wörter wie „Computer“ sind ___ aus dem Englischen.", "Palabras como «Computer» son préstamos del inglés.", ["Lehnwörter", "Mundarten", "Sprachwandel", "Fachjargon"], "Lehnwörter", "Palabras prestadas."),
       cz("Die ___ legt fest, welche Sprachen in der Schule gelehrt werden.", "La política lingüística establece qué idiomas se enseñan en la escuela.", ["Sprachpolitik", "Mundart", "Lehnwort", "Fachjargon"], "Sprachpolitik", "Decisiones estatales."),
       { kind: "build", es: "El cambio lingüístico es un proceso natural", answer: "Der Sprachwandel ist ein natürlicher Prozess", extra: ["Mundart", "sind", "künstlich"] },
@@ -217,7 +217,7 @@ const U = [
       v("verarbeiten", "procesar", "🔄", "Er muss das Erlebnis erst verarbeiten.", "Primero tiene que procesar la experiencia."),
     ], [
       cz("___ führt dazu, dass man nie zufrieden ist mit der eigenen Arbeit.", "El perfeccionismo lleva a no estar nunca satisfecho con el propio trabajo.", ["Perfektionismus", "Selbstreflexion", "Resilienz", "Achtsamkeit"], "Perfektionismus", "Querer que todo sea perfecto."),
-      cz("Durch ___ lernt man, aus Fehlern zu lernen.", "Mediante la autorreflexión uno aprende a aprender de los errores.", ["Selbstreflexion", "Perfektionismus", "Resilienz", "Stressor"], "Selbstreflexion", "Mirarse a uno mismo."),
+      cz("Durch ___ kann man aus Fehlern lernen.", "Mediante la autorreflexión uno puede aprender de los errores.", ["Selbstreflexion", "Perfektionismus", "Resilienz", "Stressor"], "Selbstreflexion", "Mirarse a uno mismo."),
       cz("Wer sich nicht ___ kann, wird von anderen schnell überfordert.", "Quien no puede poner límites es rápidamente sobrepasado por otros.", ["abgrenzen", "wachsen", "springen", "verarbeiten"], "abgrenzen", "Decir basta."),
       cz("Nach dem Unfall musste sie das Erlebnis lange ___.", "Después del accidente tuvo que procesar durante mucho tiempo la experiencia.", ["verarbeiten", "abgrenzen", "wachsen", "springen"], "verarbeiten", "Elaborar internamente."),
       { kind: "build", es: "Hay que poder poner límites", answer: "Man muss sich abgrenzen können", extra: ["Perfektionismus", "kann", "wachsen"] },
@@ -267,7 +267,7 @@ const R: Record<string, Lesson> = {
      { type: "tf", q: "Las nuevas creaciones de palabras muestran que la lengua está viva.", answer: true, why: "«wie lebendig»" }]),
   "psychologie-c1": reading("Stark durch Krisen", "Leer un texto sobre resiliencia.", [], [], "Resilienz im Alltag",
     ["Viele Menschen kennen den Stressor Zeitdruck. Wer ein stabiles Selbstwertgefühl hat und eine gute Bewältigungsstrategie, übersteht solche Phasen besser. Man nennt diese innere Stärke Resilienz. Auch Achtsamkeit kann helfen, weil sie Gedanken aus dem Unterbewusstsein sichtbar macht.", "Ein Hindernis ist oft der Perfektionismus. Er verlangt mehr, als man leisten kann. Mit Selbstreflexion lernt man, sich abzugrenzen und manchmal über den eigenen Schatten zu springen. Wer Erlebnisse verarbeitet, kann an Krisen wachsen."],
-    ["Muchas personas conocen el factor de estrés presión del tiempo. Quien tiene una autoestima estable y una buena estrategia de afrontamiento supera mejor esas fases. Esa fuerza interior se llama resiliencia. También la atención plena puede ayudar, porque hace visibles pensamientos del subconsciente.", "Un obstáculo es a menudo el perfeccionismo. Exige más de lo que uno puede rendir. Con autorreflexión se aprende a poner límites y a veces a superar los propios límites. Quien procesa sus experiencias puede crecer con las crisis."],
+    ["Muchas personas conocen la presión del tiempo como factor de estrés. Quien tiene una autoestima estable y una buena estrategia de afrontamiento supera mejor esas fases. Esa fuerza interior se llama resiliencia. También la atención plena puede ayudar, porque hace visibles pensamientos del subconsciente.", "Un obstáculo es a menudo el perfeccionismo. Exige más de lo que uno puede rendir. Con autorreflexión se aprende a poner límites y a veces a superar los propios límites. Quien procesa sus experiencias puede crecer con las crisis."],
     [{ type: "choice", q: "¿Qué se llama resiliencia?", options: ["La fuerza interior para superar fases duras", "Un deporte", "Un medicamento", "Un trabajo"], answer: "La fuerza interior para superar fases duras", why: "«innere Stärke Resilienz»" },
      { type: "choice", q: "¿Qué obstáculo se menciona?", options: ["El perfeccionismo", "El dinero", "El clima", "El tráfico"], answer: "El perfeccionismo", why: "«Hindernis … Perfektionismus»" },
      { type: "choice", q: "¿Qué hace visible la atención plena?", options: ["Pensamientos del subconsciente", "Deudas", "Ruidos", "Colores"], answer: "Pensamientos del subconsciente", why: "«Gedanken aus dem Unterbewusstsein»" },
@@ -317,7 +317,7 @@ const P: Record<string, Lesson> = {
   ]),
   "sprache-c1": practice("lengua y sociedad", "Repasar el vocabulario de lengua con frases nuevas.", [
     pcz("Der ___ verändert die Sprache langsam, aber stetig.", "El cambio lingüístico modifica la lengua lento pero constante.", ["Sprachwandel", "Fachjargon", "Lehnwort", "Mundart"], "Sprachwandel", "Evolución."),
-    pcz("Viele ___ stammen aus dem Englischen.", "Muchos anglicismos provienen del inglés.", ["Anglizismen", "Mundarten", "Strophen", "Gattungen"], "Anglizismen", "Palabras inglesas."),
+    pcz("___ sind Wörter aus dem Englischen.", "Los anglicismos son palabras del inglés.", ["Anglizismen", "Mundarten", "Strophen", "Gattungen"], "Anglizismen", "Palabras inglesas."),
     pcz("Manche Sprachen drohen ___.", "Algunas lenguas están en riesgo de extinguirse.", ["auszusterben", "aufzuwachen", "einzukaufen", "abzusagen"], "auszusterben", "Desaparecer."),
     qz("¿Qué significa «zweisprachig»?", ["bilingüe", "mudo", "plurilingüe", "extranjero"], "bilingüe", "Dos idiomas."),
     { kind: "build", es: "La política lingüística decide sobre materias escolares", answer: "Die Sprachpolitik entscheidet über Schulfächer", extra: ["Mundart", "entscheiden", "Ämter"] },
@@ -336,7 +336,7 @@ const P: Record<string, Lesson> = {
   ]),
   "psychologie-c1": practice("psicología", "Repasar el vocabulario de psicología con frases nuevas.", [
     pcz("Mit ___ übersteht man auch schwere Zeiten besser.", "Con resiliencia se superan mejor incluso tiempos duros.", ["Resilienz", "Stressor", "Perfektionismus", "Unterbewusstsein"], "Resilienz", "Fuerza interior."),
-    pcz("Ein hoher ___ lässt kaum Fehler zu.", "Un alto perfeccionismo apenas permite errores.", ["Perfektionismus", "Selbstwertgefühl", "Resilienz", "Stressor"], "Perfektionismus", "Querer perfección."),
+    pcz("Ein starker ___ lässt kaum Fehler zu.", "Un perfeccionismo muy marcado casi no admite errores.", ["Perfektionismus", "Selbstwertgefühl", "Resilienz", "Stressor"], "Perfektionismus", "Querer perfección."),
     pcz("Wer Stress nicht ___ kann, wird auf Dauer krank.", "Quien no puede procesar el estrés se enferma a la larga.", ["verarbeiten", "wachsen", "springen", "abgrenzen"], "verarbeiten", "Elaborar."),
     qz("¿Qué significa «sich abgrenzen»?", ["poner límites", "crecer", "dormir", "viajar"], "poner límites", "Decir que no."),
     { kind: "build", es: "Muchas personas pueden crecer con las crisis", answer: "Viele Menschen können an Krisen wachsen", extra: ["Stressor", "kann", "springen"] },

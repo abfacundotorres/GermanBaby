@@ -52,8 +52,8 @@ export const READINGS_B1W: Record<string, Lesson> = {
     "Leer sobre una verdad incómoda, un encuentro y cómo se asesora.",
     [], [],
     "Una verdad difícil",
-    ["Letzte Woche bin ich zufällig einem alten Freund begegnet. Wir haben uns begrüßt und sind zusammen ausgegangen. Er hat mir gestanden, dass er lange gelogen hatte: Die Wahrheit war, dass er seinen Job schon aufgegeben hatte. Es war kein Zufall, dass er so nervös wirkte. Ich habe ihn beraten und ihm geraten, den Verlauf der Dinge nicht zu übertreiben. Wir haben beschlossen, gemeinsam einen neuen Plan zu erstellen. Seine Rolle im Projekt ist jetzt klein, aber er hat die Vorbereitung für etwas Neues begonnen. Er fördert dabei seine eigenen Stärken."],
-    ["La semana pasada me encontré por casualidad con un viejo amigo. Nos saludamos y salimos juntos. Me confesó que durante mucho tiempo había mentido: la verdad era que ya había dejado su trabajo. No fue casualidad que pareciera tan nervioso. Lo aconsejé y le sugerí no exagerar el curso de las cosas. Resolvimos elaborar juntos un plan nuevo. Su papel en el proyecto es ahora chico, pero empezó la preparación de algo nuevo. En eso potencia sus propias fortalezas."],
+    ["Letzte Woche bin ich zufällig einem alten Freund begegnet. Wir haben uns begrüßt und sind zusammen ausgegangen. Er hat mir gestanden, dass er lange gelogen hatte: Die Wahrheit war, dass er seinen Job schon aufgegeben hatte. Es war kein Zufall, dass er so nervös wirkte. Ich habe ihn beraten und ihm geraten, nichts zu übertreiben. Wir haben beschlossen, gemeinsam einen neuen Plan zu erstellen. Seine Rolle im Projekt ist jetzt klein, aber er hat die Vorbereitung für etwas Neues begonnen. Er fördert dabei seine eigenen Stärken."],
+    ["La semana pasada me encontré por casualidad con un viejo amigo. Nos saludamos y salimos juntos. Me confesó que durante mucho tiempo había mentido: la verdad era que ya había dejado su trabajo. No fue casualidad que pareciera tan nervioso. Lo aconsejé y le sugerí no exagerar nada. Resolvimos elaborar juntos un plan nuevo. Su papel en el proyecto es ahora chico, pero empezó la preparación de algo nuevo. En eso potencia sus propias fortalezas."],
     [
       { type: "choice", q: "¿Cómo se encontró con su amigo?", options: ["Por casualidad", "Lo había planeado", "Por una invitación", "Por trabajo"], answer: "Por casualidad", why: "«zufällig»" },
       { type: "choice", q: "¿Cuál era la verdad?", options: ["Que ya había dejado su trabajo", "Que se mudaba", "Que estaba enfermo", "Que estaba de viaje"], answer: "Que ya había dejado su trabajo", why: "«seinen Job schon aufgegeben»" },
@@ -84,8 +84,8 @@ export const READINGS_B1W: Record<string, Lesson> = {
     "Leer sobre una decisión con urgencia, plazo y opinión.",
     [], [],
     "Una decisión importante",
-    ["Gestern musste ich eine dringende Entscheidung treffen. Die aktuelle Lage war eindeutig: Das Geld war nicht ausreichend, und ich war davon abhängig, ob die Bank zusagt. Gewöhnlich prüfe ich jede einzelne Zahl sorgfältig, aber diesmal war ich nicht bereit, lange zu warten. Kurzfristig hilft ein Kredit, langfristig kostet er mehr. Ich habe mit meinen Freunden gemeinsam gesprochen, und alle waren kritisch. Unsere Lösung ist verständlich und gerecht: Wir teilen die Kosten. Das Ergebnis ist nicht endgültig, aber ich bin zufrieden. Die Teilnahme der Freunde war freiwillig, und das war wesentlich."],
-    ["Ayer tuve que tomar una decisión urgente. La situación actual era inequívoca: el dinero no alcanzaba y yo dependía de que el banco aceptara. Normalmente reviso cada número con cuidado, pero esta vez no estaba dispuesto a esperar mucho. A corto plazo ayuda un crédito, a largo plazo cuesta más. Hablé con mis amigos en conjunto y todos fueron críticos. Nuestra solución es comprensible y justa: repartimos los costos. El resultado no es definitivo, pero estoy conforme. La participación de los amigos fue voluntaria y eso fue esencial."],
+    ["Gestern musste ich eine dringende Entscheidung treffen. Die aktuelle Lage war eindeutig: Das Geld war nicht ausreichend, und ich war davon abhängig, ob die Bank zusagt. Gewöhnlich prüfe ich jede einzelne Zahl sorgfältig, aber diesmal war ich nicht bereit, lange zu warten. Kurzfristig hilft ein Kredit, langfristig kostet er mehr. Ich habe mit meinen Freunden gesprochen, und alle waren kritisch. Unsere gemeinsame Lösung ist verständlich und gerecht: Wir teilen die Kosten. Das Ergebnis ist nicht endgültig, aber ich bin zufrieden. Die Teilnahme der Freunde war freiwillig, und das war wesentlich."],
+    ["Ayer tuve que tomar una decisión urgente. La situación actual era inequívoca: el dinero no alcanzaba y yo dependía de que el banco aceptara. Normalmente reviso cada número con cuidado, pero esta vez no estaba dispuesto a esperar mucho. A corto plazo ayuda un crédito, a largo plazo cuesta más. Hablé con mis amigos y todos fueron críticos. Nuestra solución conjunta es comprensible y justa: repartimos los costos. El resultado no es definitivo, pero estoy conforme. La participación de los amigos fue voluntaria y eso fue esencial."],
     [
       { type: "choice", q: "¿Cómo era la situación?", options: ["Inequívoca", "Dudosa", "Tranquila", "Normal"], answer: "Inequívoca", why: "«eindeutig»" },
       { type: "choice", q: "¿De qué dependía?", options: ["De que el banco aceptara", "De la familia", "Del trabajo", "De un amigo"], answer: "De que el banco aceptara", why: "«ob die Bank zusagt»" },
@@ -100,8 +100,8 @@ export const READINGS_B1W: Record<string, Lesson> = {
     "Leer sobre costumbres, reglas y personas distintas en un viaje.",
     [], [],
     "Un viaje y sus costumbres",
-    ["Auf meiner Reise habe ich zahlreiche Menschen getroffen. Manche waren verschlossen, andere sehr offen. Das Hotel war modern und für Familien geeignet, die Gesamtkosten waren mäßig. Der Pool war riesig, aber die Regeln waren streng, und rauchen war nicht erlaubt. Ein ausländischer Gast, mit dem ich zufällig befreundet wurde, erzählte mir von seinen Gewohnheiten: In seinem Land ist es üblich, heimlich zu feiern. Ich fand das ungewöhnlich, aber wir waren beide beschäftigt und unterschiedlich. Zusätzlich lernte ich: Männer und Frauen sind hier gleichberechtigt. Unbedingt kommen wir wieder, rechtzeitig im Sommer."],
-    ["En mi viaje conocí a numerosas personas. Algunas eran reservadas, otras muy abiertas. El hotel era moderno y adecuado para familias, los costos totales eran moderados. La pileta era enorme, pero las reglas eran estrictas y no se permitía fumar. Un huésped extranjero, con quien me hice amigo por casualidad, me contó sobre sus costumbres: en su país es habitual festejar a escondidas. Lo encontré inusual, pero los dos estábamos ocupados y éramos distintos. Además aprendí: acá mujeres y hombres tienen los mismos derechos. Sin falta volvemos, a tiempo en verano."],
+    ["Auf meiner Reise habe ich zahlreiche Menschen getroffen. Manche waren verschlossen, andere sehr offen. Das Hotel war modern und für Familien geeignet, die Gesamtkosten waren mäßig. Der Pool war riesig, aber die Regeln waren streng, und Rauchen war nicht erlaubt. Ein ausländischer Gast, mit dem ich jetzt befreundet bin, erzählte mir von seinen Gewohnheiten: In seinem Land ist es üblich, heimlich zu feiern. Ich fand das ungewöhnlich, aber wir Menschen sind eben unterschiedlich. Zusätzlich lernte ich: Männer und Frauen sind hier gleichberechtigt. Wir wollen unbedingt wiederkommen und dann rechtzeitig buchen."],
+    ["En mi viaje conocí a numerosas personas. Algunas eran reservadas, otras muy abiertas. El hotel era moderno y adecuado para familias, los costos totales eran moderados. La pileta era enorme, pero las reglas eran estrictas y no se permitía fumar. Un huésped extranjero, del que ahora soy amigo, me contó sobre sus costumbres: en su país es habitual festejar a escondidas. Lo encontré inusual, pero la gente es así de distinta. Además aprendí: acá mujeres y hombres tienen los mismos derechos. Queremos volver sin falta y entonces reservar con tiempo."],
     [
       { type: "choice", q: "¿Cómo era el hotel?", options: ["Moderno y adecuado para familias", "Viejo", "Caro", "Chico"], answer: "Moderno y adecuado para familias", why: "«modern und für Familien geeignet»" },
       { type: "choice", q: "¿Cómo eran las reglas?", options: ["Estrictas", "Flexibles", "Raras", "Simples"], answer: "Estrictas", why: "«streng»" },
@@ -178,7 +178,7 @@ export const PRACTICE_B1W: Record<string, Lesson> = {
     "gestión y procesos",
     "Repasar elaboración, control y relaciones de causa y efecto con frases nuevas y una escucha más.",
     [
-      cz("Die Lehrerin ___ die Prüfungen sehr genau.", "La docente revisa los exámenes con mucha precisión.", ["prüft", "schweigt", "trennt", "tauscht"], "prüft", "«prüfen» con «die Lehrerin»: prüft."),
+      cz("Die Lehrerin ___ die Arbeiten sehr genau.", "La docente revisa los trabajos con mucha precisión.", ["prüft", "schweigt", "trennt", "tauscht"], "prüft", "«prüfen» con «die Lehrerin»: prüft."),
       cz("Bitte ___ Sie die Anweisung noch einmal langsam.", "Por favor repita la indicación otra vez, despacio.", ["wiederholen", "verlängern", "übertreiben", "verfolgen"], "wiederholen", "«wiederholen» = repetir."),
       cz("Das Medikament ___ nach etwa zehn Minuten.", "El medicamento hace efecto después de unos diez minutos.", ["wirkt", "entsteht", "befindet", "eignet"], "wirkt", "«wirken» con «das Medikament»: wirkt."),
       qz("¿Qué palabra significa «asegurar / proteger»?", ["sichern", "trennen", "tauschen", "schätzen"], "sichern", "«sichern» = asegurar."),
@@ -209,7 +209,7 @@ export const PRACTICE_B1W: Record<string, Lesson> = {
     "Repasar adjetivos de urgencia, plazo y opinión con frases nuevas y una escucha más.",
     [
       cz("Das ist ein ___ Problem: Wir müssen sofort handeln.", "Es un problema urgente: tenemos que actuar enseguida.", ["dringendes", "freiwilliges", "beliebtes", "gesamtes"], "dringendes", "«dringend» + «Problem» (neutro): dringendes."),
-      cz("Das Programm ist ___ und für alle gut zu verstehen.", "El programa es comprensible y fácil de entender para todos.", ["verständlich", "endgültig", "eigen", "einzeln"], "verständlich", "«verständlich» = comprensible."),
+      cz("Der Text ist ___: Alle haben ihn sofort verstanden.", "El texto es comprensible: todos lo entendieron enseguida.", ["verständlich", "endgültig", "eigen", "einzeln"], "verständlich", "«verständlich» = comprensible."),
       cz("Langfristig lohnt sich die Investition, ___ nicht.", "A largo plazo vale la pena la inversión, a corto plazo no.", ["kurzfristig", "gemeinsam", "sorgfältig", "spürbar"], "kurzfristig", "«kurzfristig» = a corto plazo."),
       qz("¿Qué palabra significa «voluntario»?", ["freiwillig", "gerecht", "eindeutig", "ausreichend"], "freiwillig", "«freiwillig» = voluntario."),
       { kind: "build", es: "Esa no es una solución definitiva", answer: "Das ist keine endgültige Lösung", extra: ["endgültiger", "einzelne"] },
@@ -240,7 +240,7 @@ export const PRACTICE_B1W: Record<string, Lesson> = {
     [
       cz("Zur Party kamen ___ Gäste, fast hundert.", "A la fiesta vinieron numerosos invitados, casi cien.", ["zahlreiche", "mäßige", "arbeitslose", "reife"], "zahlreiche", "«zahlreich» = numeroso; con «Gäste»: zahlreiche."),
       cz("In meiner Familie ist es ___, am Sonntag zusammen zu essen.", "En mi familia es habitual comer juntos el domingo.", ["üblich", "heimlich", "riesig", "modern"], "üblich", "«üblich» = habitual."),
-      cz("Das Fest war nicht geplant, wir haben uns ___ getroffen.", "La fiesta no estaba planeada, nos encontramos por casualidad.", ["zufällig", "gleichberechtigt", "rechtzeitig", "unbedingt"], "zufällig", "«zufällig» = por casualidad."),
+      cz("Das war nicht geplant, wir haben uns ___ getroffen.", "No estaba planeado, nos encontramos por casualidad.", ["zufällig", "gleichberechtigt", "rechtzeitig", "unbedingt"], "zufällig", "«zufällig» = por casualidad."),
       qz("¿Qué palabra significa «estricto»?", ["streng", "übrig", "gesamt", "geeignet"], "streng", "«streng» = estricto."),
       { kind: "build", es: "Es bastante reservado", answer: "Er ist ziemlich verschlossen", extra: ["verschlossene", "sehr"] },
       { kind: "write", es: "Ella es muy ordenada y puntual.", references: ["Sie ist sehr ordentlich und pünktlich"] },
@@ -430,8 +430,8 @@ export const THEMATIC_B1W: Record<string, Lesson> = {
         ],
     [
       cz("Nach der Krankheit war sie ganz ___ und müde.", "Después de la enfermedad estaba totalmente pálida y cansada.", ["blass", "kräftig", "spitz", "dicht"], "blass", "«blass» = pálido."),
-      cz("Im Nebel ist die Sicht ___: Fahren Sie langsam.", "En la niebla la visibilidad es mala: maneje despacio.", ["dicht", "blass", "blind", "mager"], "dicht", "«dicht» = denso (niebla)."),
-      cz("Der Hund hat ___ Zähne und beißt nicht.", "El perro tiene dientes puntiagudos y no muerde.", ["spitze", "dichte", "magere", "blinde"], "spitze", "«spitz» = puntiagudo; con «Zähne» (plural): spitze."),
+      cz("Der Nebel ist sehr ___: Fahren Sie langsam.", "La niebla es muy densa: maneje despacio.", ["dicht", "blass", "blind", "mager"], "dicht", "«dicht» = denso (niebla)."),
+      cz("Der Hund hat ___ Zähne, aber er beißt nicht.", "El perro tiene dientes puntiagudos, pero no muerde.", ["spitze", "dichte", "magere", "blinde"], "spitze", "«spitz» = puntiagudo; con «Zähne» (plural): spitze."),
       { kind: "write", es: "Te doy un consejo.", references: ["Ich gebe dir einen Tipp"] },
       { kind: "write", es: "Da un paso adelante.", references: ["Er macht einen Schritt nach vorne", "Sie macht einen Schritt nach vorne", "Er macht einen Schritt vorwärts"] },
     ],
