@@ -1,111 +1,135 @@
-// Donki, el burrito alemán de DankeDonkey: sombrero tirolés con pluma y bufanda negro-rojo-dorado.
+import { useId } from "react";
+
+// Donki, el burrito alemán de DankeDonkey, en el estilo del logo: de perfil, trazo azul marino y la bandera en una oreja.
 // Cambia de cara y de orejas según el estado, parpadea y mueve las orejas.
+// Las coordenadas son las del logo (public/icons/burro-512.png).
 
 export type Mood = "happy" | "cheer" | "sad" | "think" | "sleepy";
 
-const FUR = "#a8b1c7";
-const FUR_DARK = "#69718f";
-const MUZZLE = "#f7eedd";
-const INNER = "#f2a6b4";
-const INK = "#2b1d1d";
+const INK = "#1b2c4f";
+const line = { fill: "none", stroke: INK, strokeWidth: 12, strokeLinecap: "round", strokeLinejoin: "round" } as const;
+const shape = { ...line, fill: "#fff" } as const;
+/** Borde blanco por fuera del trazo: despega al burro del fondo en modo oscuro. */
+const halo = { ...line, stroke: "#fff", strokeWidth: 26 } as const;
 
 // Rotación de cada oreja según el ánimo (izquierda, derecha), en grados.
 const EARS: Record<Mood, [number, number]> = {
-  happy: [-14, 14],
-  cheer: [-4, 4],
-  sad: [-68, 68],
-  think: [-14, 46],
-  sleepy: [-40, 40],
+  happy: [0, 0],
+  cheer: [8, -8],
+  sad: [-58, 58],
+  think: [0, 30],
+  sleepy: [-32, 34],
 };
 
-function Ear({ side, rot, wiggle }: { side: "l" | "r"; rot: number; wiggle: boolean }) {
-  const x = side === "l" ? 30 : 70;
+const EAR_L = "M196 212 C150 185 130 130 145 66 C185 90 216 130 218 172";
+const EAR_R = "M279 216 C276 140 322 84 372 66 C392 140 376 210 309 242";
+const EAR_R_FLAG = "M306 238 C300 170 326 100 372 66 C392 140 376 210 309 242 Z";
+const HEAD = "M197 211 C165 226 149 246 152 274 C154 300 136 312 130 332 L222 408 C270 402 320 380 330 300 L335 235 L290 190 L240 180 Z";
+const NECK = "M243 408 C246 436 240 456 234 476 C310 474 380 436 410 350 L335 232 L270 300 Z";
+const MANE = "M344 214 C366 224 380 240 386 262 L364 254 C386 270 400 290 405 318 L384 308 C398 324 406 336 410 350 L387 392 L335 235 Z";
+const MUZZLE = "M130 332 C162 320 194 330 201 358 C218 362 228 376 226 392 C224 404 214 408 208 414 C188 448 140 452 124 416 C98 396 98 346 130 332 Z";
+
+function Ear({ side, rot, wiggle, children }: { side: "l" | "r"; rot: number; wiggle: boolean; children: React.ReactNode }) {
+  const [x, y] = side === "l" ? [206, 200] : [298, 226];
   return (
-    <g transform={`rotate(${rot} ${x} 40)`}>
-      <g className={wiggle ? `ear-wiggle ear-${side}` : undefined} style={{ transformOrigin: `${x}px 40px` }}>
-        <ellipse cx={x} cy="22" rx="8.5" ry="20" fill={FUR} stroke={FUR_DARK} strokeWidth="3" />
-        <ellipse cx={x} cy="24" rx="4" ry="12.5" fill={INNER} />
-      </g>
+    <g transform={`rotate(${rot} ${x} ${y})`}>
+      <g className={wiggle ? `ear-wiggle ear-${side}` : undefined} style={{ transformOrigin: `${x}px ${y}px` }}>{children}</g>
     </g>
   );
 }
 
-export default function Mascot({ mood = "happy", size = 96, animate = true }: { mood?: Mood; size?: number; animate?: boolean }) {
+function Mouth({ mood }: { mood: Mood }) {
+  if (mood === "cheer")
+    return (
+      <>
+        <path d="M126 402 C156 412 186 404 204 382 C210 424 188 446 160 444 C140 442 128 426 126 402 Z" {...line} fill="#c8102e" />
+        <path d="M192 378 L212 388" {...line} />
+      </>
+    );
+  if (mood === "sad") return <path d="M140 426 C152 404 180 400 200 414" {...line} />;
+  if (mood === "think") return <path d="M150 416 L196 406" {...line} />;
+  if (mood === "sleepy") return <ellipse cx="172" cy="412" rx="13" ry="10" fill={INK} />;
+  return <><path d="M124 416 C158 424 188 414 202 390" {...line} /><path d="M190 386 L208 394" {...line} /></>;
+}
+
+function Eye({ mood }: { mood: Mood }) {
+  if (mood === "cheer") return <path d="M222 302 Q243 268 266 298" {...line} />;
+  if (mood === "sleepy") return <path d="M222 292 Q244 312 266 290" {...line} />;
+  const [dx, dy] = mood === "think" ? [-3, -7] : mood === "sad" ? [-3, 5] : [0, 0];
+  return (
+    <>
+      <circle cx={244 + dx} cy={294 + dy} r="17" fill={INK} />
+      <circle cx={250 + dx} cy={287 + dy} r="5.5" fill="#fff" />
+    </>
+  );
+}
+
+const BROW: Partial<Record<Mood, string>> = {
+  happy: "M232 262 Q252 252 270 266",
+  cheer: "M228 250 Q248 236 270 250",
+  sad: "M222 268 Q240 250 262 250",
+  think: "M224 250 Q246 230 272 246",
+};
+
+export default function Mascot({ mood = "happy", size = 96, animate = true, flip = false }: { mood?: Mood; size?: number; animate?: boolean; flip?: boolean }) {
+  const clip = `oreja${useId().replace(/\W/g, "")}`;
   const cls = animate ? { happy: "m-bob", cheer: "m-jump", sad: "m-shake", think: "m-bob", sleepy: "m-bob" }[mood] : "";
-  const [er, el] = [EARS[mood][1], EARS[mood][0]];
+  const [el, er] = EARS[mood];
+  const wiggle = animate && mood !== "sad";
   const blink = animate && (mood === "happy" || mood === "think");
   return (
-    <svg className={`mascot-svg ${cls}`} width={size} height={size} viewBox="0 0 100 100" role="img" aria-label={`Donki, el burrito (${mood})`}>
-      {/* orejas (detrás de la cabeza) */}
-      <Ear side="l" rot={el} wiggle={animate && mood !== "sad"} />
-      <Ear side="r" rot={er} wiggle={animate && mood !== "sad"} />
+    <svg className={`mascot-svg ${cls}`} width={size} height={size} viewBox="38 42 442 442" role="img" aria-label={`Donki, el burrito (${mood})`}>
+      {/* flip: mira a la derecha, hacia el globo o el texto que acompaña */}
+      <g transform={flip ? "translate(518 0) scale(-1 1)" : undefined}>
+      <clipPath id={clip}><path d={EAR_R_FLAG} /></clipPath>
+      {[HEAD, NECK, MANE, MUZZLE].map((d) => <path key={d} d={d} {...halo} />)}
+
+      <Ear side="l" rot={el} wiggle={wiggle}>
+        <path d={EAR_L} {...halo} />
+        <path d={EAR_L} {...shape} />
+        <path d="M158 112 C182 128 192 152 186 178" {...line} />
+      </Ear>
+
+      {/* cuello y crin */}
+      <path d={MANE} {...shape} />
+      <path d={NECK} fill="#fff" />
+      <path d="M243 408 C246 436 240 456 234 476 C310 474 380 436 410 350" {...line} />
+      <path d="M335 235 L387 392" {...line} />
 
       {/* cabeza */}
-      <ellipse cx="50" cy="55" rx="31" ry="28" fill={FUR} stroke={FUR_DARK} strokeWidth="3.5" />
+      <path d={HEAD} fill="#fff" />
+      <path d="M197 211 C165 226 149 246 152 274 C154 300 136 312 130 332" {...line} />
+      <path d="M222 408 C270 402 324 380 320 316" {...line} />
 
-      {/* mejillas */}
-      <circle cx="27" cy="63" r="5" fill="#ef7b8e" opacity="0.45" />
-      <circle cx="73" cy="63" r="5" fill="#ef7b8e" opacity="0.45" />
+      {/* oreja de la bandera */}
+      <Ear side="r" rot={er} wiggle={wiggle}>
+        <path d={EAR_R} {...halo} />
+        <path d={EAR_R} fill="#fff" />
+        <g clipPath={`url(#${clip})`}>
+          <rect x="280" y="50" width="120" height="210" fill="#ffcc00" />
+          <path d="M280 50 H400 V166 L280 206 Z" fill="#ee1c25" />
+          <path d="M280 50 H400 V118 L280 158 Z" fill={INK} />
+        </g>
+        <path d="M306 222 C304 166 328 100 372 66" {...line} />
+        <path d={EAR_R} {...line} />
+      </Ear>
+
+      {/* flequillo */}
+      <path d="M278 170 C264 156 246 150 226 152 L238 170 L180 180 L218 196 L211 233 C228 206 252 197 278 197 Z" fill="#fff" />
+      <path d="M278 170 C264 156 246 150 226 152 L238 170 L180 180 L218 196 L211 233 C228 206 252 197 278 197" {...line} />
 
       {/* hocico */}
-      <ellipse cx="50" cy="69" rx="17.5" ry="13.5" fill={MUZZLE} stroke={FUR_DARK} strokeWidth="2" opacity="0.98" />
-      <ellipse cx="43.5" cy="66" rx="2.3" ry="3.1" fill="#c9788a" />
-      <ellipse cx="56.5" cy="66" rx="2.3" ry="3.1" fill="#c9788a" />
-      {mood === "cheer" ? (
-        <>
-          <path d="M41.5 73.5 Q50 90 58.5 73.5 Z" fill="#7a1f2b" stroke={INK} strokeWidth="2.6" strokeLinejoin="round" />
-          <ellipse cx="50" cy="82" rx="4.5" ry="2.8" fill="#f08c9c" />
-        </>
-      ) : mood === "sad" ? (
-        <path d="M42.5 79 Q50 72 57.5 79" stroke={INK} strokeWidth="3" strokeLinecap="round" fill="none" />
-      ) : mood === "think" ? (
-        <path d="M44 77 H56" stroke={INK} strokeWidth="3" strokeLinecap="round" />
-      ) : mood === "sleepy" ? (
-        <ellipse cx="50" cy="77" rx="3.5" ry="2.6" fill="#7a1f2b" />
-      ) : (
-        <path d="M42.5 74.5 Q50 82 57.5 74.5" stroke={INK} strokeWidth="3" strokeLinecap="round" fill="none" />
-      )}
+      <path d={MUZZLE} {...shape} />
+      <path d="M114 366 Q122 372 121 386" {...line} />
+      <ellipse cx="163" cy="373" rx="13" ry="10" transform="rotate(-25 163 373)" fill={INK} />
+      <Mouth mood={mood} />
 
-      {/* ojos */}
-      <g className={blink ? "eyes-blink" : undefined} style={{ transformOrigin: "50px 51px" }}>
-        {mood === "cheer" ? (
-          <>
-            <path d="M30 52 Q37.5 42 45 52" stroke={INK} strokeWidth="3.6" strokeLinecap="round" fill="none" />
-            <path d="M55 52 Q62.5 42 70 52" stroke={INK} strokeWidth="3.6" strokeLinecap="round" fill="none" />
-          </>
-        ) : mood === "sleepy" ? (
-          <>
-            <path d="M31 52 H44" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
-            <path d="M56 52 H69" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
-          </>
-        ) : (
-          <>
-            <ellipse cx="38" cy="51" rx="6.4" ry="7.4" fill="#fff" stroke={FUR_DARK} strokeWidth="1.2" />
-            <ellipse cx="62" cy="51" rx="6.4" ry="7.4" fill="#fff" stroke={FUR_DARK} strokeWidth="1.2" />
-            <circle cx={mood === "think" ? 40 : 38} cy={mood === "sad" ? 54 : mood === "think" ? 47.5 : 52} r="3.8" fill={INK} />
-            <circle cx={mood === "think" ? 64 : 62} cy={mood === "sad" ? 54 : mood === "think" ? 47.5 : 52} r="3.8" fill={INK} />
-            <circle cx={mood === "think" ? 41.3 : 39.3} cy={mood === "sad" ? 52.5 : mood === "think" ? 46 : 50.4} r="1.2" fill="#fff" />
-            <circle cx={mood === "think" ? 65.3 : 63.3} cy={mood === "sad" ? 52.5 : mood === "think" ? 46 : 50.4} r="1.2" fill="#fff" />
-          </>
-        )}
+      {/* ojo */}
+      <g className={blink ? "eyes-blink" : undefined} style={{ transformOrigin: "244px 294px" }}><Eye mood={mood} /></g>
+      {BROW[mood] && <path d={BROW[mood]} {...line} strokeWidth={10} />}
+      {mood === "sad" && <path d="M238 320 q-16 28 0 42 q16 -14 0 -42z" fill="#4aa8e8" />}
+      {mood === "sleepy" && <text x="70" y="250" fontSize="72" fontWeight="900" fill="#8b93a8">z</text>}
       </g>
-      {mood === "sad" && <path d="M30 44 L44 40 M70 44 L56 40" stroke={INK} strokeWidth="3" strokeLinecap="round" />}
-      {mood === "think" && <path d="M55 40 L69 37" stroke={INK} strokeWidth="3" strokeLinecap="round" />}
-      {mood === "sad" && <path d="M28.5 57 q-3.4 7 0 10.5 q3.4 -3.5 0 -10.5z" fill="#6cc4ff" />}
-      {mood === "sleepy" && <text x="76" y="30" fontSize="15" fontWeight="900" fill="#8b86a0">z</text>}
-
-      {/* sombrero tirolés */}
-      <path d="M26 33 Q50 41 74 33 Q50 24 26 33Z" fill="#35835a" stroke="#256444" strokeWidth="2.5" strokeLinejoin="round" />
-      <path d="M35 32 L38.5 13 Q50 7 61.5 13 L65 32 Q50 37 35 32Z" fill="#3e8e5e" stroke="#256444" strokeWidth="2.5" strokeLinejoin="round" />
-      <path d="M35.6 27.5 Q50 32.5 64.4 27.5 L65 32 Q50 37 35 32Z" fill="#256444" />
-      <rect x="46" y="29" width="8" height="5" rx="1.2" fill="#f2b632" stroke="#b9831a" strokeWidth="1" />
-      <path d="M60 15 Q75 10 73 -1" stroke="#d6453d" strokeWidth="4" fill="none" strokeLinecap="round" />
-      <path d="M60.5 14.5 Q73 10.5 71.5 1" stroke="#f08a80" strokeWidth="1.4" fill="none" strokeLinecap="round" />
-
-      {/* bufanda negro-rojo-dorado */}
-      <path d="M27 80 Q50 98 73 80" stroke="#2b2b33" strokeWidth="6.5" fill="none" strokeLinecap="round" />
-      <path d="M28.5 86 Q50 104 71.5 86" stroke="#d6453d" strokeWidth="6.5" fill="none" strokeLinecap="round" />
-      <path d="M31 92 Q50 109 69 92" stroke="#f2b632" strokeWidth="6.5" fill="none" strokeLinecap="round" />
     </svg>
   );
 }

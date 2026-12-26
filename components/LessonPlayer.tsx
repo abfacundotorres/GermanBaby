@@ -424,7 +424,7 @@ function Session({
         <div className={`feedback ${fbClass}`} role="status" aria-live="polite">
           <div className="feedback-inner">
             <div className="row" style={{ alignItems: "flex-start", gap: 12 }}>
-              <Mascot mood={mood} size={64} />
+              <Mascot mood={mood} size={64} flip />
               <div style={{ flex: 1 }}>
                 <div className="title">{fbTitle}{feedback.combo >= 3 && feedback.status === "ok" ? ` 🔥×${feedback.combo}` : ""}</div>
                 {fbSub && <div className="small muted">{fbSub}</div>}

@@ -64,9 +64,9 @@ localStorage: XP, racha, lecciones, cajas de repaso, logros
 
 Pensada para el celular, con un diseño de juego tipo Duolingo (mecánicas propias, mascota propia). La app se llama **DankeDonkey** (de «danke» y «donkey», burro en inglés).
 
-- **Logo:** burro de perfil en línea azul marino, con la bandera alemana en una oreja. Completo, con el nombre, en la entrada (`public/icons/burro-logo.png`); solo el burro en los íconos, la barra superior y la pestaña (`burro-*.png`, `app/icon.png`, `app/apple-icon.png`). Dentro de la app, Donki es el dibujo animado de `Mascot.tsx`.
+- **Logo:** burro de perfil en línea azul marino, con la bandera alemana en una oreja. Completo, con el nombre, en la entrada (`public/icons/burro-logo.png`); solo el burro en los íconos, la barra superior y la pestaña (`burro-*.png`, `app/icon.png`, `app/apple-icon.png`). Dentro de la app, `Mascot.tsx` es el mismo burro en versión animada.
 - **Camino de lecciones:** nodos en zigzag por unidad, con globo «EMPEZAR» en la lección actual, estrellas en las completadas y candados. Tocar un nodo abre una tarjeta con el objetivo, para no entrar por error.
-- **Mascota Donki**, un burrito alemán dibujado en SVG con sombrero tirolés y bufanda negro-rojo-dorado: cambia de cara y de orejas según el momento (contento, festejando, triste, pensando, dormido), parpadea y mueve las orejas. Acompaña la lección actual en el camino.
+- **Mascota Donki**, un burrito dibujado en SVG con el estilo del logo (de perfil, trazo azul marino, la bandera en una oreja): cambia de cara y de orejas según el momento (contento, festejando, triste, pensando, dormido), parpadea y mueve las orejas. Acompaña la lección actual en el camino.
 - **Corazones:** 5 por lección. Cada error resta uno. Sin corazones se ofrece reintentar la lección: no se pierden XP ni progreso (sin castigo real).
 - **Racha de aciertos:** bonus de XP por combo y cartel de «¡Racha de N!» con sonido que sube de tono.
 - **Sonido y vibración:** efectos sintetizados con Web Audio (sin archivos) y `navigator.vibrate`. Se pueden apagar en Perfil.

@@ -55,7 +55,7 @@ export default function Home() {
   return (
     <main className="container">
       <section className="hero anim-in">
-        <Mascot mood={p.xp === 0 ? "happy" : "cheer"} size={96} />
+        <Mascot mood={p.xp === 0 ? "happy" : "cheer"} size={96} flip />
         <div className="say">
           <div className="say-de">{p.xp === 0 ? "Hallo! Ich bin Donki." : "Willkommen zurück!"}</div>
           <div className="say-es">{p.xp === 0 ? "¡Hola! Soy Donki. ¡Aprendamos alemán juntos!" : "¡Bienvenido de vuelta!"}</div>
@@ -134,7 +134,7 @@ export default function Home() {
                         {isCurrent && selected !== n.key && <div className="start-bubble">EMPEZAR</div>}
                         {isCurrent && (
                           <div className="node-donkey" style={n.dx > 0 ? { right: "calc(100% + 8px)" } : n.dx < 0 ? { left: "calc(100% + 8px)" } : { right: "calc(100% + 8px)" }}>
-                            <Mascot mood="cheer" size={58} />
+                            <Mascot mood="cheer" size={58} flip={n.dx >= 0} />
                           </div>
                         )}
                         <button
