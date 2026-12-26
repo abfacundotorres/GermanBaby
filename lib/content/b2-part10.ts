@@ -53,7 +53,7 @@ export const UNITS_B2_PART10: Unit[] = [
             { who: "f", name: "Sara", de: "Ich muss die Vor- und Nachteile genau abwägen. Ich erwäge sogar, ins Ausland zu gehen.", es: "Tengo que sopesar con exactitud las ventajas y desventajas. Incluso estoy considerando irme al extranjero." },
             { who: "m", name: "Leo", de: "Du solltest bedenken, dass dort alles teurer ist. Die Zahlen darfst du nicht relativieren.", es: "Deberías tener en cuenta que allá todo es más caro. No debés relativizar los números." },
             { who: "f", name: "Sara", de: "Ich überdenke alles noch einmal und hinterfrage auch die Versprechen des Chefs.", es: "Lo reconsidero todo otra vez y también cuestiono las promesas del jefe." },
-            { who: "m", name: "Leo", de: "Gut so. Die Firma gewichtet Erfahrung stark. Du wirst bald ihre Absichten durchschauen.", es: "Muy bien. La empresa pondera mucho la experiencia. Pronto vas a ver a través de sus intenciones." },
+            { who: "m", name: "Leo", de: "Gut so. Die Firma gewichtet Erfahrung stark. Du wirst bald ihre Absichten durchschauen.", es: "Muy bien. La empresa pondera mucho la experiencia. Pronto vas a descubrir sus verdaderas intenciones." },
           ],
           questions: [
             { type: "choice", q: "¿Qué debe hacer Sara?", options: ["Firmar enseguida", "Pedir vacaciones", "Buscar un departamento", "Sopesar ventajas y desventajas"], answer: "Sopesar ventajas y desventajas", why: "«Vor- und Nachteile genau abwägen»" },
@@ -515,7 +515,7 @@ export const UNITS_B2_PART10: Unit[] = [
           title: "Mucho trabajo",
           setting: "Dos colegas hablan de la carga de trabajo",
           lines: [
-            { who: "f", name: "Jule", de: "Die vielen Überstunden belasten das ganze Team. Ein neuer Kollege soll uns entlasten.", es: "Las muchas horas extra cargan a todo el equipo. Un colega nuevo debe aliviarnos." },
+            { who: "f", name: "Jule", de: "Die vielen Überstunden belasten das ganze Team. Ein neuer Kollege soll uns entlasten.", es: "Tantas horas extra sobrecargan a todo el equipo. Un colega nuevo debe aliviarnos." },
             { who: "m", name: "Tim", de: "Der Lärm im Büro beeinträchtigt die Arbeit, und der Umbau erschwert alles zusätzlich.", es: "El ruido en la oficina perjudica el trabajo, y la reforma lo dificulta todo todavía más." },
             { who: "f", name: "Jule", de: "Neue Programme erleichtern vieles. Ich muss meine Angst vor Technik überwinden.", es: "Los programas nuevos facilitan muchas cosas. Tengo que superar mi miedo a la tecnología." },
             { who: "m", name: "Tim", de: "Man kann dem Stress mit Pausen entgegenwirken. Wir sollten die Fristen nicht überschreiten und die Fehler beseitigen.", es: "Se puede contrarrestar el estrés con pausas. No deberíamos pasarnos de los plazos y deberíamos eliminar los errores." },
@@ -560,7 +560,7 @@ export const UNITS_B2_PART10: Unit[] = [
             { who: "f", name: "Lena", de: "Ich wollte dich nie enttäuschen. Aber im Streit wollte keiner von uns nachgeben.", es: "Nunca quise decepcionarte. Pero en la pelea ninguno de nosotros quería ceder." },
             { who: "m", name: "Ben", de: "Ich scheue keine Mühe, um uns zu versöhnen. Dein Schweigen hat mich beunruhigt.", es: "No rehúyo ningún esfuerzo para reconciliarnos. Tu silencio me inquietó." },
             { who: "f", name: "Lena", de: "Meine Wut lässt langsam nach. Ich schwanke noch, ob ich dich anrufen soll.", es: "Mi enojo va disminuyendo de a poco. Todavía dudo si debería llamarte." },
-            { who: "m", name: "Ben", de: "Wir können dem nächsten Streit vorbeugen und uns ausgleichen, was fehlt.", es: "Podemos prevenir la próxima pelea y compensar lo que falta." },
+            { who: "m", name: "Ben", de: "Wir können dem nächsten Streit vorbeugen und ausgleichen, was fehlt.", es: "Podemos prevenir la próxima pelea y compensar lo que falta." },
           ],
           questions: [
             { type: "choice", q: "¿Qué no quería Lena?", options: ["Mudarse", "Decepcionar a Ben", "Viajar", "Llamar a la policía"], answer: "Decepcionar a Ben", why: "«dich nie enttäuschen»" },
@@ -701,7 +701,7 @@ export const UNITS_B2_PART10: Unit[] = [
             { who: "f", name: "Lisa", de: "Eine kleine Spende kann viel bewirken. Der Erfolg ist auf viele Helfer zurückzuführen.", es: "Una pequeña donación puede lograr mucho. El éxito se debe a muchos ayudantes." },
             { who: "m", name: "Paul", de: "Die Aktion soll den Kindern zugutekommen und die Schule ermutigen, mehr zu tun.", es: "La campaña debe beneficiar a los chicos y alentar a la escuela a hacer más." },
             { who: "f", name: "Lisa", de: "Aus dem Projekt resultiert ein neuer Spielplatz. Das regt auch andere Städte an.", es: "Del proyecto resulta una nueva plaza de juegos. Eso incentiva también a otras ciudades." },
-            { who: "m", name: "Paul", de: "Das kann zu mehr Hilfe hinauslaufen, und das Klima der Zusammenarbeit bedingt den Erfolg.", es: "Eso puede desembocar en más ayuda, y el clima de colaboración condiciona el éxito." },
+            { who: "m", name: "Paul", de: "Das kann auf mehr Hilfe hinauslaufen, und das Klima der Zusammenarbeit bedingt den Erfolg.", es: "Eso puede desembocar en más ayuda, y el clima de colaboración condiciona el éxito." },
           ],
           questions: [
             { type: "choice", q: "¿Qué puede lograr una pequeña donación?", options: ["Mucho", "Nada", "Una multa", "Un viaje"], answer: "Mucho", why: "«kann viel bewirken»" },

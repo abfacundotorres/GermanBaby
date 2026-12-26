@@ -241,9 +241,9 @@ const P: Record<string, Lesson> = {
     { kind: "speak", de: "Jugendliche prägen ständig neue Ausdrücke", es: "Los adolescentes acuñan expresiones nuevas todo el tiempo" },
   ], "En una panadería de Múnich", "Una clienta del norte y un panadero", [
     ["f", "Eva", "Guten Tag, zwei Brötchen, bitte.", "Buen día, dos pancitos, por favor."],
-    ["m", "Herr Said", "Bei uns heißen die Semmeln.", "Acá les decimos de otra manera."],
-    ["f", "Eva", "Und in Berlin Schrippen. Ich dachte, Dialekte sterben allmählich aus?", "Y en Berlín, de otra más. Pensé que los dialectos se iban extinguiendo de a poco."],
-    ["m", "Herr Said", "Bei uns nicht. Ich komme aus Ägypten und sage auch Semmel.", "Acá no. Yo soy de Egipto y también le digo así."],
+    ["m", "Herr Said", "Bei uns heißen die Semmeln.", "Acá se llaman «Semmeln»."],
+    ["f", "Eva", "Und in Berlin Schrippen. Ich dachte, Dialekte sterben allmählich aus?", "Y en Berlín, «Schrippen». Pensé que los dialectos se iban extinguiendo de a poco."],
+    ["m", "Herr Said", "Bei uns nicht. Ich komme aus Ägypten und sage auch Semmel.", "Acá no. Yo soy de Egipto y también digo «Semmel»."],
   ], [
     ch("¿Sobre qué hablan?", ["Sobre cómo se llama el pan en cada región", "Sobre el precio del pan", "Sobre una receta", "Sobre un viaje"], "«Semmeln», «Schrippen», «Brötchen»"),
     ch("¿De dónde es el panadero?", ["De Egipto", "De Múnich", "De Berlín", "De Austria"], "«Ich komme aus Ägypten»"),

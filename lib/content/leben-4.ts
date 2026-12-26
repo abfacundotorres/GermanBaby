@@ -35,7 +35,7 @@ const U = [
       ["f", "Frau Lenz", "Wir müssen heute eine Entscheidung treffen. Die Zeit läuft ab.", "Tenemos que tomar una decisión hoy. El tiempo se acaba."],
       ["m", "Herr Barth", "Ich trage die Verantwortung für das Team. Deshalb möchte ich alle hören.", "Yo asumo la responsabilidad del equipo. Por eso quiero escuchar a todos."],
       ["f", "Frau Lenz", "Gut. Wir sollten auf die Mitarbeiter Rücksicht nehmen und Maßnahmen ergreifen, bevor es zu spät ist.", "Bien. Deberíamos tener consideración con los empleados y tomar medidas antes de que sea tarde."],
-      ["m", "Herr Barth", "Einverstanden. Ich vereinbare gleich einen Termin mit der Gruppe.", "De acuerdo. Acuerdo enseguida un turno con el grupo."],
+      ["m", "Herr Barth", "Einverstanden. Ich vereinbare gleich einen Termin mit der Gruppe.", "De acuerdo. Acuerdo enseguida una reunión con el grupo."],
     ], [
       ch("¿Qué tienen que hacer hoy?", ["Tomar una decisión", "Cerrar la empresa", "Viajar", "Cambiar de oficina"], "«heute eine Entscheidung treffen»"),
       ch("¿Quién asume la responsabilidad del equipo?", ["Herr Barth", "Frau Lenz", "Un cliente", "El banco"], "«Ich trage die Verantwortung»"),
@@ -503,7 +503,7 @@ const P: Record<string, Lesson> = {
     ["f", "Eva", "Ich muss bald eine Entscheidung treffen: Job oder Studium.", "Tengo que tomar pronto una decisión: trabajo o estudio."],
     ["m", "Jan", "Nimm dir Zeit und frage viele Leute. Fehler machen gehört dazu.", "Tomate tiempo y preguntá a mucha gente. Cometer errores es parte."],
     ["f", "Eva", "Ich lege Wert auf Sicherheit. Geld spielt dabei keine Rolle.", "Le doy importancia a la seguridad. El dinero no importa en esto."],
-    ["m", "Jan", "Dann nimm Kontakt mit der Uni auf und vereinbare einen Termin.", "Entonces ponete en contacto con la universidad y acordá un turno."],
+    ["m", "Jan", "Dann nimm Kontakt mit der Uni auf und vereinbare einen Termin.", "Entonces ponete en contacto con la universidad y acordá una entrevista."],
     ["f", "Eva", "Gute Idee, das mache ich gleich.", "Buena idea, lo hago ya."],
   ], [
     ch("¿Qué tiene que decidir Eva?", ["Trabajo o estudio", "Casa o auto", "Viaje o fiesta", "Banco o correo"], "«Job oder Studium»"),
@@ -561,7 +561,7 @@ const P: Record<string, Lesson> = {
     ["f", "Frau Roth", "Grüezi. Einen Kaffee und ein Gipfeli, bitte.", "Buen día. Un café y una medialuna, por favor."],
     ["m", "Herr Frei", "Gern. Darf es sonst noch etwas sein?", "Con gusto. ¿Algo más?"],
     ["f", "Frau Roth", "Nein, danke. Kann ich mit dem Natel zahlen?", "No, gracias. ¿Puedo pagar con el celular?"],
-    ["m", "Herr Frei", "Ja, natürlich. Prost auf den Tag!", "Sí, por supuesto. ¡Salud por el día!"],
+    ["m", "Herr Frei", "Ja, natürlich. Schönen Tag noch!", "Sí, por supuesto. ¡Que tenga un buen día!"],
   ], [
     ch("¿Qué pide la señora?", ["Un café y una medialuna", "Un té y pan", "Una cerveza", "Un jugo"], "«Kaffee und ein Gipfeli»"),
     ch("¿Cómo quiere pagar?", ["Con el celular", "En efectivo", "Con cheque", "No paga"], "«mit dem Natel zahlen»"),

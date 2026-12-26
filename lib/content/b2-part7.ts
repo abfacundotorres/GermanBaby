@@ -442,7 +442,7 @@ export const UNITS_B2_PART7: Unit[] = [
           lines: [
             { who: "f", name: "Nora", de: "Nach dem Misserfolg bei der Prüfung herrscht bei mir nur Enttäuschung.", es: "Después del fracaso en el examen solo siento decepción." },
             { who: "m", name: "Elias", de: "Ich verstehe. Aber mit etwas Zuversicht schaffst du es beim nächsten Mal.", es: "Entiendo. Pero con algo de confianza lo lograrás la próxima vez." },
-            { who: "f", name: "Nora", de: "Ich hatte Hemmungen, Fragen zu stellen. Die Unsicherheit war einfach zu groß.", es: "Tenía inhibiciones para hacer preguntas. La inseguridad era demasiado grande." },
+            { who: "f", name: "Nora", de: "Ich hatte Hemmungen, Fragen zu stellen. Die Unsicherheit war einfach zu groß.", es: "Me cohibía hacer preguntas. La inseguridad era demasiado grande." },
             { who: "m", name: "Elias", de: "Die Verwirrung am Anfang ist normal. Frag nächstes Mal ruhig, auch wenn die Spannung groß ist.", es: "La confusión al principio es normal. La próxima vez preguntá tranquila, aunque la tensión sea grande." },
           ],
           questions: [
@@ -656,7 +656,7 @@ export const UNITS_B2_PART7: Unit[] = [
           setting: "Dos amigas comparan sus lugares de trabajo",
           lines: [
             { who: "f", name: "Petra", de: "In unserer Unternehmenskultur zählt das Mitspracherecht: Wir haben echte Mitbestimmung.", es: "En nuestra cultura empresarial cuenta el derecho a opinar: tenemos una cogestión real." },
-            { who: "m", name: "Sven", de: "Das ist selten. Bei uns gibt es hohe Fluktuation, weil die Vergütung zu niedrig ist.", es: "Eso es raro. Con nosotros hay alta rotación porque la remuneración es muy baja." },
+            { who: "m", name: "Sven", de: "Das ist selten. Bei uns gibt es hohe Fluktuation, weil die Vergütung zu niedrig ist.", es: "Eso es raro. En la nuestra hay alta rotación porque la remuneración es muy baja." },
             { who: "f", name: "Petra", de: "Viele denken über Selbstständigkeit nach, um nicht mehr abhängig zu sein.", es: "Muchos piensan en trabajar por cuenta propia para no depender más." },
             { who: "m", name: "Sven", de: "Die Mehrfachbelastung ist da groß. Eine Dienstleistung aufzubauen kostet viel Kraft.", es: "Ahí la doble carga es grande. Construir un servicio cuesta mucha fuerza." },
           ],

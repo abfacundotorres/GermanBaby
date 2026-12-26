@@ -294,7 +294,7 @@ export const THEMATIC_B2N: Record<string, Lesson> = {
     [
       ["f", "Mara", "Die Umfrage ist ein Stimmungsbild. Sie betrifft das Sachgebiet Umwelt.", "La encuesta es un panorama de opinión. Afecta al área del medio ambiente."],
       ["m", "Nils", "Wir dürfen die Regionen nicht außer Acht lassen. Dünn besiedelte Gebiete brauchen Hilfe.", "No podemos dejar de lado las regiones. Las zonas poco pobladas necesitan ayuda."],
-      ["f", "Mara", "Die Europäische Union plant ein großes Unterfangen. Mittelmaß reicht nicht.", "La Unión Europea planea una gran empresa. La mediocridad no alcanza."],
+      ["f", "Mara", "Die Europäische Union plant ein großes Unterfangen. Mittelmaß reicht nicht.", "La Unión Europea planea un gran emprendimiento. La mediocridad no alcanza."],
       ["m", "Nils", "Viele sehnen sich nach klaren Regeln. Das Projekt hat Zukunft.", "Muchos anhelan reglas claras. El proyecto tiene futuro."],
       ["f", "Mara", "Hoffentlich.", "Ojalá."],
     ],

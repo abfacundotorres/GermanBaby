@@ -202,7 +202,7 @@ export const PRACTICE_B2: Record<string, Lesson> = {
     "Julia habla por teléfono con un jefe y después con su amigo Jonas",
     [
       ["f", "Julia", "Guten Tag, Herr Braun. Ich möchte mich für die Verspätung meiner Antwort entschuldigen.", "Buenas tardes, Sr. Braun. Quiero disculparme por la demora de mi respuesta."],
-      ["m", "Herr Braun", "Kein Problem. Ich wäre Ihnen dankbar, wenn Sie mir Ihren Lebenslauf bis Freitag schicken könnten.", "No hay problema. Le agradecería que me enviara su currículum antes del viernes."],
+      ["m", "Herr Braun", "Kein Problem. Ich wäre Ihnen dankbar, wenn Sie mir Ihren Lebenslauf bis Freitag schicken könnten.", "No hay problema. Le agradecería que me enviara su currículum para el viernes."],
       ["f", "Julia", "Selbstverständlich. Für Rückfragen stehe ich Ihnen gern zur Verfügung. Auf Wiederhören.", "Por supuesto. Quedo a su disposición para cualquier consulta. Hasta luego."],
       ["m", "Jonas", "Na, wie war's? Du klingst ja wie ein Brief.", "¿Y, cómo te fue? Sonás como una carta."],
       ["f", "Julia", "Das ist halt so am Telefon mit einem Chef. Ich hatte keine Ahnung, was ich sagen soll.", "Es lo que hay por teléfono con un jefe. No tenía idea de qué decir."],

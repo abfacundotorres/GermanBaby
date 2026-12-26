@@ -545,7 +545,7 @@ export const LONG_B2P: Record<string, Lesson> = {
     "Una periodista entrevista a un ingeniero sobre el estado de un puente",
     [
       ["f", "Reporterin", "Guten Tag, Herr Roth. Wie gravierend ist das Problem?", "Buenos días, señor Roth. ¿Qué tan grave es el problema?"],
-      ["m", "Herr Roth", "Sehr gravierend. Es hat sich zunehmend verschlechtert.", "Muy grave. Se fue empeorando cada vez más."],
+      ["m", "Herr Roth", "Sehr gravierend. Es hat sich zunehmend verschlechtert.", "Muy grave. Fue empeorando cada vez más."],
       ["f", "Reporterin", "Was ist die Ursache?", "¿Cuál es la causa?"],
       ["m", "Herr Roth", "Das Material ist weitgehend alt, und die Wartung war spärlich.", "El material es en gran parte viejo y el mantenimiento fue escaso."],
       ["f", "Reporterin", "Wer hat den Bericht geschrieben?", "¿Quién escribió el informe?"],

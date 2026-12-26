@@ -334,16 +334,16 @@ const T: Record<string, Lesson> = {
   "smalltalk-a2": thema("palabras de charla", "💬", "Sumar palabras de charla casual.", ["Estas palabras aparecen al conocer gente."], ["Charla."], [
     w("die Verabschiedung", "la despedida", "👋", "Die Verabschiedung war herzlich.", "La despedida fue cálida."),
     w("das Gesprächsthema", "el tema de conversación", "💬", "Das Gesprächsthema war das Wetter.", "El tema de conversación fue el clima."),
-    w("die Bekanntschaft", "el conocido", "🤝", "Die Bekanntschaft war angenehm.", "El conocimiento fue agradable."),
+    w("die Bekanntschaft", "el conocido", "🤝", "Die Bekanntschaft war angenehm.", "El encuentro fue agradable."),
   ], [
     cz("Die ___ war herzlich.", "La despedida fue cálida.", ["Verabschiedung", "Bekanntschaft", "Gesprächsthema", "Gabel"], "Verabschiedung", "Decir adiós."),
     cz("Das ___ war das Wetter.", "El tema de conversación fue el clima.", ["Gesprächsthema", "Verabschiedung", "Bekanntschaft", "Brille"], "Gesprächsthema", "De qué hablan."),
-    { kind: "build", es: "El conocimiento fue agradable", answer: "Die Bekanntschaft war angenehm", extra: ["Der", "waren", "schlecht"] },
+    { kind: "build", es: "El encuentro fue agradable", answer: "Die Bekanntschaft war angenehm", extra: ["Der", "waren", "schlecht"] },
     { kind: "write", es: "Decí que la despedida fue cálida.", references: ["Die Verabschiedung war herzlich", "Die Verabschiedung war herzlich."] },
     { kind: "dictation", de: "Das Gesprächsthema war das Wetter", es: "El tema de conversación fue el clima" },
   ], "Después de la charla", "Dos vecinos comentan", [
     ["f", "Frau Beck", "Das Gesprächsthema war das Wetter.", "El tema de conversación fue el clima."],
-    ["m", "Herr Said", "Die Bekanntschaft war angenehm. Die Verabschiedung war herzlich.", "El conocimiento fue agradable. La despedida fue cálida."],
+    ["m", "Herr Said", "Die Bekanntschaft war angenehm. Die Verabschiedung war herzlich.", "El encuentro fue agradable. La despedida fue cálida."],
     ["f", "Frau Beck", "Wir sehen uns bald wieder.", "Nos vemos pronto."],
   ], [
     ch("¿Cuál fue el tema?", ["El clima", "El trabajo", "La comida", "La familia"], "«Wetter»"),
@@ -401,7 +401,7 @@ const T: Record<string, Lesson> = {
   ], "En el club", "Dos compañeros comentan", [
     ["m", "Tom", "Meine Lieblingssportart ist Tennis. Die Spielregel ist einfach.", "Mi deporte favorito es el tenis. La regla de juego es simple."],
     ["f", "Lea", "Der Trainingsplan hängt an der Tür.", "El plan de entrenamiento cuelga de la puerta."],
-    ["m", "Tom", "Dann schauen wir mal.", "Entonces miremos."],
+    ["m", "Tom", "Dann schauen wir mal.", "Entonces veamos."],
   ], [
     ch("¿Cuál es el deporte favorito de Tom?", ["Tenis", "Fútbol", "Natación", "Básquet"], "«Tennis»"),
     ch("¿Dónde está el plan?", ["En la puerta", "En la pared", "En la mesa", "En casa"], "«an der Tür»"),

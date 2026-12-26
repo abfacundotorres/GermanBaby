@@ -750,7 +750,7 @@ export const EXAMS: Exam[] = [
         questions: [
           c("¿Qué problema tiene Laura?", ["La calefacción del dormitorio no funciona", "Hay una gotera", "No hay agua caliente", "La puerta no cierra"], "«Heizung in meinem Schlafzimmer»."),
           c("¿Qué intentó ella antes de escribir?", ["Purgar la calefacción", "Llamar a un técnico", "Cambiar el termostato", "Mudarse"], "«entlüften»."),
-          c("¿Qué pide?", ["Que mande un técnico antes del viernes", "Que baje el alquiler ya", "Que ella misma la arregle", "Un nuevo departamento"], "«bis spätestens Freitag einen Techniker»."),
+          c("¿Qué pide?", ["Que mande un técnico a más tardar el viernes", "Que baje el alquiler ya", "Que ella misma la arregle", "Un nuevo departamento"], "«bis spätestens Freitag einen Techniker»."),
           c("¿Qué hará si no se repara?", ["Reducir el alquiler", "Denunciarlo", "Mudarse", "No pagar nada"], "«die Miete mindern»."),
           tf("Laura está en casa los lunes por la mañana.", false, "Solo «Mittwoch und Donnerstag nach 16 Uhr»."),
         ],

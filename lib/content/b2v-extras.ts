@@ -452,7 +452,7 @@ export const THEMATIC_B2V: Record<string, Lesson> = {
       ["m", "Jan", "Ich verstehe deine Anschauung, aber die Auslegung der Regeln war nicht fair.", "Entiendo tu visión, pero la interpretación de las reglas no fue justa."],
       ["f", "Lena", "Es gab keinen Hintergedanken. Nur eine kleine Abweichung vom Plan.", "No hubo segunda intención. Solo una pequeña desviación del plan."],
       ["m", "Jan", "Dann ist eine Annäherung möglich. Mit etwas Anpassung finden wir einen Weg.", "Entonces es posible un acercamiento. Con algo de adaptación encontramos un camino."],
-      ["f", "Lena", "Gut. Das hat auch eine Kehrseite: Wir müssen beide etwas aufgeben.", "Bien. Eso también tiene una otra cara: los dos tenemos que ceder algo."],
+      ["f", "Lena", "Gut. Das hat auch eine Kehrseite: Wir müssen beide etwas aufgeben.", "Bien. Eso también tiene su otra cara: los dos tenemos que ceder algo."],
     ],
     [
       { type: "choice", q: "¿Qué reconoce Lena?", options: ["Un error de cálculo", "Una mentira", "Un robo", "Un olvido"], answer: "Un error de cálculo", why: "«eine Fehleinschätzung von mir»" },

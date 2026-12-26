@@ -12,23 +12,23 @@ const U = [
     lesson("b1-vg-name", "¿Cómo te llamabas?", "Disculparte por un olvido y dar consejos.", "📝", [
       v("Es liegt mir auf der Zunge.", "Lo tengo en la punta de la lengua.", "👅", "Es liegt mir auf der Zunge. Irgendwas mit M.", "Lo tengo en la punta de la lengua. Algo con M."),
       v("Ich habe unsere Verabredung völlig vergessen.", "Me olvidé por completo de nuestro encuentro.", "🤦", "Ich habe unsere Verabredung völlig vergessen. Sitzt du noch im Café?", "Me olvidé por completo de nuestro encuentro. ¿Seguís en el café?"),
-      v("Namen kann ich mir einfach nicht merken.", "Los nombres no me los puedo acordar de ninguna manera.", "📛", "Namen kann ich mir einfach nicht merken. Gesichter auch nicht.", "Los nombres no me los puedo acordar de ninguna manera. Las caras tampoco.", "«sich etwas merken»: dativo."),
+      v("Namen kann ich mir einfach nicht merken.", "De los nombres no me puedo acordar de ninguna manera.", "📛", "Namen kann ich mir einfach nicht merken. Gesichter auch nicht.", "De los nombres no me puedo acordar de ninguna manera. De las caras tampoco.", "«sich etwas merken»: dativo."),
       v("Erinner mich bitte daran, dass ich Milch kaufe!", "¡Haceme acordar de comprar leche, por favor!", "🥛", "Erinner mich bitte daran, dass ich Milch kaufe! Und daran, dass ich dich darum gebeten habe.", "¡Haceme acordar de comprar leche, por favor! Y de que te lo pedí."),
       v("Wozu bin ich eigentlich in die Küche gegangen?", "¿Y para qué vine a la cocina?", "🚪", "Wozu bin ich eigentlich in die Küche gegangen? Egal, hier ist Kuchen.", "¿Y para qué vine a la cocina? No importa, acá hay torta."),
       v("Seitdem schreibe ich mir alles auf.", "Desde entonces me anoto todo.", "🗒️", "Seitdem schreibe ich mir alles auf. Jetzt suche ich den Zettel.", "Desde entonces me anoto todo. Ahora busco el papelito."),
     ], [
       cz("Es liegt mir auf ___ Zunge.", "Lo tengo en la punta de la lengua.", ["der", "die", "den", "das"], "der", "Dónde: dativo femenino."),
-      cz("Namen kann ich ___ einfach nicht merken.", "Los nombres no me los puedo acordar de ninguna manera.", ["mir", "mich", "sich", "ich"], "mir", "«sich etwas merken»: dativo."),
+      cz("Namen kann ich ___ einfach nicht merken.", "De los nombres no me puedo acordar de ninguna manera.", ["mir", "mich", "sich", "ich"], "mir", "«sich etwas merken»: dativo."),
       cz("Erinner mich bitte ___, dass ich Milch kaufe!", "¡Haceme acordar de comprar leche, por favor!", ["daran", "darauf", "dafür", "damit"], "daran", "«erinnern an» → «daran, dass»."),
       cz("Seitdem schreibe ich mir alles ___.", "Desde entonces me anoto todo.", ["auf", "an", "ab", "ein"], "auf", "«aufschreiben» = anotar."),
       { kind: "build", es: "Me olvidé por completo de nuestro encuentro", answer: "Ich habe unsere Verabredung völlig vergessen", extra: ["bin", "unser", "vergesse"] },
       { kind: "write", es: "Decí que lo tenés en la punta de la lengua.", references: ["Es liegt mir auf der Zunge", "Das liegt mir auf der Zunge"] },
       { kind: "dictation", de: "Wozu bin ich eigentlich in die Küche gegangen", es: "¿Y para qué vine a la cocina?" },
-      { kind: "speak", de: "Namen kann ich mir einfach nicht merken", es: "Los nombres no me los puedo acordar de ninguna manera" },
+      { kind: "speak", de: "Namen kann ich mir einfach nicht merken", es: "De los nombres no me puedo acordar de ninguna manera" },
     ], "La presentación", "Dos personas en una fiesta", [
       ["m", "Tom", "Schön, dich wiederzusehen! Du bist … es liegt mir auf der Zunge.", "¡Qué lindo verte de nuevo! Vos sos… lo tengo en la punta de la lengua."],
       ["f", "Lea", "Ein Tipp: Es beginnt mit L.", "Una pista: empieza con L."],
-      ["m", "Tom", "Laura! Nein, Linda! Namen kann ich mir einfach nicht merken.", "¡Laura! ¡No, Linda! Los nombres no me los puedo acordar de ninguna manera."],
+      ["m", "Tom", "Laura! Nein, Linda! Namen kann ich mir einfach nicht merken.", "¡Laura! ¡No, Linda! De los nombres no me puedo acordar de ninguna manera."],
       ["f", "Lea", "Tom, wir waren zwei Jahre zusammen.", "Tom, fuimos pareja dos años."],
       ["m", "Tom", "Stimmt! Du bist die mit dem Hund!", "¡Es cierto! ¡Sos la del perro!"],
     ], [
@@ -254,7 +254,7 @@ const P: Record<string, Lesson> = {
 const L: Record<string, Lesson> = {
   "vergesslich-b1": listening("un taller de memoria", "Seguir una clase larga con trucos para recordar.", "En un centro cultural", "Una instructora y un alumno", [
     ["f", "Frau Lenz", "Willkommen zum Gedächtniskurs! Wie heißen Sie?", "¡Bienvenido al curso de memoria! ¿Cómo se llama?"],
-    ["m", "Herr Said", "Said. Namen kann ich mir einfach nicht merken, außer meinem.", "Said. Los nombres no me los puedo acordar de ninguna manera, salvo el mío."],
+    ["m", "Herr Said", "Said. Namen kann ich mir einfach nicht merken, außer meinem.", "Said. De los nombres no me puedo acordar de ninguna manera, salvo el mío."],
     ["f", "Frau Lenz", "Dafür gibt es einen Trick. Machen Sie aus dem Namen ein Bild.", "Para eso hay un truco. Haga del nombre una imagen."],
     ["m", "Herr Said", "Ein Bild? Wie denn?", "¿Una imagen? ¿Cómo?"],
     ["f", "Frau Lenz", "Ich heiße Lenz. Das ist ein altes Wort für Frühling.", "Yo me llamo Lenz. Es una palabra antigua para «primavera»."],

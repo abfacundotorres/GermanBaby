@@ -43,7 +43,7 @@ export const UNITS_A2_PART6: Unit[] = [
             { who: "f", name: "Anna", de: "Entschuldigung, ich bin spät. Ich habe verschlafen!", es: "Perdón, llego tarde. ¡Me quedé dormida!" },
             { who: "m", name: "Tom", de: "Hast du keinen Wecker?", es: "¿No tenés despertador?" },
             { who: "f", name: "Anna", de: "Doch, aber er ist zu leise. Ich wache nie schnell auf.", es: "Sí, pero es demasiado bajito. Nunca me despierto rápido." },
-            { who: "m", name: "Tom", de: "Dann brauchst du einen lauten Wecker und viel Schlaf!", es: "¡Entonces necesitás un despertador fuerte y mucho sueño!" },
+            { who: "m", name: "Tom", de: "Dann brauchst du einen lauten Wecker und viel Schlaf!", es: "¡Entonces necesitás un despertador fuerte y dormir mucho!" },
           ],
           questions: [
             { type: "choice", q: "¿Qué le pasó a Anna?", options: ["Se quedó dormida", "Perdió el colectivo", "Se enfermó", "Olvidó el libro"], answer: "Se quedó dormida", why: "«Ich habe verschlafen»" },
@@ -121,7 +121,7 @@ export const UNITS_A2_PART6: Unit[] = [
             { who: "f", name: "Eva", de: "Wir reinigen heute die ganze Wohnung.", es: "Hoy limpiamos todo el departamento." },
             { who: "m", name: "Max", de: "Ich nehme den Staubsauger. Wo ist die Mülltonne?", es: "Yo uso la aspiradora. ¿Dónde está el tacho de basura?" },
             { who: "f", name: "Eva", de: "In der Garage. Ich koche im Topf eine Suppe auf dem Herd.", es: "En la cochera. Yo cocino una sopa en la olla sobre la cocina." },
-            { who: "m", name: "Max", de: "Super! Danach läuft die Waschmaschine.", es: "¡Genial! Después funciona el lavarropas." },
+            { who: "m", name: "Max", de: "Super! Danach läuft die Waschmaschine.", es: "¡Genial! Después ponemos el lavarropas." },
           ],
           questions: [
             { type: "choice", q: "¿Qué usa Max?", options: ["La aspiradora", "El horno", "La olla", "El lavarropas"], answer: "La aspiradora", why: "«Ich nehme den Staubsauger»" },

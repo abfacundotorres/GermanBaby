@@ -369,7 +369,7 @@ export const UNITS_A2_PART7: Unit[] = [
           setting: "Anna se despide de un vecino",
           lines: [
             { who: "f", name: "Anna", de: "Ich verabschiede mich, ich fahre morgen weg.", es: "Me despido; mañana me voy de viaje." },
-            { who: "m", name: "Herr Roth", de: "Ich wünsche Ihnen eine gute Reise und grüße Ihre Familie.", es: "Le deseo un buen viaje y saludo a su familia." },
+            { who: "m", name: "Herr Roth", de: "Ich wünsche Ihnen eine gute Reise. Grüßen Sie Ihre Familie!", es: "Le deseo un buen viaje. ¡Saludos a su familia!" },
             { who: "f", name: "Anna", de: "Danke! Ich hoffe, wir sehen uns bald wieder.", es: "¡Gracias! Espero que nos veamos pronto." },
             { who: "m", name: "Herr Roth", de: "Bestimmt. Klingeln Sie einfach, wenn Sie zurück sind.", es: "Seguro. Toque el timbre cuando vuelva." },
           ],
@@ -590,13 +590,13 @@ export const UNITS_A2_PART7: Unit[] = [
           lines: [
             { who: "f", name: "Eva", de: "Endlich sind wir da! Die Fahrt war lang.", es: "¡Por fin llegamos! El viaje fue largo." },
             { who: "m", name: "Paul", de: "Plötzlich hat es geregnet, aber zum Glück sind wir hier.", es: "De golpe llovió, pero por suerte estamos acá." },
-            { who: "f", name: "Eva", de: "Vorher essen wir etwas, nachher gehen wir schlafen.", es: "Primero comemos algo, después nos vamos a dormir." },
+            { who: "f", name: "Eva", de: "Nachher gehen wir schlafen, aber vorher essen wir etwas.", es: "Después nos vamos a dormir, pero antes comemos algo." },
             { who: "m", name: "Paul", de: "Inzwischen packe ich die Koffer aus.", es: "Mientras tanto desempaco las valijas." },
           ],
           questions: [
             { type: "choice", q: "¿Cómo fue el viaje?", options: ["Largo", "Corto", "Fácil", "Tranquilo"], answer: "Largo", why: "«Die Fahrt war lang»" },
             { type: "choice", q: "¿Qué pasó de golpe?", options: ["Llovió", "Hizo frío", "Salió el sol", "Se rompió el auto"], answer: "Llovió", why: "«Plötzlich hat es geregnet»" },
-            { type: "tf", q: "Eva y Paul van a comer antes de dormir.", answer: true, why: "«Vorher essen wir etwas, nachher gehen wir schlafen»" },
+            { type: "tf", q: "Eva y Paul van a comer antes de dormir.", answer: true, why: "«vorher essen wir etwas»" },
           ],
         },
       },
@@ -667,7 +667,7 @@ export const UNITS_A2_PART7: Unit[] = [
           lines: [
             { who: "m", name: "Jan", de: "Ich habe meinen Schlüssel überall gesucht, aber nirgends gefunden.", es: "Busqué mi llave por todos lados, pero no la encontré en ningún lado." },
             { who: "f", name: "Eva", de: "Er liegt bestimmt irgendwo. Hast du in der Küche gesucht?", es: "Seguro está en algún lado. ¿Buscaste en la cocina?" },
-            { who: "m", name: "Jan", de: "Doch, zweimal. Niemand hat ihn gesehen.", es: "Sí, dos veces. Nadie la vio." },
+            { who: "m", name: "Jan", de: "Ja, zweimal. Niemand hat ihn gesehen.", es: "Sí, dos veces. Nadie la vio." },
             { who: "f", name: "Eva", de: "Also gut, ich helfe dir. Ein paar Minuten habe ich noch.", es: "Bueno, te ayudo. Todavía tengo unos minutos." },
           ],
           questions: [

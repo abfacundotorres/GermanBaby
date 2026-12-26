@@ -254,18 +254,18 @@ const L: Record<string, Lesson> = {
 
 const T: Record<string, Lesson> = {
   "medien-kritik-b2": thema("palabras de medios", "🗞️", "Sumar palabras de medios.", ["Estas palabras aparecen al analizar noticias."], ["Medios."], [
-    w("die Quellenlage", "la situación de las fuentes", "📚", "Die Quellenlage ist dünn.", "La situación de las fuentes es escasa."),
-    w("die Gegendarstellung", "el derecho a réplica", "🔁", "Die Gegendarstellung erscheint morgen.", "El derecho a réplica aparece mañana."),
+    w("die Quellenlage", "la situación de las fuentes", "📚", "Die Quellenlage ist dünn.", "Hay pocas fuentes fiables."),
+    w("die Gegendarstellung", "el derecho a réplica", "🔁", "Die Gegendarstellung erscheint morgen.", "La réplica sale mañana."),
     w("die Faktenprüfung", "la verificación de hechos", "🔍", "Die Faktenprüfung dauert lange.", "La verificación de hechos lleva tiempo."),
   ], [
-    cz("Die ___ ist dünn.", "La situación de las fuentes es escasa.", ["Quellenlage", "Gegendarstellung", "Faktenprüfung", "Gabel"], "Quellenlage", "Pocas fuentes."),
-    cz("Die ___ erscheint morgen.", "El derecho a réplica aparece mañana.", ["Gegendarstellung", "Quellenlage", "Faktenprüfung", "Brille"], "Gegendarstellung", "Respuesta publicada."),
+    cz("Die ___ ist dünn.", "Hay pocas fuentes fiables.", ["Quellenlage", "Gegendarstellung", "Faktenprüfung", "Gabel"], "Quellenlage", "Pocas fuentes."),
+    cz("Die ___ erscheint morgen.", "La réplica sale mañana.", ["Gegendarstellung", "Quellenlage", "Faktenprüfung", "Brille"], "Gegendarstellung", "Respuesta publicada."),
     { kind: "build", es: "La verificación de hechos lleva tiempo", answer: "Die Faktenprüfung dauert lange", extra: ["Der", "dauern", "kurz"] },
     { kind: "write", es: "Decí que la situación de las fuentes es escasa.", references: ["Die Quellenlage ist dünn", "Die Quellenlage ist dünn."] },
-    { kind: "dictation", de: "Die Gegendarstellung erscheint morgen", es: "El derecho a réplica aparece mañana" },
+    { kind: "dictation", de: "Die Gegendarstellung erscheint morgen", es: "La réplica sale mañana" },
   ], "En la redacción", "Dos periodistas hablan", [
-    ["f", "Frau Aydin", "Die Quellenlage ist dünn.", "La situación de las fuentes es escasa."],
-    ["m", "Herr Neumann", "Die Faktenprüfung dauert lange, und die Gegendarstellung erscheint morgen.", "La verificación de hechos lleva tiempo y el derecho a réplica aparece mañana."],
+    ["f", "Frau Aydin", "Die Quellenlage ist dünn.", "Hay pocas fuentes fiables."],
+    ["m", "Herr Neumann", "Die Faktenprüfung dauert lange, und die Gegendarstellung erscheint morgen.", "La verificación de hechos lleva tiempo y la réplica sale mañana."],
     ["f", "Frau Aydin", "Dann warten wir.", "Entonces esperamos."],
   ], [
     ch("¿Cómo es la situación de las fuentes?", ["Escasa", "Amplia", "Perfecta", "Dudosa"], "«dünn»"),

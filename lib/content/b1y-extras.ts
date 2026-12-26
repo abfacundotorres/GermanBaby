@@ -136,7 +136,7 @@ export const PRACTICE_B1Y: Record<string, Lesson> = {
       ["f", "Mitarbeiterin", "Haben Sie die Bestellnummer? Dann frage ich nach.", "¿Tiene el número de pedido? Entonces consulto."],
       ["m", "Herr Roth", "Ja, sie steht auf dem Kassenzettel. Der Absender war leider nicht angegeben.", "Sí, está en el ticket. El remitente lamentablemente no figuraba."],
       ["f", "Mitarbeiterin", "Ich leite Ihre Anfrage an die Lieferfirma weiter.", "Le reenvío su consulta a la empresa de reparto."],
-      ["m", "Herr Roth", "Danke. Bis wann bekomme ich eine Antwort?", "Gracias. ¿Hasta cuándo recibo una respuesta?"],
+      ["m", "Herr Roth", "Danke. Bis wann bekomme ich eine Antwort?", "Gracias. ¿Para cuándo voy a tener una respuesta?"],
     ],
     [
       { type: "choice", q: "¿Qué problema tiene el cliente?", options: ["No recibió su pedido", "Recibió algo roto", "Pagó doble", "No le gusta el color"], answer: "No recibió su pedido", why: "«noch nichts bekommen»" },
@@ -435,7 +435,7 @@ export const THEMATIC_B1Y: Record<string, Lesson> = {
     "Planes", "Dos amigos hablan de sus planes",
     [
       ["f", "Lisa", "Was hast du nächstes Jahr vor? Hast du schon einen Entschluss?", "¿Qué tenés planeado el año que viene? ¿Ya tomaste una decisión?"],
-      ["m", "Ben", "Ja. Meine Absicht ist, ins Ausland zu gehen. Das ist schon lange mein Wunsch.", "Sí. Mi intención es irme al exterior. Es hace mucho mi deseo."],
+      ["m", "Ben", "Ja. Meine Absicht ist, ins Ausland zu gehen. Das ist schon lange mein Wunsch.", "Sí. Mi intención es irme al exterior. Es mi deseo desde hace mucho."],
       ["f", "Lisa", "Hast du hohe Erwartungen an die Zukunft?", "¿Tenés altas expectativas del futuro?"],
       ["m", "Ben", "Ja, aber die Vergangenheit hat mir gezeigt: Man kann das Schicksal nicht planen.", "Sí, pero el pasado me mostró: el destino no se puede planear."],
     ],

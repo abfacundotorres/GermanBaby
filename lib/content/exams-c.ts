@@ -28,7 +28,7 @@ export const EXAMS_C: Exam[] = [
           tf("Según el texto, está claro que los resultados valen para el sector de la salud.", false, "«ist ungeklärt»."),
           c("¿Qué riesgo individual menciona?", ["Más presión por mayor densidad de trabajo", "Perder el empleo", "Cobrar menos", "Trabajar el fin de semana"], "«höhere Arbeitsdichte … zusätzlichen Druck»."),
           c("¿Qué temen las asociaciones de empleadores?", ["Costos más altos y más escasez de personal calificado", "Menos huelgas", "Menos clientes", "Más inmigración"], "«steigende Kosten … Fachkräftemangel»."),
-          c("¿Qué compromiso se sugiere?", ["Un modelo flexible, probado por sector", "Prohibir el modelo", "Imponerlo a todos", "Eliminarlo en tres años"], "«flexibel … branchenspezifisch»."),
+          c("¿Qué solución intermedia se sugiere?", ["Un modelo flexible, probado por sector", "Prohibir el modelo", "Imponerlo a todos", "Eliminarlo en tres años"], "«flexibel … branchenspezifisch»."),
         ],
       },
       {

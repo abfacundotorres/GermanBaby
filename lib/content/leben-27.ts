@@ -196,7 +196,7 @@ const P: Record<string, Lesson> = {
   ], "En una reunión", "Una coordinadora y un voluntario", [
     ["f", "Frau Lenz", "Willkommen! Sie möchten sich ehrenamtlich engagieren?", "¡Bienvenido! ¿Quiere comprometerse como voluntario?"],
     ["m", "Herr Said", "Ja. Die Arbeit ist unbezahlt, aber sinnvoll.", "Sí. El trabajo no se paga, pero tiene sentido."],
-    ["f", "Frau Lenz", "Man lernt im Team zu arbeiten. Wir treffen uns zweimal im Monat.", "Se aprende a trabajar en equipo. Nos juntamos dos veces al mes."],
+    ["f", "Frau Lenz", "Man lernt, im Team zu arbeiten. Wir treffen uns zweimal im Monat.", "Se aprende a trabajar en equipo. Nos juntamos dos veces al mes."],
     ["m", "Herr Said", "Das passt gut. Ich bin gern dabei.", "Eso viene bien. Participo con gusto."],
   ], [
     ch("¿Cuántas veces por mes se juntan?", ["Dos", "Una", "Diez", "Ninguna"], "«zweimal im Monat»"),

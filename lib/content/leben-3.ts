@@ -67,8 +67,8 @@ const U = [
       { kind: "speak", de: "Die Lektion ist heute sehr leicht", es: "La lección es hoy muy fácil" },
     ], "Una clase de fotografía", "Dos amigas hablan de un curso", [
       ["f", "Eva", "Ich mache einen Kurs in Fotografie. Die erste Lektion war gestern.", "Hago un curso de fotografía. La primera lección fue ayer."],
-      ["m", "Jan", "Und wie war die Aktivität der Gruppe? Waren viele da?", "¿Y cómo fue la actividad del grupo? ¿Había mucha gente?"],
-      ["f", "Eva", "Zehn Leute. Der Kurs ist im vierten Etage… nein, in der vierten Etage.", "Diez personas. El curso es en el cuarto piso."],
+      ["m", "Jan", "Und wie war die Stimmung in der Gruppe? Waren viele da?", "¿Y cómo fue el ambiente en el grupo? ¿Había mucha gente?"],
+      ["f", "Eva", "Zehn Leute. Der Kurs ist in der vierten Etage, und ich kam zu spät.", "Diez personas. El curso es en el cuarto piso, y llegué tarde."],
       ["m", "Jan", "Das ist ja kein Wunder, dass der Aufzug kaputt war. Was für eine Blamage!", "No me extraña que el ascensor estuviera roto. ¡Qué papelón!"],
     ], [
       ch("¿Qué curso hace Eva?", ["Fotografía", "Filosofía", "Geografía", "Mecánica"], "«Kurs in Fotografie»"),

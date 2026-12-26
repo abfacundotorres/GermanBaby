@@ -387,10 +387,10 @@ const T: Record<string, Lesson> = {
     ["m", "Pablo", "Vorsicht, hier gibt es Taschendiebe!", "¡Cuidado, acá hay carteristas!"],
     ["f", "Anna", "Bei mir finden sie nur alte Taschentücher.", "A mí me van a encontrar solo pañuelos usados."],
     ["m", "Pablo", "Und dein Geld?", "¿Y tu plata?"],
-    ["f", "Anna", "Das hat schon mein Vermieter.", "Esa ya la tiene mi locador."],
+    ["f", "Anna", "Das hat schon mein Vermieter.", "Esa ya la tiene mi propietario."],
   ], [
     ch("¿De qué avisa Pablo?", ["De los carteristas", "Del frío", "De un control", "De la próxima parada"], "«hier gibt es Taschendiebe!»"),
-    ch("¿Dónde está la plata de Anna?", ["La tiene el locador", "En su cartera", "En el banco", "En su casa"], "«Das hat schon mein Vermieter»"),
+    ch("¿Dónde está la plata de Anna?", ["La tiene el dueño del departamento", "En su cartera", "En el banco", "En su casa"], "«Das hat schon mein Vermieter»"),
     tf("Anna lleva mucha plata encima.", false, "«nur alte Taschentücher»"),
   ]),
   "baby-b1": thema("palabras de bebés", "🧷", "Sumar palabras sobre recién nacidos.", ["Estas palabras aparecen en una casa con un bebé."], ["Bebés."], [

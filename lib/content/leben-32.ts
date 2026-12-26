@@ -370,18 +370,18 @@ const T: Record<string, Lesson> = {
     tf("Tom aburre a Lea.", false, "«spannend»"),
   ]),
   "gesundheitswesen-b2": thema("palabras sanitarias", "🩺", "Sumar palabras del sistema sanitario.", ["Estas palabras aparecen en debates sobre salud."], ["Sanidad."], [
-    w("die Pflegekraft", "el/la profesional de enfermería", "👩‍⚕️", "Die Pflegekraft arbeitet im Schichtdienst.", "El/la profesional de enfermería trabaja por turnos."),
+    w("die Pflegekraft", "el/la profesional de enfermería", "👩‍⚕️", "Die Pflegekraft arbeitet im Schichtdienst.", "El personal de enfermería trabaja por turnos."),
     w("die Eigenbeteiligung", "la participación en el costo", "💶", "Die Eigenbeteiligung beträgt zehn Euro.", "La participación en el costo es de diez euros."),
     w("die Versorgungslücke", "la brecha de atención", "🕳️", "Die Versorgungslücke ist auf dem Land besonders groß.", "La brecha de atención es especialmente grande en el campo."),
   ], [
-    cz("Die ___ arbeitet im Schichtdienst.", "El/la profesional de enfermería trabaja por turnos.", ["Pflegekraft", "Eigenbeteiligung", "Versorgungslücke", "Gabel"], "Pflegekraft", "Cuida pacientes."),
+    cz("Die ___ arbeitet im Schichtdienst.", "El personal de enfermería trabaja por turnos.", ["Pflegekraft", "Eigenbeteiligung", "Versorgungslücke", "Gabel"], "Pflegekraft", "Cuida pacientes."),
     cz("Die ___ beträgt zehn Euro.", "La participación en el costo es de diez euros.", ["Eigenbeteiligung", "Pflegekraft", "Versorgungslücke", "Suppe"], "Eigenbeteiligung", "Parte que paga el paciente."),
     { kind: "build", es: "La brecha de atención es grande en el campo", answer: "Die Versorgungslücke ist auf dem Land groß", extra: ["Der", "sind", "Stadt"] },
     { kind: "write", es: "Decí que la participación en el costo es de diez euros.", references: ["Die Eigenbeteiligung beträgt zehn Euro", "Die Eigenbeteiligung ist zehn Euro"] },
-    { kind: "dictation", de: "Die Pflegekraft arbeitet im Schichtdienst", es: "El/la profesional de enfermería trabaja por turnos" },
+    { kind: "dictation", de: "Die Pflegekraft arbeitet im Schichtdienst", es: "El personal de enfermería trabaja por turnos" },
   ], "En una consulta", "Una paciente y un administrativo", [
     ["f", "Frau Aydin", "Die Eigenbeteiligung beträgt zehn Euro?", "¿La participación en el costo es de diez euros?"],
-    ["m", "Herr Neumann", "Ja. Die Pflegekraft arbeitet im Schichtdienst, deshalb gibt es morgens mehr Termine.", "Sí. El/la profesional de enfermería trabaja por turnos, por eso hay más citas por la mañana."],
+    ["m", "Herr Neumann", "Ja. Die Pflegekraft arbeitet im Schichtdienst, deshalb gibt es morgens mehr Termine.", "Sí. El personal de enfermería trabaja por turnos, por eso hay más citas por la mañana."],
     ["f", "Frau Aydin", "Verstehe. Auf dem Land ist die Versorgungslücke ein Problem.", "Entiendo. En el campo la brecha de atención es un problema."],
   ], [
     ch("¿Cuánto es la participación en el costo?", ["Diez euros", "Cien euros", "Un euro", "Es gratis"], "«zehn Euro»"),

@@ -51,7 +51,7 @@ export const UNITS_B2_PART13: Unit[] = [
           setting: "Dos amigos hablan de un hotel",
           lines: [
             { who: "f", name: "Mara", de: "Das Hotel war optimal gelegen und wirklich empfehlenswert.", es: "El hotel estaba en una ubicación óptima y era realmente recomendable." },
-            { who: "m", name: "Jens", de: "Die Küche ist bewährt. Und der Garten war prächtig.", es: "La cocina está probada. Y el jardín era espléndido." },
+            { who: "m", name: "Jens", de: "Die Küche ist bewährt. Und der Garten war prächtig.", es: "La cocina es de calidad comprobada. Y el jardín era espléndido." },
             { who: "f", name: "Mara", de: "Ein Besuch ist lohnenswert, und die Preise sind erfreulich.", es: "Una visita vale la pena y los precios son alentadores." },
             { who: "m", name: "Jens", de: "Das Konzept ist wegweisend und fast bahnbrechend.", es: "El concepto marca el camino y es casi revolucionario." },
           ],
@@ -191,7 +191,7 @@ export const UNITS_B2_PART13: Unit[] = [
           title: "Un informe",
           setting: "Dos ingenieros hablan de un problema",
           lines: [
-            { who: "f", name: "Rita", de: "Das Problem ist gravierend. Es hat sich zunehmend verschlechtert.", es: "El problema es grave. Se fue empeorando cada vez más." },
+            { who: "f", name: "Rita", de: "Das Problem ist gravierend. Es hat sich zunehmend verschlechtert.", es: "El problema es grave. Fue empeorando cada vez más." },
             { who: "m", name: "Olaf", de: "Die Ursache ist grundlegend. Der Bericht erklärt sie umfassend.", es: "La causa es fundamental. El informe la explica de manera exhaustiva." },
             { who: "f", name: "Rita", de: "Der Fehler war maßgeblich für den Ausfall. Der Test war intensiv.", es: "El error fue determinante en la falla. La prueba fue intensiva." },
             { who: "m", name: "Olaf", de: "Die Ergebnisse sind bedeutend und für die Wahl ausschlaggebend.", es: "Los resultados son importantes y decisivos para la elección." },

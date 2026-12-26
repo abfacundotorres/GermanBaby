@@ -64,7 +64,7 @@ export const READINGS_B2R: Record<string, Lesson> = {
       "Am Ende kam man zu einem Konsens. Die Entscheidungsträger wollen den Wählerwillen respektieren und haben eine Obergrenze für die Zahl der Prüfungen beschlossen. Auch eine Beschränkung der Unterrichtszeit gehört zum Paket. Eine unabhängige Aufsicht soll die Steuerung der Reform überwachen. Die Gewerkschaft hatte eine Verweigerung der Zusammenarbeit angekündigt, doch eine Schlichtung konnte den Streit beenden. Eine Einmischung der Politik in den Unterricht lehnen alle ab. Der Vorstoß der Regierung ist damit ein erster Schritt. Ein internationales Abkommen über Bildungsstandards soll später folgen, und die Begrenzung der Klassengröße steht ebenfalls zur Diskussion.",
     ],
     [
-      "En el parlamento se discute actualmente una gran reforma. El gobierno quiere reordenar el sistema escolar y con una modificación legal abolir las tareas. Los partidarios dicen que la reforma es una definición de rumbo importante para el futuro. Los críticos y los escépticos advierten en cambio de un cambio de rumbo sin plan. Hubo un largo debate, y entre los partidos hubo una dura lucha de poder. Recién después de un giro del clima público la oposición hizo una propuesta de compromiso que muchos consideraron un punto de inflexión.",
+      "En el parlamento se discute actualmente una gran reforma. El gobierno quiere reordenar el sistema escolar y con una modificación legal abolir las tareas. Los partidarios dicen que la reforma es una definición de rumbo importante para el futuro. Los críticos y los escépticos advierten en cambio de un cambio de rumbo sin plan. Hubo un largo debate, y entre los partidos hubo una dura lucha de poder. Recién después de un giro del clima público la oposición hizo una propuesta de acuerdo que muchos consideraron un punto de inflexión.",
       "Al final se llegó a un consenso. Los responsables de decidir quieren respetar la voluntad de los votantes y resolvieron un tope para la cantidad de exámenes. También una restricción del tiempo de clase forma parte del paquete. Una supervisión independiente debe vigilar la conducción de la reforma. El sindicato había anunciado una negativa a colaborar, pero un arbitraje pudo terminar con la disputa. Todos rechazan una intromisión de la política en la clase. La iniciativa del gobierno es así un primer paso. Un acuerdo internacional sobre estándares educativos debe seguir más tarde, y el límite del tamaño de los cursos también está en discusión.",
     ],
     [
@@ -199,14 +199,14 @@ export const PRACTICE_B2R: Record<string, Lesson> = {
     "Dos amigos comentan la política local",
     [
       ["f", "Mara", "Die Befürworter der Reform sind zufrieden. Die Kritiker sehen einen Kurswechsel ohne Plan.", "Los partidarios de la reforma están satisfechos. Los críticos ven un cambio de rumbo sin plan."],
-      ["m", "Ben", "Es gab einen Machtkampf, aber ein Kompromissvorschlag half.", "Hubo una lucha de poder, pero una propuesta de compromiso ayudó."],
+      ["m", "Ben", "Es gab einen Machtkampf, aber ein Kompromissvorschlag half.", "Hubo una lucha de poder, pero una propuesta de acuerdo ayudó."],
       ["f", "Mara", "Eine Obergrenze für Kosten soll Missbrauch verhindern, und eine Aufsicht prüft alles.", "Un tope para los costos debe evitar abusos, y una supervisión controla todo."],
       ["m", "Ben", "Der Wählerwille war klar. Das ist ein Wendepunkt für die Stadt.", "La voluntad de los votantes fue clara. Eso es un punto de inflexión para la ciudad."],
       ["f", "Mara", "Hoffentlich bleibt es bei dem Konsens.", "Ojalá se mantenga el consenso."],
     ],
     [
       { type: "choice", q: "¿Qué piensan los críticos?", options: ["Que es perfecto", "Que es un cambio de rumbo sin plan", "Que es barato", "Que es corto"], answer: "Que es un cambio de rumbo sin plan", why: "«Kurswechsel ohne Plan»" },
-      { type: "choice", q: "¿Qué ayudó en la lucha de poder?", options: ["Una huelga", "Un viaje", "Un tope", "Una propuesta de compromiso"], answer: "Una propuesta de compromiso", why: "«ein Kompromissvorschlag half»" },
+      { type: "choice", q: "¿Qué ayudó en la lucha de poder?", options: ["Una huelga", "Un viaje", "Un tope", "Una propuesta de acuerdo"], answer: "Una propuesta de acuerdo", why: "«ein Kompromissvorschlag half»" },
       { type: "tf", q: "Ben cree que el resultado no es importante.", answer: false, why: "«Das ist ein Wendepunkt für die Stadt»" },
     ],
   ),
@@ -229,7 +229,7 @@ export const PRACTICE_B2R: Record<string, Lesson> = {
     [
       ["f", "Nora", "Die Firma hat einen großen Vertrauensverlust erlitten. Die Lage ist ein Teufelskreis.", "La empresa sufrió una gran pérdida de confianza. La situación es un círculo vicioso."],
       ["m", "Karl", "Es gibt Hürden, aber auch Handlungsbedarf. Der Zeitdruck ist hoch.", "Hay trabas, pero también necesidad de actuar. La presión de tiempo es alta."],
-      ["f", "Nora", "Der Erfolgsdruck belastet das Team, und die Besorgnis wächst.", "La presión por el éxito carga al equipo, y crece la preocupación."],
+      ["f", "Nora", "Der Erfolgsdruck belastet das Team, und die Besorgnis wächst.", "La presión por el éxito agobia al equipo, y crece la preocupación."],
       ["m", "Karl", "Wir müssen das Dilemma lösen und den Tiefpunkt überwinden.", "Tenemos que resolver el dilema y superar el punto más bajo."],
       ["f", "Nora", "Im Ernstfall haben wir einen Plan.", "En caso de emergencia tenemos un plan."],
     ],
@@ -357,7 +357,7 @@ export const THEMATIC_B2R: Record<string, Lesson> = {
     "Una fusión",
     "Dos empresarios hablan de unir sus firmas",
     [
-      ["f", "Kira", "Ein Zusammenschluss unserer Firmen könnte unseren Bestand und den Ausbau fördern.", "Una fusión de nuestras firmas podría favorecer nuestro stock y la expansión."],
+      ["f", "Kira", "Ein Zusammenschluss unserer Firmen könnte unseren Bestand sichern und den Ausbau fördern.", "Una fusión de nuestras firmas podría asegurar nuestra continuidad y favorecer la expansión."],
       ["m", "Paul", "Die Förderung des Staates hilft, und die Zielgruppe wächst.", "El apoyo del Estado ayuda, y el público objetivo crece."],
       ["f", "Kira", "Ein Abbau von Stellen soll vermieden werden. Wir haben genug Aufträge.", "Se debe evitar un recorte de puestos. Tenemos suficientes encargos."],
       ["m", "Paul", "Der Besitzer des Hauses stimmt zu. Der Verbund soll bald starten.", "El dueño de la casa está de acuerdo. La asociación debe empezar pronto."],
@@ -578,7 +578,7 @@ export const LONG_B2R: Record<string, Lesson> = {
       ["f", "Frau Kaiser", "Guten Tag, Herr Neumann. Im Parlament gibt es gerade eine große Debatte. Wie sehen Sie die Reform?", "Buenos días, señor Neumann. En el parlamento hay ahora un gran debate. ¿Cómo ve usted la reforma?"],
       ["m", "Herr Neumann", "Ich halte sie für eine wichtige Weichenstellung. Das Schulsystem braucht eine Neuordnung.", "La considero una definición de rumbo importante. El sistema escolar necesita una reorganización."],
       ["f", "Frau Kaiser", "Die Kritiker sprechen von einem Kurswechsel ohne Plan.", "Los críticos hablan de un cambio de rumbo sin plan."],
-      ["m", "Herr Neumann", "Das stimmt nicht. Es gab einen langen Machtkampf, aber auch einen Kompromissvorschlag.", "Eso no es cierto. Hubo una larga lucha de poder, pero también una propuesta de compromiso."],
+      ["m", "Herr Neumann", "Das stimmt nicht. Es gab einen langen Machtkampf, aber auch einen Kompromissvorschlag.", "Eso no es cierto. Hubo una larga lucha de poder, pero también una propuesta de acuerdo."],
       ["f", "Frau Kaiser", "Wer sind die größten Befürworter?", "¿Quiénes son los mayores partidarios?"],
       ["m", "Herr Neumann", "Viele Eltern und Lehrer. Die Skeptiker haben aber Angst vor einem zu schnellen Umschwung.", "Muchos padres y docentes. Pero los escépticos temen un giro demasiado rápido."],
       ["f", "Frau Kaiser", "Gibt es einen Konsens?", "¿Hay un consenso?"],

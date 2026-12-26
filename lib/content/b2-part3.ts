@@ -20,7 +20,7 @@ export const UNITS_B2_PART3: Unit[] = [
           { de: "Wir fahren morgen, es sei denn, es regnet", es: "Viajamos mañana, a menos que llueva", emoji: "☔", note: "«es sei denn» = a menos que. Es una fórmula fija; después sigue una oración con el verbo en segundo lugar." },
           { de: "Das geht, vorausgesetzt, dass alle einverstanden sind", es: "Se puede, siempre y cuando todos estén de acuerdo", emoji: "✅", note: "«vorausgesetzt, dass» + verbo al final." },
           { de: "Je nachdem, wie das Wetter ist, fahren wir", es: "Según cómo esté el clima, viajamos", emoji: "🌦️", note: "«je nachdem» = según. Después, una pregunta indirecta con el verbo al final." },
-          { de: "Im Falle eines Regens bleiben wir zu Hause", es: "En caso de lluvia nos quedamos en casa", emoji: "🏠", note: "«im Falle» + genitivo: más formal que «falls». «der Regen» → «eines Regens»." },
+          { de: "Im Falle eines Sturms bleiben wir zu Hause", es: "En caso de tormenta nos quedamos en casa", emoji: "🏠", note: "«im Falle» + genitivo: más formal que «falls». «der Sturm» → «eines Sturms»." },
         ],
         exercises: [
           { kind: "speak", de: "Ich komme, sofern ich Zeit habe", es: "Voy, siempre que tenga tiempo" },
@@ -35,16 +35,16 @@ export const UNITS_B2_PART3: Unit[] = [
           setting: "Mia quiere confirmar la salida del sábado con Paul",
           lines: [
             { who: "f", name: "Mia", de: "Paul, bleibt es bei Samstag? Fahren wir in die Berge?", es: "Paul, ¿sigue en pie lo del sábado? ¿Vamos a la montaña?" },
-            { who: "m", name: "Paul", de: "Ja, sofern das Wetter gut bleibt. Im Falle eines Regens bleibe ich im Bett.", es: "Sí, siempre que el tiempo siga bueno. En caso de lluvia me quedo en la cama." },
+            { who: "m", name: "Paul", de: "Ja, sofern das Wetter gut bleibt. Im Falle eines Sturms bleibe ich im Bett.", es: "Sí, siempre que el tiempo siga bueno. En caso de tormenta me quedo en la cama." },
             { who: "f", name: "Mia", de: "Du und dein Bett. Wir fahren, es sei denn, es regnet wirklich stark.", es: "Vos y tu cama. Vamos, salvo que llueva fuerte de verdad." },
             { who: "m", name: "Paul", de: "Und wie kommen wir hin? Mein Auto ist immer noch kaputt.", es: "¿Y cómo llegamos? Mi auto sigue roto." },
             { who: "f", name: "Mia", de: "Je nachdem, wann der erste Zug fährt, nehmen wir den Zug oder den Bus.", es: "Según a qué hora salga el primer tren, tomamos el tren o el colectivo." },
             { who: "m", name: "Paul", de: "Gut. Ich komme mit, solange wir nicht vor sieben aufstehen müssen.", es: "Bien. Voy, mientras no haya que levantarse antes de las siete." },
             { who: "f", name: "Mia", de: "Der Zug fährt um sechs.", es: "El tren sale a las seis." },
-            { who: "m", name: "Paul", de: "Dann geht es nur, vorausgesetzt, dass du den Kaffee mitbringst.", es: "Entonces solo va, siempre y cuando traigas vos el café." },
+            { who: "m", name: "Paul", de: "Gut, ich komme mit, vorausgesetzt, dass du den Kaffee mitbringst.", es: "Bueno, voy, siempre y cuando traigas vos el café." },
           ],
           questions: [
-            { type: "choice", q: "¿Qué hace Paul si llueve?", options: ["Se queda en la cama", "Va igual", "Va en auto", "Va al cine"], answer: "Se queda en la cama", why: "«Im Falle eines Regens bleibe ich im Bett»." },
+            { type: "choice", q: "¿Qué hace Paul si hay tormenta?", options: ["Se queda en la cama", "Va igual", "Va en auto", "Va al cine"], answer: "Se queda en la cama", why: "«Im Falle eines Sturms bleibe ich im Bett»." },
             { type: "choice", q: "¿Por qué no van en el auto de Paul?", options: ["Sigue roto", "Lo vendió", "No tiene nafta", "Lo usa su hermana"], answer: "Sigue roto", why: "«Mein Auto ist immer noch kaputt»." },
             { type: "fill", q: "¿A qué hora sale el tren?", answers: ["6", "sechs"], hint: "un número", why: "«Der Zug fährt um sechs»." },
             { type: "choice", q: "¿Qué condición pone Paul al final?", options: ["Que Mia lleve el café", "Que paguen a medias", "Que vayan el domingo", "Que no llueva"], answer: "Que Mia lleve el café", why: "«vorausgesetzt, dass du den Kaffee mitbringst»." },

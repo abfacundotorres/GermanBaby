@@ -71,7 +71,7 @@ const U = [
       v("Ich bin in letzter Zeit gestresst.", "Últimamente estoy estresado.", "😓", "Ich bin in letzter Zeit gestresst. Die Arbeit ist viel.", "Últimamente estoy estresado. Hay mucho trabajo."),
       v("Ich schlafe in letzter Zeit schlecht.", "Últimamente duermo mal.", "😴", "Ich schlafe in letzter Zeit schlecht. Ich wache oft auf.", "Últimamente duermo mal. Me despierto seguido."),
       v("Ich brauche mehr Ausgleich.", "Necesito más equilibrio.", "⚖️", "Ich brauche mehr Ausgleich. Sport hilft mir beim Abschalten.", "Necesito más equilibrio. El deporte me ayuda a desconectar."),
-      v("Ich nehme mir bewusst Zeit für mich.", "Me tomo tiempo para mí a propósito.", "⏳", "Ich nehme mir bewusst Zeit für mich. Das tut mir gut.", "Me tomo tiempo para mí a propósito. Me hace bien."),
+      v("Ich nehme mir bewusst Zeit für mich.", "Me tomo conscientemente tiempo para mí.", "⏳", "Ich nehme mir bewusst Zeit für mich. Das tut mir gut.", "Me tomo conscientemente tiempo para mí. Me hace bien."),
       v("Ich gehe jeden Morgen schwimmen.", "Todas las mañanas voy a nadar.", "🏊", "Ich gehe jeden Morgen schwimmen. Danach bin ich wach.", "Todas las mañanas voy a nadar. Después estoy despierto."),
       v("Ich versuche, mich gesund zu ernähren.", "Intento alimentarme sano.", "🥗", "Ich versuche, mich gesund zu ernähren. Ich esse viel Gemüse.", "Intento alimentarme sano. Como mucha verdura."),
     ], [
@@ -81,13 +81,13 @@ const U = [
       cz("Ich versuche, mich gesund zu ___.", "Intento alimentarme sano.", ["ernähren", "waschen", "bauen", "fahren"], "ernähren", "Comer bien."),
       { kind: "build", es: "Todas las mañanas voy a nadar", answer: "Ich gehe jeden Morgen schwimmen", extra: ["Du", "gehst", "Abend"] },
       { kind: "write", es: "Decí que últimamente dormís mal.", references: ["Ich schlafe in letzter Zeit schlecht", "Ich schlafe in letzter Zeit nicht gut"] },
-      { kind: "dictation", de: "Ich nehme mir bewusst Zeit für mich", es: "Me tomo tiempo para mí a propósito" },
+      { kind: "dictation", de: "Ich nehme mir bewusst Zeit für mich", es: "Me tomo conscientemente tiempo para mí" },
       { kind: "speak", de: "Ich bin in letzter Zeit gestresst", es: "Últimamente estoy estresado" },
     ], "En un café", "Dos amigos hablan de cómo están", [
       ["f", "Eva", "Du siehst müde aus. Was ist los?", "Te ves cansado. ¿Qué pasa?"],
       ["m", "Jan", "Ich bin in letzter Zeit gestresst. Ich schlafe schlecht.", "Últimamente estoy estresado. Duermo mal."],
       ["f", "Eva", "Du brauchst mehr Ausgleich. Ich gehe jeden Morgen schwimmen.", "Necesitás más equilibrio. Yo voy a nadar todas las mañanas."],
-      ["m", "Jan", "Gute Idee. Ich nehme mir bewusst Zeit für mich.", "Buena idea. Me voy a tomar tiempo para mí a propósito."],
+      ["m", "Jan", "Gute Idee. Ich nehme mir bewusst Zeit für mich.", "Buena idea. Me voy a tomar conscientemente tiempo para mí."],
     ], [
       ch("¿Cómo está Jan?", ["Estresado", "Contento", "Enfermo", "Aburrido"], "«gestresst»"),
       ch("¿Qué hace Eva por las mañanas?", ["Nada", "Corre", "Baila", "Lee"], "«schwimmen»"),
@@ -208,7 +208,7 @@ const P: Record<string, Lesson> = {
     pcz("Ich brauche mehr ___.", "Necesito más equilibrio.", ["Ausgleich", "Schrank", "Teller", "Wetter"], "Ausgleich", "Equilibrio."),
     pcz("Ich versuche, gesund zu ___.", "Intento comer sano.", ["essen", "sehen", "fahren", "bauen"], "essen", "Alimentación."),
     qz("¿Qué significa «abschalten»?", ["desconectar", "encender", "romper", "viajar"], "desconectar", "Relajarse."),
-    { kind: "build", es: "Me tomo tiempo para mí a propósito", answer: "Ich nehme mir bewusst Zeit für mich", extra: ["Du", "nimmst", "Geld"] },
+    { kind: "build", es: "Me tomo conscientemente tiempo para mí", answer: "Ich nehme mir bewusst Zeit für mich", extra: ["Du", "nimmst", "Geld"] },
     { kind: "write", es: "Decí que últimamente dormís mal.", references: ["Ich schlafe in letzter Zeit schlecht", "Ich schlafe in letzter Zeit nicht gut"] },
     { kind: "dictation", de: "Ich gehe jeden Morgen schwimmen", es: "Todas las mañanas voy a nadar" },
     { kind: "speak", de: "Ich brauche mehr Ausgleich", es: "Necesito más equilibrio" },
@@ -216,7 +216,7 @@ const P: Record<string, Lesson> = {
     ["f", "Lea", "Ich bin in letzter Zeit gestresst. Ich brauche mehr Ausgleich.", "Últimamente estoy estresada. Necesito más equilibrio."],
     ["m", "Tom", "Ich gehe jeden Morgen schwimmen. Das hilft mir beim Abschalten.", "Yo voy a nadar todas las mañanas. Eso me ayuda a desconectar."],
     ["f", "Lea", "Ich versuche, mich gesund zu ernähren, aber ich schlafe schlecht.", "Intento alimentarme sano, pero duermo mal."],
-    ["m", "Tom", "Nimm dir bewusst Zeit für dich.", "Tomate tiempo para vos a propósito."],
+    ["m", "Tom", "Nimm dir bewusst Zeit für dich.", "Tomate conscientemente tiempo para vos."],
   ], [
     ch("¿Cómo está Lea?", ["Estresada", "Contenta", "Enferma", "Aburrida"], "«gestresst»"),
     ch("¿Qué hace Tom por las mañanas?", ["Nada", "Corre", "Baila", "Lee"], "«schwimmen»"),
@@ -296,7 +296,7 @@ const L: Record<string, Lesson> = {
     ["f", "Eva", "Ich gehe jeden Morgen schwimmen. Das hilft mir beim Abschalten.", "Yo voy a nadar todas las mañanas. Eso me ayuda a desconectar."],
     ["m", "Jan", "Und wie ernährst du dich?", "¿Y cómo te alimentás?"],
     ["f", "Eva", "Ich versuche, mich gesund zu ernähren. Viel Gemüse, wenig Zucker.", "Intento alimentarme sano. Mucha verdura, poca azúcar."],
-    ["m", "Jan", "Ich sollte mir bewusst Zeit für mich nehmen.", "Debería tomarme tiempo para mí a propósito."],
+    ["m", "Jan", "Ich sollte mir bewusst Zeit für mich nehmen.", "Debería tomarme conscientemente tiempo para mí."],
     ["f", "Eva", "Genau. Fang am Wochenende an.", "Exacto. Empezá el fin de semana."],
     ["m", "Jan", "Gute Idee. Kommst du mit schwimmen?", "Buena idea. ¿Venís a nadar conmigo?"],
   ], [
@@ -372,16 +372,16 @@ const T: Record<string, Lesson> = {
   "wohlbefinden-b1": thema("palabras de bienestar", "🛌", "Sumar palabras de descanso y salud.", ["Estas palabras aparecen al hablar de cuidarse."], ["Bienestar."], [
     w("die Schlafstörung", "el trastorno del sueño", "😴", "Die Schlafstörung dauert schon Wochen.", "El trastorno del sueño dura ya semanas."),
     w("die Entspannungsübung", "el ejercicio de relajación", "🧘", "Die Entspannungsübung dauert zehn Minuten.", "El ejercicio de relajación dura diez minutos."),
-    w("der Muskelkater", "la agujeta muscular", "💪", "Der Muskelkater geht nach zwei Tagen weg.", "La agujeta muscular se va en dos días."),
+    w("der Muskelkater", "el dolor muscular", "💪", "Der Muskelkater geht nach zwei Tagen weg.", "El dolor muscular se va en dos días."),
   ], [
     cz("Die ___ dauert schon Wochen.", "El trastorno del sueño dura ya semanas.", ["Schlafstörung", "Entspannungsübung", "Muskelkater", "Gabel"], "Schlafstörung", "Dormir mal."),
-    cz("Der ___ geht nach zwei Tagen weg.", "La agujeta muscular se va en dos días.", ["Muskelkater", "Schlafstörung", "Entspannungsübung", "Suppe"], "Muskelkater", "Después del deporte."),
+    cz("Der ___ geht nach zwei Tagen weg.", "El dolor muscular se va en dos días.", ["Muskelkater", "Schlafstörung", "Entspannungsübung", "Suppe"], "Muskelkater", "Después del deporte."),
     { kind: "build", es: "El ejercicio de relajación dura diez minutos", answer: "Die Entspannungsübung dauert zehn Minuten", extra: ["Der", "dauern", "Stunden"] },
     { kind: "write", es: "Decí que el trastorno del sueño dura semanas.", references: ["Die Schlafstörung dauert schon Wochen", "Die Schlafstörung dauert schon Wochen."] },
-    { kind: "dictation", de: "Der Muskelkater geht nach zwei Tagen weg", es: "La agujeta muscular se va en dos días" },
+    { kind: "dictation", de: "Der Muskelkater geht nach zwei Tagen weg", es: "El dolor muscular se va en dos días" },
   ], "En el consultorio", "Una doctora y un paciente", [
     ["f", "Dr. Lenz", "Die Schlafstörung dauert schon Wochen?", "¿El trastorno del sueño dura ya semanas?"],
-    ["m", "Herr Roth", "Ja. Der Muskelkater geht weg, aber ich schlafe immer noch schlecht.", "Sí. La agujeta se va, pero sigo durmiendo mal."],
+    ["m", "Herr Roth", "Ja. Der Muskelkater geht weg, aber ich schlafe immer noch schlecht.", "Sí. El dolor muscular se va, pero sigo durmiendo mal."],
     ["f", "Dr. Lenz", "Machen Sie diese Entspannungsübung. Sie dauert zehn Minuten.", "Haga este ejercicio de relajación. Dura diez minutos."],
   ], [
     ch("¿Cuánto dura el trastorno del sueño?", ["Semanas", "Un día", "Un año", "Una hora"], "«Wochen»"),

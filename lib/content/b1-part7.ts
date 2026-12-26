@@ -40,7 +40,7 @@ export const UNITS_B1_PART7: Unit[] = [
           setting: "Un cliente reclama en el servicio de atención",
           lines: [
             { who: "m", name: "Herr Klein", de: "Guten Tag. Ich möchte eine Reklamation machen. Meine Bestellung wurde zu spät geliefert.", es: "Buenas tardes. Quiero hacer un reclamo. Mi pedido fue entregado demasiado tarde." },
-            { who: "f", name: "Mitarbeiterin", de: "Das tut mir leid. War die Verpackung beschädigt?", es: "Lo siento. ¿El envase estaba dañado?" },
+            { who: "f", name: "Mitarbeiterin", de: "Das tut mir leid. War die Verpackung beschädigt?", es: "Lo siento. ¿El embalaje estaba dañado?" },
             { who: "m", name: "Herr Klein", de: "Ja, und der Inhalt ist kaputt. Ich möchte einen Umtausch. Den Kassenzettel habe ich noch.", es: "Sí, y el contenido está roto. Quiero un cambio. Todavía tengo el ticket de compra." },
             { who: "f", name: "Mitarbeiterin", de: "Gut. Wir liefern Ihnen ein neues Gerät. Den Einkauf müssen Sie nicht noch einmal bezahlen.", es: "Bien. Le entregamos un aparato nuevo. No tiene que volver a pagar la compra." },
           ],

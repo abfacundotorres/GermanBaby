@@ -9,7 +9,7 @@ import type { Pack } from "./leben.ts";
 
 const U = [
   unit("verhandlung-b2", "Negociar condiciones", "🤝", "B2", "Discutir un contrato, ceder en lo posible y fijar lo no negociable.", [
-    lesson("b2-ve-bedingung", "Condiciones y compromisos", "Negociar con firmeza y apertura.", "📑", [
+    lesson("b2-ve-bedingung", "Condiciones y puntos medios", "Negociar con firmeza y apertura.", "📑", [
       v("Wir sollten die Bedingungen noch einmal prüfen.", "Deberíamos revisar las condiciones otra vez.", "🔍", "Wir sollten die Bedingungen noch einmal prüfen. Manches ist unklar.", "Deberíamos revisar las condiciones otra vez. Algo no está claro."),
       v("Das Angebot liegt deutlich über unserem Budget.", "La oferta está claramente por encima de nuestro presupuesto.", "💶", "Das Angebot liegt deutlich über unserem Budget. Wir brauchen einen besseren Preis.", "La oferta está claramente por encima de nuestro presupuesto. Necesitamos un mejor precio."),
       v("Wir wären bereit, Ihnen entgegenzukommen.", "Estaríamos dispuestos a hacerle una concesión.", "🤲", "Wir wären bereit, Ihnen entgegenzukommen. Dafür erwarten wir etwas.", "Estaríamos dispuestos a hacerle una concesión. A cambio esperamos algo."),
@@ -35,7 +35,7 @@ const U = [
       ch("¿Qué propone Herr Neumann?", ["Un punto medio", "Cancelar", "Esperar", "Subir el precio"], "«Kompromiss»"),
       tf("El plazo de entrega es negociable para Frau Dietz.", false, "«nicht verhandelbar»"),
     ], ["En una negociación B2 se alterna ceder («entgegenkommen») con marcar límites («nicht verhandelbar»)."], []),
-  ], "Sos un/a negociador/a alemán/a profesional. Tratás de usted. Negociás un contrato con el usuario: señalás que el precio supera el presupuesto, ofrecés un compromiso y marcás un punto no negociable.", "Guten Tag! Wir haben Ihr Angebot geprüft. Es gibt noch einige offene Punkte.", "¡Buen día! Revisamos su oferta. Todavía quedan algunos puntos abiertos."),
+  ], "Sos un/a negociador/a alemán/a profesional. Tratás de usted. Negociás un contrato con el usuario: señalás que el precio supera el presupuesto, ofrecés un punto medio y marcás un punto no negociable.", "Guten Tag! Wir haben Ihr Angebot geprüft. Es gibt noch einige offene Punkte.", "¡Buen día! Revisamos su oferta. Todavía quedan algunos puntos abiertos."),
 
   unit("studie-b2", "Leer estudios y datos", "📊", "B2", "Comentar resultados de un estudio con cautela y precisión.", [
     lesson("b2-st-studie", "Lo que dicen los datos", "Presentar hallazgos y sus límites.", "🔬", [
@@ -130,7 +130,7 @@ const R: Record<string, Lesson> = {
     ["Frau Dietz und Herr Neumann verhandeln einen neuen Vertrag. Das Angebot liegt deutlich über dem Budget. Frau Dietz sagt, man sollte die Bedingungen noch einmal prüfen. Herr Neumann antwortet, seine Firma wäre bereit, entgegenzukommen.", "Er schlägt einen Kompromiss vor: ein etwas niedrigerer Preis bei längerer Laufzeit. Die Lieferzeit ist für Frau Dietz aber nicht verhandelbar. Das lässt sich vertraglich festhalten. Am Ende einigen sie sich."],
     ["La señora Dietz y el señor Neumann negocian un contrato nuevo. La oferta está claramente por encima del presupuesto. La señora Dietz dice que habría que revisar las condiciones otra vez. El señor Neumann responde que su empresa estaría dispuesta a hacerle una concesión.", "Propone un punto medio: un precio algo menor con un plazo más largo. Pero el plazo de entrega para la señora Dietz no es negociable. Eso se puede dejar fijado en el contrato. Al final llegan a un acuerdo."],
     [{ type: "choice", q: "¿Qué problema tiene el precio?", options: ["Supera el presupuesto", "Es muy bajo", "Es ilegal", "Es incierto"], answer: "Supera el presupuesto", why: "«über dem Budget»" },
-     { type: "choice", q: "¿Qué propone Herr Neumann?", options: ["Un compromiso", "Cancelar", "Dividir el equipo", "Esperar"], answer: "Un compromiso", why: "«Kompromiss»" },
+     { type: "choice", q: "¿Qué propone Herr Neumann?", options: ["Un punto medio", "Cancelar", "Dividir el equipo", "Esperar"], answer: "Un punto medio", why: "«Kompromiss»" },
      { type: "choice", q: "¿Qué no es negociable?", options: ["El plazo de entrega", "El precio", "El color", "El lugar"], answer: "El plazo de entrega", why: "«Lieferzeit … nicht verhandelbar»" },
      { type: "tf", q: "Las partes llegan a un acuerdo.", answer: true, why: "«einigen sie sich»" },
      { type: "tf", q: "Herr Neumann no quiere ceder nada.", answer: false, why: "«bereit, entgegenzukommen»" },
@@ -303,7 +303,7 @@ const L: Record<string, Lesson> = {
     ch("¿De qué hablan?", ["De una ciclovía", "De un estadio", "De un puente", "De un parque"], "«Radweg»"),
     ch("¿Qué temen los vecinos?", ["Ruido y menos estacionamiento", "Más lluvia", "Más turistas", "Nada"], "«Lärm und weniger Parkplätze»"),
     ch("¿Cuándo decide el concejo?", ["La semana próxima", "Hoy", "El año que viene", "Nunca"], "«nächste Woche»"),
-    ch("¿Qué espera Herr Said?", ["Un buen compromiso", "Una pelea", "Que se cancele", "Nada"], "«guten Kompromiss»"),
+    ch("¿Qué espera Herr Said?", ["Un buen acuerdo", "Una pelea", "Que se cancele", "Nada"], "«guten Kompromiss»"),
     tf("El proyecto se paga con dinero público.", true, "«Steuergeldern»"),
     tf("El tráfico disminuyó.", false, "«stark zugenommen»"),
   ]),
@@ -351,17 +351,17 @@ const T: Record<string, Lesson> = {
     tf("Van a adaptar el texto.", true, "«passen wir den Text an»"),
   ]),
   "studie-b2": thema("palabras de investigación", "🔎", "Sumar palabras de evidencia y datos.", ["Estas palabras aparecen al comentar un estudio."], ["Investigación."], [
-    w("die Datenlage", "la situación de los datos", "🗂️", "Die Datenlage ist noch dünn.", "La situación de los datos todavía es escasa."),
+    w("die Datenlage", "la situación de los datos", "🗂️", "Die Datenlage ist noch dünn.", "Todavía hay pocos datos."),
     w("die Aussagekraft", "el poder de demostración", "📊", "Die Aussagekraft ist begrenzt.", "El poder de demostración es limitado."),
     w("die Stichprobengröße", "el tamaño de la muestra", "🔢", "Die Stichprobengröße war zu gering.", "El tamaño de la muestra era demasiado reducido."),
   ], [
-    cz("Die ___ ist noch dünn.", "La situación de los datos todavía es escasa.", ["Datenlage", "Aussagekraft", "Stichprobengröße", "Gabel"], "Datenlage", "Qué datos hay."),
+    cz("Die ___ ist noch dünn.", "Todavía hay pocos datos.", ["Datenlage", "Aussagekraft", "Stichprobengröße", "Gabel"], "Datenlage", "Qué datos hay."),
     cz("Die ___ ist begrenzt.", "El poder de demostración es limitado.", ["Aussagekraft", "Datenlage", "Stichprobengröße", "Suppe"], "Aussagekraft", "Fuerza probatoria."),
     { kind: "build", es: "El tamaño de la muestra era demasiado reducido", answer: "Die Stichprobengröße war zu gering", extra: ["Der", "waren", "hoch"] },
     { kind: "write", es: "Decí que la situación de los datos todavía es escasa.", references: ["Die Datenlage ist noch dünn", "Die Datenlage ist noch dünn."] },
     { kind: "dictation", de: "Die Aussagekraft ist begrenzt", es: "El poder de demostración es limitado" },
   ], "En el seminario", "Dos colegas analizan", [
-    ["f", "Dr. Lenz", "Die Datenlage ist noch dünn.", "La situación de los datos todavía es escasa."],
+    ["f", "Dr. Lenz", "Die Datenlage ist noch dünn.", "Todavía hay pocos datos."],
     ["m", "Herr Roth", "Die Stichprobengröße war zu gering. Die Aussagekraft ist begrenzt.", "El tamaño de la muestra era demasiado reducido. El poder de demostración es limitado."],
     ["f", "Dr. Lenz", "Wir brauchen eine neue Erhebung.", "Necesitamos un nuevo relevamiento."],
   ], [
@@ -410,7 +410,7 @@ const T: Record<string, Lesson> = {
 };
 
 const F = {
-  "verhandlung-b2": { prompt: "Escribí un breve intercambio de negociación: comentás que la oferta supera el presupuesto, proponés un compromiso, marcás un punto no negociable y lo dejás fijado por contrato.", focus: ["Das Angebot liegt deutlich über unserem Budget", "Ich schlage einen Kompromiss vor / Wir wären bereit, Ihnen entgegenzukommen", "Das ist für uns nicht verhandelbar / Das lässt sich vertraglich festhalten"], minSentences: 7 },
+  "verhandlung-b2": { prompt: "Escribí un breve intercambio de negociación: comentás que la oferta supera el presupuesto, proponés un punto medio, marcás un punto no negociable y lo dejás fijado por contrato.", focus: ["Das Angebot liegt deutlich über unserem Budget", "Ich schlage einen Kompromiss vor / Wir wären bereit, Ihnen entgegenzukommen", "Das ist für uns nicht verhandelbar / Das lässt sich vertraglich festhalten"], minSentences: 7 },
   "studie-b2": { prompt: "Escribí un comentario sobre un estudio: qué muestra, qué relación encuentra, qué límites tiene (muestra, datos) y qué haría falta para confirmarlo.", focus: ["Laut der Studie … / Die Studie zeigt, dass …", "Es besteht ein Zusammenhang zwischen …", "Die Stichprobe war zu klein / Das lässt sich nicht eindeutig belegen"], minSentences: 7 },
   "stadt-b2": { prompt: "Escribí tu opinión sobre un proyecto urbano: qué plantea la ciudad, quién protesta, cómo se financia y qué problema (tráfico, vivienda) sigue abierto.", focus: ["Die Stadt plant … / Das Bauvorhaben ist umstritten", "Die Anwohner protestieren gegen … / Das Projekt wird aus Steuergeldern finanziert", "Die Verkehrsbelastung hat zugenommen / Es fehlt an bezahlbarem Wohnraum"], minSentences: 7 },
   "projektkrise-b2": { prompt: "Escribí un informe breve de crisis: qué se atrasó, quién asume la responsabilidad, qué plan de emergencia proponés y cómo mejorar los procesos.", focus: ["Das Projekt liegt hinter dem Zeitplan / Der Liefertermin ist nicht mehr zu halten", "Ich übernehme die Verantwortung dafür", "Wir brauchen einen Notfallplan / Wir müssen sofort gegensteuern"], minSentences: 7 },

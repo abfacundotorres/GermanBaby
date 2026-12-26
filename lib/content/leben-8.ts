@@ -30,7 +30,7 @@ const U = [
       ["m", "Herr Lenz", "Entschuldigung, wo finde ich den Käse?", "Disculpe, ¿dónde encuentro el queso?"],
       ["f", "Frau Roth", "Da hinten, links neben dem Brot.", "Allá atrás, a la izquierda, junto al pan."],
       ["m", "Herr Lenz", "Was kostet das Kilo? Das ist zu teuer.", "¿Cuánto cuesta el kilo? Eso es muy caro."],
-      ["f", "Frau Roth", "Dann nehmen Sie den hier. Der ist im Angebot.", "Entonces lléveselo acá. Este está en oferta."],
+      ["f", "Frau Roth", "Dann nehmen Sie den hier. Der ist im Angebot.", "Entonces lleve este. Está en oferta."],
     ], [
       ch("¿Dónde está el queso?", ["Atrás, junto al pan", "Cerca de la caja", "En la entrada", "Afuera"], "«Da hinten, links neben dem Brot»"),
       ch("¿Qué le parece al cliente el primer queso?", ["Muy caro", "Muy feo", "Muy chico", "Muy viejo"], "«zu teuer»"),
@@ -514,7 +514,7 @@ const T: Record<string, Lesson> = {
     { kind: "build", es: "Por favor, muestre su boleto", answer: "Bitte zeigen Sie Ihren Fahrausweis", extra: ["Schaffner", "zeige", "Gleis"] },
     { kind: "write", es: "Decí que el ascensor lleva al andén.", references: ["Der Fahrstuhl bringt uns zum Gleis", "Der Fahrstuhl fährt zum Gleis"] },
   ], "En la estación", "Dos viajeros buscan el andén", [
-    ["f", "Frau Roth", "Wo ist das Gleis fünf? Mit der Rolltreppe?", "¿Dónde está el andén cinco? ¿Con la escalera mecánica?"],
+    ["f", "Frau Roth", "Wo ist Gleis fünf? Mit der Rolltreppe?", "¿Dónde está el andén cinco? ¿Con la escalera mecánica?"],
     ["m", "Herr Hahn", "Nein, durch die Unterführung. Oder mit dem Fahrstuhl.", "No, por el pasaje subterráneo. O con el ascensor."],
     ["f", "Frau Roth", "Danke. Der Schaffner will bestimmt meinen Fahrausweis sehen.", "Gracias. Seguro el controlador quiere ver mi boleto."],
   ], [

@@ -94,7 +94,7 @@ export const EXAMS_BX: Exam[] = [
           tf("Los defensores de los límites dicen que protegen a quienes tienen ingresos bajos.", true, "«Menschen mit geringem Einkommen schützen»."),
           c("¿Qué objeción plantean los críticos?", ["Los topes frenan la construcción nueva", "Los topes son ilegales", "Los alquileres bajan demasiado", "Los topes cuestan mucho al Estado"], "«Preisgrenzen den Neubau eher bremsen»."),
           c("¿En qué coinciden ambas posturas?", ["En que hace falta más vivienda", "En que hay que prohibir alquilar", "En que el Estado no debe intervenir", "En que los alquileres deben subir"], "«mehr Wohnraum nötig ist»."),
-          c("¿Qué compromiso se propone?", ["Acelerar trámites y fijar cuotas de vivienda económica", "Construir solo vivienda estatal", "Eliminar los topes", "Subir los impuestos"], "«Verfahren zu beschleunigen»."),
+          c("¿Qué solución intermedia se propone?", ["Acelerar trámites y fijar cuotas de vivienda económica", "Construir solo vivienda estatal", "Eliminar los topes", "Subir los impuestos"], "«Verfahren zu beschleunigen»."),
         ],
       },
       {

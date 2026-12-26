@@ -42,7 +42,7 @@ const U = [
       v("Ich möchte einen Unfall melden.", "Quiero avisar de un accidente.", "🚨", "Ich möchte einen Unfall melden. Es ist gerade passiert.", "Quiero avisar de un accidente. Acaba de pasar."),
       v("Eine Person ist verletzt.", "Hay una persona herida.", "🤕", "Eine Person ist verletzt. Sie liegt auf der Straße.", "Hay una persona herida. Está en el suelo, en la calle."),
       v("Der Mann ist bei Bewusstsein.", "El hombre está consciente.", "👁️", "Der Mann ist bei Bewusstsein. Er kann sprechen.", "El hombre está consciente. Puede hablar."),
-      v("Bitte schicken Sie einen Krankenwagen.", "Por favor, mande una ambulancia.", "🚑", "Bitte schicken Sie einen Krankenwagen. Wir sind in der Gartenstraße.", "Por favor, mande una ambulancia. Estamos en la calle Garten."),
+      v("Bitte schicken Sie einen Krankenwagen.", "Por favor, mande una ambulancia.", "🚑", "Bitte schicken Sie einen Krankenwagen. Wir sind in der Gartenstraße.", "Por favor, mande una ambulancia. Estamos en la Gartenstraße."),
       v("Bleiben Sie ruhig und legen Sie nicht auf.", "Mantenga la calma y no corte.", "📞", "Bleiben Sie ruhig und legen Sie nicht auf. Ich habe noch Fragen.", "Mantenga la calma y no corte. Todavía tengo preguntas."),
       v("Ich bleibe hier, bis der Krankenwagen kommt.", "Me quedo acá hasta que llegue la ambulancia.", "⏳", "Ich bleibe hier, bis der Krankenwagen kommt. Der Mann ist nicht allein.", "Me quedo acá hasta que llegue la ambulancia. El hombre no está solo."),
     ], [
@@ -55,7 +55,7 @@ const U = [
       { kind: "dictation", de: "Ich bleibe hier, bis der Krankenwagen kommt", es: "Me quedo acá hasta que llegue la ambulancia" },
       { kind: "speak", de: "Ich möchte einen Unfall melden", es: "Quiero avisar de un accidente" },
     ], "Al teléfono", "Una operadora y un testigo", [
-      ["m", "Tom", "Hallo, ich möchte einen Unfall melden. Ein Auto und ein Fahrrad, in der Gartenstraße.", "Hola, quiero avisar de un accidente. Un auto y una bicicleta, en la calle Garten."],
+      ["m", "Tom", "Hallo, ich möchte einen Unfall melden. Ein Auto und ein Fahrrad, in der Gartenstraße.", "Hola, quiero avisar de un accidente. Un auto y una bicicleta, en la Gartenstraße."],
       ["f", "Frau Lenz", "Bleiben Sie ruhig und legen Sie nicht auf. Wie viele Personen sind verletzt?", "Mantenga la calma y no corte. ¿Cuántas personas heridas hay?"],
       ["m", "Tom", "Eine Person ist verletzt. Der Mann ist bei Bewusstsein, aber sein Bein tut weh.", "Hay una persona herida. El hombre está consciente, pero le duele la pierna."],
       ["f", "Frau Lenz", "Gut. Der Krankenwagen ist in sechs Minuten bei Ihnen.", "Bien. La ambulancia llega en seis minutos."],
@@ -200,7 +200,7 @@ const P: Record<string, Lesson> = {
     ["m", "Herr Neumann", "Bleiben Sie ruhig. Ist er bei Bewusstsein?", "Mantenga la calma. ¿Está consciente?"],
     ["f", "Frau Lenz", "Ja, aber er kann nicht aufstehen.", "Sí, pero no puede levantarse."],
     ["m", "Herr Neumann", "Bewegen Sie ihn nicht. Wie ist die Adresse?", "No lo mueva. ¿Cuál es la dirección?"],
-    ["f", "Frau Lenz", "Schulstraße zwölf, dritter Stock.", "Calle Schul 12, tercer piso."],
+    ["f", "Frau Lenz", "Schulstraße zwölf, dritter Stock.", "Schulstraße doce, tercer piso."],
   ], [
     ch("¿Qué le pasó al vecino?", ["Se cayó en la escalera", "Lo chocó un auto", "Tiene fiebre", "Se cortó la mano"], "«auf der Treppe gefallen»"),
     ch("¿Qué indica el operador?", ["No moverlo", "Darle agua", "Llevarlo en auto", "Cortar el teléfono"], "«Bewegen Sie ihn nicht»"),

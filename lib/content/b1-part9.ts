@@ -428,7 +428,7 @@ export const UNITS_B1_PART9: Unit[] = [
           setting: "Dos amigos hablan de una oferta",
           lines: [
             { who: "m", name: "Ben", de: "Die aktuelle Lage ist eindeutig: Wir müssen dringend entscheiden.", es: "La situación actual es inequívoca: tenemos que decidir con urgencia." },
-            { who: "f", name: "Lisa", de: "Ich bin bereit. Aber ist das Geld ausreichend? Es hängt vom Preis ab, ich bin davon abhängig.", es: "Estoy lista. Pero ¿alcanza el dinero? Depende del precio, dependo de eso." },
+            { who: "f", name: "Lisa", de: "Ich bin bereit. Aber ist das Geld ausreichend? Das ist vom Preis abhängig.", es: "Estoy lista. Pero ¿alcanza el dinero? Eso depende del precio." },
             { who: "m", name: "Ben", de: "Wir prüfen jede einzelne Zahl. Die endgültige Antwort geben wir morgen.", es: "Revisamos cada número individual. La respuesta definitiva la damos mañana." },
             { who: "f", name: "Lisa", de: "Gut. Allgemein sieht es positiv aus.", es: "Bien. En general se ve positivo." },
           ],
@@ -505,7 +505,7 @@ export const UNITS_B1_PART9: Unit[] = [
           lines: [
             { who: "m", name: "Lehrer", de: "Ihr Text ist verständlich und vollständig. Die wesentlichen Punkte sind klar.", es: "Su texto es comprensible y completo. Los puntos esenciales están claros." },
             { who: "f", name: "Schülerin", de: "Danke. Ich habe mich an die entsprechenden Regeln gehalten. Das ist meine eigene Arbeit.", es: "Gracias. Seguí las reglas correspondientes. Es mi propio trabajo." },
-            { who: "m", name: "Lehrer", de: "Sie sind die einzige, die so gut vorbereitet ist. Die Gruppe ist beliebt bei den Studenten.", es: "Usted es la única que está tan bien preparada. El grupo es popular entre los estudiantes." },
+            { who: "m", name: "Lehrer", de: "Sie sind die Einzige, die so gut vorbereitet ist. Die Gruppe ist beliebt bei den Studenten.", es: "Usted es la única que está tan bien preparada. El grupo es popular entre los estudiantes." },
             { who: "f", name: "Schülerin", de: "Die Teilnahme war freiwillig, und ich bin sehr zufrieden.", es: "La participación fue voluntaria y estoy muy conforme." },
           ],
           questions: [
@@ -594,7 +594,7 @@ export const UNITS_B1_PART9: Unit[] = [
           title: "Un encuentro",
           setting: "Dos vecinos conversan en la entrada",
           lines: [
-            { who: "f", name: "Frau Roth", de: "Ich habe zufällig Ihren Sohn getroffen. Er ist mit einer ausländischen Freundin befreundet.", es: "Me encontré por casualidad con su hijo. Es amigo de una amiga extranjera." },
+            { who: "f", name: "Frau Roth", de: "Ich habe zufällig Ihren Sohn getroffen. Er ist mit einer ausländischen Studentin befreundet.", es: "Me encontré por casualidad con su hijo. Es amigo de una estudiante extranjera." },
             { who: "m", name: "Herr Klein", de: "Ja, er ist ein bisschen verschlossen. Zusätzlich arbeitet er in einem Büro mit zahlreichen Kollegen.", es: "Sí, es un poco reservado. Además trabaja en una oficina con numerosos colegas." },
             { who: "f", name: "Frau Roth", de: "Und Sie? Sind Sie nicht arbeitslos geworden?", es: "¿Y usted? ¿No quedó desempleado?" },
             { who: "m", name: "Herr Klein", de: "Nein, ich bin nur beschäftigt: Ich pflege einen behinderten Freund.", es: "No, solo estoy ocupado: cuido a un amigo con discapacidad." },

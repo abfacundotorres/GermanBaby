@@ -89,7 +89,7 @@ const U = [
       cz("Mit dem ___ darf ich überall in Deutschland Regionalzüge nehmen.", "Con el abono nacional puedo tomar trenes regionales en toda Alemania.", ["Deutschlandticket", "Fahrscheinautomat", "Entwerter", "Strafgebühr"], "Deutschlandticket", "Un abono mensual que vale en todo el país."),
       cz("Vor der Fahrt muss man den Fahrschein am ___ abstempeln.", "Antes del viaje hay que validar el boleto en la validadora.", ["Entwerter", "Fahrgast", "Schwarzfahren", "Deutschlandticket"], "Entwerter", "Sin validar el boleto no vale."),
       cz("Wer ohne Fahrschein fährt, zahlt eine ___.", "Quien viaja sin boleto paga una multa.", ["Strafgebühr", "Monatskarte", "Fahrplanauskunft", "Fahrscheinautomat"], "Strafgebühr", "«Strafe» = castigo."),
-      cz("Beim ___ muss ich mein Ticket zeigen.", "En el control de boletos tengo que mostrar mi pasaje.", ["Fahrkartenkontrolle", "Schwarzfahren", "Entwerter", "Fahrgast"], "Fahrkartenkontrolle", "«Kontrolle» = control."),
+      cz("Bei der ___ muss ich mein Ticket zeigen.", "En el control de boletos tengo que mostrar mi pasaje.", ["Fahrkartenkontrolle", "Schwarzfahren", "Entwerter", "Fahrgast"], "Fahrkartenkontrolle", "«Kontrolle» = control."),
       { kind: "build", es: "Compro un abono mensual", answer: "Ich kaufe eine Monatskarte", extra: ["kauft", "ein", "Fahrplan"] },
       { kind: "write", es: "Preguntá dónde está la máquina de boletos.", references: ["Wo ist der Fahrscheinautomat", "Wo finde ich den Fahrscheinautomaten", "Wo steht der Fahrscheinautomat"] },
       { kind: "dictation", de: "Schwarzfahren kostet sechzig Euro", es: "Viajar sin boleto cuesta sesenta euros" },

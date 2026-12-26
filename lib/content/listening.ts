@@ -134,7 +134,7 @@ export const LISTENING: ListenPiece[] = [
         L("f", "Moderatorin", "Frau Weber, was entgegnen Sie auf diesen Einwand?", "Señora Weber, ¿qué responde a esta objeción?"),
         L("f2", "Frau Weber", "Studien zeigen das Gegenteil: Fußgängerzonen erhöhen meist die Umsätze, weil die Leute länger bleiben. Außerdem sollen Menschen mit Behinderung Ausnahmegenehmigungen bekommen.", "Los estudios muestran lo contrario: las zonas peatonales suelen aumentar las ventas, porque la gente se queda más tiempo. Además, las personas con discapacidad deberían recibir permisos especiales."),
         L("m", "Herr Lang", "Studien sind das eine, die Realität das andere. Ich würde einen Versuch von einem Jahr akzeptieren, aber nur, wenn die Parkhäuser am Rand günstiger werden.", "Los estudios son una cosa y la realidad otra. Yo aceptaría una prueba de un año, pero solo si los estacionamientos de las afueras se abaratan."),
-        L("f2", "Frau Weber", "Das lässt sich verhandeln. Ein Pilotprojekt wäre ein vernünftiger Kompromiss.", "Eso se puede negociar. Un proyecto piloto sería un compromiso razonable."),
+        L("f2", "Frau Weber", "Das lässt sich verhandeln. Ein Pilotprojekt wäre ein vernünftiger Kompromiss.", "Eso se puede negociar. Un proyecto piloto sería un término medio razonable."),
         L("f", "Moderatorin", "Das klingt nach einer ersten Annäherung. Vielen Dank Ihnen beiden.", "Eso suena a un primer acercamiento. Muchas gracias a los dos."),
       ],
       questions: [

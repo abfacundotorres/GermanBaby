@@ -290,7 +290,7 @@ export const UNITS_B1_PART4: Unit[] = [
             { who: "f", name: "Frau Sommer", de: "Schon wieder? Gut. Betreff: «Fehlende Rechnung». Und dann «Sehr geehrte Damen und Herren»?", es: "¿Otra vez? Bien. Asunto: «Factura faltante». ¿Y después «Estimados señores»?" },
             { who: "m", name: "Herr Wolf", de: "Ja. Schreiben Sie: Ich schreibe Ihnen, weil wir seit vier Wochen auf die Rechnung warten.", es: "Sí. Escriba: Les escribo porque hace cuatro semanas que esperamos la factura." },
             { who: "f", name: "Frau Sommer", de: "Soll ich «zum dritten Mal» schreiben? Es ist ja der dritte Brief.", es: "¿Pongo «por tercera vez»? Si es la tercera carta." },
-            { who: "m", name: "Herr Wolf", de: "Gute Idee. Und dann: Bitte schicken Sie uns die Rechnung bis Freitag.", es: "Buena idea. Y después: Por favor, envíennos la factura antes del viernes." },
+            { who: "m", name: "Herr Wolf", de: "Gute Idee. Und dann: Bitte schicken Sie uns die Rechnung bis Freitag.", es: "Buena idea. Y después: Por favor, envíennos la factura para el viernes." },
             { who: "f", name: "Frau Sommer", de: "Und am Ende: «Ich bedanke mich im Voraus. Mit freundlichen Grüßen»?", es: "¿Y al final: «Les agradezco de antemano. Saludos cordiales»?" },
             { who: "m", name: "Herr Wolf", de: "Genau. Obwohl ich lieber etwas anderes schreiben würde.", es: "Exacto. Aunque preferiría escribir otra cosa." },
             { who: "f", name: "Frau Sommer", de: "Das schreiben wir dann im vierten Brief.", es: "Eso lo escribimos en la cuarta carta." },

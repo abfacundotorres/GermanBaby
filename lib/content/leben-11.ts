@@ -78,7 +78,7 @@ const U = [
       cz("Die ___ ist günstig, weil es klare Beweise gibt.", "La situación probatoria es favorable porque hay pruebas claras.", ["Beweislage", "Rechtsgrundlage", "Verfassungsbeschwerde", "Freispruch"], "Beweislage", "Estado de las pruebas."),
       cz("Der ___ geht vor Gericht, weil er sich benachteiligt fühlt.", "El demandante va a los tribunales porque se siente perjudicado.", ["Kläger", "Freispruch", "Schadenersatz", "Beweislast"], "Kläger", "Quien presenta la demanda."),
       cz("Als ___ bekam sie eine Summe für die kaputte Maschine.", "Como indemnización recibió una suma por la máquina rota.", ["Schadenersatz", "Kläger", "Freispruch", "Rechtsgrundlage"], "Schadenersatz", "Dinero por un daño."),
-      cz("Nach der ___ konnte der Angeklagte den Saal frei verlassen.", "Tras la absolución, el acusado pudo salir libremente de la sala.", ["Freispruch", "Beweislast", "Rechtsgrundlage", "Verfassungsbeschwerde"], "Freispruch", "Veredicto."),
+      cz("Nach dem ___ konnte der Angeklagte den Saal frei verlassen.", "Tras la absolución, el acusado pudo salir libremente de la sala.", ["Freispruch", "Beweislast", "Rechtsgrundlage", "Verfassungsbeschwerde"], "Freispruch", "Veredicto."),
       { kind: "build", es: "La situación probatoria es favorable", answer: "Die Beweislage ist günstig", extra: ["Freispruch", "sind", "schlecht"] },
       { kind: "write", es: "Decí que la indemnización cubre los costos de la reparación.", references: ["Der Schadenersatz deckt die Kosten der Reparatur", "Der Schadenersatz deckt die Reparaturkosten"] },
       { kind: "dictation", de: "Die Rechtsgrundlage der Entscheidung steht im Gesetz", es: "La base legal de la decisión está en la ley" },
@@ -87,7 +87,7 @@ const U = [
       ["f", "Frau Beck", "Die Rechtsgrundlage ist klar. Die Beweislast liegt bei Ihnen als Kläger.", "La base legal es clara. La carga de la prueba recae en usted como demandante."],
       ["m", "Herr Neumann", "Und wenn ich gewinne? Bekomme ich Schadenersatz?", "¿Y si gano? ¿Recibo una indemnización?"],
       ["f", "Frau Beck", "Ja, für die Reparaturkosten. Notfalls reichen wir eine Verfassungsbeschwerde ein.", "Sí, por los costos de reparación. En última instancia presentamos un recurso de amparo."],
-      ["m", "Herr Neumann", "Und der Gegner? Gibt es einen Freispruch?", "¿Y la contraparte? ¿Habrá absolución?"],
+      ["m", "Herr Neumann", "Und im Strafprozess? Gibt es da einen Freispruch?", "¿Y en el juicio penal? ¿Habrá absolución?"],
     ], [
       ch("¿Quién tiene la carga de la prueba?", ["El demandante", "El juez", "El abogado contrario", "Nadie"], "«bei Ihnen als Kläger»"),
       ch("¿Por qué le pagarían?", ["Por los costos de reparación", "Por un viaje", "Por un regalo", "Por un premio"], "«Reparaturkosten»"),

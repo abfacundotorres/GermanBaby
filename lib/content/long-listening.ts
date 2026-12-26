@@ -599,7 +599,7 @@ export const LONG_LISTENINGS: Record<string, Lesson> = {
       ["m", "Herr Klein", "Hm. Drei Prozent, und ich unterschreibe heute.", "Mmm. Tres por ciento, y firmo hoy."],
       ["f", "Frau Berg", "Vier. Und Sie bekommen jede Woche einen Bericht.", "Cuatro. Y recibe un informe todas las semanas."],
       ["m", "Herr Klein", "Gleichwohl habe ich das Gefühl, dass ich gerade verloren habe. Abgemacht, vier Prozent.", "Aun así tengo la sensación de que acabo de perder. Trato hecho, cuatro por ciento."],
-      ["f", "Frau Berg", "Wie dem auch sei – wir haben uns geeinigt. Ich schicke Ihnen den Vertrag bis Freitag.", "Sea como sea, nos pusimos de acuerdo. Le mando el contrato antes del viernes."],
+      ["f", "Frau Berg", "Wie dem auch sei – wir haben uns geeinigt. Ich schicke Ihnen den Vertrag bis Freitag.", "Sea como sea, nos pusimos de acuerdo. Le mando el contrato para el viernes."],
     ],
     [
       { type: "tf", q: "Las dudas de Frau Berg son por el precio.", answer: false, why: "«Nein, um die Frist»." },
@@ -820,7 +820,7 @@ export const LONG_LISTENINGS: Record<string, Lesson> = {
       ["m", "Herr Weber", "Ihr Balkon ist auch ein Balkon und kein Dach mit zwanzig Metern Wind.", "Su balcón es un balcón y no un techo con veinte metros de viento."],
       ["f", "Frau Lang", "Entscheidend ist letztlich, ob alle Beteiligten zustimmen. Fassen wir zusammen: Kosten gering, Pflege offen.", "Lo decisivo al final es si todos los involucrados están de acuerdo. Resumamos: costos bajos, cuidado abierto."],
       ["m", "Herr Weber", "Im Grunde genommen sind wir uns einig. Ich stimme zu, sofern es einen Pflegeplan gibt.", "En el fondo estamos de acuerdo. Voto a favor, siempre que haya un plan de cuidado."],
-      ["f", "Frau Klein", "Den schreibe ich bis Freitag. Und Sie, Herr Weber, sind der Erste auf der Liste.", "Ese lo escribo antes del viernes. Y usted, Sr. Weber, va primero en la lista."],
+      ["f", "Frau Klein", "Den schreibe ich bis Freitag. Und Sie, Herr Weber, sind der Erste auf der Liste.", "Ese lo escribo para el viernes. Y usted, Sr. Weber, va primero en la lista."],
       ["m", "Herr Weber", "Ich habe es geahnt. Das ist der Preis meiner Zustimmung.", "Me lo imaginaba. Ese es el precio de mi acuerdo."],
     ],
     [
@@ -854,7 +854,7 @@ export const LONG_LISTENINGS: Record<string, Lesson> = {
       ["m", "Herr Berger", "Es handelt sich um ein ernstes Thema, und Ihr Plan ist gut, insofern als er konkrete Beispiele nennt.", "Se trata de un tema serio, y su plan es bueno en la medida en que da ejemplos concretos."],
       ["f", "Frau Lang", "Danke. Soll ich auch die Kosten erwähnen? Das Experiment war teuer, mithin nicht für alle sinnvoll.", "Gracias. ¿Debería mencionar también los costos? El experimento fue caro y, por lo tanto, no tiene sentido para todos."],
       ["m", "Herr Berger", "Ja, aber vorsichtig formuliert.", "Sí, pero formulado con cautela."],
-      ["f", "Frau Lang", "Ich schicke Ihnen die neue Fassung bis Freitag.", "Le mando la nueva versión antes del viernes."],
+      ["f", "Frau Lang", "Ich schicke Ihnen die neue Fassung bis Freitag.", "Le mando la nueva versión para el viernes."],
       ["m", "Herr Berger", "Gut. Ich freue mich darauf.", "Bien. Me alegra recibirla."],
     ],
     [

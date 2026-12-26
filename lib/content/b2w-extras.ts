@@ -113,7 +113,7 @@ export const READINGS_B2W: Record<string, Lesson> = {
       "En casa pienso a menudo en nuestra sociedad. Tolerancia, solidaridad e igualdad no son para mí consignas sino tareas. Si aumenta la soledad, tenemos que crear con arte y literatura lugares de encuentro. Cada generación tiene otras necesidades y una buena crianza ayuda a fortalecer la personalidad. Con mi aporte escribo contra la idea de que la discriminación sea normal. El espectador o lector debería entender al final más que antes. Por eso los fines de semana visito a menudo exposiciones y hablo con personas sobre sus experiencias. Eso me da ideas nuevas para mis textos.",
     ],
     [
-      { type: "choice", q: "¿Sobre quién escribe el reportaje?", options: ["Un escritor que publicó su primer libro de poemas", "Un político", "Un actor", "Un pintor"], answer: "Un escritor que publicó su primer libro de poemas", why: "«sein erstes Gedichtband veröffentlicht»" },
+      { type: "choice", q: "¿Sobre quién escribe el reportaje?", options: ["Un escritor que publicó su primer libro de poemas", "Un político", "Un actor", "Un pintor"], answer: "Un escritor que publicó su primer libro de poemas", why: "«seinen ersten Gedichtband»" },
       { type: "choice", q: "¿Para qué debe servir el título?", options: ["Para despertar curiosidad", "Para resumir todo", "Para confundir", "Para cumplir el espacio"], answer: "Para despertar curiosidad", why: "«soll die Leser neugierig machen»" },
       { type: "choice", q: "¿Qué fue difícil según el autor?", options: ["La traducción de sus poemas", "La publicación", "La lectura", "La corrección"], answer: "La traducción de sus poemas", why: "«Übersetzung … war schwierig»" },
       { type: "choice", q: "¿Qué debe crearse si aumenta la soledad?", options: ["Lugares de encuentro con arte y literatura", "Más trabajo", "Más reglas", "Más tecnología"], answer: "Lugares de encuentro con arte y literatura", why: "«Orte der Begegnung»" },
@@ -229,7 +229,7 @@ export const PRACTICE_B2W: Record<string, Lesson> = {
     "Dos vecinos hablan del último verano",
     [
       ["f", "Greta", "Der Sommer war so heiß, dass die Felder vertrocknet sind.", "El verano fue tan caluroso que los campos se secaron."],
-      ["m", "Hans", "Ja, die Erderwärmung wird immer deutlicher. Dabei sollte man weniger Kohle verbrennen.", "Sí, el calentamiento global se hace cada vez más claro. Y habría que quemar menos carbón."],
+      ["m", "Hans", "Ja, die Erderwärmung wird immer deutlicher. Man sollte weniger Kohle verbrennen.", "Sí, el calentamiento global se hace cada vez más claro. Habría que quemar menos carbón."],
       ["f", "Greta", "Ich habe Solarzellen auf dem Dach und fahre ein Elektroauto.", "Yo tengo paneles solares en el techo y manejo un auto eléctrico."],
       ["m", "Hans", "Das ist gut für die Nachhaltigkeit. Ich sammle Müll im Naturschutzgebiet.", "Eso es bueno para la sostenibilidad. Yo junto basura en la reserva natural."],
       ["f", "Greta", "Jeder kann etwas tun, auch im Alltag.", "Todos pueden hacer algo, también en la vida diaria."],
@@ -403,7 +403,7 @@ export const THEMATIC_B2W: Record<string, Lesson> = {
     "Cuidar a los mayores",
     "Dos vecinos hablan de la atención de una persona mayor",
     [
-      ["f", "Rita", "Meine Mutter braucht mehr Betreuung. Die Grundversorgung reicht nicht mehr.", "Mi madre necesita más atención. El abastecimiento básico ya no alcanza."],
+      ["f", "Rita", "Meine Mutter braucht mehr Betreuung. Die Grundversorgung reicht nicht mehr.", "Mi madre necesita más atención. La atención básica ya no alcanza."],
       ["m", "Olaf", "Ihr könnt ein Hilfsangebot der Stadt nutzen. Die Beratung ist kostenlos.", "Pueden usar una oferta de ayuda de la ciudad. La asesoría es gratis."],
       ["f", "Rita", "Gut. Die Dokumentation für den Antrag macht mir Sorgen.", "Bien. La documentación para la solicitud me preocupa."],
       ["m", "Olaf", "Ich leiste dir gern Hilfestellung. Die Überalterung ist ein Problem für viele Familien.", "Con gusto te ayudo. El envejecimiento excesivo es un problema para muchas familias."],

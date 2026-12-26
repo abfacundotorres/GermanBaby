@@ -110,7 +110,7 @@ const U = [
       ["f", "Frau Lenz", "Wer kümmert sich um die Getränke?", "¿Quién se ocupa de las bebidas?"],
       ["m", "Herr Brandt", "Ich übernehme das. Und wir sollten rechtzeitig den Saal buchen.", "Yo me encargo de eso. Y deberíamos reservar el salón con tiempo."],
       ["f", "Frau Lenz", "Bis wann müssen wir das erledigen?", "¿Para cuándo tenemos que resolver eso?"],
-      ["m", "Herr Brandt", "Bis Freitag. Dann machen wir es so.", "Hasta el viernes. Entonces lo hacemos así."],
+      ["m", "Herr Brandt", "Bis Freitag. Dann machen wir es so.", "Para el viernes. Entonces lo hacemos así."],
     ], [
       ch("¿Quién se encarga de las bebidas?", ["Herr Brandt", "Frau Lenz", "Nadie", "Un amigo"], "«Ich übernehme das»"),
       ch("¿Hasta cuándo?", ["Hasta el viernes", "Hasta el lunes", "Hasta mañana", "Hasta el domingo"], "«Bis Freitag»"),
@@ -301,7 +301,7 @@ const P: Record<string, Lesson> = {
     ["f", "Frau Beck", "Wie wäre es, wenn wir am Montag anfangen?", "¿Qué tal si empezamos el lunes?"],
     ["m", "Herr Neumann", "Das finde ich eine gute Idee. Ich übernehme die Einladungen.", "Me parece una buena idea. Yo me encargo de las invitaciones."],
     ["f", "Frau Beck", "Gut, dann kümmere ich mich um das Programm.", "Bien, entonces yo me ocupo del programa."],
-    ["m", "Herr Neumann", "Bis wann müssen wir das erledigen? Bis Freitag?", "¿Para cuándo tenemos que resolverlo? ¿Hasta el viernes?"],
+    ["m", "Herr Neumann", "Bis wann müssen wir das erledigen? Bis Freitag?", "¿Para cuándo tenemos que resolverlo? ¿Para el viernes?"],
   ], [
     ch("¿Cuándo propone empezar Frau Beck?", ["El lunes", "El viernes", "El sábado", "El domingo"], "«am Montag»"),
     ch("¿Quién se encarga de las invitaciones?", ["Herr Neumann", "Frau Beck", "Un colega", "Nadie"], "«Ich übernehme die Einladungen»"),
@@ -379,7 +379,7 @@ const L: Record<string, Lesson> = {
     ["f", "Eva", "Einverstanden. Müssen wir etwas buchen?", "De acuerdo. ¿Tenemos que reservar algo?"],
     ["m", "Jan", "Wir sollten rechtzeitig ein Boot reservieren. Sonst ist alles voll.", "Deberíamos reservar un bote con tiempo. Si no, todo se llena."],
     ["f", "Eva", "Bis wann müssen wir das erledigen?", "¿Para cuándo tenemos que resolver eso?"],
-    ["m", "Jan", "Bis Freitag. Dann machen wir es so.", "Hasta el viernes. Entonces lo hacemos así."],
+    ["m", "Jan", "Bis Freitag. Dann machen wir es so.", "Para el viernes. Entonces lo hacemos así."],
     ["f", "Eva", "Und wenn das Wetter schlecht wird? Hast du einen anderen Vorschlag?", "¿Y si el clima empeora? ¿Tenés otra propuesta?"],
     ["m", "Jan", "Dann gehen wir ins Museum. Lass uns das am Freitag besprechen.", "Entonces vamos al museo. Hablemos de eso el viernes."],
   ], [

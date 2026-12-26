@@ -238,7 +238,7 @@ export const UNITS_C1_PART6: Unit[] = [
             { who: "m", name: "Herr Klein", de: "«Für diese Position sprechen mehrere Argumente.» Ich habe drei.", es: "«A favor de esta posición hay varios argumentos.» Tengo tres." },
             { who: "f", name: "Frau Lang", de: "Ich finde nur zwei. Und wo ist die andere Seite?", es: "Yo encuentro solo dos. ¿Y dónde está la otra parte?" },
             { who: "m", name: "Herr Klein", de: "Hier: «Allerdings darf nicht übersehen werden, dass es auch Nachteile gibt.»", es: "Acá: «Sin embargo, no hay que pasar por alto que también hay desventajas.»" },
-            { who: "f", name: "Frau Lang", de: "Das ist alles zu den Nachteilen? Das ist etwas wenig. Und Ihr Schluss?", es: "¿Eso es todo sobre las desventajas? Es un poco poco. ¿Y su final?" },
+            { who: "f", name: "Frau Lang", de: "Das ist alles zu den Nachteilen? Das ist etwas wenig. Und Ihr Schluss?", es: "¿Eso es todo sobre las desventajas? Es bastante poco. ¿Y su final?" },
             { who: "m", name: "Herr Klein", de: "«Abwägend lässt sich festhalten, dass die Vorteile überwiegen. Letztlich hängt die Antwort von den Prioritäten ab.» Meines Erachtens ist das fertig.", es: "«Sopesando, se puede decir que predominan las ventajas. En definitiva, la respuesta depende de las prioridades.» A mi juicio, está terminado." },
           ],
           questions: [

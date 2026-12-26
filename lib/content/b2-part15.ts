@@ -136,7 +136,7 @@ export const UNITS_B2_PART15: Unit[] = [
           lines: [
             { who: "f", name: "Hedi", de: "Der Techniker muss die Störung beheben. Wir müssen sicherstellen, dass niemand im Aufzug sitzt.", es: "El técnico tiene que solucionar la falla. Tenemos que asegurar que nadie esté en el ascensor." },
             { who: "m", name: "Ralf", de: "Die Feuerwehr will eine Frau befreien. Sie versucht, die Angst zu lindern.", es: "Los bomberos quieren liberar a una mujer. Intentan aliviar el miedo." },
-            { who: "f", name: "Hedi", de: "Wir sollten Ruhe bewahren. Ein Notstrom kann den Schaden mildern.", es: "Deberíamos conservar la calma. Una fuente de emergencia puede atenuar el daño." },
+            { who: "f", name: "Hedi", de: "Wir sollten Ruhe bewahren. Der Notstrom kann den Schaden mildern.", es: "Deberíamos conservar la calma. Una fuente de emergencia puede atenuar el daño." },
             { who: "m", name: "Ralf", de: "Ein Netz im Treppenhaus soll Stürze auffangen. Der Betrieb lässt sich so aufrechterhalten.", es: "Una red en la escalera debe amortiguar caídas. Así se puede mantener el funcionamiento." },
           ],
           questions: [
@@ -236,7 +236,7 @@ export const UNITS_B2_PART15: Unit[] = [
             { who: "f", name: "Gabi", de: "Aus der Studie ergibt sich ein klares Bild. Die Methode hat sich bewährt.", es: "De la investigación resulta un cuadro claro. El método probó su valor." },
             { who: "m", name: "Tom", de: "Es wird sich herausstellen, ob die Zahlen stimmen. Die Idee erwies sich schon als nützlich.", es: "Se va a ver si las cifras son correctas. La idea ya resultó útil." },
             { who: "f", name: "Gabi", de: "Das Ergebnis wird sich auf das Budget auswirken. Der Bericht soll im Mai erscheinen.", es: "El resultado va a repercutir en el presupuesto. El informe debe publicarse en mayo." },
-            { who: "m", name: "Tom", de: "Das Institut will sich etablieren und strebt einen guten Ruf an. Eine Kürzung könnte drohen.", es: "El instituto quiere establecerse y aspira a una buena reputación. Podría amenazar un recorte." },
+            { who: "m", name: "Tom", de: "Das Institut will sich etablieren und strebt einen guten Ruf an. Eine Kürzung könnte drohen.", es: "El instituto quiere establecerse y aspira a una buena reputación. Podría venir un recorte." },
           ],
           questions: [
             { type: "choice", q: "¿Cuándo debe publicarse el informe?", options: ["En enero", "En julio", "En diciembre", "En mayo"], answer: "En mayo", why: "«im Mai erscheinen»" },
@@ -335,7 +335,7 @@ export const UNITS_B2_PART15: Unit[] = [
             { who: "f", name: "Anja", de: "Ich kenne mich hier gut aus. Ich habe mir den Plan eingeprägt.", es: "Acá me ubico bien. Me grabé el plano." },
             { who: "m", name: "Tobi", de: "Meine Frage bezieht sich auf das Bild. Darf man es anfassen?", es: "Mi pregunta se refiere al cuadro. ¿Se puede tocar?" },
             { who: "f", name: "Anja", de: "Nein. Wir ziehen besser einen Führer hinzu. Er stützt sich auf alte Quellen.", es: "No. Mejor consultamos a un guía. Se apoya en fuentes antiguas." },
-            { who: "m", name: "Tobi", de: "Man muss sich die Geschichte vergegenwärtigen. Wir sollten nichts auslassen.", es: "Hay que hacerse presente la historia. No deberíamos omitir nada." },
+            { who: "m", name: "Tobi", de: "Man muss sich die Geschichte vergegenwärtigen. Wir sollten nichts auslassen.", es: "Hay que tener presente la historia. No deberíamos omitir nada." },
           ],
           questions: [
             { type: "choice", q: "¿Qué se grabó Anja?", options: ["El nombre", "La hora", "El plano", "El precio"], answer: "El plano", why: "«den Plan eingeprägt»" },

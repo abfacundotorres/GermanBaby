@@ -555,9 +555,9 @@ export const UNITS_B1_PART8: Unit[] = [
           title: "En la clínica",
           setting: "Un enfermero habla con una paciente",
           lines: [
-            { who: "m", name: "Pfleger", de: "Wir betreuen Sie hier gut. Ihr Fuß ist verstaucht, ich behandle ihn mit einem Verband.", es: "La atendemos bien acá. Su pie está torcido, se lo trato con una venda." },
+            { who: "m", name: "Pfleger", de: "Wir betreuen Sie hier gut. Ihr Fuß ist verstaucht, ich behandle ihn mit einem Verband.", es: "La atendemos bien acá. Se torció el pie; se lo trato con una venda." },
             { who: "f", name: "Patientin", de: "Danke. Ich mache mir Sorgen wegen der Störung im Alltag.", es: "Gracias. Me preocupa la alteración en mi vida diaria." },
-            { who: "m", name: "Pfleger", de: "Wir versorgen Sie mit Medikamenten und trösten Sie auch ein bisschen.", es: "La abastecemos con medicamentos y también la consolamos un poco." },
+            { who: "m", name: "Pfleger", de: "Wir versorgen Sie mit Medikamenten und trösten Sie auch ein bisschen.", es: "Le damos los medicamentos y también la consolamos un poco." },
             { who: "f", name: "Patientin", de: "Gesundheitsvorsorge ist wichtig. Ich wiege mich jetzt täglich auf der Waage.", es: "La prevención de la salud es importante. Ahora me peso todos los días en la balanza." },
           ],
           questions: [

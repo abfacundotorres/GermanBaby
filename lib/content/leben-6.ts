@@ -742,10 +742,10 @@ const T: Record<string, Lesson> = {
   ], "En una redacción", "Dos periodistas hablan de un artículo", [
     ["f", "Frau Dietz", "Die Recherche war schwierig. Der Informant blieb anonym.", "La investigación fue difícil. El informante permaneció anónimo."],
     ["m", "Herr Roth", "Gut, dass der Pressekodex uns leitet.", "Menos mal que el código de prensa nos guía."],
-    ["f", "Frau Dietz", "Ja, ohne sie wäre dieser Artikel nicht möglich.", "Sí, sin ella este artículo no sería posible."],
+    ["f", "Frau Dietz", "Ja, ohne ihn wäre dieser Artikel nicht möglich.", "Sí, sin él este artículo no sería posible."],
   ], [
     ch("¿Qué dice Frau Dietz del informante?", ["Permaneció anónimo", "Dio su nombre", "No existe", "Cambió de opinión"], "«anonym»"),
-    tf("Herr Roth cree que el código de prensa es inútil.", false, "«schützt uns»"),
+    tf("Herr Roth cree que el código de prensa es inútil.", false, "«Gut, dass der Pressekodex uns leitet»"),
     ch("¿Cómo fue la investigación?", ["Difícil", "Fácil", "Corta", "Aburrida"], "«schwierig»"),
   ]),
   "politik-de": thema("partidos y gobierno", "🏛️", "Sumar palabras sobre gobierno y oposición.", ["Para entender las noticias políticas conviene conocer estas palabras sobre gobierno y oposición."], ["Gobierno y oposición."], [

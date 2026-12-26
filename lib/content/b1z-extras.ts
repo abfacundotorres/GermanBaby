@@ -223,7 +223,7 @@ export const PRACTICE_B1Z: Record<string, Lesson> = {
     "Dos amigos hablan de un proyecto",
     [
       ["f", "Lena", "Insgesamt war das Projekt ausgezeichnet. Teilweise gab es Schwierigkeiten.", "En total el proyecto fue excelente. En parte hubo dificultades."],
-      ["m", "Ben", "Ausgerechnet am letzten Tag ist ein Fehler passiert.", "Justo el último día pasó un error."],
+      ["m", "Ben", "Ausgerechnet am letzten Tag ist ein Fehler passiert.", "Justo el último día hubo un error."],
       ["f", "Lena", "Zum Glück war er harmlos. Das Ergebnis ist tatsächlich sehr gut.", "Por suerte fue inofensivo. El resultado es realmente muy bueno."],
       ["m", "Ben", "Grundsätzlich bin ich zufrieden. Künftig machen wir das jährlich.", "En principio estoy conforme. En el futuro lo hacemos anualmente."],
       ["f", "Lena", "Selbstverständlich, gern.", "Por supuesto, con gusto."],
@@ -366,7 +366,7 @@ export const THEMATIC_B1Z: Record<string, Lesson> = {
     ],
     "Una evaluación", "Dos colegas evalúan un proyecto",
     [
-      ["f", "Anna", "Das Projekt besteht aus drei Teilen. Der erste entspricht genau den Vorgaben.", "El proyecto consiste en tres partes. La primera cumple exactamente las indicaciones."],
+      ["f", "Anna", "Das Projekt besteht aus drei Teilen. Der erste entspricht genau den Vorgaben.", "El proyecto consta de tres partes. La primera cumple exactamente las indicaciones."],
       ["m", "Max", "Dem zweiten fehlt noch Material. Es betrifft vor allem den Einkauf.", "Al segundo todavía le falta material. Concierne sobre todo a la compra."],
       ["f", "Anna", "Die Gesamtkosten betragen 12.000 Euro. Alle tragen zum Erfolg bei.", "Los costos totales son de 12.000 euros. Todos contribuyen al éxito."],
       ["m", "Max", "Ob die Idee in dieser Form existieren kann, werden wir sehen.", "Si la idea puede existir de esta forma, ya veremos."],
@@ -434,7 +434,7 @@ export const THEMATIC_B1Z: Record<string, Lesson> = {
     ],
     "Una mudanza", "Dos amigos terminan una mudanza",
     [
-      ["m", "Paul", "Wir beladen den Lieferwagen und fahren los. Die alten Möbel wollen wir loswerden.", "Cargamos la camioneta y salimos. Los muebles viejos queremos deshacernos de ellos."],
+      ["m", "Paul", "Wir beladen den Lieferwagen und fahren los. Die alten Möbel wollen wir loswerden.", "Cargamos la camioneta y salimos. De los muebles viejos queremos deshacernos."],
       ["f", "Eva", "Ich entnehme noch die Dokumente aus dem Schrank. Der Mietvertrag läuft nächste Woche aus.", "Todavía extraigo los documentos del armario. El contrato de alquiler vence la semana próxima."],
       ["m", "Paul", "Am Montag trete ich meine neue Stelle an. Nach der Reise kehre ich zurück.", "El lunes empiezo mi nuevo puesto. Después del viaje vuelvo."],
       ["f", "Eva", "Du gleichst deinem Vater: immer gut organisiert! Und wir siegen über das Chaos.", "Te parecés a tu padre: ¡siempre bien organizado! Y vencemos al caos."],

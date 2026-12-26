@@ -134,7 +134,7 @@ export const UNITS_B2_PART9: Unit[] = [
             { who: "f", name: "Mara", de: "Wir sollten den Bewerber objektiv bewerten und nicht nur nach dem ersten Eindruck.", es: "Deberíamos evaluar al candidato de forma objetiva y no solo por la primera impresión." },
             { who: "m", name: "Ole", de: "Genau. Mein Gefühl ist subjektiv, aber seine Unterlagen sind gewissenhaft vorbereitet.", es: "Exacto. Mi sensación es subjetiva, pero sus documentos están preparados con esmero." },
             { who: "f", name: "Mara", de: "Dann prüfen wir alles gründlich. Eine voreilige Entscheidung wäre ein Fehler.", es: "Entonces revisamos todo a fondo. Una decisión precipitada sería un error." },
-            { who: "m", name: "Ole", de: "Ich bleibe nüchtern. Das Gespräch war ausgewogen, und niemand wirkte einseitig oder oberflächlich.", es: "Yo me mantengo sobrio. La conversación fue equilibrada y nadie pareció parcial ni superficial." },
+            { who: "m", name: "Ole", de: "Ich bleibe nüchtern. Das Gespräch war ausgewogen, und niemand wirkte einseitig oder oberflächlich.", es: "Yo mantengo la cabeza fría. La conversación fue equilibrada y nadie pareció parcial ni superficial." },
           ],
           questions: [
             { type: "choice", q: "¿Cómo deben evaluar al candidato?", options: ["Por intuición", "Por sorteo", "De forma objetiva", "Rápidamente"], answer: "De forma objetiva", why: "«objektiv bewerten»" },
@@ -253,7 +253,7 @@ export const UNITS_B2_PART9: Unit[] = [
           { de: "gleichgültig", es: "indiferente", example: { de: "Das ist mir nicht gleichgültig.", es: "Eso no me es indiferente." } },
           { de: "verständnisvoll", es: "comprensivo", example: { de: "Sie ist sehr verständnisvoll.", es: "Es muy comprensiva." } },
           { de: "versöhnlich", es: "conciliador", example: { de: "Sie schlug einen versöhnlichen Ton an.", es: "Adoptó un tono conciliador." } },
-          { de: "hilflos", es: "indefenso", example: { de: "Er fühlt sich hilflos.", es: "Se siente indefenso." } }],
+          { de: "hilflos", es: "impotente, sin saber qué hacer", example: { de: "Er fühlt sich hilflos.", es: "Se siente impotente." } }],
         exercises: [
           cz("Als er von dem Betrug hörte, war er ___ und schrie laut.", "Cuando se enteró del fraude estaba indignado y gritó fuerte.", ["entspannt", "empört", "dankbar", "gleichgültig"], "empört", "«empört» = indignado."),
           cz("Als sie den Unfall sah, war sie ___ und konnte kein Wort sagen.", "Cuando vio el accidente quedó consternada y no pudo decir una palabra.", ["entspannt", "versöhnlich", "gleichgültig", "bestürzt"], "bestürzt", "«bestürzt» = consternado."),
@@ -263,7 +263,7 @@ export const UNITS_B2_PART9: Unit[] = [
           cz("Das Schicksal anderer Menschen ist ihm völlig egal: Er ist ___.", "La suerte de los demás le da lo mismo: es indiferente.", ["dankbar", "verständnisvoll", "gleichgültig", "bestürzt"], "gleichgültig", "«gleichgültig» = indiferente."),
           cz("Meine Chefin war sehr ___: Sie hat mir zugehört und mir Zeit gegeben.", "Mi jefa fue muy comprensiva: me escuchó y me dio tiempo.", ["gleichgültig", "verständnisvoll", "empört", "angespannt"], "verständnisvoll", "«verständnisvoll» = comprensivo."),
           cz("Nach dem Streit war sie ___: Sie wollte wieder Frieden.", "Después de la discusión ella estaba conciliadora: quería volver a la paz.", ["versöhnlich", "empört", "angespannt", "hilflos"], "versöhnlich", "«versöhnlich» = conciliador."),
-          cz("Ohne Karte war er in der fremden Stadt völlig ___.", "Sin mapa estaba completamente indefenso en la ciudad desconocida.", ["hilflos", "entspannt", "dankbar", "versöhnlich"], "hilflos", "«hilflos» = indefenso."),
+          cz("Ohne Karte war er in der fremden Stadt völlig ___.", "Sin mapa estaba completamente perdido, sin saber qué hacer, en la ciudad desconocida.", ["hilflos", "entspannt", "dankbar", "versöhnlich"], "hilflos", "«hilflos» = impotente, sin saber qué hacer."),
           { kind: "write", es: "Reaccionó con indiferencia a la crítica.", references: ["Er reagierte gleichgültig auf die Kritik"] },
           { kind: "speak", de: "Ich bin Ihnen sehr dankbar", es: "Le estoy muy agradecido" },
         ],
@@ -272,7 +272,7 @@ export const UNITS_B2_PART9: Unit[] = [
           setting: "Dos amigos hablan de lo que pasó ayer",
           lines: [
             { who: "f", name: "Eva", de: "Ich war gestern ziemlich empört, als Paul zu spät kam. Ich war schon den ganzen Tag angespannt.", es: "Ayer estaba bastante indignada cuando Paul llegó tarde. Ya estaba tensa todo el día." },
-            { who: "m", name: "Paul", de: "Ich war bestürzt, dass du so reagiert hast. Aber ich war auch hilflos, weil der Bus nicht kam.", es: "Me consternó que reaccionaras así. Pero también estaba indefenso, porque el colectivo no vino." },
+            { who: "m", name: "Paul", de: "Ich war bestürzt, dass du so reagiert hast. Aber ich war auch hilflos, weil der Bus nicht kam.", es: "Me consternó que reaccionaras así. Pero yo tampoco podía hacer nada, porque el colectivo no vino." },
             { who: "f", name: "Eva", de: "Du warst nicht gleichgültig, das weiß ich jetzt. Ich möchte versöhnlich sein.", es: "No fuiste indiferente, eso lo sé ahora. Quiero ser conciliadora." },
             { who: "m", name: "Paul", de: "Danke, dass du so verständnisvoll bist. Ich bin dir dankbar, jetzt bin ich wieder entspannt.", es: "Gracias por ser tan comprensiva. Te lo agradezco, ahora estoy otra vez relajado." },
           ],

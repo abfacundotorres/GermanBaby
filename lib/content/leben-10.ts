@@ -107,9 +107,9 @@ const U = [
       { kind: "dictation", de: "Ich möchte auschecken", es: "Quisiera hacer el check-out" },
       { kind: "speak", de: "Kann ich mein Gepäck hierlassen", es: "¿Puedo dejar mi equipaje acá?" },
     ], "Antes de salir", "Una huésped sale del hotel", [
-      ["f", "Frau Aydin", "Guten Morgen. Ich möchte auschecken. Der Schlüssel funktioniert nicht.", "Buen día. Quisiera hacer el check-out. La llave no funciona."],
+      ["f", "Frau Aydin", "Guten Morgen. Der Schlüssel funktioniert nicht.", "Buen día. La llave no funciona."],
       ["m", "Herr Brandt", "Das tut mir leid. Ich gebe Ihnen einen neuen.", "Lo lamento. Le doy una nueva."],
-      ["f", "Frau Aydin", "Danke. Kann ich mein Gepäck hierlassen? Und können Sie mir ein Taxi rufen?", "Gracias. ¿Puedo dejar mi equipaje acá? ¿Y puede llamarme un taxi?"],
+      ["f", "Frau Aydin", "Danke. Ich hole mein Gepäck und möchte auschecken. Kann ich es hierlassen? Und können Sie mir ein Taxi rufen?", "Gracias. Busco mi equipaje y quisiera hacer el check-out. ¿Puedo dejarlo acá? ¿Y puede llamarme un taxi?"],
       ["m", "Herr Brandt", "Natürlich. Das Taxi kommt in zehn Minuten.", "Por supuesto. El taxi llega en diez minutos."],
     ], [
       ch("¿Qué problema tiene la huésped?", ["La llave no funciona", "No hay agua", "Hay ruido", "Falta una toalla"], "«funktioniert nicht»"),

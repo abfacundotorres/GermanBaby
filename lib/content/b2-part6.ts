@@ -550,7 +550,7 @@ export const UNITS_B2_PART6: Unit[] = [
           setting: "Dos amigos hablan de una noche cultural",
           lines: [
             { who: "f", name: "Sofia", de: "Gestern war ich bei einer Lesung. Der Schriftsteller hat Gedichte vorgelesen, und das Publikum war begeistert.", es: "Ayer fui a una lectura. El escritor leyó poemas y el público quedó fascinado." },
-            { who: "m", name: "Lukas", de: "Ich lese Literatur lieber im Original als in einer Übersetzung.", es: "Yo leo literatura prefiriendo el original a una traducción." },
+            { who: "m", name: "Lukas", de: "Ich lese Literatur lieber im Original als in einer Übersetzung.", es: "Yo prefiero leer literatura en el original que traducida." },
             { who: "f", name: "Sofia", de: "Bei Gedichten ist das schwierig. Danach haben wir im Park noch eine Skulptur gesehen.", es: "Con los poemas eso es difícil. Después vimos en el parque una escultura." },
             { who: "m", name: "Lukas", de: "Die Kunst in dieser Stadt ist sehenswert, vor allem das Kunstwerk am Fluss.", es: "El arte en esta ciudad vale la pena, sobre todo la obra de arte junto al río." },
           ],
@@ -625,7 +625,7 @@ export const UNITS_B2_PART6: Unit[] = [
           setting: "Dos amigos hablan de cómo cambió la sociedad",
           lines: [
             { who: "f", name: "Hanna", de: "Meine Generation hat andere Bedürfnisse als die meiner Eltern.", es: "Mi generación tiene otras necesidades que la de mis padres." },
-            { who: "m", name: "Felix", de: "Ja. Die Erziehung war damals strenger, und Toleranz war nicht selbstverständlich.", es: "Sí. La crianza era entonces más estricta y la tolerancia no era evidente." },
+            { who: "m", name: "Felix", de: "Ja. Die Erziehung war damals strenger, und Toleranz war nicht selbstverständlich.", es: "Sí. La crianza era entonces más estricta y la tolerancia no se daba por sentada." },
             { who: "f", name: "Hanna", de: "Heute reden wir über Gleichstellung und gegen Diskriminierung. Das stärkt die Persönlichkeit.", es: "Hoy hablamos de igualdad y contra la discriminación. Eso fortalece la personalidad." },
             { who: "m", name: "Felix", de: "Und gegen die Einsamkeit hilft Solidarität im Alltag.", es: "Y contra la soledad ayuda la solidaridad en la vida diaria." },
           ],

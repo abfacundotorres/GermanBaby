@@ -15,7 +15,7 @@ const U = [
       v("die Meldepflicht", "la obligación de registrarse", "⚖️", "In Deutschland gilt die Meldepflicht.", "En Alemania rige la obligación de registrarse.", "Tras mudarte tenés pocas semanas para registrar el nuevo domicilio."),
       v("die Ummeldung", "el cambio de domicilio registrado", "🔄", "Nach dem Umzug folgt die Ummeldung.", "Después de la mudanza viene el cambio de domicilio."),
       v("die Abmeldung", "la baja de domicilio", "👋", "Bei einem Umzug ins Ausland brauchen Sie eine Abmeldung.", "Si se muda al exterior necesita una baja de domicilio."),
-      v("die Wohnungsgeberbestätigung", "la constancia del propietario", "✍️", "Die Wohnungsgeberbestätigung bekommen Sie vom Vermieter.", "La constancia del propietario se la da el locador."),
+      v("die Wohnungsgeberbestätigung", "la constancia del propietario", "✍️", "Die Wohnungsgeberbestätigung bekommen Sie vom Vermieter.", "La constancia del propietario se la da el propietario del departamento."),
       v("die Meldebescheinigung", "el certificado de domicilio", "📄", "Die Bank verlangt eine Meldebescheinigung.", "El banco pide un certificado de domicilio."),
       v("der Personalausweis", "el documento de identidad", "🪪", "Bitte legen Sie Ihren Personalausweis vor.", "Por favor, presente su documento."),
       v("das Bürgeramt", "la oficina de atención ciudadana", "🏛️", "Wir haben einen Termin im Bürgeramt.", "Tenemos un turno en la oficina ciudadana."),
@@ -81,7 +81,7 @@ const U = [
       v("die Warmmiete", "el alquiler con gastos", "🔥", "Die Warmmiete liegt bei neunhundert Euro.", "El alquiler con gastos ronda los novecientos euros.", "Incluye calefacción y gastos del edificio."),
       v("der Mietvertrag", "el contrato de alquiler", "📃", "Lesen Sie den Mietvertrag genau.", "Lea el contrato de alquiler con atención."),
       v("der Mietspiegel", "el índice de alquileres de la zona", "📊", "Der Mietspiegel zeigt, was in der Gegend üblich ist.", "El índice de alquileres muestra qué es habitual en la zona."),
-      v("die Schufa", "el informe de solvencia", "📈", "Viele Vermieter verlangen eine Schufa-Auskunft.", "Muchos locadores piden un informe de solvencia."),
+      v("die Schufa", "el informe de solvencia", "📈", "Viele Vermieter verlangen eine Schufa-Auskunft.", "Muchos propietarios piden un informe de solvencia."),
       v("der Vormieter", "el inquilino anterior", "↩️", "Der Vormieter hat die Küche dagelassen.", "El inquilino anterior dejó la cocina."),
       v("der Nachmieter", "el inquilino siguiente", "↪️", "Ich suche einen Nachmieter für meine Wohnung.", "Busco un inquilino que me suceda en el departamento."),
       v("die Untermiete", "el subalquiler", "🔀", "Untermiete ist nur mit Erlaubnis des Vermieters möglich.", "El subalquiler solo es posible con permiso del propietario."),
@@ -98,7 +98,7 @@ const U = [
     ], "Una visita al departamento", "Una pareja habla con la propietaria", [
       ["f", "Frau Dietz", "Die Kaltmiete beträgt sechshundertfünfzig Euro. Dazu kommen die Nebenkosten.", "El alquiler sin gastos es de seiscientos cincuenta euros. A eso se suman los gastos."],
       ["m", "Herr Tanaka", "Und wie hoch ist die Warmmiete insgesamt?", "¿Y de cuánto es el alquiler con gastos en total?"],
-      ["f", "Frau Dietz", "Ungefähr siebenhundertachtzig. Ich brauche noch eine Schufa-Auskunft von Ihnen.", "Alrededor de setecientos ochenta. Necesito además un informe de solvencia de ustedes."],
+      ["f", "Frau Dietz", "Ungefähr siebenhundertachtzig. Ich brauche noch eine Schufa-Auskunft von Ihnen.", "Alrededor de setecientos ochenta. Necesito además un informe de solvencia suyo."],
       ["m", "Herr Tanaka", "Die bringe ich morgen vorbei. Hat der Vormieter die Küche dagelassen?", "Se lo traigo mañana. ¿El inquilino anterior dejó la cocina?"],
       ["f", "Frau Dietz", "Ja, sie steht im Übergabeprotokoll. Den Mietvertrag unterschreiben wir nächste Woche.", "Sí, figura en el acta de entrega. El contrato de alquiler lo firmamos la semana próxima."],
     ], [
@@ -312,7 +312,7 @@ const P: Record<string, Lesson> = {
     { kind: "dictation", de: "Der Arztbrief geht an meinen Hausarzt", es: "El informe médico va a mi médico de cabecera" },
     { kind: "speak", de: "Ich brauche einen Termin für eine Blutabnahme", es: "Necesito un turno para una extracción de sangre" },
   ], "Un turno urgente", "Una paciente llama al consultorio", [
-    ["f", "Frau Beck", "Praxis Haase, guten Tag.", "Consultorio Haas, buenos días."],
+    ["f", "Frau Beck", "Praxis Haase, guten Tag.", "Consultorio Haase, buenos días."],
     ["m", "Herr Neumann", "Guten Tag. Ich habe starke Schmerzen im Rücken. Kann ich heute noch kommen?", "Buenos días. Tengo mucho dolor de espalda. ¿Puedo ir hoy?"],
     ["f", "Frau Beck", "Heute Nachmittag ist noch Platz. Bringen Sie bitte Ihre Versichertenkarte mit.", "Hoy a la tarde todavía hay lugar. Traiga su tarjeta del seguro, por favor."],
     ["m", "Herr Neumann", "Mache ich. Ich brauche auch ein Attest für meinen Chef.", "Lo hago. Necesito también un certificado para mi jefe."],

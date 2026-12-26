@@ -50,9 +50,9 @@ export const UNITS_B2_PART12: Unit[] = [
           title: "Una meta",
           setting: "Dos colegas hablan de una meta de ventas",
           lines: [
-            { who: "f", name: "Mara", de: "Wir wollen bis Dezember ein gutes Ergebnis erzielen. Das ist, was wir anstreben.", es: "Queremos lograr un buen resultado hasta diciembre. Eso es lo que aspiramos." },
+            { who: "f", name: "Mara", de: "Wir wollen bis Dezember ein gutes Ergebnis erzielen. Das ist, was wir anstreben.", es: "Queremos lograr un buen resultado para diciembre. A eso aspiramos." },
             { who: "m", name: "Jens", de: "Dafür müssen wir ein neues Konzept erarbeiten. Was bezweckt der Chef damit?", es: "Para eso tenemos que elaborar un nuevo concepto. ¿Qué se propone el jefe con eso?" },
-            { who: "f", name: "Mara", de: "Er will große Kunden erlangen. Das Limit dürfen wir nicht verfehlen.", es: "Quiere conseguir clientes grandes. No podemos quedarnos cortos del límite." },
+            { who: "f", name: "Mara", de: "Er will das Vertrauen großer Kunden erlangen. Das Limit dürfen wir nicht verfehlen.", es: "Quiere ganarse la confianza de clientes grandes. No podemos quedarnos cortos del límite." },
             { who: "m", name: "Jens", de: "Dann ergreifen wir die Chance und erbringen den Beweis, dass es geht.", es: "Entonces aprovechamos la oportunidad y aportamos la prueba de que se puede." },
           ],
           questions: [
@@ -134,7 +134,7 @@ export const UNITS_B2_PART12: Unit[] = [
           title: "Un retraso",
           setting: "Dos colegas hablan de una entrega demorada",
           lines: [
-            { who: "f", name: "Eva", de: "Der Stau kann die Lieferung verzögern. Ein Unfall hat die Straße blockiert.", es: "El tráfico puede demorar la entrega. Un accidente bloqueó la calle." },
+            { who: "f", name: "Eva", de: "Der Stau kann die Lieferung verzögern. Ein Unfall hat die Straße blockiert.", es: "El embotellamiento puede demorar la entrega. Un accidente bloqueó la calle." },
             { who: "m", name: "Tom", de: "Das darf man nicht aufschieben. Wir sollten den Fahrer anrufen und nichts unterlassen.", es: "No se puede postergar. Deberíamos llamar al conductor y no omitir nada." },
             { who: "f", name: "Eva", de: "Die Regeln beschränken die Fahrzeiten, und die Baustelle behindert zusätzlich.", es: "Las reglas limitan las horas de manejo y la obra entorpece además." },
             { who: "m", name: "Tom", de: "Wir wollen keinen Termin versäumen. Vielleicht kann ein Kollege die Ware abfangen.", es: "No queremos perder ningún plazo. Quizás un colega pueda interceptar la mercadería." },
@@ -374,7 +374,7 @@ export const UNITS_B2_PART12: Unit[] = [
           title: "Una clase",
           setting: "Dos docentes hablan de cómo enseñar",
           lines: [
-            { who: "f", name: "Elke", de: "Ich möchte den Stoff gut vermitteln. Das Thema muss man von mehreren Seiten beleuchten.", es: "Quiero transmitir bien el contenido. El tema hay que iluminarlo desde varios lados." },
+            { who: "f", name: "Elke", de: "Ich möchte den Stoff gut vermitteln. Das Thema muss man von mehreren Seiten beleuchten.", es: "Quiero transmitir bien el contenido. El tema hay que enfocarlo desde varios lados." },
             { who: "m", name: "Jan", de: "Das kann ich nachvollziehen. Aber man kann nicht voraussagen, was die Schüler verstehen.", es: "Eso lo entiendo. Pero no se puede predecir qué entenderán los alumnos." },
             { who: "f", name: "Elke", de: "Wenn ich etwas Falsches sage, soll man mich berichtigen. Die Kinder dürfen auch erraten, was kommt.", es: "Si digo algo incorrecto, deben corregirme. Los chicos también pueden adivinar qué viene." },
             { who: "m", name: "Jan", de: "Gut. Dann musst du auch die Quellen offenlegen und nichts verbergen.", es: "Bien. Entonces tenés que transparentar también las fuentes y no ocultar nada." },

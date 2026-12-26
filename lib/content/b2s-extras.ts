@@ -143,7 +143,7 @@ export const PRACTICE_B2S: Record<string, Lesson> = {
       ["f", "Mara", "Ich muss bald meine Universität auswählen. Bis jetzt steht nichts fest.", "Tengo que elegir pronto mi universidad. Hasta ahora no hay nada decidido."],
       ["m", "Ben", "Du solltest die Kosten bedenken und die Angebote abwägen.", "Deberías tener en cuenta los costos y sopesar las ofertas."],
       ["f", "Mara", "Ich bevorzuge eine kleine Stadt. Teure Städte schließe ich aus.", "Prefiero una ciudad chica. Las ciudades caras las descarto."],
-      ["m", "Ben", "Dann leg einen Termin fest, bis wann du dich entscheidest.", "Entonces fijá una fecha hasta cuándo te decidís."],
+      ["m", "Ben", "Dann leg einen Termin fest, bis wann du dich entscheidest.", "Entonces fijá una fecha límite para decidirte."],
       ["f", "Mara", "Gute Idee. Ich überdenke alles bis Freitag und sage dann Bescheid.", "Buena idea. Lo reconsidero todo para el viernes y después te aviso."],
     ],
     [
@@ -200,7 +200,7 @@ export const PRACTICE_B2S: Record<string, Lesson> = {
     [
       ["f", "Mia", "Ich will dem Tennisverein beitreten. Dafür muss ich einen Antrag einreichen.", "Quiero afiliarme al club de tenis. Para eso debo presentar una solicitud."],
       ["m", "Noah", "Du musst alle Bedingungen erfüllen. Der Verein lässt nicht jeden zu.", "Tenés que cumplir todas las condiciones. El club no admite a cualquiera."],
-      ["f", "Mia", "Er gewährt neuen Mitgliedern einen Rabatt. Das Gesetz schreibt das so fest.", "Les concede un descuento a los socios nuevos. La ley lo establece así."],
+      ["f", "Mia", "Er gewährt neuen Mitgliedern einen Rabatt. Der Verein schreibt das so fest.", "Les concede un descuento a los socios nuevos. El club lo establece así."],
       ["m", "Noah", "Und wenn du austrittst, erstatten sie dir den Beitrag nicht.", "Y si te das de baja, no te reembolsan la cuota."],
       ["f", "Mia", "Das kann ich akzeptieren. Ich komme meiner Pflicht gern nach.", "Eso puedo aceptarlo. Con gusto cumplo con mi deber."],
     ],
@@ -227,7 +227,7 @@ export const PRACTICE_B2S: Record<string, Lesson> = {
     "Después del conflicto",
     "Dos colegas hablan de un conflicto en la oficina",
     [
-      ["f", "Nora", "Der Streit hat das Team belastet. Jetzt will niemand nachgeben.", "La pelea cargó al equipo. Ahora nadie quiere ceder."],
+      ["f", "Nora", "Der Streit hat das Team belastet. Jetzt will niemand nachgeben.", "La pelea desgastó al equipo. Ahora nadie quiere ceder."],
       ["m", "Karl", "Ich scheue keine Mühe, um alles auszugleichen. Wir sollten uns versöhnen.", "No rehúyo ningún esfuerzo para compensarlo todo. Deberíamos reconciliarnos."],
       ["f", "Nora", "Die Chefin muss eingreifen und den Konflikt eindämmen.", "La jefa tiene que intervenir y contener el conflicto."],
       ["m", "Karl", "Dann lässt die Spannung nach, und wir können neue Probleme vermeiden.", "Entonces la tensión disminuye y podemos evitar nuevos problemas."],
@@ -495,7 +495,7 @@ export const THEMATIC_B2S: Record<string, Lesson> = {
       ["f", "Eva", "Der Film hat mich tief berührt. Er konnte die Zuschauer begeistern.", "La película me conmovió profundamente. Pudo entusiasmar al público."],
       ["m", "Jan", "Mich hat er erschüttert. Die Geschichte fesselt von der ersten Minute.", "A mí me conmocionó. La historia cautiva desde el primer minuto."],
       ["f", "Eva", "Manche waren empört, aber der Regisseur konnte sie beschwichtigen.", "Algunos estaban indignados, pero el director pudo calmarlos."],
-      ["m", "Jan", "Der Film prägt viele Zuschauer, und er bestärkt sie, mehr Mut zu zeigen.", "La película marca a muchos espectadores y los refuerza para mostrar más valor."],
+      ["m", "Jan", "Der Film prägt viele Zuschauer, und er bestärkt sie, mehr Mut zu zeigen.", "La película marca a muchos espectadores y los anima a mostrar más valor."],
       ["f", "Eva", "Ja, er hat mich wirklich beeindruckt.", "Sí, realmente me impresionó."],
     ],
     [
@@ -523,7 +523,7 @@ export const LONG_B2S: Record<string, Lesson> = {
       ["f", "Sara", "Das Gehalt zählt, aber die Sicherheit gewichte ich höher.", "El sueldo cuenta, pero la seguridad la peso más alto."],
       ["m", "Herr Fischer", "Viele würden ihre Zweifel relativieren. Du solltest sie ernst nehmen.", "Muchos relativizarían sus dudas. Vos deberías tomarlas en serio."],
       ["f", "Sara", "Ich gestehe ein, dass ich Angst habe. Das will ich nicht ausblenden.", "Admito que tengo miedo. No lo quiero ignorar."],
-      ["m", "Herr Fischer", "Dann leg einen Termin fest, bis wann du dich entscheidest.", "Entonces fijá una fecha hasta cuándo te decidís."],
+      ["m", "Herr Fischer", "Dann leg einen Termin fest, bis wann du dich entscheidest.", "Entonces fijá una fecha límite para decidirte."],
       ["f", "Sara", "Ich bevorzuge das Ende der Woche. Bis dahin schließe ich nichts aus.", "Prefiero el final de la semana. Hasta entonces no descarto nada."],
       ["m", "Herr Fischer", "Gut. Und danach steht hoffentlich fest, was du willst.", "Bien. Y después, ojalá quede decidido lo que querés."],
       ["f", "Sara", "Ja. Ich erkenne an, dass du mir sehr geholfen hast.", "Sí. Reconozco que me ayudaste mucho."],

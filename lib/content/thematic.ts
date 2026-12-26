@@ -457,7 +457,7 @@ export const THEMATIC: Record<string, Lesson> = {
     ],
     [
       w("das Konto", "la cuenta (bancaria)", "🏦", "Am Monatsende ist mein Konto fast leer.", "A fin de mes mi cuenta está casi vacía.", "Plural: «die Konten». «ein Konto eröffnen» = abrir una cuenta."),
-      w("überweisen", "transferir (dinero)", "📲", "Kannst du mir das Geld bis Freitag überweisen?", "¿Me podés transferir la plata antes del viernes?", "Participio: «überwiesen». De acá sale «die Überweisung»."),
+      w("überweisen", "transferir (dinero)", "📲", "Kannst du mir das Geld bis Freitag überweisen?", "¿Me podés transferir la plata para el viernes?", "Participio: «überwiesen». De acá sale «die Überweisung»."),
       w("abheben", "retirar (dinero)", "🏧", "Ich muss noch schnell Geld abheben.", "Todavía tengo que sacar plata rápido.", "Separable: «Ich hebe Geld ab». Participio: «abgehoben»."),
       w("die Gebühr", "la comisión / el arancel", "🪙", "Für jede Überweisung nimmt die Bank eine Gebühr.", "Por cada transferencia el banco cobra una comisión.", "Plural: «die Gebühren»."),
       w("die Rate", "la cuota", "🗓️", "Das Auto zahlt er in monatlichen Raten.", "El auto lo paga en cuotas mensuales.", "«in Raten zahlen» = pagar en cuotas."),
@@ -991,7 +991,7 @@ export const THEMATIC: Record<string, Lesson> = {
     "El crimen del domingo",
     "Vera y Otto miran el policial de los domingos a la noche",
     [
-      ["m", "Otto", "Ich sage dir, der Täter ist der Arzt. Er ist viel zu freundlich.", "Te digo que el autor es el médico. Es demasiado amable."],
+      ["m", "Otto", "Ich sage dir, der Täter ist der Arzt. Er ist viel zu freundlich.", "Te digo que el culpable es el médico. Es demasiado amable."],
       ["f", "Vera", "Der Arzt? Der war zur Tatzeit im Krankenhaus. Die Spur führt zum Bruder des Opfers.", "¿El médico? A la hora del hecho estaba en el hospital. La pista lleva al hermano de la víctima."],
       ["m", "Otto", "Der Bruder ist der Verdächtige, also war er es nicht. So einfach ist das nie.", "El hermano es el sospechoso, o sea que no fue él. Nunca es tan fácil."],
       ["f", "Vera", "Aber es gab doch gar keinen Einbruch. Jemand hatte einen Schlüssel.", "Pero si no hubo ningún robo con ingreso. Alguien tenía una llave."],
@@ -1133,7 +1133,7 @@ export const THEMATIC: Record<string, Lesson> = {
       ["m", "Finn", "Hast du es richtig geschrieben? Oder ist es wieder das von letztem Jahr?", "¿La escribiste bien? ¿O es otra vez la del año pasado?"],
       ["f", "Pia", "Es ist das von diesem Jahr. Aber der Bildschirm ist so klein, ich sehe nichts.", "Es la de este año. Pero la pantalla es tan chica que no veo nada."],
       ["m", "Finn", "Dann aktualisieren wir erst das Programm. Die Verbindung ist ja auch schlecht.", "Entonces primero actualizamos el programa. La conexión también es mala."],
-      ["f", "Pia", "Und mein Akku? Der hält nur noch eine Stunde.", "¿Y mi batería? Dura solo una hora ya."],
+      ["f", "Pia", "Und mein Akku? Der hält nur noch eine Stunde.", "¿Y mi batería? Ya dura solo una hora."],
       ["m", "Finn", "Du brauchst keinen neuen Computer, Pia. Du brauchst nur ein Kabel und einen Zettel mit dem Passwort.", "No necesitás una computadora nueva, Pia. Necesitás solo un cable y un papelito con la contraseña."],
     ],
     [
@@ -1235,7 +1235,7 @@ export const THEMATIC_B1: Record<string, Lesson> = {
     [
       ["f", "Mona", "Mein Cousin, der in Wien wohnt, heiratet im Mai.", "Mi primo, el que vive en Viena, se casa en mayo."],
       ["m", "Paul", "Ist das der, der seit einem Jahr verlobt ist?", "¿Es ese que está comprometido hace un año?"],
-      ["f", "Mona", "Genau. Seine Schwiegermutter hat schon zweihundert Gäste eingeladen.", "Exacto. Su suegra ya invitó a doscientos invitados."],
+      ["f", "Mona", "Genau. Seine Schwiegermutter hat schon zweihundert Gäste eingeladen.", "Exacto. Su suegra ya invitó a doscientas personas."],
       ["m", "Paul", "Zweihundert! Kennst du alle Verwandten, die kommen?", "¡Doscientos! ¿Conocés a todos los parientes que vienen?"],
       ["f", "Mona", "Nein. Ich habe nur drei Geschwister, aber siebzig Cousins.", "No. Tengo solo tres hermanos, pero setenta primos."],
     ],

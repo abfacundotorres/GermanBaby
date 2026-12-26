@@ -268,7 +268,7 @@ export const LISTENING_C: ListenPiece[] = [
         L("f2", "Frau Hartmann", "Deshalb müsste der Ausbau parallel erfolgen, finanziert über eine Abgabe für Unternehmen oder eine Maut in der Innenstadt. Ein günstiges Angebot nützt wenig, wenn Busse selten fahren.", "Por eso la ampliación tendría que hacerse en paralelo, financiada con un tributo a las empresas o un peaje en el centro. Una oferta barata sirve poco si los buses pasan poco."),
         L("f", "Moderatorin", "Herr Maurer, wäre das für Sie ein gangbarer Weg?", "Profesor Maurer, ¿sería para usted un camino viable?"),
         L("m", "Professor Maurer", "Teilweise. Mir wäre eine Staffelung lieber: kostenlos für Kinder, Rentner und Geringverdiener, für alle anderen moderate Preise, dafür dichtere Takte und mehr Linien. So bleibt die Finanzierung stabil, und das Angebot wird tatsächlich besser.", "En parte. Preferiría una escala: gratis para niños, jubilados y personas de bajos ingresos, y precios moderados para los demás, pero con frecuencias más densas y más líneas. Así la financiación se mantiene estable y la oferta realmente mejora."),
-        L("f2", "Frau Hartmann", "Das wäre ein Kompromiss, mit dem ich leben könnte, sofern die Verwaltung dadurch nicht komplizierter wird. Entscheidend ist, dass wir Mobilität als Teil der Daseinsvorsorge begreifen und nicht als Geschäft.", "Ese sería un compromiso con el que podría vivir, siempre que la administración no se complique por eso. Lo decisivo es que entendamos la movilidad como parte de los servicios públicos esenciales y no como un negocio."),
+        L("f2", "Frau Hartmann", "Das wäre ein Kompromiss, mit dem ich leben könnte, sofern die Verwaltung dadurch nicht komplizierter wird. Entscheidend ist, dass wir Mobilität als Teil der Daseinsvorsorge begreifen und nicht als Geschäft.", "Ese sería un punto medio con el que podría vivir, siempre que la administración no se complique por eso. Lo decisivo es que entendamos la movilidad como parte de los servicios públicos esenciales y no como un negocio."),
       ],
       questions: [
         c("¿Qué argumento da la concejala a favor de la gratuidad?", ["Es un servicio básico que alivia a hogares de bajos ingresos", "Es más barato para el Estado", "Reduce los impuestos", "Elimina los buses"], "«Grundleistung ... geringem Einkommen»."),
@@ -276,7 +276,7 @@ export const LISTENING_C: ListenPiece[] = [
         c("¿Qué problema de financiación señala?", ["Sin pasajes falta dinero para ampliar y operar", "Los buses son muy caros", "Hay demasiados choferes", "Los impuestos bajan"], "«fehlt das Geld ... Fahrscheine wegfallen»."),
         c("¿Cómo propone financiar la ampliación la concejala?", ["Con un tributo a empresas o un peaje en el centro", "Con donaciones", "Con publicidad", "Con préstamos privados"], "«Abgabe für Unternehmen ... Maut»."),
         c("¿Qué alternativa prefiere el economista?", ["Una escala: gratis para algunos y precios moderados para los demás", "Gratis para todos", "Más caro para todos", "Eliminar líneas"], "«Staffelung»."),
-        tf("La concejala rechaza por completo cualquier compromiso.", false, "«Kompromiss, mit dem ich leben könnte»."),
+        tf("La concejala rechaza por completo cualquier acuerdo intermedio.", false, "«Kompromiss, mit dem ich leben könnte»."),
       ],
     },
   },

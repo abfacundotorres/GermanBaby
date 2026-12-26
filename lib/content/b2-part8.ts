@@ -51,7 +51,7 @@ export const UNITS_B2_PART8: Unit[] = [
             { who: "f", name: "Anna", de: "Der Professor hat die Theorie ausführlich erläutert und viele Beispiele angeführt.", es: "El profesor explicó la teoría en detalle y citó muchos ejemplos." },
             { who: "m", name: "Tom", de: "Ja, er wollte die Regel veranschaulichen. Er hat auch betont, wie wichtig sie ist.", es: "Sí, quería ilustrar la regla. También enfatizó lo importante que es." },
             { who: "f", name: "Anna", de: "Und er hat das Thema Kosten angesprochen. Das erörtern wir nächste Woche weiter.", es: "Y planteó el tema de los costos. Eso lo seguimos debatiendo la semana próxima." },
-            { who: "m", name: "Tom", de: "Ich unterstreiche die Kernpunkte im Skript und hebe die Beispiele hervor. Das verdeutlicht den Unterschied.", es: "Subrayo los puntos centrales en el apunte y resalto los ejemplos. Eso deja claro la diferencia." },
+            { who: "m", name: "Tom", de: "Ich unterstreiche die Kernpunkte im Skript und hebe die Beispiele hervor. Das verdeutlicht den Unterschied.", es: "Subrayo los puntos centrales en el apunte y resalto los ejemplos. Eso deja clara la diferencia." },
           ],
           questions: [
             { type: "choice", q: "¿Qué hizo el profesor con la teoría?", options: ["La explicó en detalle", "La criticó", "La borró", "La resumió en una frase"], answer: "La explicó en detalle", why: "«ausführlich erläutert»" },
@@ -356,7 +356,7 @@ export const UNITS_B2_PART8: Unit[] = [
           setting: "Dos amigos conversan sobre la sociedad",
           lines: [
             { who: "f", name: "Sarah", de: "Die Spaltung der Gesellschaft macht mir Sorgen. Die Kluft zwischen Arm und Reich wächst.", es: "La división de la sociedad me preocupa. La brecha entre pobres y ricos crece." },
-            { who: "m", name: "Tim", de: "Viele erleben Benachteiligung und Ausgrenzung. Das verletzt ihre Würde.", es: "Muchos viven desventaja y exclusión. Eso hiere su dignidad." },
+            { who: "m", name: "Tim", de: "Viele erleben Benachteiligung und Ausgrenzung. Das verletzt ihre Würde.", es: "Muchos sufren desventajas y exclusión. Eso hiere su dignidad." },
             { who: "f", name: "Sarah", de: "Auch Ausbeutung gibt es noch, zum Beispiel bei sehr niedrigen Löhnen.", es: "También sigue habiendo explotación, por ejemplo con sueldos muy bajos." },
             { who: "m", name: "Tim", de: "Dagegen helfen eine gerechte Verteilung und manchmal eine Umverteilung. Unterdrückung darf es nirgends geben.", es: "Contra eso ayudan un reparto justo y a veces una redistribución. No debe haber opresión en ningún lado." },
           ],

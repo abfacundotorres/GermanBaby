@@ -257,7 +257,7 @@ const U = [
     ], "En la estación", "Dos viajeros hablan de un olvido", [
       ["f", "Frau Roth", "Ich habe meinen Schirm im Zug liegen lassen.", "Dejé mi paraguas en el tren."],
       ["m", "Herr Hahn", "Dann rufen Sie beim Fundbüro an. Lassen Sie sich nicht entmutigen.", "Entonces llame a objetos perdidos. No se desanime."],
-      ["f", "Frau Roth", "Und wenn ich ihn fallen lasse, bevor ich ihn habe?", "¿Y si lo dejo caer antes de tenerlo?"],
+      ["f", "Frau Roth", "Und wenn ihn niemand gefunden hat?", "¿Y si nadie lo encontró?"],
       ["m", "Herr Hahn", "Dann kaufen Sie einen neuen. Nehmen Sie es leicht.", "Entonces compre uno nuevo. Tómelo con calma."],
     ], [
       ch("¿Qué dejó Frau Roth en el tren?", ["Su paraguas", "Su valija", "Su celular", "Su billetera"], "«meinen Schirm im Zug liegen lassen»"),
@@ -406,7 +406,7 @@ const P: Record<string, Lesson> = {
     ["f", "Eva", "Einerseits ist der Job gut bezahlt, andererseits ist er weit weg.", "Por un lado el trabajo está bien pago, por otro queda lejos."],
     ["m", "Jan", "Ich würde entweder zusagen oder noch verhandeln.", "Yo o aceptaría o negociaría todavía."],
     ["f", "Eva", "Je mehr ich nachdenke, desto unsicherer werde ich.", "Cuanto más pienso, más insegura me siento."],
-    ["m", "Jan", "Er ist nicht nur gut bezahlt, sondern auch sicher.", "No solo está bien pago, sino también es seguro."],
+    ["m", "Jan", "Er ist nicht nur gut bezahlt, sondern auch sicher.", "No solo está bien pago, sino que también es seguro."],
     ["f", "Eva", "Stimmt. Ich schlafe eine Nacht darüber.", "Es cierto. Lo consulto con la almohada."],
   ], [
     ch("¿Cómo es el trabajo en cuanto al sueldo?", ["Bien pago", "Mal pago", "Sin sueldo", "Igual al actual"], "«gut bezahlt»"),
@@ -462,7 +462,7 @@ const P: Record<string, Lesson> = {
     { kind: "speak", de: "Das lässt sich leicht erklären", es: "Eso se puede explicar fácil" },
   ], "Un taller", "Un cliente habla con el mecánico", [
     ["f", "Frau Aydin", "Ich möchte mein Auto reparieren lassen.", "Quisiera mandar a reparar mi auto."],
-    ["m", "Herr Frei", "Was ist kaputt? Lässt sich der Fehler leicht finden?", "¿Qué está roto? ¿El error se encuentra fácil?"],
+    ["m", "Herr Frei", "Was ist kaputt? Lässt sich der Fehler leicht finden?", "¿Qué está roto? ¿La falla se encuentra fácil?"],
     ["f", "Frau Aydin", "Ich glaube schon. Ich habe das Licht an gelassen.", "Creo que sí. Dejé la luz prendida."],
     ["m", "Herr Frei", "Dann lässt sich das schnell lösen. Kommen Sie morgen.", "Entonces se puede resolver rápido. Venga mañana."],
   ], [
@@ -585,7 +585,7 @@ const T: Record<string, Lesson> = {
     w("ist gesperrt", "está cortado / bloqueado", "⛔", "Die Straße ist wegen Bauarbeiten gesperrt.", "La calle está cortada por obras."),
     w("ist reserviert", "está reservado", "🪑", "Dieser Tisch ist reserviert.", "Esta mesa está reservada."),
     w("ist besetzt", "está ocupado", "🚻", "Das Bad ist gerade besetzt.", "El baño está ocupado ahora."),
-    w("ist ausverkauft", "está agotado (entradas)", "🎟️", "Das Konzert ist leider ausverkauft.", "El concierto lamentablemente está agotado."),
+    w("ist ausverkauft", "está agotado (entradas)", "🎟️", "Das Konzert ist leider ausverkauft.", "Las entradas del concierto lamentablemente están agotadas."),
     w("ist verspätet", "viene con demora", "🚆", "Der Zug ist zehn Minuten verspätet.", "El tren viene con diez minutos de demora."),
     w("ist gebucht", "está reservado (viaje)", "✈️", "Der Flug ist schon gebucht.", "El vuelo ya está reservado."),
     w("ist abgesagt", "está cancelado", "❌", "Das Treffen ist abgesagt.", "La reunión está cancelada."),
@@ -597,7 +597,7 @@ const T: Record<string, Lesson> = {
     { kind: "build", es: "La reunión está cancelada", answer: "Das Treffen ist abgesagt", extra: ["wird", "verschoben", "gesperrt"].filter((x) => x !== "verschoben").concat(["war"]) },
     { kind: "write", es: "Decí que esta mesa está reservada.", references: ["Dieser Tisch ist reserviert", "Der Tisch ist reserviert"] },
   ], "En el teatro", "Dos amigos hablan de entradas", [
-    ["f", "Lea", "Das Konzert ist leider ausverkauft.", "El concierto lamentablemente está agotado."],
+    ["f", "Lea", "Das Konzert ist leider ausverkauft.", "Las entradas del concierto lamentablemente están agotadas."],
     ["m", "Tom", "Dann ist das Treffen am Samstag vielleicht abgesagt?", "¿Entonces la reunión del sábado quizás está cancelada?"],
     ["f", "Lea", "Nein, es ist nur verschoben. Der Raum ist schon gebucht.", "No, solo está postergada. La sala ya está reservada."],
   ], [
@@ -639,7 +639,7 @@ const T: Record<string, Lesson> = {
     { kind: "write", es: "Decí que eso lo mandás a hacer.", references: ["Das lasse ich machen", "Das lasse ich machen."] },
   ], "Una decisión", "Dos socios hablan de una decisión", [
     ["f", "Frau Ibsen", "Ich überlasse dir die Entscheidung.", "Te dejo la decisión."],
-    ["m", "Herr Dahl", "Das lässt sich nicht so schnell beweisen. Ich lasse mich ungern darauf ein.", "Eso no se puede demostrar tan rápido. No me meto con gusto en eso."],
+    ["m", "Herr Dahl", "Das lässt sich nicht so schnell beweisen. Ich lasse mich ungern darauf ein.", "Eso no se puede demostrar tan rápido. No me gusta meterme en eso."],
     ["f", "Frau Ibsen", "Dann lassen wir es prüfen. Das lasse ich machen.", "Entonces lo hacemos revisar. Eso lo mando a hacer."],
   ], [
     ch("¿Qué le deja Frau Ibsen a Herr Dahl?", ["La decisión", "El auto", "El dinero", "El cargo"], "«die Entscheidung»"),

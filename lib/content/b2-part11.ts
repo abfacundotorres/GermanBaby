@@ -95,7 +95,7 @@ export const UNITS_B2_PART11: Unit[] = [
             { who: "f", name: "Hanna", de: "Die neue Familie stieß zuerst auf Ablehnung, aber jetzt wächst die Akzeptanz.", es: "La familia nueva encontró al principio rechazo, pero ahora crece la aceptación." },
             { who: "m", name: "Ole", de: "Manche zeigten Intoleranz oder Gleichgültigkeit. Ihr Engagement im Haus hat das geändert.", es: "Algunos mostraron intolerancia o indiferencia. Su compromiso en el edificio cambió eso." },
             { who: "f", name: "Hanna", de: "Sie verdient Anerkennung. Ihre Offenheit überzeugt alle.", es: "Merece reconocimiento. Su franqueza convence a todos." },
-            { who: "m", name: "Ole", de: "Ja, und sie zeigt Rücksichtnahme. Von Desinteresse spüre ich nichts mehr.", es: "Sí, y muestra consideración. De desinterés ya no siento nada." },
+            { who: "m", name: "Ole", de: "Ja, und sie zeigt Rücksichtnahme. Von Desinteresse spüre ich nichts mehr.", es: "Sí, y muestra consideración. Ya no noto nada de desinterés." },
           ],
           questions: [
             { type: "choice", q: "¿Qué encontró la familia al principio?", options: ["Aplausos", "Regalos", "Premios", "Rechazo"], answer: "Rechazo", why: "«stieß zuerst auf Ablehnung»" },
@@ -355,7 +355,7 @@ export const UNITS_B2_PART11: Unit[] = [
           { de: "der Machtkampf", es: "la lucha de poder", example: { de: "Der Machtkampf dauerte Jahre.", es: "La lucha de poder duró años." } },
           { de: "der Wählerwille", es: "la voluntad de los votantes", example: { de: "Man muss den Wählerwillen respektieren.", es: "Hay que respetar la voluntad de los votantes." } },
           { de: "der Konsens", es: "el consenso", example: { de: "Wir haben einen Konsens erreicht.", es: "Alcanzamos un consenso." } },
-          { de: "der Kompromissvorschlag", es: "la propuesta de compromiso", example: { de: "Der Kompromissvorschlag wurde angenommen.", es: "Se aceptó la propuesta de compromiso." } },
+          { de: "der Kompromissvorschlag", es: "la propuesta de acuerdo", example: { de: "Der Kompromissvorschlag wurde angenommen.", es: "Se aceptó la propuesta de acuerdo." } },
           { de: "die Debatte", es: "el debate", example: { de: "Die Debatte war sehr lebhaft.", es: "El debate fue muy animado." } }],
         exercises: [
           cz("Die ___ des Projekts sagen: Es schafft neue Arbeitsplätze.", "Los partidarios del proyecto dicen: crea nuevos puestos de trabajo.", ["Befürworter", "Kritiker", "Skeptiker", "Machtkampf"], "Befürworter", "«Befürworter» = el partidario."),
@@ -365,7 +365,7 @@ export const UNITS_B2_PART11: Unit[] = [
           cz("Zwischen den beiden Politikern gibt es seit Monaten einen ___ um den Parteivorsitz.", "Entre los dos políticos hay desde hace meses una lucha de poder por la presidencia del partido.", ["Machtkampf", "Konsens", "Kompromissvorschlag", "Wählerwille"], "Machtkampf", "«Machtkampf» = la lucha de poder."),
           cz("Wer die Wahl gewonnen hat, muss den ___ respektieren.", "Quien ganó la elección debe respetar la voluntad de los votantes.", ["Machtkampf", "Wählerwillen", "Konsens", "Kompromissvorschlag"], "Wählerwillen", "«der Wählerwille» = la voluntad de los votantes; en acusativo suma una -n."),
           cz("Nach langen Gesprächen kamen alle zu einem ___: Alle waren einverstanden.", "Después de largas conversaciones todos llegaron a un consenso: todos estaban de acuerdo.", ["Machtkampf", "Wählerwille", "Kompromissvorschlag", "Konsens"], "Konsens", "«Konsens» = el consenso."),
-          cz("Der Vermittler machte einen ___, den beide Seiten annehmen konnten.", "El mediador hizo una propuesta de compromiso que ambas partes pudieron aceptar.", ["Kompromissvorschlag", "Konsens", "Machtkampf", "Wählerwille"], "Kompromissvorschlag", "«Kompromissvorschlag» = la propuesta de compromiso."),
+          cz("Der Vermittler machte einen ___, den beide Seiten annehmen konnten.", "El mediador hizo una propuesta de acuerdo que ambas partes pudieron aceptar.", ["Kompromissvorschlag", "Konsens", "Machtkampf", "Wählerwille"], "Kompromissvorschlag", "«Kompromissvorschlag» = la propuesta de acuerdo."),
           cz("Im Parlament gab es eine lange ___ über das neue Gesetz.", "En el parlamento hubo un largo debate sobre la nueva ley.", ["Konsens", "Machtkampf", "Wählerwille", "Debatte"], "Debatte", "«Debatte» = el debate."),
           { kind: "write", es: "En el parlamento hubo un largo debate.", references: ["Im Parlament gab es eine lange Debatte"] },
           { kind: "speak", de: "Alle kamen zu einem Konsens", es: "Todos llegaron a un consenso" },
@@ -375,13 +375,13 @@ export const UNITS_B2_PART11: Unit[] = [
           setting: "Dos periodistas comentan una votación",
           lines: [
             { who: "f", name: "Clara", de: "Die Befürworter des Gesetzes freuen sich, die Kritiker und Skeptiker sind enttäuscht.", es: "Los partidarios de la ley se alegran, los críticos y los escépticos están decepcionados." },
-            { who: "m", name: "Peter", de: "Es gab einen langen Machtkampf. Erst ein Kompromissvorschlag brachte einen Konsens.", es: "Hubo una larga lucha de poder. Recién una propuesta de compromiso trajo un consenso." },
+            { who: "m", name: "Peter", de: "Es gab einen langen Machtkampf. Erst ein Kompromissvorschlag brachte einen Konsens.", es: "Hubo una larga lucha de poder. Recién una propuesta de acuerdo trajo un consenso." },
             { who: "f", name: "Clara", de: "Die Entscheidungsträger wollen den Wählerwillen respektieren.", es: "Los responsables de decidir quieren respetar la voluntad de los votantes." },
             { who: "m", name: "Peter", de: "Die Debatte geht aber weiter.", es: "Pero el debate continúa." },
           ],
           questions: [
             { type: "choice", q: "¿Quiénes se alegran?", options: ["Los críticos", "Los escépticos", "Los partidarios", "Los turistas"], answer: "Los partidarios", why: "«Die Befürworter … freuen sich»" },
-            { type: "choice", q: "¿Qué trajo el consenso?", options: ["Una huelga", "Un viaje", "Una propuesta de compromiso", "Una multa"], answer: "Una propuesta de compromiso", why: "«ein Kompromissvorschlag brachte einen Konsens»" },
+            { type: "choice", q: "¿Qué trajo el consenso?", options: ["Una huelga", "Un viaje", "Una propuesta de acuerdo", "Una multa"], answer: "Una propuesta de acuerdo", why: "«ein Kompromissvorschlag brachte einen Konsens»" },
             { type: "tf", q: "El debate terminó.", answer: false, why: "«Die Debatte geht aber weiter»" },
           ],
         },
@@ -475,7 +475,7 @@ export const UNITS_B2_PART11: Unit[] = [
           lines: [
             { who: "f", name: "Eva", de: "Die Behörde räumte ein Versäumnis ein. Ein Missstand im Pflegeheim wurde endlich aufgedeckt.", es: "La autoridad admitió una omisión. Una irregularidad en el hogar de ancianos fue destapada por fin." },
             { who: "m", name: "Jan", de: "Für viele Menschen sind Treppen eine Barriere, und bürokratische Hürden gibt es auch.", es: "Para mucha gente las escaleras son una barrera, y también hay trabas burocráticas." },
-            { who: "f", name: "Eva", de: "Die Herausforderung ist groß. Man steckt oft in einem Dilemma, ein Zwiespalt zwischen Kosten und Hilfe.", es: "El desafío es grande. A menudo se está en un dilema, una división entre costos y ayuda." },
+            { who: "f", name: "Eva", de: "Die Herausforderung ist groß. Man steckt oft in einem Dilemma, in einem Zwiespalt zwischen Kosten und Hilfe.", es: "El desafío es grande. A menudo se está en un dilema, en un conflicto interno entre costos y ayuda." },
             { who: "m", name: "Jan", de: "Ohne Lösung entsteht ein Teufelskreis. Jedes Hindernis muss weg.", es: "Sin solución surge un círculo vicioso. Cada obstáculo debe desaparecer." },
           ],
           questions: [
@@ -515,7 +515,7 @@ export const UNITS_B2_PART11: Unit[] = [
           title: "Una crisis política",
           setting: "Dos amigos comentan una crisis",
           lines: [
-            { who: "f", name: "Lena", de: "Der Skandal war ein Eklat. Es gab einen großen Vertrauensverlust.", es: "El escándalo fue un escándalo público. Hubo una gran pérdida de confianza." },
+            { who: "f", name: "Lena", de: "Die Sitzung endete mit einem Eklat. Es gab einen großen Vertrauensverlust.", es: "La reunión terminó en un escándalo. Hubo una gran pérdida de confianza." },
             { who: "m", name: "Ben", de: "Das Team erreichte seinen Tiefpunkt, und es droht ein Zusammenbruch.", es: "El equipo llegó a su punto más bajo, y amenaza un colapso." },
             { who: "f", name: "Lena", de: "Die Region ist ein Krisenherd. Der Verfall der Gebäude zeigt es.", es: "La región es un foco de crisis. La decadencia de los edificios lo muestra." },
             { who: "m", name: "Ben", de: "Der Brennpunkt ist das Viertel am Bahnhof. Eine weitere Zuspitzung hätte ein Nachspiel.", es: "El foco conflictivo es el barrio junto a la estación. Un nuevo agravamiento tendría consecuencias." },
@@ -557,7 +557,7 @@ export const UNITS_B2_PART11: Unit[] = [
           title: "Una situación urgente",
           setting: "Dos funcionarios hablan de una situación de riesgo",
           lines: [
-            { who: "f", name: "Hanna", de: "Die Chemikalien sind eine Bedrohung. Die Gefährdung des Grundwassers macht uns Besorgnis.", es: "Los químicos son una amenaza. El peligro para el agua subterránea nos preocupa." },
+            { who: "f", name: "Hanna", de: "Die Chemikalien sind eine Bedrohung. Die Gefährdung des Grundwassers erfüllt uns mit Besorgnis.", es: "Los químicos son una amenaza. El peligro para el agua subterránea nos preocupa." },
             { who: "m", name: "Ole", de: "Es besteht dringender Handlungsbedarf. Die Dringlichkeit ist hoch, und der Zeitdruck wächst.", es: "Hay una necesidad urgente de actuar. La urgencia es alta y crece la presión de tiempo." },
             { who: "f", name: "Hanna", de: "Eine Beeinträchtigung der Trinkwasserqualität wäre schlimm. Im Ernstfall muss der Plan funktionieren.", es: "Un perjuicio de la calidad del agua potable sería grave. En caso de emergencia el plan debe funcionar." },
             { who: "m", name: "Ole", de: "Der Erfolgsdruck auf die Behörde ist groß. Alle wollen schnelle Lösungen.", es: "La presión por el éxito sobre la autoridad es grande. Todos quieren soluciones rápidas." },
@@ -699,7 +699,7 @@ export const UNITS_B2_PART11: Unit[] = [
           setting: "Dos docentes hablan del plan de un curso",
           lines: [
             { who: "f", name: "Hanna", de: "Der Schwerpunkt des Kurses liegt auf der Aussprache. Dieses Thema hat große Relevanz.", es: "El énfasis del curso está en la pronunciación. Ese tema tiene gran relevancia." },
-            { who: "m", name: "Ole", de: "Für mich hat die Grammatik Priorität. Sie hat einen hohen Stellenwert und einen strengen Maßstab.", es: "Para mí la gramática tiene prioridad. Tiene un lugar alto y un criterio estricto." },
+            { who: "m", name: "Ole", de: "Für mich hat die Grammatik Priorität. Sie hat einen hohen Stellenwert, und der Maßstab ist streng.", es: "Para mí la gramática tiene prioridad. Tiene mucha importancia, y el criterio es estricto." },
             { who: "f", name: "Hanna", de: "Die Aussprache hat Vorrang vor der Rechtschreibung. Das ist ein klares Merkmal unseres Kurses.", es: "La pronunciación tiene prioridad sobre la ortografía. Eso es una característica clara de nuestro curso." },
             { who: "m", name: "Ole", de: "Der Kontrast zu anderen Schulen ist groß. Wir sind ihr Gegenpol.", es: "El contraste con otras escuelas es grande. Somos su polo opuesto." },
           ],

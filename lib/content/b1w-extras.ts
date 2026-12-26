@@ -166,7 +166,7 @@ export const PRACTICE_B1W: Record<string, Lesson> = {
       ["f", "Lena", "Gut. Ich habe meinen Job aufgegeben und etwas Neues ausprobiert.", "Bien. Dejé mi trabajo y probé algo nuevo."],
       ["m", "Tom", "Wirklich? Das ist keine Lüge, oder? Du siehst wirklich glücklich aus.", "¿De verdad? No es mentira, ¿no? Te ves realmente feliz."],
       ["f", "Lena", "Die Wahrheit ist: Ich habe meine Rolle gefunden. Ich berate jetzt andere Leute.", "La verdad es: encontré mi rol. Ahora asesoro a otras personas."],
-      ["m", "Tom", "Toll! Dann ruf mich an, wenn ich dich brauche.", "¡Genial! Entonces llamame si te necesito."],
+      ["m", "Tom", "Toll! Dann rufe ich dich an, wenn ich dich brauche.", "¡Genial! Entonces te llamo si te necesito."],
     ],
     [
       { type: "choice", q: "¿Qué hizo Lena?", options: ["Dejó su trabajo y probó algo nuevo", "Se mudó", "Viajó", "Se casó"], answer: "Dejó su trabajo y probó algo nuevo", why: "«Job aufgegeben … ausprobiert»" },
@@ -371,7 +371,7 @@ export const THEMATIC_B1W: Record<string, Lesson> = {
     [
       ["f", "Verkäuferin", "Die Gebrauchsanweisung erklärt jeden Vorgang genau. Im letzten Kapitel steht auch die Einrichtung des Geräts.", "El manual de uso explica cada proceso con precisión. En el último capítulo está también la instalación del aparato."],
       ["m", "Herr Klein", "Gibt es eine Lücke im Angebot? Ich suche Lebensmittel und Zubehör.", "¿Hay un hueco en la oferta? Busco alimentos y accesorios."],
-      ["f", "Verkäuferin", "Wir haben eine große Mischung. Das Netz unserer Läden deckt alle Umfelder ab.", "Tenemos una gran variedad. La red de nuestros negocios cubre todos los entornos."],
+      ["f", "Verkäuferin", "Wir haben eine große Mischung. Das Netz unserer Läden ist sehr groß.", "Tenemos una gran variedad. La red de nuestros negocios es muy grande."],
       ["m", "Herr Klein", "Gut. Am Ende nehme ich beides.", "Bien. Al final llevo ambos."],
     ],
     [

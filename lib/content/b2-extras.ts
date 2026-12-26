@@ -80,7 +80,7 @@ export const PRACTICE_B2X: Record<string, Lesson> = {
       ["f", "Lara", "Hast du Oma schon das Geschenk gegeben?", "¿Ya le diste el regalo a la abuela?"],
       ["m", "Tom", "Ja, ich habe es ihr gestern im Garten gegeben.", "Sí, se lo di ayer en el jardín."],
       ["f", "Lara", "Und was hat sie dem Opa geschenkt?", "¿Y qué le regaló ella al abuelo?"],
-      ["m", "Tom", "Einen warmen Schal. Sie hat ihn ihm heute früh gebracht.", "Una bufanda abrigada. Se la trajo esta mañana temprano."],
+      ["m", "Tom", "Einen warmen Schal. Sie hat ihn ihm heute früh gebracht.", "Una bufanda abrigada. Se la llevó esta mañana temprano."],
       ["f", "Lara", "Wie schön! Dann schenke ich meinen Eltern morgen eine Reise.", "¡Qué lindo! Entonces mañana les regalo un viaje a mis padres."],
     ],
     [

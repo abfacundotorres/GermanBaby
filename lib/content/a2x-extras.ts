@@ -402,7 +402,7 @@ export const THEMATIC_A2X: Record<string, Lesson> = {
     [
       ["f", "Frau Roth", "Guten Tag. Ich habe starke Schmerzen und fühle mich krank.", "Buenas tardes. Tengo mucho dolor y me siento enferma."],
       ["m", "Arzt", "Seit wann? Haben Sie Fieber oder frieren Sie?", "¿Desde cuándo? ¿Tiene fiebre o tiene frío?"],
-      ["f", "Frau Roth", "Ich friere und schwitze abwechselnd.", "Tengo frío y transpiro a la vez."],
+      ["f", "Frau Roth", "Ich friere und schwitze abwechselnd.", "De a ratos tengo frío y de a ratos transpiro."],
       ["m", "Arzt", "Ich verschreibe Ihnen eine Medizin. Kommen Sie zur Sprechstunde wieder.", "Le receto una medicina. Vuelva al horario de consulta."],
     ],
     [
@@ -437,7 +437,7 @@ export const THEMATIC_A2X: Record<string, Lesson> = {
       ["m", "Tom", "Heute ist es bewölkt, aber wir machen die Wanderung.", "Hoy está nublado, pero hacemos la caminata."],
       ["f", "Mia", "Gut. Am Ufer vom Fluss gibt es einen Campingplatz.", "Bien. A la orilla del río hay un camping."],
       ["m", "Tom", "Dort können wir schlafen und ein Feuer machen.", "Ahí podemos dormir y hacer fuego."],
-      ["f", "Mia", "Morgen wollen wir noch auf den Berg klettern.", "Mañana todavía queremos trepar la montaña."],
+      ["f", "Mia", "Morgen wollen wir noch auf den Berg klettern.", "Mañana además queremos escalar la montaña."],
     ],
     [
       { type: "choice", q: "¿Cómo está el clima?", options: ["Nublado", "Soleado", "Lluvioso", "Nevado"], answer: "Nublado", why: "«bewölkt»" },

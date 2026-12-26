@@ -249,7 +249,7 @@ export const UNITS_C1_PART1: Unit[] = [
             { who: "m", name: "Herr Huber", de: "Doch. Und das sind auch die Leute, deren Haus gerade verkauft wurde.", es: "Sí. Y también son la gente cuya casa acaban de vender." },
             { who: "f", name: "Frau Lang", de: "Die Armen. Erst das Auto, dann das Haus. Wohin ziehen sie denn?", es: "Pobres. Primero el auto, después la casa. ¿Y adónde se mudan?" },
             { who: "m", name: "Herr Huber", de: "In eine Stadt im Süden, deren Name ich schon wieder vergessen habe.", es: "A una ciudad del sur cuyo nombre ya me olvidé otra vez." },
-            { who: "f", name: "Frau Lang", de: "Sie vergessen einen Namen? Sie, dessen Kopf das ganze Haus bewundert?", es: "¿Usted se olvida de un nombre? ¿Usted, cuya cabeza admira todo el edificio?" },
+            { who: "f", name: "Frau Lang", de: "Sie vergessen einen Namen? Sie, dessen Gedächtnis das ganze Haus bewundert?", es: "¿Usted se olvida de un nombre? ¿Usted, cuya memoria admira todo el edificio?" },
             { who: "m", name: "Herr Huber", de: "Fragen Sie das Kind, dessen Ball gerade in Ihrem Garten liegt. Es weiß es bestimmt.", es: "Pregúntele al chico cuya pelota está ahora en su jardín. Seguro que lo sabe." },
           ],
           questions: [
@@ -286,7 +286,7 @@ export const UNITS_C1_PART1: Unit[] = [
           title: "Lena aprobó",
           setting: "Jonas le cuenta a Julia la novedad del día",
           lines: [
-            { who: "m", name: "Jonas", de: "Hast du gehört? Lena hat die Prüfung bestanden. Als Beste!", es: "¿Te enteraste? Lena aprobó el examen. ¡Como la mejor!" },
+            { who: "m", name: "Jonas", de: "Hast du gehört? Lena hat die Prüfung bestanden. Als Beste!", es: "¿Te enteraste? Lena aprobó el examen. ¡Con la mejor nota!" },
             { who: "f", name: "Julia", de: "Was mich sehr freut, aber nicht überrascht. Wer so viel lernt, hat Erfolg.", es: "Lo que me alegra mucho, pero no me sorprende. El que estudia tanto tiene éxito." },
             { who: "m", name: "Jonas", de: "Und das, obwohl sie zu spät kam, was den Professor ziemlich ärgerte.", es: "Y eso que llegó tarde, lo que molestó bastante al profesor." },
             { who: "f", name: "Julia", de: "Zu spät zur Prüfung? Lena?", es: "¿Tarde al examen? ¿Lena?" },

@@ -28,7 +28,7 @@ const U = [
     ], "En la recepción", "Una paciente pide turno", [
       ["f", "Frau Aydin", "Guten Morgen. Ich brauche einen Termin. Ich habe Kopfschmerzen.", "Buen día. Necesito un turno. Me duele la cabeza."],
       ["m", "Herr Brandt", "Seit wann haben Sie das?", "¿Desde cuándo lo tiene?"],
-      ["f", "Frau Aydin", "Seit drei Tagen. Mir ist auch schlecht.", "Desde hace tres días. También me siento mal."],
+      ["f", "Frau Aydin", "Seit drei Tagen. Mir ist auch schlecht.", "Desde hace tres días. También tengo náuseas."],
       ["m", "Herr Brandt", "Dann kommen Sie heute um vier Uhr.", "Entonces venga hoy a las cuatro."],
     ], [
       ch("¿Qué le pasa a la paciente?", ["Le duele la cabeza", "Le duele el pie", "Tiene hambre", "Está cansada"], "«Kopfschmerzen»"),
@@ -53,7 +53,7 @@ const U = [
       { kind: "speak", de: "Ich bin erkältet", es: "Estoy resfriado" },
     ], "En la farmacia", "Un cliente compra un remedio", [
       ["m", "Herr Frei", "Guten Tag. Haben Sie etwas gegen Husten? Ich bin erkältet.", "Buen día. ¿Tiene algo para la tos? Estoy resfriado."],
-      ["f", "Frau Lenz", "Ja. Brauchen Sie ein Rezept? Nein, dafür nicht.", "Sí. ¿Necesita receta? No, para esto no."],
+      ["f", "Frau Lenz", "Ja, hier. Ein Rezept brauchen Sie dafür nicht.", "Sí, acá tiene. Para esto no necesita receta."],
       ["m", "Herr Frei", "Wie oft muss ich das nehmen?", "¿Cuántas veces tengo que tomarlo?"],
       ["f", "Frau Lenz", "Dreimal täglich. Gute Besserung!", "Tres veces por día. ¡Que se mejore!"],
     ], [
@@ -203,22 +203,22 @@ const U = [
     lesson("a2-tf-anruf", "Por teléfono", "Llamar, esperar y dejar un mensaje.", "📞", [
       v("Ich rufe wegen der Wohnung an.", "Llamo por el departamento.", "📞", "Ich rufe wegen der Wohnung an. Ist sie frei?", "Llamo por el departamento. ¿Está libre?"),
       v("Kann ich bitte Frau Meyer sprechen?", "¿Puedo hablar con la señora Meyer?", "👩", "Kann ich bitte Frau Meyer sprechen? Einen Moment.", "¿Puedo hablar con la señora Meyer? Un momento."),
-      v("Einen Moment, ich verbinde Sie.", "Un momento, le comunico.", "🔀", "Einen Moment, ich verbinde Sie. Bitte warten.", "Un momento, le comunico. Espere, por favor."),
+      v("Einen Moment, ich verbinde Sie.", "Un momento, lo comunico.", "🔀", "Einen Moment, ich verbinde Sie. Bitte warten.", "Un momento, lo comunico. Espere, por favor."),
       v("Ich möchte eine Nachricht hinterlassen.", "Quisiera dejar un mensaje.", "💬", "Ich möchte eine Nachricht hinterlassen. Bitte um Rückruf.", "Quisiera dejar un mensaje. Pido que me devuelvan la llamada."),
       v("Ich habe Sie nicht verstanden.", "No lo entendí.", "🙉", "Ich habe Sie nicht verstanden. Noch einmal, bitte.", "No lo entendí. Otra vez, por favor."),
       v("Ich rufe später noch einmal an.", "Llamo de nuevo más tarde.", "🔁", "Ich rufe später noch einmal an. Danke.", "Llamo de nuevo más tarde. Gracias."),
     ], [
       cz("Ich ___ wegen der Wohnung an.", "Llamo por el departamento.", ["rufe", "gehe", "esse", "sehe"], "rufe", "«anrufen»."),
       cz("Kann ich bitte Frau Meyer ___?", "¿Puedo hablar con la señora Meyer?", ["sprechen", "essen", "kaufen", "lesen"], "sprechen", "«sprechen»."),
-      cz("Einen Moment, ich ___ Sie.", "Un momento, le comunico.", ["verbinde", "esse", "lese", "gehe"], "verbinde", "«verbinden»."),
+      cz("Einen Moment, ich ___ Sie.", "Un momento, lo comunico.", ["verbinde", "esse", "lese", "gehe"], "verbinde", "«verbinden»."),
       cz("Ich möchte eine Nachricht ___.", "Quisiera dejar un mensaje.", ["hinterlassen", "essen", "sehen", "kaufen"], "hinterlassen", "«hinterlassen»."),
       { kind: "build", es: "No lo entendí", answer: "Ich habe Sie nicht verstanden", extra: ["bin", "Nachricht", "rufe"] },
       { kind: "write", es: "Pedí hablar con la señora Meyer.", references: ["Kann ich bitte Frau Meyer sprechen", "Ich möchte Frau Meyer sprechen"] },
-      { kind: "dictation", de: "Einen Moment, ich verbinde Sie", es: "Un momento, le comunico" },
+      { kind: "dictation", de: "Einen Moment, ich verbinde Sie", es: "Un momento, lo comunico" },
       { kind: "speak", de: "Ich möchte eine Nachricht hinterlassen", es: "Quisiera dejar un mensaje" },
     ], "Una llamada", "Un cliente llama a una empresa", [
       ["m", "Herr Frei", "Guten Tag. Kann ich bitte Frau Meyer sprechen?", "Buen día. ¿Puedo hablar con la señora Meyer?"],
-      ["f", "Frau Ott", "Einen Moment, ich verbinde Sie. Leider ist sie nicht da.", "Un momento, le comunico. Lamentablemente no está."],
+      ["f", "Frau Ott", "Einen Moment, ich verbinde Sie. Leider ist sie nicht da.", "Un momento, lo comunico. Lamentablemente no está."],
       ["m", "Herr Frei", "Dann möchte ich eine Nachricht hinterlassen.", "Entonces quisiera dejar un mensaje."],
       ["f", "Frau Ott", "Gern. Wie ist Ihre Nummer?", "Con gusto. ¿Cuál es su número?"],
     ], [
@@ -232,13 +232,13 @@ const U = [
 const R: Record<string, Lesson> = {
   "arzt-phrasen": reading("Beim Arzt", "Leer una visita al médico sencilla.", [], [], "Ein Tag mit Kopfschmerzen",
     ["Karl hat seit drei Tagen Kopfschmerzen. Er ruft in der Praxis an und fragt: Ich brauche einen Termin. Die Arzthelferin sagt: Kommen Sie heute um vier Uhr.", "Beim Arzt sagt Karl: Mir ist auch schlecht. Der Arzt fragt: Wo tut es weh? Dann gibt er ihm ein Rezept. In der Apotheke fragt Karl: Wie oft muss ich das nehmen? Die Antwort: Dreimal täglich. Gute Besserung!"],
-    ["Karl tiene dolor de cabeza desde hace tres días. Llama al consultorio y pregunta: necesito un turno. La asistente dice: venga hoy a las cuatro.", "Con el médico Karl dice: también me siento mal. El médico pregunta: ¿dónde le duele? Después le da una receta. En la farmacia Karl pregunta: ¿cuántas veces tengo que tomarlo? La respuesta: tres veces por día. ¡Que se mejore!"],
+    ["Karl tiene dolor de cabeza desde hace tres días. Llama al consultorio y pregunta: necesito un turno. La asistente dice: venga hoy a las cuatro.", "Con el médico Karl dice: también tengo náuseas. El médico pregunta: ¿dónde le duele? Después le da una receta. En la farmacia Karl pregunta: ¿cuántas veces tengo que tomarlo? La respuesta: tres veces por día. ¡Que se mejore!"],
     [{ type: "choice", q: "¿Desde cuándo le duele la cabeza a Karl?", options: ["Desde hace tres días", "Desde ayer", "Desde hoy", "Desde un mes"], answer: "Desde hace tres días", why: "«seit drei Tagen»" },
      { type: "choice", q: "¿A qué hora es el turno?", options: ["A las cuatro", "A las dos", "A las ocho", "A las diez"], answer: "A las cuatro", why: "«um vier Uhr»" },
      { type: "choice", q: "¿Cuántas veces por día lo toma?", options: ["Tres", "Una", "Cinco", "Dos"], answer: "Tres", why: "«Dreimal täglich»" },
      { type: "tf", q: "Karl llama por teléfono al consultorio.", answer: true, why: "«ruft … an»" },
      { type: "tf", q: "El médico no le da receta.", answer: false, why: "«gibt er ihm ein Rezept»" },
-     { type: "tf", q: "A Karl también le duele el pie.", answer: false, why: "Dice que se siente mal, no habla del pie." }]),
+     { type: "tf", q: "A Karl también le duele el pie.", answer: false, why: "Dice que tiene náuseas, no habla del pie." }]),
   "amt-phrasen": reading("Ein Tag im Amt", "Leer un trámite sencillo.", [], [], "Anmeldung und Bank",
     ["Ana ist neu in der Stadt. Sie geht zum Amt und sagt: Ich möchte mich anmelden. Der Mann fragt: Haben Sie einen Termin? Ana hat ihren Pass dabei. Sie füllt das Formular aus.", "Danach geht Ana zur Bank. Sie möchte ein Konto eröffnen. Am Geldautomaten hebt sie hundert Euro ab. Am Nachmittag schickt sie ein Paket nach Spanien. Es dauert fünf Tage."],
     ["Ana es nueva en la ciudad. Va a la oficina y dice: quisiera registrarme. El hombre pregunta: ¿tiene turno? Ana trae su pasaporte. Completa el formulario.", "Después Ana va al banco. Quiere abrir una cuenta. En el cajero retira cien euros. A la tarde envía un paquete a España. Tarda cinco días."],
@@ -259,7 +259,7 @@ const R: Record<string, Lesson> = {
      { type: "tf", q: "Tom pide el plato del día.", answer: true, why: "«Tagesgericht»" }]),
   "telefon-phrasen": reading("Neue Leute, neue Anrufe", "Leer una charla y una llamada.", [], [], "Erst sprechen, dann anrufen",
     ["Ana ist auf einer Feier. Sie lernt Tom kennen und sagt: Freut mich! Ich komme aus Argentinien. Tom fragt: Was machst du beruflich? Ana arbeitet als Ärztin.", "Am nächsten Tag ruft Ana wegen einer Wohnung an. Sie fragt: Kann ich bitte Frau Meyer sprechen? Die Frau sagt: Einen Moment, ich verbinde Sie. Frau Meyer ist nicht da. Ana hinterlässt eine Nachricht."],
-    ["Ana está en una fiesta. Conoce a Tom y dice: ¡mucho gusto! Vengo de Argentina. Tom pregunta: ¿a qué te dedicás? Ana trabaja como médica.", "Al día siguiente Ana llama por un departamento. Pregunta: ¿puedo hablar con la señora Meyer? La mujer dice: un momento, le comunico. La señora Meyer no está. Ana deja un mensaje."],
+    ["Ana está en una fiesta. Conoce a Tom y dice: ¡mucho gusto! Vengo de Argentina. Tom pregunta: ¿a qué te dedicás? Ana trabaja como médica.", "Al día siguiente Ana llama por un departamento. Pregunta: ¿puedo hablar con la señora Meyer? La mujer dice: un momento, la comunico. La señora Meyer no está. Ana deja un mensaje."],
     [{ type: "choice", q: "¿De dónde es Ana?", options: ["De Argentina", "De España", "De Italia", "De Austria"], answer: "De Argentina", why: "«aus Argentinien»" },
      { type: "choice", q: "¿Qué hace Ana?", options: ["Es médica", "Es maestra", "Es cocinera", "Es chofer"], answer: "Es médica", why: "«Ärztin»" },
      { type: "choice", q: "¿Por qué llama?", options: ["Por un departamento", "Por un tren", "Por una torta", "Por un viaje"], answer: "Por un departamento", why: "«wegen einer Wohnung»" },
@@ -328,7 +328,7 @@ const P: Record<string, Lesson> = {
   ]),
   "telefon-phrasen": practice("teléfono", "Repasar las frases de charla y teléfono con situaciones nuevas.", [
     pcz("Ich ___ aus Argentinien.", "Vengo de Argentina.", ["komme", "wohne", "gehe", "mache"], "komme", "«kommen aus»."),
-    pcz("Einen Moment, ich ___ Sie.", "Un momento, le comunico.", ["verbinde", "esse", "lese", "gehe"], "verbinde", "«verbinden»."),
+    pcz("Einen Moment, ich ___ Sie.", "Un momento, lo comunico.", ["verbinde", "esse", "lese", "gehe"], "verbinde", "«verbinden»."),
     pcz("Ich habe Sie nicht ___.", "No lo entendí.", ["verstanden", "gegessen", "gesehen", "gelesen"], "verstanden", "«verstehen»."),
     qz("¿Qué significa «wiederholen»?", ["repetir", "esperar", "pagar", "dejar"], "repetir", "Decir otra vez."),
     { kind: "build", es: "¿Hablás español?", answer: "Sprichst du Spanisch", extra: ["Sprecht", "Deutsch", "Wie"] },
@@ -337,7 +337,7 @@ const P: Record<string, Lesson> = {
     { kind: "speak", de: "Freut mich, Sie kennenzulernen", es: "Mucho gusto en conocerlo" },
   ], "Una llamada", "Un cliente llama a una clínica", [
     ["m", "Herr Frei", "Guten Tag. Kann ich bitte Frau Meyer sprechen?", "Buen día. ¿Puedo hablar con la señora Meyer?"],
-    ["f", "Frau Ott", "Einen Moment, ich verbinde Sie.", "Un momento, le comunico."],
+    ["f", "Frau Ott", "Einen Moment, ich verbinde Sie.", "Un momento, lo comunico."],
     ["m", "Herr Frei", "Ich habe Sie nicht verstanden. Noch einmal, bitte.", "No la entendí. Otra vez, por favor."],
     ["f", "Frau Ott", "Sie ist leider nicht da. Rufen Sie später an.", "Lamentablemente no está. Llame más tarde."],
   ], [
@@ -436,23 +436,23 @@ const L: Record<string, Lesson> = {
 
 const T: Record<string, Lesson> = {
   "arzt-phrasen": thema("salud en Alemania", "🏥", "Sumar palabras del consultorio.", ["En una consulta alemana vas a escuchar estas palabras."], ["Salud."], [
-    w("der Gips", "el yeso", "🦴", "Der Arm bekommt einen Gips.", "El brazo recibe un yeso."),
+    w("der Gips", "el yeso", "🦴", "Das Bein bekommt einen Gips.", "A la pierna le ponen un yeso."),
     w("die Nasentropfen", "las gotas para la nariz", "💧", "Ich nehme Nasentropfen gegen den Schnupfen.", "Tomo gotas para la nariz contra el resfrío."),
     w("die Wärmflasche", "la bolsa de agua caliente", "♨️", "Die Wärmflasche hilft gegen Bauchschmerzen.", "La bolsa de agua caliente ayuda contra el dolor de panza."),
     w("die Krücke", "la muleta", "🦯", "Ich gehe mit einer Krücke.", "Camino con una muleta."),
     w("die Sprechstundenhilfe", "la asistente del médico", "👩‍⚕️", "Die Sprechstundenhilfe gibt mir einen Termin.", "La asistente del médico me da un turno."),
   ], [
-    cz("Der Arm bekommt einen ___.", "El brazo recibe un yeso.", ["Gips", "Krücke", "Wärmflasche", "Nasentropfen"], "Gips", "Yeso."),
+    cz("Das Bein bekommt einen ___.", "A la pierna le ponen un yeso.", ["Gips", "Krücke", "Wärmflasche", "Nasentropfen"], "Gips", "Yeso."),
     cz("Ich gehe mit einer ___.", "Camino con una muleta.", ["Krücke", "Gips", "Wärmflasche", "Sprechstundenhilfe"], "Krücke", "Muleta."),
     cz("Die ___ gibt mir einen Termin.", "La asistente del médico me da un turno.", ["Sprechstundenhilfe", "Krücke", "Wärmflasche", "Nasentropfen"], "Sprechstundenhilfe", "Asistente."),
     { kind: "build", es: "Camino con una muleta", answer: "Ich gehe mit einer Krücke", extra: ["Gips", "gehst", "Arm"] },
     { kind: "write", es: "Decí que la bolsa de agua caliente ayuda.", references: ["Die Wärmflasche hilft", "Die Wärmflasche hilft gegen Bauchschmerzen"] },
   ], "Después de la caída", "Dos personas hablan de un accidente", [
-    ["f", "Frau Roth", "Mein Arm bekommt einen Gips. Ich gehe mit einer Krücke.", "Mi brazo recibe un yeso. Camino con una muleta."],
+    ["f", "Frau Roth", "Mein Bein bekommt einen Gips. Ich gehe mit einer Krücke.", "Me ponen un yeso en la pierna. Camino con una muleta."],
     ["m", "Herr Hahn", "Die Sprechstundenhilfe gibt Ihnen Nasentropfen? Warum?", "¿La asistente le da gotas para la nariz? ¿Por qué?"],
     ["f", "Frau Roth", "Ich habe auch Schnupfen. Die Wärmflasche hilft sehr.", "También tengo resfrío. La bolsa de agua caliente ayuda mucho."],
   ], [
-    ch("¿Qué recibe su brazo?", ["Un yeso", "Una pomada", "Una venda", "Un guante"], "«Gips»"),
+    ch("¿Qué le ponen en la pierna?", ["Un yeso", "Una pomada", "Una venda", "Un guante"], "«Gips»"),
     ch("¿Con qué camina?", ["Con una muleta", "Con un bastón", "Con una silla", "Sin ayuda"], "«Krücke»"),
     tf("La bolsa de agua caliente ayuda mucho.", true, "«hilft sehr»"),
   ]),
@@ -499,13 +499,13 @@ const T: Record<string, Lesson> = {
     tf("Los cubiertos ya están en la mesa.", true, "«Besteck liegt schon»"),
   ]),
   "telefon-phrasen": thema("teléfono", "☎️", "Sumar palabras del teléfono.", ["Al telefonear vas a oír estas palabras."], ["Teléfono."], [
-    w("die Warteschleife", "la espera telefónica", "⏳", "Ich hänge in der Warteschleife.", "Estoy en la espera telefónica."),
+    w("die Warteschleife", "la espera telefónica", "⏳", "Ich hänge in der Warteschleife.", "Estoy en espera."),
     w("die Festnetznummer", "el número fijo", "📱", "Meine Festnetznummer ist neu.", "Mi número fijo es nuevo."),
     w("der Klingelton", "el tono de llamada", "🔔", "Der Klingelton ist sehr laut.", "El tono de llamada es muy fuerte."),
     w("die Telefonzelle", "la cabina telefónica", "☎️", "Die Telefonzelle steht am Bahnhof.", "La cabina telefónica está en la estación."),
     w("das Telefonbuch", "la guía telefónica", "📖", "Im Telefonbuch steht die Nummer.", "En la guía telefónica está el número."),
   ], [
-    cz("Ich hänge in der ___.", "Estoy en la espera telefónica.", ["Warteschleife", "Festnetznummer", "Telefonzelle", "Klingelton"], "Warteschleife", "Espera."),
+    cz("Ich hänge in der ___.", "Estoy en espera.", ["Warteschleife", "Festnetznummer", "Telefonzelle", "Klingelton"], "Warteschleife", "Espera."),
     cz("Meine ___ ist neu.", "Mi número fijo es nuevo.", ["Festnetznummer", "Warteschleife", "Telefonzelle", "Klingelton"], "Festnetznummer", "Celular."),
     cz("Der ___ ist sehr laut.", "El tono de llamada es muy fuerte.", ["Klingelton", "Festnetznummer", "Warteschleife", "Telefonbuch"], "Klingelton", "Tono."),
     { kind: "build", es: "En la guía telefónica está el número", answer: "Im Telefonbuch steht die Nummer", extra: ["Klingelton", "Am", "ist"] },
@@ -513,11 +513,11 @@ const T: Record<string, Lesson> = {
   ], "Un número perdido", "Dos amigos buscan un número", [
     ["f", "Frau Lenz", "Meine Festnetznummer ist neu. Im Telefonbuch steht sie nicht.", "Mi número fijo es nuevo. En la guía telefónica no figura."],
     ["m", "Herr Brandt", "Die Telefonzelle am Bahnhof gibt es nicht mehr.", "La cabina telefónica de la estación ya no existe."],
-    ["f", "Frau Lenz", "Der Klingelton ist laut, ich hänge in der Warteschleife.", "El tono de llamada es fuerte, estoy en la espera telefónica."],
+    ["f", "Frau Lenz", "Der Klingelton ist laut, ich hänge in der Warteschleife.", "El tono de llamada es fuerte, estoy en espera."],
   ], [
     ch("¿Qué es nuevo?", ["El número fijo", "La cabina", "La guía", "El tono"], "«Festnetznummer ist neu»"),
     tf("La cabina de la estación todavía existe.", false, "«nicht mehr»"),
-    ch("¿Dónde está Frau Lenz?", ["En la espera telefónica", "En el tren", "En el banco", "En casa de Herr Brandt"], "«Warteschleife»"),
+    ch("¿Dónde está Frau Lenz?", ["En espera", "En el tren", "En el banco", "En casa de Herr Brandt"], "«Warteschleife»"),
   ]),
 };
 

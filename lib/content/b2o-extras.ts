@@ -360,7 +360,7 @@ export const THEMATIC_B2O: Record<string, Lesson> = {
       ["f", "Ute", "Das ist kein Normalfall, sondern ein Grenzfall. Der Sachverhalt ist kompliziert.", "Eso no es un caso normal, sino un caso límite. Los hechos son complicados."],
       ["m", "Oskar", "Die Behörde hat Ermessen. Die Sachlage ist aber klar: Es gab keinen Missbrauch.", "La autoridad tiene discreción. Pero el estado de cosas es claro: no hubo abuso."],
       ["f", "Ute", "Eine Lockerung der Regel hilft hier nicht. Eine Verschärfung wäre schlimmer.", "Una flexibilización de la regla no ayuda acá. Un endurecimiento sería peor."],
-      ["m", "Oskar", "Ich sehe eine Verhandlungsbasis. Beide Seiten wollen einen Kompromiss.", "Veo una base de negociación. Las dos partes quieren un compromiso."],
+      ["m", "Oskar", "Ich sehe eine Verhandlungsbasis. Beide Seiten wollen einen Kompromiss.", "Veo una base de negociación. Las dos partes quieren un punto medio."],
       ["f", "Ute", "Gut. Dann reden wir nächste Woche weiter.", "Bien. Entonces seguimos hablando la semana próxima."],
     ],
     [
@@ -448,8 +448,8 @@ export const THEMATIC_B2O: Record<string, Lesson> = {
     "Dos amigas hablan de un club cultural",
     [
       ["f", "Hilde", "Das Selbstverständnis des Clubs ist klar. Freiraum für Ideen ist ein Schlagwort.", "La autocomprensión del club es clara. El margen de libertad para ideas es una palabra clave."],
-      ["m", "Moritz", "Er hat viel Rückhalt in der Stadt. Das gibt Entlastung für die Kasse.", "Tiene mucho respaldo en la ciudad. Eso alivia la caja."],
-      ["f", "Hilde", "Wir geben jedem einen Einblick in die Arbeit. Der Kanon der Bücher ist groß.", "Le damos a cada uno una mirada hacia adentro del trabajo. El canon de libros es amplio."],
+      ["m", "Moritz", "Er hat viel Rückhalt in der Stadt. Das bringt Entlastung für die Kasse.", "Tiene mucho respaldo en la ciudad. Eso alivia la caja."],
+      ["f", "Hilde", "Wir geben jedem einen Einblick in die Arbeit. Der Kanon der Bücher ist groß.", "Le mostramos a cada uno cómo es el trabajo por dentro. El canon de libros es amplio."],
       ["m", "Moritz", "Die Lehre aus dem Streit war wichtig. Gute Vorzeichen gibt es genug.", "La enseñanza de la disputa fue importante. Hay suficientes buenos indicios."],
       ["f", "Hilde", "Dann machen wir weiter.", "Entonces seguimos."],
     ],

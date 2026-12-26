@@ -39,7 +39,7 @@ export const UNITS_B2_PART4: Unit[] = [
             { who: "f", name: "Julia", de: "Zu direkt?", es: "¿Demasiado directo?" },
             { who: "m", name: "Jonas", de: "Ein bisschen. Schreib: «Hiermit bewerbe ich mich um die Stelle.» Und dann: «Anbei finden Sie meinen Lebenslauf.»", es: "Un poco. Poné: «Por la presente me postulo al puesto.» Y después: «Adjunto encontrará mi currículum.»" },
             { who: "f", name: "Julia", de: "So spricht doch kein Mensch.", es: "Pero si nadie habla así." },
-            { who: "m", name: "Jonas", de: "Eben. So schreibt man. Und statt «Antworten Sie schnell»: «Ich bitte um eine Antwort bis Freitag.»", es: "Justamente. Así se escribe. Y en vez de «Conteste rápido»: «Solicito una respuesta antes del viernes.»" },
+            { who: "m", name: "Jonas", de: "Eben. So schreibt man. Und statt «Antworten Sie schnell»: «Ich bitte um eine Antwort bis Freitag.»", es: "Justamente. Así se escribe. Y en vez de «Conteste rápido»: «Solicito una respuesta para el viernes.»" },
             { who: "f", name: "Julia", de: "Oder: «Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten.»", es: "O: «Le agradecería que me respondiera pronto.»" },
             { who: "m", name: "Jonas", de: "Siehst du, du kannst es ja. Und am Ende: «Für Rückfragen stehe ich Ihnen gern zur Verfügung.»", es: "¿Ves? Si podés. Y al final: «Quedo a su disposición para cualquier consulta.»" },
           ],

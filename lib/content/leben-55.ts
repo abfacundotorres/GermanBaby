@@ -59,7 +59,7 @@ const U = [
     ], "Primera clase", "Una cocinera y un alumno", [
       ["f", "Frau Aydin", "Herr Roth, Sie müssen die ganze Zeit rühren!", "Señor Roth, ¡tiene que revolver todo el tiempo!"],
       ["m", "Herr Roth", "Ich habe nur kurz eine Nachricht geschrieben.", "Solo escribí un mensaje, un segundito."],
-      ["f", "Frau Aydin", "Und das riecht aber angebrannt. Probieren Sie mal.", "Y eso huele a quemado. Pruebe."],
+      ["f", "Frau Aydin", "Und das riecht angebrannt. Probieren Sie mal.", "Y eso huele a quemado. Pruebe."],
       ["m", "Herr Roth", "Interessant. Da fehlt noch eine Prise Salz.", "Interesante. Todavía le falta una pizca de sal."],
       ["f", "Frau Aydin", "Da fehlt eine neue Soße, Herr Roth.", "Lo que falta es una salsa nueva, señor Roth."],
     ], [

@@ -700,7 +700,7 @@ export const UNITS_B2_PART14: Unit[] = [
           lines: [
             { who: "f", name: "Gerda", de: "Der Fortgang der Arbeiten ist gut. Der Wegfall der Gebühr hilft allen.", es: "El avance de los trabajos es bueno. La supresión de la tarifa ayuda a todos." },
             { who: "m", name: "Hugo", de: "Die Verfügbarkeit von Material ist ein Problem. Den Zugriff auf das Lager hat nur die Firma.", es: "La disponibilidad de material es un problema. El acceso al depósito lo tiene solo la empresa." },
-            { who: "f", name: "Gerda", de: "Die Schwelle zum Beschweren ist hoch. Mein Glaube an den Bau ist aber stark.", es: "El umbral para quejarse es alto. Pero mi fe en la obra es fuerte." },
+            { who: "f", name: "Gerda", de: "Die Schwelle, sich zu beschweren, ist hoch. Mein Glaube an den Bau ist aber stark.", es: "El umbral para quejarse es alto. Pero mi fe en la obra es fuerte." },
             { who: "m", name: "Hugo", de: "Im Mittelpunkt steht der Park. Mein Dank gilt den Arbeitern, denn das Wesen der Stadt ist Gemeinschaft.", es: "En el centro está el parque. Mi agradecimiento es para los obreros, porque la esencia de la ciudad es la comunidad." },
           ],
           questions: [

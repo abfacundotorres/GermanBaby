@@ -181,7 +181,7 @@ const P: Record<string, Lesson> = {
     { kind: "dictation", de: "Wir haben uns einfach auseinandergelebt", es: "Simplemente nos fuimos distanciando" },
     { kind: "speak", de: "Mit der Zeit tut es weniger weh", es: "Con el tiempo duele menos" },
   ], "El gato decide", "Una expareja y un gato", [
-    ["f", "Anna", "Und wer behält die Katze?", "¿Y quién se queda con el gato?"],
+    ["f", "Anna", "Und wer behält die Katze?", "¿Y quién se queda con la gata?"],
     ["m", "Max", "Fragen wir sie doch selbst. Mimi, komm!", "Preguntémosle a ella. ¡Mimi, vení!"],
     ["f", "Anna", "Mimi, komm zu mir!", "¡Mimi, vení conmigo!"],
     ["m", "Max", "Sie geht zur Nachbarin.", "Se va con la vecina."],

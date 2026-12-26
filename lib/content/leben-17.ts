@@ -116,7 +116,7 @@ const U = [
       ["f", "Frau Aydin", "Ich melde mich in dieser Angelegenheit. Ich möchte nachfragen, ob das Angebot noch gilt.", "Me comunico por este asunto. Quisiera consultar si la oferta sigue vigente."],
       ["m", "Herr Neumann", "Ja, es gilt noch bis Ende des Monats.", "Sí, sigue vigente hasta fin de mes."],
       ["f", "Frau Aydin", "Könnten Sie mir weitere Informationen zusenden? Bis wann kann ich mit einer Antwort rechnen?", "¿Podría enviarme más información? ¿Para cuándo puedo contar con una respuesta?"],
-      ["m", "Herr Neumann", "Bis Freitag. Vielen Dank für Ihre Geduld.", "Hasta el viernes. Muchas gracias por su paciencia."],
+      ["m", "Herr Neumann", "Bis Freitag. Vielen Dank für Ihre Geduld.", "Para el viernes. Muchas gracias por su paciencia."],
     ], [
       ch("¿Qué consulta Frau Aydin?", ["Si la oferta sigue vigente", "El precio", "La dirección", "El horario"], "«ob das Angebot noch gilt»"),
       ch("¿Hasta cuándo vale la oferta?", ["Hasta fin de mes", "Hasta mañana", "Hasta el lunes", "Siempre"], "«Ende des Monats»"),
@@ -215,11 +215,11 @@ const P: Record<string, Lesson> = {
   ], "Una respuesta", "Una gerente y un proveedor", [
     ["f", "Frau Beck", "Ich bedaure, Ihnen mitteilen zu müssen, dass wir das Angebot ablehnen.", "Lamento tener que informarle que rechazamos la oferta."],
     ["m", "Herr Roth", "Das ist schade. Gibt es einen Grund?", "Es una pena. ¿Hay un motivo?"],
-    ["f", "Frau Beck", "Der Termin ist zu kurz. Ich schlage Ihnen eine Alternative vor.", "El plazo es demasiado corto. Le propongo una alternativa."],
+    ["f", "Frau Beck", "Die Frist ist zu kurz. Ich schlage Ihnen eine Alternative vor.", "El plazo es demasiado corto. Le propongo una alternativa."],
     ["m", "Herr Roth", "Gern. Ich hoffe auf eine künftige Zusammenarbeit.", "Con gusto. Espero una colaboración futura."],
   ], [
     ch("¿Qué hace Frau Beck?", ["Rechaza la oferta", "La acepta", "Pide más información", "Cambia el plazo"], "«ablehnen»"),
-    ch("¿Cuál es el motivo?", ["El plazo es corto", "El precio es alto", "Falta personal", "No le interesa"], "«Termin zu kurz»"),
+    ch("¿Cuál es el motivo?", ["El plazo es corto", "El precio es alto", "Falta personal", "No le interesa"], "«Die Frist ist zu kurz»"),
     tf("Herr Roth se enoja.", false, "«Gern»"),
   ]),
   "nachfrage-b2": practice("consulta", "Repasar frases de consulta con situaciones nuevas.", [
@@ -235,7 +235,7 @@ const P: Record<string, Lesson> = {
     ["m", "Herr Said", "Ich melde mich in dieser Angelegenheit. Ich möchte nachfragen, ob der Termin noch frei ist.", "Me comunico por este asunto. Quisiera consultar si el turno sigue libre."],
     ["f", "Frau Keller", "Ja. Er ist noch frei.", "Sí. Sigue libre."],
     ["m", "Herr Said", "Könnten Sie mir bitte weitere Informationen zusenden? Bis wann kann ich mit einer Antwort rechnen?", "¿Podría enviarme más información? ¿Para cuándo puedo contar con una respuesta?"],
-    ["f", "Frau Keller", "Bis Mittwoch. Vielen Dank für Ihre Geduld.", "Hasta el miércoles. Muchas gracias por su paciencia."],
+    ["f", "Frau Keller", "Bis Mittwoch. Vielen Dank für Ihre Geduld.", "Para el miércoles. Muchas gracias por su paciencia."],
   ], [
     ch("¿Qué consulta Herr Said?", ["Si el turno sigue libre", "El precio", "La dirección", "El horario"], "«ob der Termin noch frei ist»"),
     ch("¿Para cuándo recibe respuesta?", ["Hasta el miércoles", "Hasta el lunes", "Hoy", "Nunca"], "«Bis Mittwoch»"),
@@ -370,18 +370,18 @@ const T: Record<string, Lesson> = {
     tf("La investigación de causas es rápida.", false, "«dauert lange»"),
   ]),
   "absage-b2": thema("palabras de rechazo", "🙅", "Sumar palabras de rechazo.", ["Estas palabras aparecen al rechazar con tacto."], ["Rechazo."], [
-    w("die Unannehmlichkeit", "la molestia", "😟", "Die Unannehmlichkeit tut uns leid.", "La molestia nos da pena."),
+    w("die Unannehmlichkeit", "la molestia", "😟", "Die Unannehmlichkeit tut uns leid.", "Lamentamos la molestia."),
     w("der Gegenvorschlag", "la contrapropuesta", "🔄", "Der Gegenvorschlag ist fair.", "La contrapropuesta es justa."),
     w("die Verzögerung", "la demora", "⏳", "Die Verzögerung ist bedauerlich.", "La demora es lamentable."),
   ], [
-    cz("Die ___ tut uns leid.", "La molestia nos da pena.", ["Unannehmlichkeit", "Gegenvorschlag", "Verzögerung", "Gabel"], "Unannehmlichkeit", "Molestia."),
+    cz("Die ___ tut uns leid.", "Lamentamos la molestia.", ["Unannehmlichkeit", "Gegenvorschlag", "Verzögerung", "Gabel"], "Unannehmlichkeit", "Molestia."),
     cz("Der ___ ist fair.", "La contrapropuesta es justa.", ["Gegenvorschlag", "Unannehmlichkeit", "Verzögerung", "Brille"], "Gegenvorschlag", "Otra propuesta."),
     { kind: "build", es: "La demora es lamentable", answer: "Die Verzögerung ist bedauerlich", extra: ["Der", "sind", "schön"] },
     { kind: "write", es: "Decí que la contrapropuesta es justa.", references: ["Der Gegenvorschlag ist fair", "Der Gegenvorschlag ist fair."] },
-    { kind: "dictation", de: "Die Unannehmlichkeit tut uns leid", es: "La molestia nos da pena" },
+    { kind: "dictation", de: "Die Unannehmlichkeit tut uns leid", es: "Lamentamos la molestia" },
   ], "Una respuesta", "Dos colegas redactan", [
     ["f", "Frau Dietz", "Die Verzögerung ist bedauerlich.", "La demora es lamentable."],
-    ["m", "Herr Roth", "Die Unannehmlichkeit tut uns leid. Der Gegenvorschlag ist fair.", "La molestia nos da pena. La contrapropuesta es justa."],
+    ["m", "Herr Roth", "Die Unannehmlichkeit tut uns leid. Der Gegenvorschlag ist fair.", "Lamentamos la molestia. La contrapropuesta es justa."],
     ["f", "Frau Dietz", "Dann schicken wir ihn heute.", "Entonces lo enviamos hoy."],
   ], [
     ch("¿Qué es lamentable?", ["La demora", "El precio", "El plazo", "El plan"], "«Verzögerung»"),

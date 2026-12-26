@@ -29,7 +29,7 @@ const U = [
       ["m", "Herr Roth", "Guten Tag. Ich habe meine Karte verloren.", "Buen día. Perdí mi tarjeta."],
       ["f", "Frau Beck", "Haben Sie die Karte gesperrt?", "¿Bloqueó la tarjeta?"],
       ["m", "Herr Roth", "Ja, gestern. Ich brauche eine neue PIN.", "Sí, ayer. Necesito un PIN nuevo."],
-      ["f", "Frau Beck", "Kein Problem. Die Gebühr ist zehn Euro.", "No hay problema. La comisión es de diez euros."],
+      ["f", "Frau Beck", "Kein Problem. Die Gebühr beträgt zehn Euro.", "No hay problema. La comisión es de diez euros."],
     ], [
       ch("¿Qué perdió Herr Roth?", ["La tarjeta", "El pasaporte", "El celular", "Las llaves"], "«Karte verloren»"),
       ch("¿Cuánto es la comisión?", ["Diez euros", "Un euro", "Cien euros", "Es gratis"], "«zehn Euro»"),
@@ -127,7 +127,7 @@ const U = [
 
 const R: Record<string, Lesson> = {
   "bankkarte-a2": reading("Die verlorene Karte", "Leer sobre una tarjeta perdida.", [], [], "Auf der Bank",
-    ["Herr Roth hat seine Karte verloren. Er weiß nicht, wo sie ist. Am Abend hat er die Karte gesperrt. Heute geht er zur Bank.", "Er sagt: Ich brauche eine neue PIN. Die Angestellte sagt, die Gebühr ist zehn Euro. Er möchte außerdem Geld überweisen. Das geht gleich am Schalter."],
+    ["Herr Roth hat seine Karte verloren. Er weiß nicht, wo sie ist. Am Abend hat er die Karte gesperrt. Heute geht er zur Bank.", "Er sagt: Ich brauche eine neue PIN. Die Angestellte sagt, die Gebühr beträgt zehn Euro. Er möchte außerdem Geld überweisen. Das geht gleich am Schalter."],
     ["El señor Roth perdió su tarjeta. No sabe dónde está. De noche bloqueó la tarjeta. Hoy va al banco.", "Dice: necesito un PIN nuevo. La empleada dice que la comisión es de diez euros. Además quiere transferir dinero. Eso se puede hacer enseguida en el mostrador."],
     [{ type: "choice", q: "¿Qué perdió Herr Roth?", options: ["La tarjeta", "El celular", "El pasaporte", "Las llaves"], answer: "La tarjeta", why: "«Karte verloren»" },
      { type: "choice", q: "¿Cuándo bloqueó la tarjeta?", options: ["De noche", "De mañana", "Hoy", "Nunca"], answer: "De noche", why: "«Am Abend»" },

@@ -226,10 +226,10 @@ export const PRACTICE2_B: Record<string, Lesson> = {
     ],
     "Una semana difícil", "Tim y Mia hablan de sus vacaciones",
     [
-      ["m", "Tim", "Tim: Mia, worauf freust du dich am meisten?", "Mia, ¿qué es lo que más esperás con ganas?"],
-      ["f", "Mia", "Ich freue mich auf den Urlaub. Ich denke schon seit Wochen daran.", "Me alegro por las vacaciones. Hace semanas que pienso en eso."],
+      ["m", "Tim", "Mia, worauf freust du dich am meisten?", "Mia, ¿de qué tenés más ganas?"],
+      ["f", "Mia", "Ich freue mich auf den Urlaub. Ich denke schon seit Wochen daran.", "De las vacaciones. Hace semanas que pienso en eso."],
       ["m", "Tim", "Ich auch. Ich warte nur noch auf die Tickets.", "Yo también. Solo espero los pasajes."],
-      ["f", "Mia", "Worüber ärgerst du dich noch?", "¿Y qué más te molesta?"],
+      ["f", "Mia", "Worüber ärgerst du dich noch?", "¿Y qué otra cosa te molesta?"],
       ["m", "Tim", "Über den Lärm in meinem Haus. Meine Nachbarn sprechen immer über Politik, sehr laut.", "El ruido en mi edificio. Mis vecinos hablan siempre de política, muy fuerte."],
     ],
     [
@@ -286,7 +286,7 @@ export const PRACTICE2_B: Record<string, Lesson> = {
       ["m", "Jonas", "Zuerst die geschlossenen Fenster. Hier riecht es wie in einer Bar.", "Primero las ventanas cerradas. Acá huele como en un bar."],
       ["f", "Emma", "Mach du das, ich kann mit dem gebrochenen Arm kaum etwas tragen.", "Hacelo vos, con el brazo roto casi no puedo cargar nada."],
       ["m", "Jonas", "Stimmt, entschuldige. Wem gehört eigentlich die vergessene Jacke hier?", "Es verdad, perdón. ¿De quién es la campera olvidada acá?"],
-      ["f", "Emma", "Jonas, wie immer. Und hast du das verlorene Buch von Mia gefunden?", "De Jonas, como siempre. ¿Y encontraste el libro perdido de Mia?"],
+      ["f", "Emma", "Dir, wie immer. Und hast du das verlorene Buch von Mia gefunden?", "Tuya, como siempre. ¿Y encontraste el libro perdido de Mia?"],
     ],
     [
       ch("¿Qué tiene roto Emma?", ["El brazo", "La pierna", "La mano", "El pie"], "«mit dem gebrochenen Arm»."),

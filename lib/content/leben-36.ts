@@ -334,16 +334,16 @@ const T: Record<string, Lesson> = {
   "wohnungsmarkt-b2": thema("palabras de vivienda", "🔑", "Sumar palabras de política de vivienda.", ["Estas palabras aparecen en debates sobre alquileres."], ["Vivienda."], [
     w("die Mietpreisbremse", "el freno a los precios de alquiler", "🛑", "Die Mietpreisbremse gilt nur in Großstädten.", "El freno a los precios de alquiler rige solo en grandes ciudades."),
     w("die Wohnraumknappheit", "la escasez de vivienda", "📉", "Die Wohnraumknappheit verschärft sich.", "La escasez de vivienda se agrava."),
-    w("der Leerstand", "las viviendas vacías", "🏚️", "Der Leerstand ist auf dem Land höher.", "Las viviendas vacías son más en el campo."),
+    w("der Leerstand", "las viviendas vacías", "🏚️", "Der Leerstand ist auf dem Land höher.", "En el campo hay más viviendas vacías."),
   ], [
     cz("Die ___ gilt nur in Großstädten.", "El freno a los precios de alquiler rige solo en grandes ciudades.", ["Mietpreisbremse", "Wohnraumknappheit", "Leerstand", "Gabel"], "Mietpreisbremse", "Regulación."),
-    cz("Der ___ ist auf dem Land höher.", "Las viviendas vacías son más en el campo.", ["Leerstand", "Mietpreisbremse", "Wohnraumknappheit", "Suppe"], "Leerstand", "Sin ocupar."),
+    cz("Der ___ ist auf dem Land höher.", "En el campo hay más viviendas vacías.", ["Leerstand", "Mietpreisbremse", "Wohnraumknappheit", "Suppe"], "Leerstand", "Sin ocupar."),
     { kind: "build", es: "La escasez de vivienda se agrava", answer: "Die Wohnraumknappheit verschärft sich", extra: ["Der", "verschärfen", "mildert"] },
     { kind: "write", es: "Decí que las viviendas vacías son más en el campo.", references: ["Der Leerstand ist auf dem Land höher", "Der Leerstand ist auf dem Land größer"] },
     { kind: "dictation", de: "Die Mietpreisbremse gilt nur in Großstädten", es: "El freno a los precios de alquiler rige solo en grandes ciudades" },
   ], "En un foro", "Dos analistas", [
     ["f", "Dr. Lenz", "Die Mietpreisbremse gilt nur in Großstädten. Die Wohnraumknappheit verschärft sich.", "El freno a los precios de alquiler rige solo en grandes ciudades. La escasez de vivienda se agrava."],
-    ["m", "Herr Roth", "Der Leerstand ist auf dem Land höher.", "Las viviendas vacías son más en el campo."],
+    ["m", "Herr Roth", "Der Leerstand ist auf dem Land höher.", "En el campo hay más viviendas vacías."],
     ["f", "Dr. Lenz", "Ein Widerspruch, den man lösen muss.", "Una contradicción que hay que resolver."],
   ], [
     ch("¿Dónde rige el freno?", ["En grandes ciudades", "En el campo", "En todo el país", "En ningún lado"], "«nur in Großstädten»"),
@@ -352,16 +352,16 @@ const T: Record<string, Lesson> = {
   ]),
   "energie-b2": thema("palabras de energía", "🔆", "Sumar palabras de suministro energético.", ["Estas palabras aparecen en debates sobre energía."], ["Energía."], [
     w("die Stromversorgung", "el suministro eléctrico", "🔌", "Die Stromversorgung ist stabil.", "El suministro eléctrico es estable."),
-    w("das Windrad", "el aerogenerador", "🌬️", "Das Windrad dreht sich bei jedem Wetter.", "El aerogenerador gira con cualquier clima."),
+    w("das Windrad", "el aerogenerador", "🌬️", "Das Windrad dreht sich bei jedem Wind.", "El aerogenerador gira con cualquier viento."),
     w("der Energiemix", "la matriz energética", "🔀", "Der Energiemix wird jedes Jahr grüner.", "La matriz energética es cada año más verde."),
   ], [
     cz("Die ___ ist stabil.", "El suministro eléctrico es estable.", ["Stromversorgung", "Windrad", "Energiemix", "Gabel"], "Stromversorgung", "Que haya luz."),
     cz("Der ___ wird jedes Jahr grüner.", "La matriz energética es cada año más verde.", ["Energiemix", "Stromversorgung", "Windrad", "Suppe"], "Energiemix", "Combinación de fuentes."),
-    { kind: "build", es: "El aerogenerador gira con cualquier clima", answer: "Das Windrad dreht sich bei jedem Wetter", extra: ["Der", "drehen", "Schnee"] },
+    { kind: "build", es: "El aerogenerador gira con cualquier viento", answer: "Das Windrad dreht sich bei jedem Wind", extra: ["Der", "drehen", "Schnee"] },
     { kind: "write", es: "Decí que el suministro eléctrico es estable.", references: ["Die Stromversorgung ist stabil", "Die Stromversorgung ist sicher"] },
     { kind: "dictation", de: "Der Energiemix wird jedes Jahr grüner", es: "La matriz energética es cada año más verde" },
   ], "En una central", "Dos técnicos conversan", [
-    ["m", "Herr Said", "Die Stromversorgung ist stabil. Das Windrad dreht sich bei jedem Wetter.", "El suministro eléctrico es estable. El aerogenerador gira con cualquier clima."],
+    ["m", "Herr Said", "Die Stromversorgung ist stabil. Das Windrad dreht sich bei jedem Wind.", "El suministro eléctrico es estable. El aerogenerador gira con cualquier viento."],
     ["f", "Dr. Lenz", "Der Energiemix wird jedes Jahr grüner.", "La matriz energética es cada año más verde."],
     ["m", "Herr Said", "Das ist erfreulich.", "Eso es alentador."],
   ], [

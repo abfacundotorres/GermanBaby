@@ -86,7 +86,7 @@ export const PRACTICE2_C: Record<string, Lesson> = {
     ],
     "La negociación", "Dos socios discuten un plazo",
     [
-      ["m", "Herr Klein", "Herr Sommer, wenngleich Ihr Angebot günstig ist, habe ich Bedenken.", "Sr. Sommer, aunque su oferta es barata, tengo reparos."],
+      ["m", "Herr Klein", "Frau Roth, wenngleich Ihr Angebot günstig ist, habe ich Bedenken.", "Sra. Roth, aunque su oferta es barata, tengo reparos."],
       ["f", "Frau Roth", "Wegen der Frist? Auch wenn sie kurz ist, schaffen wir das.", "¿Por el plazo? Aunque sea corto, lo logramos."],
       ["m", "Herr Klein", "Zwar sind Sie erfahren, doch Sie haben nur vier Leute.", "Es cierto que tienen experiencia, pero solo son cuatro."],
       ["f", "Frau Roth", "Das mag stimmen, aber im März kommen zwei neue.", "Puede ser, pero en marzo vienen dos nuevos."],
@@ -366,11 +366,11 @@ export const PRACTICE2_C: Record<string, Lesson> = {
     ],
     "Una queja", "Un cliente llama a una empresa por sus datos",
     [
-      ["f", "Cliente", "Guten Tag. Ich bekomme seit Wochen Werbung von Firmen, die ich nicht kenne. Haben Sie meine Daten weitergegeben?", "Buenos días. Hace semanas que recibo publicidad de empresas que no conozco. ¿Pasaron mis datos?"],
+      ["f", "Kundin", "Guten Tag. Ich bekomme seit Wochen Werbung von Firmen, die ich nicht kenne. Haben Sie meine Daten weitergegeben?", "Buenos días. Hace semanas que recibo publicidad de empresas que no conozco. ¿Pasaron mis datos?"],
       ["m", "Mitarbeiter", "Das glaube ich nicht. Bei uns gilt die Verschlüsselung als sicher.", "No lo creo. Con nosotros el cifrado se considera seguro."],
-      ["f", "Cliente", "Darum geht es nicht. Ich habe ein Recht darauf, zu erfahren, was gespeichert wird.", "No se trata de eso. Tengo derecho a saber qué se guarda."],
+      ["f", "Kundin", "Darum geht es nicht. Ich habe ein Recht darauf, zu erfahren, was gespeichert wird.", "No se trata de eso. Tengo derecho a saber qué se guarda."],
       ["m", "Mitarbeiter", "Selbstverständlich. Einen Moment … Oh. Ihre Adresse wurde an drei andere Firmen weitergegeben.", "Por supuesto. Un momento... Oh. Su dirección fue pasada a otras tres empresas."],
-      ["f", "Cliente", "Unerlaubt! Davon wusste ich nichts.", "¡Sin permiso! No sabía nada de eso."],
+      ["f", "Kundin", "Unerlaubt! Davon wusste ich nichts.", "¡Sin permiso! No sabía nada de eso."],
     ],
     [
       ch("¿Qué recibe la clienta?", ["Publicidad de empresas desconocidas", "Facturas", "Cartas del banco", "Llamadas del trabajo"], "«Werbung von Firmen, die ich nicht kenne»."),

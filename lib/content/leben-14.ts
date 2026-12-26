@@ -96,33 +96,33 @@ const U = [
   ], "Sos un/a empleado/a de atención al cliente alemán/a. Tratás de usted. Recibís un reclamo del usuario y le pedís que lo formule de manera firme y cortés, con plazo y pedido concreto.", "Guten Tag! Sie möchten sich beschweren? Worum geht es?", "¡Buen día! ¿Quiere presentar un reclamo? ¿De qué se trata?"),
 
   unit("vermitteln-b2", "Mediar en un conflicto", "🕊️", "B2", "Reconocer los argumentos de ambos lados y proponer una salida.", [
-    lesson("b2-ve-vermitteln", "Frases de mediación", "Calmar un conflicto y proponer un compromiso.", "🤝", [
+    lesson("b2-ve-vermitteln", "Frases de mediación", "Calmar un conflicto y proponer un punto medio.", "🤝", [
       v("Ich verstehe Ihren Standpunkt, aber …", "Entiendo su postura, pero …", "🙂", "Ich verstehe Ihren Standpunkt, aber es gibt Regeln.", "Entiendo su postura, pero hay reglas."),
-      v("Vielleicht können wir einen Kompromiss finden.", "Quizás podamos encontrar un compromiso.", "🤝", "Vielleicht können wir einen Kompromiss finden. Das wäre fair.", "Quizás podamos encontrar un compromiso. Sería justo."),
+      v("Vielleicht können wir einen Kompromiss finden.", "Quizás podamos llegar a un acuerdo intermedio.", "🤝", "Vielleicht können wir einen Kompromiss finden. Das wäre fair.", "Quizás podamos llegar a un acuerdo intermedio. Sería justo."),
       v("Beide Seiten haben gute Argumente.", "Ambas partes tienen buenos argumentos.", "⚖️", "Beide Seiten haben gute Argumente. Das macht es schwer.", "Ambas partes tienen buenos argumentos. Eso lo hace difícil."),
       v("Ich schlage einen Mittelweg vor.", "Propongo un camino intermedio.", "🛤️", "Ich schlage einen Mittelweg vor. Jeder gibt etwas nach.", "Propongo un camino intermedio. Cada uno cede algo."),
       v("Lassen Sie uns das sachlich klären.", "Aclaremos esto de manera objetiva.", "🧠", "Lassen Sie uns das sachlich klären. Bitte ohne Vorwürfe.", "Aclaremos esto de manera objetiva. Por favor sin reproches."),
       v("Das sehe ich anders.", "Yo lo veo distinto.", "👀", "Das sehe ich anders. Aber ich höre zu.", "Yo lo veo distinto. Pero escucho."),
     ], [
       cz("Ich verstehe Ihren ___, aber es gibt Regeln.", "Entiendo su postura, pero hay reglas.", ["Standpunkt", "Garten", "Weg", "Preis"], "Standpunkt", "Postura."),
-      cz("Vielleicht können wir einen ___ finden.", "Quizás podamos encontrar un compromiso.", ["Kompromiss", "Termin", "Bahnhof", "Vertrag"], "Kompromiss", "Acuerdo intermedio."),
+      cz("Vielleicht können wir einen ___ finden.", "Quizás podamos llegar a un acuerdo intermedio.", ["Kompromiss", "Termin", "Bahnhof", "Vertrag"], "Kompromiss", "Acuerdo intermedio."),
       cz("Ich schlage einen ___ vor.", "Propongo un camino intermedio.", ["Mittelweg", "Umweg", "Urlaub", "Vertrag"], "Mittelweg", "Solución en el medio."),
       cz("Lassen Sie uns das ___ klären.", "Aclaremos esto de manera objetiva.", ["sachlich", "laut", "teuer", "nass"], "sachlich", "Objetivo."),
       { kind: "build", es: "Ambas partes tienen buenos argumentos", answer: "Beide Seiten haben gute Argumente", extra: ["Zwei", "hat", "schlechte"] },
       { kind: "write", es: "Proponé un camino intermedio.", references: ["Ich schlage einen Mittelweg vor", "Ich schlage einen Mittelweg vor."] },
       { kind: "dictation", de: "Ich verstehe Ihren Standpunkt, aber es gibt Regeln", es: "Entiendo su postura, pero hay reglas" },
-      { kind: "speak", de: "Vielleicht können wir einen Kompromiss finden", es: "Quizás podamos encontrar un compromiso" },
+      { kind: "speak", de: "Vielleicht können wir einen Kompromiss finden", es: "Quizás podamos llegar a un acuerdo intermedio" },
     ], "Un conflicto vecinal", "Una mediadora habla con un vecino", [
       ["f", "Frau Dietz", "Ich verstehe Ihren Standpunkt, aber es gibt Regeln im Haus.", "Entiendo su postura, pero hay reglas en el edificio."],
       ["m", "Herr Roth", "Das sehe ich anders. Die Musik ist nicht laut.", "Yo lo veo distinto. La música no es fuerte."],
       ["f", "Frau Dietz", "Beide Seiten haben gute Argumente. Ich schlage einen Mittelweg vor: Musik bis zehn Uhr.", "Ambas partes tienen buenos argumentos. Propongo un camino intermedio: música hasta las diez."],
-      ["m", "Herr Roth", "Vielleicht können wir damit einen Kompromiss finden. Einverstanden.", "Quizás con eso podamos encontrar un compromiso. De acuerdo."],
+      ["m", "Herr Roth", "Vielleicht können wir damit einen Kompromiss finden. Einverstanden.", "Quizás con eso podamos llegar a un acuerdo intermedio. De acuerdo."],
     ], [
       ch("¿Cuál es el conflicto?", ["La música", "El estacionamiento", "El alquiler", "La basura"], "«Die Musik»"),
       ch("¿Qué propone Frau Dietz?", ["Música hasta las diez", "Silencio total", "Mudarse", "Una multa"], "«bis zehn Uhr»"),
-      tf("Herr Roth acepta el compromiso.", true, "«Einverstanden»"),
+      tf("Herr Roth acepta el acuerdo intermedio.", true, "«Einverstanden»"),
     ], ["Mediar es reconocer a ambos lados antes de proponer una solución."], []),
-  ], "Sos un/a mediador/a alemán/a en un conflicto entre vecinos. Tratás de usted. Pedís al usuario su postura, resumís ambos lados y proponés un compromiso.", "Guten Tag! Erzählen Sie mir bitte, worum es in dem Konflikt geht.", "¡Buen día! Cuénteme, por favor, de qué se trata el conflicto."),
+  ], "Sos un/a mediador/a alemán/a en un conflicto entre vecinos. Tratás de usted. Pedís al usuario su postura, resumís ambos lados y proponés un punto medio.", "Guten Tag! Erzählen Sie mir bitte, worum es in dem Konflikt geht.", "¡Buen día! Cuénteme, por favor, de qué se trata el conflicto."),
 ];
 
 const R: Record<string, Lesson> = {
@@ -155,7 +155,7 @@ const R: Record<string, Lesson> = {
      { type: "tf", q: "La carta es informal.", answer: false, why: "«Sehr geehrte … Mit freundlichen Grüßen»" }]),
   "vermitteln-b2": reading("Ein Streit im Haus", "Leer cómo se media en un conflicto.", [], [], "Zwei Seiten, ein Weg",
     ["Im Haus gibt es Streit. Herr Roth hört abends laut Musik, und Frau Dietz fühlt sich gestört. Die Hausverwalterin sagt: Ich verstehe Ihren Standpunkt, aber beide Seiten haben gute Argumente.", "Sie schlägt einen Mittelweg vor: Musik bis zehn Uhr. Herr Roth sagt zuerst: Das sehe ich anders. Dann denkt er nach und stimmt zu. Vielleicht können sie so einen Kompromiss finden. Ab jetzt klären sie Probleme sachlich."],
-    ["En el edificio hay una pelea. El señor Roth escucha música fuerte a la noche y la señora Dietz se siente molesta. La administradora dice: entiendo su postura, pero ambas partes tienen buenos argumentos.", "Propone un camino intermedio: música hasta las diez. El señor Roth dice primero: yo lo veo distinto. Después lo piensa y acepta. Quizás así puedan encontrar un compromiso. De ahora en más resuelven los problemas de manera objetiva."],
+    ["En el edificio hay una pelea. El señor Roth escucha música fuerte a la noche y la señora Dietz se siente molesta. La administradora dice: entiendo su postura, pero ambas partes tienen buenos argumentos.", "Propone un camino intermedio: música hasta las diez. El señor Roth dice primero: yo lo veo distinto. Después lo piensa y acepta. Quizás así puedan llegar a un acuerdo intermedio. De ahora en más resuelven los problemas de manera objetiva."],
     [{ type: "choice", q: "¿Cuál es el conflicto?", options: ["La música fuerte", "El estacionamiento", "El alquiler", "La basura"], answer: "La música fuerte", why: "«laut Musik»" },
      { type: "choice", q: "¿Qué propone la administradora?", options: ["Música hasta las diez", "Silencio total", "Una multa", "Mudarse"], answer: "Música hasta las diez", why: "«bis zehn Uhr»" },
      { type: "choice", q: "¿Qué hace Herr Roth al final?", options: ["Acepta", "Rechaza", "Se va", "Llama a la policía"], answer: "Acepta", why: "«stimmt zu»" },
@@ -227,14 +227,14 @@ const P: Record<string, Lesson> = {
     pcz("Ich schlage einen ___ vor.", "Propongo un camino intermedio.", ["Mittelweg", "Umweg", "Urlaub", "Vertrag"], "Mittelweg", "Solución en el medio."),
     pcz("Beide Seiten haben gute ___.", "Ambas partes tienen buenos argumentos.", ["Argumente", "Häuser", "Preise", "Wege"], "Argumente", "Plural."),
     qz("¿Qué significa «sachlich»?", ["objetivo", "ruidoso", "caro", "lento"], "objetivo", "Sin emociones."),
-    { kind: "build", es: "Quizás podamos encontrar un compromiso", answer: "Vielleicht können wir einen Kompromiss finden", extra: ["Wir", "kann", "Vertrag"] },
+    { kind: "build", es: "Quizás podamos llegar a un acuerdo intermedio", answer: "Vielleicht können wir einen Kompromiss finden", extra: ["Wir", "kann", "Vertrag"] },
     { kind: "write", es: "Decí que lo ves distinto.", references: ["Das sehe ich anders", "Ich sehe das anders"] },
     { kind: "dictation", de: "Lassen Sie uns das sachlich klären", es: "Aclaremos esto de manera objetiva" },
     { kind: "speak", de: "Ich schlage einen Mittelweg vor", es: "Propongo un camino intermedio" },
   ], "Un conflicto laboral", "Una mediadora habla con un colega", [
     ["f", "Frau Dietz", "Ich verstehe Ihren Standpunkt, aber die Frist gilt für alle.", "Entiendo su postura, pero el plazo vale para todos."],
     ["m", "Herr Roth", "Das sehe ich anders. Die Arbeit ist zu viel.", "Yo lo veo distinto. El trabajo es demasiado."],
-    ["f", "Frau Dietz", "Beide Seiten haben gute Argumente. Vielleicht können wir einen Kompromiss finden: zwei Tage mehr.", "Ambas partes tienen buenos argumentos. Quizás podamos encontrar un compromiso: dos días más."],
+    ["f", "Frau Dietz", "Beide Seiten haben gute Argumente. Vielleicht können wir einen Kompromiss finden: zwei Tage mehr.", "Ambas partes tienen buenos argumentos. Quizás podamos llegar a un acuerdo intermedio: dos días más."],
     ["m", "Herr Roth", "Gut, damit bin ich einverstanden.", "Bien, con eso estoy de acuerdo."],
   ], [
     ch("¿Qué critica Herr Roth?", ["Que el trabajo es demasiado", "El sueldo", "El horario", "Al jefe"], "«zu viel»"),
@@ -318,7 +318,7 @@ const L: Record<string, Lesson> = {
     ["m", "Herr Roth", "Gern. Ich will keinen Streit.", "Con gusto. No quiero una pelea."],
     ["f", "Frau Dietz", "Ich schlage einen Mittelweg vor: Musik bis zehn Uhr.", "Propongo un camino intermedio: música hasta las diez."],
     ["m", "Herr Roth", "Das ist ein fairer Vorschlag.", "Es una propuesta justa."],
-    ["f", "Frau Dietz", "Vielleicht können wir damit einen Kompromiss finden.", "Quizás con eso podamos encontrar un compromiso."],
+    ["f", "Frau Dietz", "Vielleicht können wir damit einen Kompromiss finden.", "Quizás con eso podamos llegar a un acuerdo intermedio."],
     ["m", "Herr Roth", "Ich bin einverstanden und danke Ihnen.", "Estoy de acuerdo y le agradezco."],
   ], [
     ch("¿Cuál es el conflicto?", ["La música", "La basura", "El estacionamiento", "El alquiler"], "«Musik»"),
@@ -414,7 +414,7 @@ const F = {
   "diskussion-b2": { prompt: "Escribí una intervención de debate sobre un tema polémico: tu posición, un argumento principal, una concesión y una conclusión.", focus: ["Ich bin der Ansicht, dass … / Das Hauptargument ist …", "Es lässt sich nicht bestreiten, dass … / Das mag sein, aber …", "Meiner Meinung nach spricht vieles dafür/dagegen"], minSentences: 7 },
   "grafik-b2": { prompt: "Describí una gráfica ficticia (por ejemplo, el uso de bicicletas entre 2010 y 2020): qué muestra, qué llama la atención, una comparación y una conclusión.", focus: ["Die Grafik zeigt …", "Es fällt auf, dass … / Ein deutlicher Anstieg ist zu erkennen", "Im Vergleich zu … / Insgesamt lässt sich sagen, dass …"], minSentences: 7 },
   "leserbrief-b2": { prompt: "Escribí una carta de reclamo o de lectores: a qué te referís, tu queja, tu pedido y un plazo.", focus: ["Ich beziehe mich auf … / Ich möchte mich beschweren", "Das ist nicht hinnehmbar / Ich fordere …", "Ich erwarte eine schnelle Antwort / Ich bitte um Stellungnahme bis …"], minSentences: 7 },
-  "vermitteln-b2": { prompt: "Escribí cómo mediarías en un conflicto entre dos vecinos o colegas: reconocé ambos lados y proponé un compromiso.", focus: ["Ich verstehe Ihren Standpunkt, aber …", "Beide Seiten haben gute Argumente", "Ich schlage einen Mittelweg vor / Vielleicht können wir einen Kompromiss finden"], minSentences: 7 },
+  "vermitteln-b2": { prompt: "Escribí cómo mediarías en un conflicto entre dos vecinos o colegas: reconocé ambos lados y proponé un punto medio.", focus: ["Ich verstehe Ihren Standpunkt, aber …", "Beide Seiten haben gute Argumente", "Ich schlage einen Mittelweg vor / Vielleicht können wir einen Kompromiss finden"], minSentences: 7 },
 };
 
 export const PACK_LEBEN_14: Pack = { units: U, readings: R, practice: P, long: L, thematic: T, free: F };

@@ -60,7 +60,7 @@ export const READINGS_B1X: Record<string, Lesson> = {
       { type: "choice", q: "¿Qué admite la autora?", options: ["Que su argumento es interesante", "Que se equivocó", "Que no entendió", "Que llegó tarde"], answer: "Que su argumento es interesante", why: "«sein Argument interessant ist»" },
       { type: "choice", q: "¿Qué hizo la jefa?", options: ["Comparó los dos puntos de vista", "Echó a Max", "Canceló la reunión", "Se fue"], answer: "Comparó los dos puntos de vista", why: "«beide Standpunkte verglichen»" },
       { type: "tf", q: "Max puede demostrar su afirmación.", answer: false, why: "«er kann es nicht beweisen»" },
-      { type: "tf", q: "Nadie rechazó el compromiso.", answer: true, why: "«niemand hat ihn abgelehnt»" },
+      { type: "tf", q: "Nadie rechazó el punto medio propuesto.", answer: true, why: "«niemand hat ihn abgelehnt»" },
     ],
   ),
   wohlbefinden: reading(
@@ -192,7 +192,7 @@ export const PRACTICE_B1X: Record<string, Lesson> = {
     "En el consultorio",
     "Un paciente consulta a su médica",
     [
-      ["m", "Herr Roth", "Ich bin oft erschöpft und spüre Schmerzen im Rücken.", "Estoy seguido agotado y siento dolores en la espalda."],
+      ["m", "Herr Roth", "Ich bin oft erschöpft und spüre Schmerzen im Rücken.", "A menudo estoy agotado y siento dolores en la espalda."],
       ["f", "Ärztin", "Ich untersuche Sie. Haben Sie viel Stress?", "Lo examino. ¿Tiene mucho estrés?"],
       ["m", "Herr Roth", "Ja, die Arbeit ist sehr anstrengend.", "Sí, el trabajo es muy agotador."],
       ["f", "Ärztin", "Sie müssen sich schonen und Entspannung suchen. Eine Behandlung mit Bewegung hilft.", "Tiene que cuidarse y buscar relajación. Un tratamiento con movimiento ayuda."],
@@ -256,7 +256,7 @@ export const PRACTICE_B1X: Record<string, Lesson> = {
       ["f", "Rezeption", "Willkommen! Wie lange dauert Ihr Aufenthalt?", "¡Bienvenido! ¿Cuánto dura su estadía?"],
       ["m", "Gast", "Fünf Tage. Wo ist der Eingang zum Frühstücksraum?", "Cinco días. ¿Dónde está la entrada al comedor?"],
       ["f", "Rezeption", "Rechts, dort steht ein Schild. Der Notausgang ist auf jedem Stock.", "A la derecha, hay un cartel. La salida de emergencia está en cada piso."],
-      ["m", "Gast", "Danke. Und gibt es eine Umleitung zum Bahnhof?", "Gracias. ¿Y hay un desvío hacia la estación?"],
+      ["m", "Gast", "Danke. Und in welche Richtung ist der Bahnhof?", "Gracias. ¿Y en qué dirección está la estación?"],
     ],
     [
       { type: "choice", q: "¿Cuánto dura la estadía?", options: ["Cinco días", "Tres días", "Una semana", "Dos días"], answer: "Cinco días", why: "«Fünf Tage»" },
@@ -268,7 +268,7 @@ export const PRACTICE_B1X: Record<string, Lesson> = {
 
 export const FREE_PROMPTS_B1X: Record<string, FreePrompt> = {
   beruf2: { prompt: "Contá cómo sería tu trabajo ideal: horario, contrato, reuniones, qué tareas asumirías y qué capacitación te gustaría recibir.", focus: ["Arbeitszeit / Arbeitsvertrag / Weiterbildung", "Konjunktiv II (ich würde … / ich hätte gern …)", "übernehmen / organisieren / zusammenarbeiten"], minSentences: 5, hint: "Mein idealer Job hätte flexible Arbeitszeiten … Ich würde gern … übernehmen …" },
-  argumente: { prompt: "Escribí tu opinión sobre un tema (por ejemplo, home office o redes sociales): tu punto de vista, un argumento, una objeción y un compromiso.", focus: ["Meiner Ansicht nach / Ich behaupte", "ein Gegenargument nennen (zwar … aber)", "zustimmen / widersprechen / zugeben"], minSentences: 5, hint: "Meiner Ansicht nach … Zwar … aber … Ich muss zugeben, dass …" },
+  argumente: { prompt: "Escribí tu opinión sobre un tema (por ejemplo, home office o redes sociales): tu punto de vista, un argumento, una objeción y un punto medio.", focus: ["Meiner Ansicht nach / Ich behaupte", "ein Gegenargument nennen (zwar … aber)", "zustimmen / widersprechen / zugeben"], minSentences: 5, hint: "Meiner Ansicht nach … Zwar … aber … Ich muss zugeben, dass …" },
   wohlbefinden: { prompt: "Contá qué hacés para cuidar tu salud (alimentación, descanso, estrés) y qué te gustaría cambiar.", focus: ["Ernährung / Erholung / Entspannung", "sich gewöhnen an / beeinflussen", "Konjunktiv II para deseos o consejos"], minSentences: 5, hint: "Ich achte auf meine Ernährung … Ich sollte mehr … Ich würde gern …" },
   gesellschaft2: { prompt: "Describí tu barrio o municipio: cómo participan los ciudadanos, qué problemas hay y cómo se podría ayudar.", focus: ["Gemeinde / Bürger / Versammlung", "Armut / Arbeitslosigkeit / Ehrenamt", "una cifra o un dato (Anteil, Durchschnitt)"], minSentences: 5, hint: "In meiner Gemeinde leben … Die Bürger können … Man könnte … spenden" },
   reisen2: { prompt: "Planeá un viaje al exterior: qué trámites necesitás (visa, reserva), cómo viajás, qué atracciones querés ver y cuánto dura.", focus: ["Visum / Reservierung / Fahrplan", "Sehenswürdigkeiten / Souvenir", "Futuro con werden o Präsens con Zeitangabe"], minSentences: 5, hint: "Im Sommer werde ich verreisen. Ich brauche (k)ein Visum … Ich möchte … sehen" },
@@ -400,13 +400,13 @@ export const THEMATIC_B1X: Record<string, Lesson> = {
     ],
     "Vivir en otro país", "Mia habla de su experiencia en Alemania",
     [
-      ["f", "Mia", "Als Ausländerin habe ich in Deutschland viele dieselben Rechte wie die Bürger.", "Como extranjera tengo en Alemania muchos de los mismos derechos que los ciudadanos."],
+      ["f", "Mia", "Als Ausländerin habe ich in Deutschland viele der gleichen Rechte wie die Bürger.", "Como extranjera tengo en Alemania muchos de los mismos derechos que los ciudadanos."],
       ["m", "Tom", "Und fühlst du dich als Mitglied der Gemeinschaft?", "¿Y te sentís miembro de la comunidad?"],
       ["f", "Mia", "Ja, aber meine Heimat vermisse ich auch. Die Kultur hier ist ganz anders.", "Sí, pero también extraño mi tierra natal. La cultura de acá es muy distinta."],
       ["m", "Tom", "Wichtig sind Freiheit und Bildung. Dann findet man überall ein Zuhause.", "Lo importante son la libertad y la educación. Entonces uno encuentra un hogar en todos lados."],
     ],
     [
-      { type: "choice", q: "¿Qué tiene Mia en Alemania?", options: ["Muchos de los mismos derechos que los ciudadanos", "Ningún derecho", "Una visa temporal", "Nada"], answer: "Muchos de los mismos derechos que los ciudadanos", why: "«viele dieselben Rechte»" },
+      { type: "choice", q: "¿Qué tiene Mia en Alemania?", options: ["Muchos de los mismos derechos que los ciudadanos", "Ningún derecho", "Una visa temporal", "Nada"], answer: "Muchos de los mismos derechos que los ciudadanos", why: "«viele der gleichen Rechte»" },
       { type: "choice", q: "¿Qué extraña Mia?", options: ["Su tierra natal", "Su trabajo", "Su casa", "A sus amigos"], answer: "Su tierra natal", why: "«meine Heimat vermisse ich»" },
       { type: "tf", q: "Tom cree que lo importante son la libertad y la educación.", answer: true, why: "«Freiheit und Bildung»" },
     ],
@@ -478,7 +478,7 @@ export const LONG_LISTENINGS_B1X: Record<string, Lesson> = {
   ),
   argumente: listening(
     "una discusión con argumentos",
-    "Seguir una conversación más larga con afirmaciones, dudas y compromisos.",
+    "Seguir una conversación más larga con afirmaciones, dudas y puntos medios.",
     "Una discusión",
     "Lena y Max discuten sobre trabajar desde casa",
     [
@@ -490,7 +490,7 @@ export const LONG_LISTENINGS_B1X: Record<string, Lesson> = {
       ["m", "Max", "Das muss ich zugeben. Dagegen fehlt der Kontakt zu den Kollegen.", "Eso lo tengo que admitir. En cambio falta el contacto con los colegas."],
       ["f", "Lena", "Meiner Ansicht nach kann man beides verbinden.", "En mi opinión se puede combinar las dos cosas."],
       ["m", "Max", "Das ist ein guter Vorschlag. Dem stimme ich zu.", "Es una buena propuesta. Estoy de acuerdo."],
-      ["f", "Lena", "Zwei Tage zu Hause, drei im Büro. Das wäre ein Kompromiss.", "Dos días en casa, tres en la oficina. Sería un compromiso."],
+      ["f", "Lena", "Zwei Tage zu Hause, drei im Büro. Das wäre ein Kompromiss.", "Dos días en casa, tres en la oficina. Sería un punto medio."],
       ["m", "Max", "Der Chef lehnt solche Modelle bisher ab.", "El jefe hasta ahora rechaza esos modelos."],
       ["f", "Lena", "Dann vergleichen wir die Standpunkte in der nächsten Sitzung.", "Entonces comparamos los puntos de vista en la próxima reunión."],
       ["m", "Max", "Einverstanden. Jedenfalls ist das Thema wichtig.", "De acuerdo. En todo caso el tema es importante."],

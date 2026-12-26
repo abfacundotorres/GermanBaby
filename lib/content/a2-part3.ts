@@ -318,7 +318,7 @@ export const UNITS_A2_PART3: Unit[] = [
           setting: "Lisa invita a Max a su cumpleaños",
           lines: [
             { who: "f", name: "Lisa", de: "Hallo Max! Am Samstag feiere ich meinen Geburtstag. Ich lade dich ein!", es: "¡Hola, Max! El sábado festejo mi cumpleaños. ¡Te invito!" },
-            { who: "m", name: "Max", de: "Herzlichen Glückwunsch! Ich komme gern. Um wie viel Uhr?", es: "¡Felicitaciones! Voy con gusto. ¿A qué hora?" },
+            { who: "m", name: "Max", de: "Vielen Dank! Ich komme gern. Um wie viel Uhr?", es: "¡Muchas gracias! Voy con gusto. ¿A qué hora?" },
             { who: "f", name: "Lisa", de: "Um sieben. Kannst du etwas mitbringen? Einen Salat vielleicht?", es: "A las siete. ¿Podés traer algo? ¿Una ensalada, tal vez?" },
             { who: "m", name: "Max", de: "Einen Salat? Ich kann nur Kuchen kaufen.", es: "¿Una ensalada? Yo solo sé comprar torta." },
             { who: "f", name: "Lisa", de: "Kuchen ist auch gut. Wir haben schon vier Salate.", es: "La torta también va. Ya tenemos cuatro ensaladas." },

@@ -343,7 +343,7 @@ const T: Record<string, Lesson> = {
     { kind: "dictation", de: "Die Energiesparlampe spart Strom", es: "La lámpara de bajo consumo ahorra electricidad" },
   ], "En casa", "Dos vecinos conversan", [
     ["f", "Frau Dietz", "Die Müllvermeidung beginnt zu Hause.", "La reducción de basura empieza en casa."],
-    ["m", "Herr Roth", "Die Energiesparlampe spart Strom, aber die Umweltbelastung ist noch schlecht.", "La lámpara de bajo consumo ahorra electricidad, pero la carga ambiental sigue siendo malo."],
+    ["m", "Herr Roth", "Die Energiesparlampe spart Strom, aber die Umweltbelastung ist noch hoch.", "La lámpara de bajo consumo ahorra electricidad, pero la carga ambiental sigue siendo alta."],
     ["f", "Frau Dietz", "Wir müssen mehr tun.", "Tenemos que hacer más."],
   ], [
     ch("¿Dónde empieza la reducción de basura?", ["En casa", "En la escuela", "En la fábrica", "En el parque"], "«zu Hause»"),

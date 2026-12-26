@@ -751,7 +751,7 @@ export const GLOSS_LEBEN: Record<string, string> = {
   fahrstunde: "clase de manejo",
   vierzehnten: "catorce (fecha)",
   durchfalle: "desapruebo",
-  gartenstraße: "calle Garten (nombre de calle)",
+  gartenstraße: "calle Garten (nombre de calle)", strafprozess: "juicio penal",
   schulstraße: "calle Schul (nombre de calle)",
   bahnhofstraße: "calle Bahnhof (nombre de calle)",
   dritter: "tercero",

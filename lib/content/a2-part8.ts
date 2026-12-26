@@ -245,7 +245,7 @@ export const UNITS_A2_PART8: Unit[] = [
             { who: "m", name: "Tom", de: "Ich komme kurz bei dir vorbei. Darf ich hereinkommen?", es: "Paso un rato por tu casa. ¿Puedo pasar?" },
             { who: "f", name: "Anna", de: "Natürlich! Das Baby schläft, wir müssen flüstern.", es: "¡Por supuesto! El bebé duerme; tenemos que susurrar." },
             { who: "m", name: "Tom", de: "Kommst du heute Abend mit ins Kino? Ich nehme auch Eva mit.", es: "¿Venís esta noche al cine? También llevo a Eva." },
-            { who: "f", name: "Anna", de: "Ich lese vorher noch vor und komme dann zurück.", es: "Antes todavía leo en voz alta y después vuelvo." },
+            { who: "f", name: "Anna", de: "Gern, meine Mutter ist ja hier. Aber ich lese vorher noch vor.", es: "Con gusto, total mi mamá está acá. Pero antes todavía leo un cuento en voz alta." },
           ],
           questions: [
             { type: "choice", q: "¿Por qué hablan en voz baja?", options: ["El bebé duerme", "Es tarde", "Hay visitas", "Están cansados"], answer: "El bebé duerme", why: "«Das Baby schläft»" },
@@ -332,7 +332,7 @@ export const UNITS_A2_PART8: Unit[] = [
           setting: "Nina y Ben hablan de comida",
           lines: [
             { who: "f", name: "Nina", de: "Ich esse heute etwas Buntes und Frisches. Vegetarisch, bitte.", es: "Hoy como algo colorido y fresco. Vegetariano, por favor." },
-            { who: "m", name: "Ben", de: "Ich nehme Pommes. Das ist ungesund, aber ich bin hungrig.", es: "Yo llevo papas fritas. Es poco sano, pero tengo hambre." },
+            { who: "m", name: "Ben", de: "Ich nehme Pommes. Das ist ungesund, aber ich bin hungrig.", es: "Yo pido papas fritas. Es poco sano, pero tengo hambre." },
             { who: "f", name: "Nina", de: "Du bist schlank, du darfst das.", es: "Sos delgado, podés." },
             { who: "m", name: "Ben", de: "Danach bin ich satt und still. Klar, oder?", es: "Después estoy lleno y callado. Claro, ¿no?" },
           ],

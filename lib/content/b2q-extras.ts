@@ -172,13 +172,13 @@ export const PRACTICE_B2Q: Record<string, Lesson> = {
       ["f", "Mia", "Ich pflege meinen Opa jeden Tag. Ich darf ihn nicht vernachlässigen.", "Cuido a mi abuelo todos los días. No debo descuidarlo."],
       ["m", "Tim", "Das bewundere ich. Ich bedauere, dass ich keine Zeit habe.", "Eso lo admiro. Lamento no tener tiempo."],
       ["f", "Mia", "Komm doch zu Besuch. Das Heim gestattet Besuche jederzeit.", "Venite de visita. La residencia permite visitas en cualquier momento."],
-      ["m", "Tim", "Ich willige ein. Ich möchte ihm etwas schenken und ihn anhören.", "Acepto. Quiero regalarle algo y escucharlo."],
+      ["m", "Tim", "Gern, ich komme. Ich möchte ihm etwas schenken und ihn anhören.", "Con gusto, voy. Quiero regalarle algo y escucharlo."],
       ["f", "Mia", "Gut, ich gönne ihm diese Freude.", "Bien, le deseo esa alegría."],
     ],
     [
       { type: "choice", q: "¿A quién cuida Mia?", options: ["A su madre", "A su hermano", "A su abuelo", "A un vecino"], answer: "A su abuelo", why: "«meinen Opa»" },
       { type: "choice", q: "¿Qué lamenta Tim?", options: ["Estar enfermo", "No tener tiempo", "Vivir lejos", "No tener plata"], answer: "No tener tiempo", why: "«ich bedauere, dass ich keine Zeit habe»" },
-      { type: "tf", q: "Tim no quiere visitar al abuelo.", answer: false, why: "«Ich willige ein»" },
+      { type: "tf", q: "Tim no quiere visitar al abuelo.", answer: false, why: "«Gern, ich komme»" },
     ],
   ),
   "info-b2": practice(
@@ -231,7 +231,7 @@ export const PRACTICE_B2Q: Record<string, Lesson> = {
       ["m", "Herr Kohl", "Dazu müssen wir einige Arbeiten auslagern. Das schmälert aber den Gewinn.", "Para eso tenemos que tercerizar algunas tareas. Pero eso reduce la ganancia."],
       ["f", "Frau Brandt", "Wir sollten zwei Leute anstellen und die Gehälter pünktlich auszahlen.", "Deberíamos contratar a dos personas y pagar los sueldos puntualmente."],
       ["m", "Herr Kohl", "Gut. Ich berechne alles genau und sichere uns gegen Risiken ab.", "Bien. Yo calculo todo con exactitud y nos protejo contra riesgos."],
-      ["f", "Frau Brandt", "Dann können wir Ärger ersparen.", "Entonces podemos ahorrar fastidios."],
+      ["f", "Frau Brandt", "Dann können wir uns Ärger ersparen.", "Entonces podemos ahorrarnos fastidios."],
     ],
     [
       { type: "choice", q: "¿Qué quieren aumentar?", options: ["El precio", "Los clientes", "Las horas", "El presupuesto"], answer: "El presupuesto", why: "«das Budget aufstocken»" },
@@ -402,7 +402,7 @@ export const THEMATIC_B2Q: Record<string, Lesson> = {
     "Una oficina",
     "Dos colegas trabajan con datos",
     [
-      ["f", "Pia", "Ich rufe die Datei auf. Sie lässt sich nicht anzeigen.", "Abro el archivo. No se deja mostrar."],
+      ["f", "Pia", "Ich rufe die Datei auf. Sie lässt sich nicht anzeigen.", "Abro el archivo. No se puede visualizar."],
       ["m", "Uwe", "Wir müssen neue Daten anfordern. Dann können wir sie austauschen.", "Tenemos que pedir datos nuevos. Después podemos intercambiarlos."],
       ["f", "Pia", "Mir ist eine Idee eingefallen: Wir sollten das Thema aufarbeiten.", "Se me ocurrió una idea: deberíamos revisar el tema a fondo."],
       ["m", "Uwe", "Gut. Die Zahlen erhärten den Verdacht. Ich richte es dem Chef aus.", "Bien. Las cifras corroboran la sospecha. Yo se lo transmito al jefe."],
