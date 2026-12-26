@@ -332,7 +332,7 @@ export default function Perfil() {
 
       <section className="card stack" id="avisos">
         <div className="h2" style={{ margin: 0 }}>🚩 Avisos ({p.reports.length})</div>
-        <div className="muted small">Lo que marcaste mientras estudiabas, tus notas y los errores de la IA. Al final de la semana, copialos y pasámelos para corregir todo junto.</div>
+        <div className="muted small">Tus notas, lo que marcaste en las charlas y los errores de la IA. Al final de la semana, copialos y pasámelos para corregir todo junto.</div>
         <textarea className="input" rows={2} value={remark} placeholder="Anotá algo confuso, aburrido o que no anduvo…" onChange={(e) => setRemark(e.target.value)} />
         <button className="btn" disabled={!remark.trim()} onClick={() => { addReport("nota", "nota", remark.trim()); setRemark(""); note("Anotado."); }}>➕ Agregar nota</button>
         {p.reports.length > 0 && (

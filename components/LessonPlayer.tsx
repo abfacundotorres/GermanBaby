@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { isGraded, isReadOnly, isRecognition, type Step } from "@/lib/session";
 import {
   ACHIEVEMENTS, addXp, currentStreak, getProgress, levelFor, logMistakes, markVocabWeak,
-  addReport, resolveMistakes, reviewItem, tickCorrect, type Mistake,
+  resolveMistakes, reviewItem, tickCorrect, type Mistake,
 } from "@/lib/progress";
 import { sfx } from "@/lib/sfx";
 import { levelFromProgress, setStudyLevel, type Level } from "@/lib/level";
@@ -214,16 +214,6 @@ function Session({
     logMistakes(items.map((m, i) => ({ ...m, source, prompt, step: i === 0 ? s : undefined })));
   };
 
-  const [reported, setReported] = useState<Set<number>>(new Set());
-  const report = () => {
-    const s = queue[index];
-    if (!s) return;
-    const { fromReview: _f, mistakeId: _m, ...plain } = s as Step;
-    void _f; void _m;
-    addReport(resumeKey ?? title, s.kind, (feedback?.answer !== undefined ? `respondí «${feedback.answer.slice(0, 200)}», resultado ${feedback.status}, esperado «${(feedback.expected ?? "").slice(0, 200)}» · ` : "") + JSON.stringify(plain));
-    setReported((r) => new Set(r).add(index));
-  };
-
   const handleResult = (o: Outcome) => {
     if (feedback) return;
     const firstTry = !retried.has(index);
@@ -406,13 +396,6 @@ function Session({
           {lives && <Hearts n={hearts} />}
         </div>
         <div className="step-in" key={key}>{body}</div>
-        {isGraded(step) && (
-          <div style={{ marginTop: 14, textAlign: "center" }}>
-            {reported.has(index)
-              ? <span className="small muted">🚩 Anotado, gracias. Lo revisamos después.</span>
-              : <button className="small muted" style={{ background: "none", border: 0, textDecoration: "underline", cursor: "pointer" }} onClick={report}>🚩 Este ejercicio tiene un problema</button>}
-          </div>
-        )}
         {isReadOnly(step) && (
           <div style={{ marginTop: 20 }}>
             <button className="btn btn-primary btn-block btn-lg" onClick={() => { sfx.tap(); next(); }}>Entendido</button>
