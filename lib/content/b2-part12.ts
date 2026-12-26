@@ -423,7 +423,7 @@ export const UNITS_B2_PART12: Unit[] = [
           ],
           questions: [
             { type: "choice", q: "¿Qué quiere hacer Lea?", options: ["Viajar", "Investigar y aprender métodos nuevos", "Trabajar", "Dormir"], answer: "Investigar y aprender métodos nuevos", why: "«forschen und neue Methoden erlernen»" },
-            { type: "choice", q: "¿Qué prefiere hacer Finn?", options: ["Copiar", "Inventar un tema propio", "Cambiar de carrera", "Dejar la universidad"], answer: "Inventar un tema propio", why: "«ein eigenes Thema ausdenken»" },
+            { type: "choice", q: "¿Qué prefiere hacer Finn?", options: ["Copiar", "Inventar un tema propio", "Cambiar de carrera", "Dejar la universidad"], answer: "Inventar un tema propio", why: "«Ich denke mir lieber ein eigenes Thema aus»" },
             { type: "tf", q: "Se permite copiar en el trabajo.", answer: false, why: "«Man darf nicht abschreiben»" },
           ],
         },

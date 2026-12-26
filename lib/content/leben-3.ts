@@ -227,7 +227,7 @@ const R: Record<string, Lesson> = {
       { type: "choice", q: "¿Adónde viajan Tom y Sara?", options: ["A Austria", "A España", "A Suiza", "A Italia"], answer: "A Austria", why: "«Urlaub in Österreich»" },
       { type: "choice", q: "¿Qué quiso decir Tom con «Mappe»?", options: ["Mapa", "Carpeta", "Tarjeta", "Mapamundi"], answer: "Mapa", why: "«er die Karte meint»" },
       { type: "choice", q: "¿Qué quería comprar para su madre?", options: ["Un regalo", "Un veneno", "Un sombrero", "Una conserva"], answer: "Un regalo", why: "«ein Geschenk für seine Mutter»" },
-      { type: "tf", q: "Gift significa regalo en alemán.", answer: false, why: "«Gift … Veneno»" },
+      { type: "tf", q: "Gift significa regalo en alemán.", answer: false, why: "«Gift» es veneno: «ein gefährlicher Stoff»" },
       { type: "tf", q: "La vendedora se asusta.", answer: true, why: "«schaut ihn erschrocken an»" },
       { type: "tf", q: "Al final todos se ríen.", answer: true, why: "«lachen alle drei zusammen»" },
     ]),
@@ -270,7 +270,7 @@ const P: Record<string, Lesson> = {
     ["m", "Ali", "Genau. Eventuell nehme ich den Hut.", "Exacto. Posiblemente me quede con el sombrero."],
   ], [
     ch("¿Qué busca Ali?", ["Un regalo para su madre", "Un sombrero para sí", "Un veneno", "Una carpeta"], "«ein Geschenk für meine Mutter»"),
-    ch("¿Qué significa Gift?", ["Veneno", "Regalo", "Sombrero", "Bote"], "«Gift ist Veneno»"),
+    ch("¿Qué significa Gift?", ["Veneno", "Regalo", "Sombrero", "Bote"], "«Gift ist ein gefährlicher Stoff»"),
     tf("Ali está seguro de comprar el sombrero.", false, "«Eventuell»"),
   ]),
 };

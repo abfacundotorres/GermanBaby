@@ -303,7 +303,7 @@ const R: Record<string, Lesson> = {
       { type: "choice", q: "¿Qué dice el imperativo categórico del médico?", options: ["Que diga siempre la verdad", "Que mienta", "Que se calle", "Que renuncie"], answer: "Que diga siempre la verdad", why: "«immer die Wahrheit sagen»" },
       { type: "choice", q: "¿Qué pregunta el utilitarismo?", options: ["Qué trae mayor beneficio a la mayoría", "Qué dice la ley", "Qué piensa el paciente", "Qué cuesta menos"], answer: "Qué trae mayor beneficio a la mayoría", why: "«größten Nutzen für die meisten»" },
       { type: "choice", q: "¿Qué destaca la ética de la responsabilidad?", options: ["Las consecuencias", "La intención", "El dinero", "La tradición"], answer: "Las consecuencias", why: "«betont die Folgen»" },
-      { type: "tf", q: "El relativismo cree que todo depende de la cultura.", answer: true, why: "«hängt von der Kultur ab»" },
+      { type: "tf", q: "El relativismo cree que todo depende de la cultura.", answer: true, why: "«dass alles von der Kultur abhängt»" },
       { type: "tf", q: "Los críticos aceptan el egoísmo como medida.", answer: false, why: "«Egoismus darf kein Maßstab sein»" },
       { type: "tf", q: "Un conflicto de deberes es fácil de resolver.", answer: false, why: "«bleibt trotzdem schwer»" },
     ]),
@@ -327,7 +327,7 @@ const P: Record<string, Lesson> = {
     ["m", "Jan", "Das erkläre ich morgen im Referat.", "Eso lo explico mañana en la exposición."],
   ], [
     ch("¿Cómo es el narrador?", ["No confiable", "Honesto", "Ausente", "Joven"], "«unzuverlässig»"),
-    ch("¿Qué es decisivo?", ["La perspectiva narrativa", "El título", "El precio", "El tamaño"], "«Erzählperspektive ist entscheidend»"),
+    ch("¿Qué es decisivo?", ["La perspectiva narrativa", "El título", "El precio", "El tamaño"], "«Dann ist die Erzählperspektive entscheidend»"),
     tf("Jan explicará el tema mañana.", true, "«morgen im Referat»"),
   ]),
   "forschung-c1": practice("método científico", "Repasar el vocabulario de investigación con frases nuevas.", [

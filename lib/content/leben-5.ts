@@ -156,7 +156,7 @@ const U = [
     ], [
       ch("¿Qué tiene que ser reparado?", ["La calle", "El techo", "La escuela", "La plaza"], "«Die Straße muss repariert werden»"),
       ch("¿Qué se debe construir?", ["Un parque infantil", "Un banco", "Una escuela", "Un museo"], "«Spielplatz gebaut werden»"),
-      tf("Herr Brandt dice que el plazo no importa.", false, "«darf nicht vergessen werden»"),
+      tf("Herr Brandt dice que el plazo no importa.", false, "«Die Frist darf aber nicht vergessen werden»"),
     ], ["Con un modal la pasiva termina en «werden» al final: Modal + participio + werden."], [
       { title: "Pasiva: tres formas", body: ["Presente: wird repariert. Perfecto: ist repariert worden. Con modal: muss repariert werden. El participio siempre va antes del verbo final."], table: { head: ["Forma", "Estructura", "Ejemplo"], rows: [["Presente", "werden + participio", "Das Auto wird repariert."], ["Perfecto", "sein + participio + worden", "Das Auto ist repariert worden."], ["Con modal", "modal + participio + werden", "Das Auto muss repariert werden."], ["Estado", "sein + participio", "Das Auto ist repariert."]] } },
     ]),
@@ -286,7 +286,7 @@ const U = [
       ["m", "Herr Wolf", "Einverstanden. Ich rufe gleich an.", "De acuerdo. Llamo enseguida."],
     ], [
       ch("¿Qué hará Frau Beck mañana?", ["Mandar a reparar el auto y cortarse el pelo", "Viajar", "Cocinar", "Estudiar"], "«Auto reparieren und mir die Haare schneiden»"),
-      ch("¿Qué hará Herr Wolf?", ["Hacer reservar una mesa", "Cocinar", "Comprar pan", "Cancelar todo"], "«einen Tisch reservieren lassen»"),
+      ch("¿Qué hará Herr Wolf?", ["Hacer reservar una mesa", "Cocinar", "Comprar pan", "Cancelar todo"], "«Soll ich ihn reservieren lassen?»"),
       tf("Cenan en casa con comida a domicilio.", false, "«wir gehen aus»"),
     ], ["«Lassen» + infinitivo también se usa cuando otro hace algo por vos: una persona (peluquero, mecánico) lo hace, pero la orden es tuya."], []),
 
@@ -382,7 +382,7 @@ const R: Record<string, Lesson> = {
       "A la noche no cocina ella, sino que se hace traer una pizza. Su marido pregunta: ¿se puede resolver el problema del auto? Ella responde: sí, pero la cita ya no se puede cambiar. Después deja que el día termine.",
     ],
     [
-      { type: "choice", q: "¿Qué hace Anna con el auto?", options: ["Lo manda a reparar", "Lo vende", "Lo lava", "Lo presta"], answer: "Lo manda a reparar", why: "«Auto … reparieren lassen»" },
+      { type: "choice", q: "¿Qué hace Anna con el auto?", options: ["Lo manda a reparar", "Lo vende", "Lo lava", "Lo presta"], answer: "Lo manda a reparar", why: "«lässt sie das Auto in der Werkstatt reparieren»" },
       { type: "choice", q: "¿Dónde dejó el paraguas?", options: ["En un café", "En el auto", "En el tren", "En la peluquería"], answer: "En un café", why: "«im Café liegen lassen»" },
       { type: "choice", q: "¿Qué cena?", options: ["Una pizza que le traen", "Una ensalada", "Algo que cocina", "Nada"], answer: "Una pizza que le traen", why: "«lässt sich eine Pizza bringen»" },
       { type: "tf", q: "Anna se corta el pelo ella misma.", answer: false, why: "«lässt sich … schneiden»" },

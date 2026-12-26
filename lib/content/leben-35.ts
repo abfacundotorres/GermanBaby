@@ -139,7 +139,7 @@ const R: Record<string, Lesson> = {
     ["Lea ernährt sich bewusst. Sie verzichtet auf Zucker und liest die Etiketten genau. Gemüse gehört bei ihr zu jeder Mahlzeit. Sie kocht lieber selbst, als zu bestellen, denn so weiß sie, was drin ist.", "Tom isst oft Fast Food. Er sagt, es ist bequem, aber ungesund. Lea schaut genau auf die Zutaten, weil manchmal viel Zucker drin ist. Am Ende beschließen sie, morgen zusammen zu kochen."],
     ["Lea cuida lo que come. Evita el azúcar y lee las etiquetas con atención. La verdura forma parte de cada una de sus comidas. Prefiere cocinar ella misma antes que pedir, porque así sabe qué tiene.", "Tom come seguido comida rápida. Dice que es cómoda, pero poco sana. Lea mira con atención los ingredientes, porque a veces tienen mucha azúcar. Al final deciden cocinar juntos mañana."],
     [{ type: "choice", q: "¿Qué evita Lea?", options: ["El azúcar", "La carne", "El pan", "La leche"], answer: "El azúcar", why: "«verzichtet auf Zucker»" },
-     { type: "choice", q: "¿Qué forma parte de cada comida?", options: ["La verdura", "El postre", "La pizza", "El helado"], answer: "La verdura", why: "«Gemüse gehört zu jeder Mahlzeit»" },
+     { type: "choice", q: "¿Qué forma parte de cada comida?", options: ["La verdura", "El postre", "La pizza", "El helado"], answer: "La verdura", why: "«Gemüse gehört bei ihr zu jeder Mahlzeit»" },
      { type: "choice", q: "¿Qué deciden al final?", options: ["Cocinar juntos", "Pedir comida", "No comer", "Ir a un restaurante"], answer: "Cocinar juntos", why: "«zusammen zu kochen»" },
      { type: "tf", q: "Tom come comida sana todos los días.", answer: false, why: "«oft Fast Food»" },
      { type: "tf", q: "Lea lee las etiquetas.", answer: true, why: "«liest die Etiketten»" },
@@ -182,7 +182,7 @@ const P: Record<string, Lesson> = {
   ], [
     ch("¿Cómo le va a la hija?", ["Hace buenos progresos", "Repite", "Falta mucho", "Tiene mala conducta"], "«gute Fortschritte»"),
     ch("¿Qué sugiere el docente?", ["Leer juntas", "Mirar tele", "Dormir más", "Nada"], "«Lesen Sie gemeinsam»"),
-    tf("La madre no pregunta nada.", false, "«Wie kann ich sie unterstützen»"),
+    tf("La madre no pregunta nada.", false, "«Wie kann ich sie zu Hause unterstützen?»"),
   ]),
   "ernaehrung-b1": practice("alimentación", "Repasar hábitos alimentarios con situaciones nuevas.", [
     pcz("Ich ___ mich bewusst.", "Me alimento con conciencia.", ["ernähre", "wasche", "kaufe", "tanze"], "ernähre", "Nutrirse."),

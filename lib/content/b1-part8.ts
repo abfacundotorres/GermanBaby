@@ -636,7 +636,7 @@ export const UNITS_B1_PART8: Unit[] = [
           ],
           questions: [
             { type: "choice", q: "¿Qué pasó en la casa de Herr Klein?", options: ["Entraron a robar", "Se incendió", "Se inundó", "Se mudó"], answer: "Entraron a robar", why: "«wurde eingebrochen»" },
-            { type: "choice", q: "¿Qué quiere evitar Herr Klein?", options: ["Sospechar injustamente de alguien", "Perder tiempo", "Llamar a los vecinos", "Mudarse"], answer: "Sospechar injustamente de alguien", why: "«nicht zu Unrecht verdächtigen»" },
+            { type: "choice", q: "¿Qué quiere evitar Herr Klein?", options: ["Sospechar injustamente de alguien", "Perder tiempo", "Llamar a los vecinos", "Mudarse"], answer: "Sospechar injustamente de alguien", why: "«Ich will niemanden zu Unrecht verdächtigen»" },
             { type: "tf", q: "La policía advierte a los vecinos.", answer: true, why: "«mahnen alle Nachbarn zur Vorsicht»" },
           ],
         },

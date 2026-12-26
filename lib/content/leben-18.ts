@@ -161,7 +161,7 @@ const R: Record<string, Lesson> = {
      { type: "choice", q: "¿Cuántas veces corre Jan por semana?", options: ["Dos", "Una", "Tres", "Cinco"], answer: "Dos", why: "«zweimal pro Woche»" },
      { type: "tf", q: "Jan rechaza la invitación.", answer: false, why: "«Gern»" },
      { type: "tf", q: "A Eva le divierte el fútbol.", answer: true, why: "«viel Spaß»" },
-     { type: "tf", q: "Jan trae su cámara.", answer: true, why: "«bringt seine Kamera mit»" }]),
+     { type: "tf", q: "Jan trae su cámara.", answer: true, why: "«bringt auch seine Kamera mit»" }]),
 };
 
 const P: Record<string, Lesson> = {

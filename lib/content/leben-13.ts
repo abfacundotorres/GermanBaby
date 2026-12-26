@@ -255,7 +255,7 @@ const R: Record<string, Lesson> = {
      { type: "choice", q: "¿Qué punto importante nombra?", options: ["El tránsito", "La comida", "El idioma", "El clima"], answer: "El tránsito", why: "«den Verkehr»" },
      { type: "choice", q: "¿Qué dice al final?", options: ["Que agradece la atención", "Que se va", "Que no sabe", "Que repite"], answer: "Que agradece la atención", why: "«Vielen Dank für Ihre Aufmerksamkeit»" },
      { type: "tf", q: "Frau Dietz da ejemplos.", answer: true, why: "«gibt Beispiele»" },
-     { type: "tf", q: "Frau Dietz no responde la pregunta.", answer: false, why: "«antwortet ruhig»" },
+     { type: "tf", q: "Frau Dietz no responde la pregunta.", answer: false, why: "«Dann antwortet sie ruhig»" },
      { type: "tf", q: "Un oyente hace una pregunta.", answer: true, why: "«Ein Zuhörer fragt»" }]),
   "erlebnis-b1": reading("Ein Erlebnis in Italien", "Leer un relato de viaje.", [], [], "Letzten Sommer",
     ["Letzten Sommer war Ana in Italien. Am Anfang war sie nervös, weil sie allein reiste. Leider hat es an einem Tag den ganzen Tag geregnet. Dann verpasste sie auch noch den Zug, aber zum Glück half ihr ein Mann.", "Danach war sie erleichtert. Am Ende hat sich die Reise gelohnt. Ana sagt: Das war ein unvergessliches Erlebnis. Im Rückblick war es richtig, allein zu fahren. Das werde ich nie vergessen."],
@@ -263,7 +263,7 @@ const R: Record<string, Lesson> = {
     [{ type: "choice", q: "¿Por qué estaba nerviosa Ana?", options: ["Viajaba sola", "Tenía fiebre", "Perdió el pasaporte", "No tenía plata"], answer: "Viajaba sola", why: "«weil sie allein reiste»" },
      { type: "choice", q: "¿Qué pasó con el clima un día?", options: ["Llovió todo el día", "Hizo calor", "Nevó", "Hubo viento"], answer: "Llovió todo el día", why: "«den ganzen Tag geregnet»" },
      { type: "choice", q: "¿Quién la ayudó?", options: ["Un señor", "Su amiga", "Un policía", "Nadie"], answer: "Un señor", why: "«ein Mann»" },
-     { type: "tf", q: "Ana perdió el tren.", answer: true, why: "«verpasste sie den Zug»" },
+     { type: "tf", q: "Ana perdió el tren.", answer: true, why: "«verpasste sie auch noch den Zug»" },
      { type: "tf", q: "Ana se arrepiente del viaje.", answer: false, why: "«hat sich die Reise gelohnt»" },
      { type: "tf", q: "Ana viajó con muchas personas.", answer: false, why: "«allein reiste»" }]),
 };

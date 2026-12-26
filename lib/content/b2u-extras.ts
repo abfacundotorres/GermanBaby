@@ -411,7 +411,7 @@ export const THEMATIC_B2U: Record<string, Lesson> = {
     ],
     [
       { type: "choice", q: "¿Qué son los precios para las empresas?", options: ["Un factor de costo importante", "Un problema legal", "Una ayuda", "Algo secundario"], answer: "Un factor de costo importante", why: "«wichtiger Kostenfaktor»" },
-      { type: "choice", q: "¿Qué hubo en la pandemia?", options: ["Un gran cuello de botella", "Una fusión", "Una ola de despidos", "Un auge"], answer: "Un gran cuello de botella", why: "«großer Engpass»" },
+      { type: "choice", q: "¿Qué hubo en la pandemia?", options: ["Un gran cuello de botella", "Una fusión", "Una ola de despidos", "Un auge"], answer: "Un gran cuello de botella", why: "«gab es einen großen Engpass»" },
       { type: "tf", q: "El profesor dice que en una sociedad del rendimiento se puede olvidar el bienestar de los más débiles.", answer: false, why: "«darf man … nicht vergessen»" },
     ],
   ),

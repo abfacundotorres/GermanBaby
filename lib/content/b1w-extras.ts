@@ -57,7 +57,7 @@ export const READINGS_B1W: Record<string, Lesson> = {
     [
       { type: "choice", q: "¿Cómo se encontró con su amigo?", options: ["Por casualidad", "Lo había planeado", "Por una invitación", "Por trabajo"], answer: "Por casualidad", why: "«zufällig»" },
       { type: "choice", q: "¿Cuál era la verdad?", options: ["Que ya había dejado su trabajo", "Que se mudaba", "Que estaba enfermo", "Que estaba de viaje"], answer: "Que ya había dejado su trabajo", why: "«seinen Job schon aufgegeben»" },
-      { type: "choice", q: "¿Qué le sugirió el autor?", options: ["No exagerar", "Renunciar", "Viajar", "Pedir plata"], answer: "No exagerar", why: "«nicht zu übertreiben»" },
+      { type: "choice", q: "¿Qué le sugirió el autor?", options: ["No exagerar", "Renunciar", "Viajar", "Pedir plata"], answer: "No exagerar", why: "«ihm geraten, nichts zu übertreiben»" },
       { type: "choice", q: "¿Qué resolvieron?", options: ["Elaborar un plan nuevo", "Cerrar el proyecto", "Mudarse", "Viajar"], answer: "Elaborar un plan nuevo", why: "«einen neuen Plan zu erstellen»" },
       { type: "tf", q: "Su rol en el proyecto es grande.", answer: false, why: "«ist jetzt klein»" },
       { type: "tf", q: "Está potenciando sus fortalezas.", answer: true, why: "«fördert … seine eigenen Stärken»" },
@@ -108,7 +108,7 @@ export const READINGS_B1W: Record<string, Lesson> = {
       { type: "choice", q: "¿Qué es habitual en el país del huésped?", options: ["Festejar a escondidas", "Cenar tarde", "Saludar de beso", "Trabajar los domingos"], answer: "Festejar a escondidas", why: "«heimlich zu feiern»" },
       { type: "choice", q: "¿Qué aprendió el autor?", options: ["Que hombres y mujeres tienen los mismos derechos", "Que todo es caro", "Que hay mucho tránsito", "Que todo está permitido"], answer: "Que hombres y mujeres tienen los mismos derechos", why: "«gleichberechtigt»" },
       { type: "tf", q: "Fumar estaba permitido.", answer: false, why: "«rauchen war nicht erlaubt»" },
-      { type: "tf", q: "Piensan volver.", answer: true, why: "«kommen wir wieder»" },
+      { type: "tf", q: "Piensan volver.", answer: true, why: "«Wir wollen unbedingt wiederkommen»" },
     ],
   ),
 };
@@ -559,7 +559,7 @@ export const LONG_LISTENINGS_B1W: Record<string, Lesson> = {
       { type: "choice", q: "¿Para cuándo debe decidir Lisa?", options: ["Hasta el viernes", "Hoy", "Mañana", "El mes próximo"], answer: "Hasta el viernes", why: "«Bis Freitag»" },
       { type: "choice", q: "¿Cómo es el sueldo a corto plazo?", options: ["Mejor", "Peor", "Igual", "Incierto"], answer: "Mejor", why: "«Kurzfristig ist das Gehalt besser»" },
       { type: "choice", q: "¿Qué es esencial para Ben?", options: ["Que Lisa esté conforme", "Que cobre más", "Que acepte enseguida", "Que consulte a su familia"], answer: "Que Lisa esté conforme", why: "«Wesentlich ist, dass du zufrieden bist»" },
-      { type: "choice", q: "¿Cuándo llama Lisa?", options: ["El lunes", "El martes", "Hoy", "El viernes"], answer: "El lunes", why: "«Montag»" },
+      { type: "choice", q: "¿Cuándo llama Lisa?", options: ["El lunes", "El martes", "Hoy", "El viernes"], answer: "El viernes", why: "«Ich rufe am Freitag an»" },
       { type: "tf", q: "La participación en el proyecto es obligatoria.", answer: false, why: "«freiwillig»" },
     ],
   ),

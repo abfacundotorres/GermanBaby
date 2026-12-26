@@ -199,7 +199,7 @@ const U = [
       ["f", "Frau Lenz", "Danke, das mache ich.", "Gracias, lo hago."],
     ], [
       ch("¿Qué le duele a la señora Lenz?", ["La cabeza", "El estómago", "El pie", "La espalda"], "«Kopfschmerzen»"),
-      ch("¿Adónde puede llamar si empeora?", ["A la guardia", "A su jefe", "Al banco", "Al propietario"], "«Bereitschaftsdienst anrufen»"),
+      ch("¿Adónde puede llamar si empeora?", ["A la guardia", "A su jefe", "Al banco", "Al propietario"], "«rufen Sie den Bereitschaftsdienst an»"),
       tf("La farmacia ofrece algo con receta.", false, "«etwas Rezeptfreies»"),
     ], ["Cuando tenés una urgencia lejos del consultorio, saber qué decir lo cambia todo. Las palabras de esta lección son las que aparecen en el prospecto, en la guardia y en un informe médico."]),
   ], "Sos una médica amable de un consultorio de medicina general en Alemania. Atendés al usuario de usted (Sie): preguntás qué síntomas tiene y desde cuándo, lo derivás si hace falta, y le explicás qué papeles necesita (licencia, receta, certificado) y qué paga de su bolsillo.", "Guten Tag! Was führt Sie zu mir?", "¡Buenos días! ¿Qué lo trae por acá?"),
@@ -319,7 +319,7 @@ const P: Record<string, Lesson> = {
     ["f", "Frau Beck", "Das bespricht die Ärztin direkt mit Ihnen.", "Eso lo habla la médica directamente con usted."],
   ], [
     ch("¿Qué le duele al señor Neumann?", ["La espalda", "El oído", "La rodilla", "La garganta"], "«Schmerzen im Rücken»"),
-    ch("¿Qué debe traer?", ["La tarjeta del seguro", "Una radiografía", "El pasaporte", "Dinero"], "«Versichertenkarte mitbringen»"),
+    ch("¿Qué debe traer?", ["La tarjeta del seguro", "Una radiografía", "El pasaporte", "Dinero"], "«Bringen Sie bitte Ihre Versichertenkarte mit»"),
     tf("No hay turno disponible hoy.", false, "«Heute Nachmittag ist noch Platz»"),
   ]),
 };

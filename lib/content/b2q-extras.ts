@@ -46,7 +46,7 @@ export const READINGS_B2Q: Record<string, Lesson> = {
       "La familia también tiene que presentar una solicitud. La autoridad debe autorizar los costos y el banco ya concedió un crédito. Frau Winter apremia a su hermano a no esperar más. Él debe dar su consentimiento a los planes, aunque no los apruebe del todo. Los hijos quieren escuchar a todos y no acusar a nadie. Se le desea a la madre una vejez tranquila, aunque haya que prescindir de muchas cosas. El servicio de cuidado permite visitas en cualquier momento y la familia obedece las reglas que el médico establece.",
     ],
     [
-      { type: "choice", q: "¿Qué hace Frau Winter desde hace un año?", options: ["Trabaja en un hospital", "Estudia medicina", "Viaja", "Cuida a su madre"], answer: "Cuida a su madre", why: "«pflegt ihre alte Mutter»" },
+      { type: "choice", q: "¿Qué hace Frau Winter desde hace un año?", options: ["Trabaja en un hospital", "Estudia medicina", "Viaja", "Cuida a su madre"], answer: "Cuida a su madre", why: "«pflegt Frau Winter ihre alte Mutter»" },
       { type: "choice", q: "¿Qué hizo la madre antes?", options: ["Mantuvo y educó sola a sus hijos", "Vivió en el extranjero", "Trabajó en un banco", "Fue enfermera"], answer: "Mantuvo y educó sola a sus hijos", why: "«allein ernährt und erzogen»" },
       { type: "choice", q: "¿Qué le confió Frau Winter a su hermano?", options: ["Que se muda", "Que cambia de trabajo", "Que quiere llevar a la abuela a una residencia", "Que se casa"], answer: "Que quiere llevar a la abuela a una residencia", why: "«Pflegeheim bringen»" },
       { type: "choice", q: "¿Qué concedió el banco?", options: ["Una beca", "Un crédito", "Un seguro", "Una pensión"], answer: "Un crédito", why: "«einen Kredit bewilligt»" },
@@ -235,7 +235,7 @@ export const PRACTICE_B2Q: Record<string, Lesson> = {
     ],
     [
       { type: "choice", q: "¿Qué quieren aumentar?", options: ["El precio", "Los clientes", "Las horas", "El presupuesto"], answer: "El presupuesto", why: "«das Budget aufstocken»" },
-      { type: "choice", q: "¿Qué reduce la ganancia?", options: ["Tercerizar algunas tareas", "Contratar más gente", "Pagar los sueldos", "Comprar insumos"], answer: "Tercerizar algunas tareas", why: "«auslagern … schmälert den Gewinn»" },
+      { type: "choice", q: "¿Qué reduce la ganancia?", options: ["Tercerizar algunas tareas", "Contratar más gente", "Pagar los sueldos", "Comprar insumos"], answer: "Tercerizar algunas tareas", why: "«Das schmälert aber den Gewinn»" },
       { type: "tf", q: "Herr Kohl quiere no calcular nada.", answer: false, why: "«Ich berechne alles genau»" },
     ],
   ),
@@ -529,7 +529,7 @@ export const LONG_B2Q: Record<string, Lesson> = {
       ["f", "Frau Albrecht", "Mit Geduld kann man Erfolg erlangen und den Beweis erbringen, dass es möglich ist.", "Con paciencia se puede alcanzar el éxito y aportar la prueba de que es posible."],
     ],
     [
-      { type: "choice", q: "¿Por qué fracasa mucha gente según Frau Albrecht?", options: ["No tienen dinero", "No tienen ideas", "Posponen los primeros pasos", "No tienen tiempo"], answer: "Posponen los primeros pasos", why: "«schieben die ersten Schritte auf»" },
+      { type: "choice", q: "¿Por qué fracasa mucha gente según Frau Albrecht?", options: ["No tienen dinero", "No tienen ideas", "Posponen los primeros pasos", "No tienen tiempo"], answer: "Posponen los primeros pasos", why: "«schieben sie die ersten Schritte auf»" },
       { type: "choice", q: "¿Qué se debe hacer primero?", options: ["Pedir ayuda", "Esperar", "Elaborar un concepto claro", "Cambiar de trabajo"], answer: "Elaborar un concepto claro", why: "«ein klares Konzept erarbeiten»" },
       { type: "choice", q: "¿Qué puede pasar si se interviene tarde?", options: ["No se puede evitar el peligro", "Se gana dinero", "Se pierde el trabajo", "Todo mejora"], answer: "No se puede evitar el peligro", why: "«kann die Gefahr nicht mehr abwenden»" },
       { type: "choice", q: "¿Qué se puede aplicar en muchos ámbitos?", options: ["Una ley", "Un buen método", "Un contrato", "Un consejo"], answer: "Un buen método", why: "«Eine gute Methode … in vielen Bereichen anwenden»" },
@@ -628,7 +628,7 @@ export const LONG_B2Q: Record<string, Lesson> = {
       { type: "choice", q: "¿Cuándo se paga el dinero?", options: ["A mitad de mes", "Cada semana", "Cada año", "A fin de mes"], answer: "A fin de mes", why: "«am Monatsende»" },
       { type: "choice", q: "¿Qué no pueden hacer con los impuestos?", options: ["Pagarlos", "Reducirlos", "Aumentarlos", "Declararlos"], answer: "Reducirlos", why: "«nicht herabsetzen»" },
       { type: "tf", q: "Quieren recortar puestos.", answer: false, why: "«keine Stellen abbauen»" },
-      { type: "tf", q: "Reparten las ganancias con justicia.", answer: true, why: "«gerecht aufteilen»" },
+      { type: "tf", q: "Reparten las ganancias con justicia.", answer: true, why: "«die Gewinne teilen wir gerecht auf»" },
     ],
   ),
   "prozess-b2": listening(

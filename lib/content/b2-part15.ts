@@ -197,7 +197,7 @@ export const UNITS_B2_PART15: Unit[] = [
             { who: "m", name: "Leo", de: "Der Regen soll zurückgehen. Wir hinterlassen die Adresse bei den Nachbarn.", es: "La lluvia debería disminuir. Dejamos la dirección con los vecinos." },
           ],
           questions: [
-            { type: "choice", q: "¿Qué puede demorarlos?", options: ["Un embotellamiento", "La lluvia", "La visa", "El hambre"], answer: "Un embotellamiento", why: "«Ein Stau kann uns aufhalten»" },
+            { type: "choice", q: "¿Qué puede demorarlos?", options: ["Un embotellamiento", "La lluvia", "La visa", "El hambre"], answer: "Un embotellamiento", why: "«Ein Stau kann uns aber aufhalten»" },
             { type: "choice", q: "¿Qué todavía tiene que gestionar Leo?", options: ["Un pasaje", "Una visa", "Un hotel", "Un seguro"], answer: "Una visa", why: "«noch ein Visum einholen»" },
             { type: "tf", q: "La fiesta se hizo como estaba previsto.", answer: false, why: "«wurde abgesagt»" },
           ],

@@ -237,7 +237,7 @@ export const LONG_LISTENINGS_A1: Record<string, Lesson> = {
       { type: "choice", q: "¿A qué hora se levanta Ben?", options: ["A las siete", "A las seis", "A las ocho", "A las cinco"], answer: "A las siete", why: "«Ich stehe um sieben Uhr auf»." },
       { type: "choice", q: "¿A qué hora se levanta Nina?", options: ["A las seis", "A las siete", "A las ocho", "A las cinco"], answer: "A las seis", why: "«um sechs Uhr»." },
       { type: "choice", q: "¿Qué hace Nina primero?", options: ["Se ducha", "Desayuna", "Trabaja", "Cocina"], answer: "Se ducha", why: "«Zuerst dusche ich»." },
-      { type: "choice", q: "¿Qué hace Nina a la noche?", options: ["Hace las compras y mira tele", "Trabaja", "Va al cine", "Estudia"], answer: "Hace las compras y mira tele", why: "«kaufe ich ein … sehe fern»." },
+      { type: "choice", q: "¿Qué hace Nina a la noche?", options: ["Hace las compras y mira tele", "Trabaja", "Va al cine", "Estudia"], answer: "Hace las compras y mira tele", why: "«Abends kaufe ich ein»; y a «Siehst du abends fern?» responde que sí." },
       { type: "choice", q: "¿A quién llama Ben a la noche?", options: ["A su mamá", "A su amiga", "A su jefe", "A su hermano"], answer: "A su mamá", why: "«rufe … meine Mutter an»." },
       { type: "fill", q: "¿A qué hora se va a dormir Ben?", answers: ["11", "elf", "23"], hint: "un número", why: "«Um elf Uhr»." },
     ],

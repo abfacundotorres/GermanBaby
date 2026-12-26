@@ -122,7 +122,7 @@ export const PRACTICE2_B: Record<string, Lesson> = {
     ],
     [
       { type: "fill", q: "¿En qué año se construyó la casa?", answers: ["1920", "neunzehnhundertzwanzig"], hint: "un año", why: "«neunzehnhundertzwanzig»." },
-      ch("¿Qué no se permite en la casa?", ["Comer", "Sacar fotos", "Hablar", "Entrar"], "«darf nicht gegessen werden»."),
+      ch("¿Qué no se permite en la casa?", ["Comer", "Sacar fotos", "Hablar", "Entrar"], "«darf leider nicht gegessen werden»."),
       tf("La casa nunca fue renovada.", false, "«Zweitausendzehn wurde es dann renoviert»."),
     ]),
 

@@ -27,7 +27,7 @@ export const READINGS_B2S: Record<string, Lesson> = {
       { type: "choice", q: "¿Qué hizo primero la autora?", options: ["Aceptó una oferta enseguida", "Se fue de vacaciones", "Quiso sopesar todo con calma", "Llamó a su jefe"], answer: "Quiso sopesar todo con calma", why: "«alles in Ruhe abwägen»" },
       { type: "choice", q: "¿Qué era más importante para ella?", options: ["El sueldo", "El viaje", "El horario", "La seguridad"], answer: "La seguridad", why: "«Sicherheit … wichtiger als das Gehalt»" },
       { type: "choice", q: "¿Qué vio enseguida su hermana?", options: ["Que tenía miedo al cambio", "Que quería más dinero", "Que no sabía inglés", "Que estaba enferma"], answer: "Que tenía miedo al cambio", why: "«Angst vor Veränderung»" },
-      { type: "choice", q: "¿Qué hizo con las dos ofertas al final?", options: ["Las clasificó y descartó la peor", "Rechazó las dos", "Aceptó las dos", "Las dejó para después"], answer: "Las clasificó y descartó la peor", why: "«stufte beide Angebote ein und schloss das schlechtere aus»" },
+      { type: "choice", q: "¿Qué hizo con las dos ofertas al final?", options: ["Las clasificó y descartó la peor", "Rechazó las dos", "Aceptó las dos", "Las dejó para después"], answer: "Las clasificó y descartó la peor", why: "«stufte ich beide Angebote ein und schloss das schlechtere aus»" },
       { type: "tf", q: "La autora se arrepiente de su decisión.", answer: false, why: "«ich bereue nichts»" },
       { type: "tf", q: "Ya está decidido que empieza en otoño.", answer: true, why: "«Nun steht fest … im Herbst»" },
     ],
@@ -70,7 +70,7 @@ export const READINGS_B2S: Record<string, Lesson> = {
     [
       { type: "choice", q: "¿Qué limita la nueva ley?", options: ["El tránsito", "Las compras", "Los impuestos", "El ruido de noche"], answer: "El ruido de noche", why: "«den Lärm in der Nacht stark begrenzt»" },
       { type: "choice", q: "¿Por qué se abolió la antigua regulación?", options: ["Era muy cara", "Era nueva", "Era muy larga", "Nadie la respetaba"], answer: "Nadie la respetaba", why: "«weil sie niemand beachtete»" },
-      { type: "choice", q: "¿Quién impone la sanción?", options: ["El tribunal", "La delegada", "El intendente", "Los vecinos"], answer: "El tribunal", why: "«eine Strafe, die das Gericht verhängt»" },
+      { type: "choice", q: "¿Quién impone la sanción?", options: ["El tribunal", "La delegada", "El intendente", "Los vecinos"], answer: "El tribunal", why: "«mit einer Strafe rechnen, die das Gericht verhängt»" },
       { type: "choice", q: "¿Qué debe hacer quien quiera abrir un negocio?", options: ["Presentar la solicitud en línea", "Esperar un año", "Pagar al intendente", "Hablar con la policía"], answer: "Presentar la solicitud en línea", why: "«den Antrag online einreichen»" },
       { type: "tf", q: "A nadie se le debe negar un lugar para un puesto.", answer: true, why: "«niemandem darf er vorenthalten werden»" },
       { type: "tf", q: "El antiguo administrador abandonó todo.", answer: false, why: "«übt weiter sein Ehrenamt … aus»" },
@@ -95,7 +95,7 @@ export const READINGS_B2S: Record<string, Lesson> = {
       { type: "choice", q: "¿Qué quería la administración?", options: ["Vender el edificio", "Cerrar el estacionamiento", "Endurecer las reglas", "Cambiar a los vecinos"], answer: "Endurecer las reglas", why: "«die Regeln verschärfen»" },
       { type: "choice", q: "¿Qué quería lograr la mediadora?", options: ["Echar a un vecino", "Poner una multa", "Contener el conflicto sin desafiar a nadie", "Cerrar el edificio"], answer: "Contener el conflicto sin desafiar a nadie", why: "«den Konflikt eindämmen, ohne jemanden herauszufordern»" },
       { type: "tf", q: "Los dos hombres tuvieron que ceder.", answer: true, why: "«mussten nachgeben»" },
-      { type: "tf", q: "La nueva regla debe provocar más peleas.", answer: false, why: "«vorbeugen, dass ein ähnlicher Streit entsteht»" },
+      { type: "tf", q: "La nueva regla debe provocar más peleas.", answer: false, why: "«Eine neue Regel soll künftig einem ähnlichen Streit vorbeugen»" },
     ],
   ),
   "mitteilen-b2": reading(

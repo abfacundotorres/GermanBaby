@@ -91,7 +91,7 @@ const U = [
     ], [
       ch("¿Qué hace Lea en la cocina?", ["La ordena", "La pinta", "La alquila", "Cocina"], "«räume die Küche auf»"),
       ch("¿Qué tiene que hacer Tom?", ["Lavar la ropa", "Pasar la aspiradora", "Cocinar", "Salir"], "«Wäsche waschen»"),
-      tf("Lea pasa la aspiradora después.", true, "«gehe staubsaugen»"),
+      tf("Lea pasa la aspiradora después.", true, "«Danach gehe ich staubsaugen»"),
     ], ["En muchos departamentos compartidos se hace un plan semanal de tareas."], []),
   ], "Sos un/a compañero/a de piso alemán/a. Tuteás (du). Repartís con el usuario las tareas de hoy: platos, ropa, basura y limpieza.", "Hallo! Wer macht heute den Abwasch?", "¡Hola! ¿Quién lava los platos hoy?"),
 
@@ -141,7 +141,7 @@ const R: Record<string, Lesson> = {
     [{ type: "choice", q: "¿Cuándo viajan?", options: ["En agosto", "En mayo", "En abril", "En enero"], answer: "En agosto", why: "«im August»" },
      { type: "choice", q: "¿Dónde está el hotel?", options: ["En la playa", "En la ciudad", "En el campo", "En la montaña"], answer: "En la playa", why: "«am Strand»" },
      { type: "choice", q: "¿Cuánto tiempo se quedan?", options: ["Una semana", "Un mes", "Un día", "Dos años"], answer: "Una semana", why: "«eine Woche»" },
-     { type: "tf", q: "Lea ya armó la valija.", answer: false, why: "«muss noch packen»" },
+     { type: "tf", q: "Lea ya armó la valija.", answer: false, why: "«Nein, ich muss noch packen»" },
      { type: "tf", q: "El pasaporte está en el cajón.", answer: true, why: "«in der Schublade»" },
      { type: "tf", q: "Viajan en tren.", answer: false, why: "«fliegen»" }]),
   "haushalt-a2": reading("Der Putzplan", "Leer sobre el reparto de tareas.", [], [], "Wer macht was?",
@@ -151,7 +151,7 @@ const R: Record<string, Lesson> = {
      { type: "choice", q: "¿Qué lava Tom?", options: ["La ropa", "El auto", "La puerta", "La ventana"], answer: "La ropa", why: "«Wäsche waschen»" },
      { type: "choice", q: "¿Quién lava los platos hoy?", options: ["Tom", "Lea", "Un vecino", "Nadie"], answer: "Tom", why: "«macht Tom ihn»" },
      { type: "tf", q: "El baño ya está limpio.", answer: false, why: "«noch nicht geputzt»" },
-     { type: "tf", q: "Hay que sacar la basura.", answer: true, why: "«Müll muss raus»" },
+     { type: "tf", q: "Hay que sacar la basura.", answer: true, why: "«Der Müll muss auch raus»" },
      { type: "tf", q: "Tom pasa la aspiradora después.", answer: true, why: "«Danach geht er staubsaugen»" }]),
   "einladung-a2": reading("Eine Party am Samstag", "Leer sobre una invitación.", [], [], "Kommst du?",
     ["Eva lädt Freunde zur Feier am Samstag ein. Jan schreibt: Ich komme gern. Soll ich etwas mitbringen? Eva antwortet: Bring bitte Getränke mit.", "Eine Freundin schreibt: Leider kann ich nicht kommen. Ich muss arbeiten. Jan fragt noch: Wann fängt die Feier an? Wie ist die Adresse? Eva schickt alles. Jan schreibt zum Schluss: Bis Samstag!"],
@@ -218,7 +218,7 @@ const P: Record<string, Lesson> = {
     ["f", "Eva", "Danke. Danach räume ich die Küche auf.", "Gracias. Después ordeno la cocina."],
     ["m", "Jan", "Und ich gehe staubsaugen.", "Y yo voy a pasar la aspiradora."],
   ], [
-    ch("¿Quién lava la ropa?", ["Eva", "Jan", "Los dos", "Nadie"], "«Eva: Wäsche waschen»"),
+    ch("¿Quién lava la ropa?", ["Eva", "Jan", "Los dos", "Nadie"], "Eva dice «Ich muss die Wäsche waschen»"),
     ch("¿Qué hace Jan al final?", ["Pasa la aspiradora", "Cocina", "Sale", "Duerme"], "«staubsaugen»"),
     tf("Jan lava los platos.", true, "«Das mache ich»"),
   ]),
@@ -283,7 +283,7 @@ const L: Record<string, Lesson> = {
     ch("¿Dónde está el hotel?", ["En la playa", "En la ciudad", "En el campo", "En la montaña"], "«am Strand»"),
     ch("¿Cuánto tiempo se quedan?", ["Una semana", "Un mes", "Un día", "Dos años"], "«eine Woche»"),
     ch("¿Dónde está el pasaporte?", ["En el cajón", "En la valija", "En el hotel", "En el auto"], "«in der Schublade»"),
-    tf("Lea ya armó la valija.", false, "«muss noch packen»"),
+    tf("Lea ya armó la valija.", false, "«Heute muss Lea noch packen»"),
     tf("Lea ya reservó la habitación.", true, "«gebucht»"),
   ]),
   "haushalt-a2": listening("una charla larga sobre tareas", "Seguir un reparto largo de tareas de casa.", "En casa", "Dos compañeros de piso", [

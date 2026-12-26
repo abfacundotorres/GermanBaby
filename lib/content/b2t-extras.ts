@@ -93,7 +93,7 @@ export const READINGS_B2T: Record<string, Lesson> = {
       { type: "choice", q: "¿Cómo fue el temporal?", options: ["Corto y suave", "Devastador, con lluvia fuerte", "Frío y con nieve", "Seco y con viento"], answer: "Devastador, con lluvia fuerte", why: "«verheerenden Hochwasser … Regen war heftig»" },
       { type: "choice", q: "¿Qué pasó con casi todos los sótanos?", options: ["Se incendiaron", "Se vaciaron", "Quedaron bajo agua", "Se cerraron"], answer: "Quedaron bajo agua", why: "«nahezu alle Keller … unter Wasser»" },
       { type: "choice", q: "¿Qué advertencia había dado el servicio meteorológico?", options: ["Una alerta máxima", "Una advertencia mínima", "Ninguna", "Una orden de evacuar"], answer: "Una advertencia mínima", why: "«nur eine geringfügige Warnung»" },
-      { type: "choice", q: "¿Cómo fue la ayuda después?", options: ["Escasa", "Ausente", "Impresionante", "Violenta"], answer: "Impresionante", why: "«die Hilfe war eindrucksvoll»" },
+      { type: "choice", q: "¿Cómo fue la ayuda después?", options: ["Escasa", "Ausente", "Impresionante", "Violenta"], answer: "Impresionante", why: "«Danach war die Hilfe eindrucksvoll»" },
       { type: "tf", q: "La ciudad no planea ninguna medida.", answer: false, why: "«Die Stadt plant jetzt weitreichende Änderungen»" },
       { type: "tf", q: "Para la ciudad la seguridad es lo más importante.", answer: true, why: "«Der Schutz der Menschen ist vorrangig»" },
     ],

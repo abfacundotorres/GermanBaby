@@ -412,7 +412,7 @@ const T: Record<string, Lesson> = {
     ["m", "Max", "Dann nehme ich dein Stück.", "Entonces agarro el tuyo."],
   ], [
     ch("¿Dónde está la avispa?", ["Sobre el pedazo de Max", "Sobre Lea", "En el vaso", "En la manta"], "«Auf meinem Stück?» – «Ja»"),
-    ch("¿Qué hace Max?", ["Quiere el pedazo de Lea", "Sale corriendo", "Mata la avispa", "Guarda la torta"], "«Dann nehme ich deins»"),
+    ch("¿Qué hace Max?", ["Quiere el pedazo de Lea", "Sale corriendo", "Mata la avispa", "Guarda la torta"], "«Dann nehme ich dein Stück»"),
     tf("La torta es de chocolate.", true, "«mit Schokolade»"),
   ]),
 };

@@ -61,7 +61,7 @@ const U = [
       ["m", "Herr Roth", "Wir brauchen weitere Daten.", "Necesitamos más datos."],
     ], [
       ch("¿Qué pasó con la cifra?", ["Se duplicó", "Bajó", "Quedó igual", "Se triplicó"], "«verdoppelt»"),
-      ch("¿Qué critica Herr Roth?", ["La muestra pequeña", "El título", "El autor", "El precio"], "«Stichprobe war zu klein»"),
+      ch("¿Qué critica Herr Roth?", ["La muestra pequeña", "El título", "El autor", "El precio"], "«Die Stichprobe war aber zu klein»"),
       tf("Ambos creen que ya está todo demostrado.", false, "«nicht eindeutig belegen»"),
     ], ["En textos científicos B2 se usan fórmulas de cautela: «bedingt», «nicht eindeutig», «es besteht ein Zusammenhang»."], []),
   ], "Sos un/a investigador/a alemán/a. Tratás de usted. Comentás con el usuario un estudio: resumís el hallazgo y señalás sus límites con cautela.", "Guten Tag! Haben Sie die neue Studie gelesen?", "¡Buen día! ¿Leyó el nuevo estudio?"),

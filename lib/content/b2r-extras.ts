@@ -24,7 +24,7 @@ export const READINGS_B2R: Record<string, Lesson> = {
       "Luego organizó una fiesta en el patio. Su compromiso fue grande, y su franqueza convenció a muchos. Del rechazo pasó a la aceptación, y pronto recibió reconocimiento de todos. Hoy es un modelo para todo el edificio, y su fama es excelente. Entre ella y nuestra vieja vecina incluso surgió una estrecha amistad. La atención que brinda a los demás da apoyo y evita el distanciamiento. Para Frau Demir fue un privilegio encontrar acá un nuevo hogar, y dice que también la autorrealización es posible en una comunidad nueva. Agradecemos su manera de ser, y nuestra pertenencia al edificio es hoy más fuerte que nunca.",
     ],
     [
-      { type: "choice", q: "¿Qué encontró Frau Demir al principio?", options: ["Aplausos", "Regalos", "Rechazo", "Premios"], answer: "Rechazo", why: "«stieß zuerst auf Ablehnung»" },
+      { type: "choice", q: "¿Qué encontró Frau Demir al principio?", options: ["Aplausos", "Regalos", "Rechazo", "Premios"], answer: "Rechazo", why: "«stieß sie zuerst auf Ablehnung»" },
       { type: "choice", q: "¿Qué era más importante para ella que el dinero?", options: ["La honestidad y la consideración", "El prestigio", "La comodidad", "El éxito"], answer: "La honestidad y la consideración", why: "«Ehrlichkeit und Rücksichtnahme»" },
       { type: "choice", q: "¿Qué organizó ella?", options: ["Una fiesta en el patio", "Una reunión de consorcio", "Un viaje", "Una mudanza"], answer: "Una fiesta en el patio", why: "«ein Fest im Hof»" },
       { type: "choice", q: "¿Qué es ella hoy para el edificio?", options: ["Un modelo", "Una amenaza", "Una extraña", "Una jefa"], answer: "Un modelo", why: "«Vorbild für das ganze Haus»" },

@@ -184,7 +184,7 @@ export const THEMATIC_A1: Record<string, Lesson> = {
     [
       { type: "choice", q: "¿Qué le duele a Herr Roth?", options: ["La nuca", "El codo", "El pecho", "La lengua"], answer: "La nuca", why: "«Nacken»." },
       { type: "choice", q: "¿Cómo está su frente?", options: ["Caliente", "Fría", "Seca", "Roja"], answer: "Caliente", why: "«Stirn ist heiß»." },
-      { type: "choice", q: "¿Qué le pide la médica?", options: ["Que muestre la lengua", "Que respire", "Que se acueste", "Que coma"], answer: "Que muestre la lengua", why: "«Zeigen Sie mir die Zunge»." },
+      { type: "choice", q: "¿Qué le pide la médica?", options: ["Que muestre la lengua", "Que respire", "Que se acueste", "Que coma"], answer: "Que muestre la lengua", why: "«Zeigen Sie mir bitte die Zunge»." },
       { type: "tf", q: "La médica dice que no tiene nada.", answer: false, why: "Dice: «Sie haben nur Fieber»." },
     ],
   ),

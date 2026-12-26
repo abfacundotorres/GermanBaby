@@ -617,7 +617,7 @@ export const READINGS: Record<string, Lesson> = {
     ["Esta es mi vecina, que vive en el tercer piso. Es una mujer que siempre es amable. Ayer me regaló un libro que buscaba desde hace mucho. Es un regalo por el que estoy muy contento."],
     [
       { type: "choice", q: "¿Dónde vive la vecina?", options: ["En el tercer piso", "En el segundo piso", "En otro edificio", "En la planta baja"], answer: "En el tercer piso", why: "«im dritten Stock»." },
-      { type: "choice", q: "¿Qué le regaló?", options: ["Un libro que buscaba hace tiempo", "Flores", "Una torta", "Una película"], answer: "Un libro que buscaba hace tiempo", why: "«ein Buch, das ich schon lange suche»." },
+      { type: "choice", q: "¿Qué le regaló?", options: ["Un libro que buscaba hace tiempo", "Flores", "Una torta", "Una película"], answer: "Un libro que buscaba hace tiempo", why: "«ein Buch geschenkt, das ich schon lange gesucht habe»." },
       { type: "tf", q: "La vecina es amable.", answer: true, why: "«immer freundlich»." },
     ],
   ),
@@ -724,7 +724,7 @@ export const READINGS: Record<string, Lesson> = {
     ["Sehr geehrte Damen und Herren, ich schreibe Ihnen, weil das Gerät, das ich gestern gekauft habe, kaputt ist. Obwohl ich die Anleitung gelesen habe, funktioniert es nicht. Ich möchte mein Geld zurück, um ein anderes Gerät zu kaufen. Bitte schicken Sie mir eine Antwort. Mit freundlichen Grüßen, Peter Braun"],
     ["Estimados señores, les escribo porque el aparato que compré ayer está roto. Aunque leí las instrucciones, no funciona. Quisiera que me devuelvan el dinero para comprar otro aparato. Por favor, envíenme una respuesta. Saludos cordiales, Peter Braun"],
     [
-      { type: "choice", q: "¿Por qué escribe?", options: ["Porque el aparato no funciona", "Para pedir información", "Para felicitar", "Para reservar"], answer: "Porque el aparato no funciona", why: "«das Gerät… ist kaputt»." },
+      { type: "choice", q: "¿Por qué escribe?", options: ["Porque el aparato no funciona", "Para pedir información", "Para felicitar", "Para reservar"], answer: "Porque el aparato no funciona", why: "«weil das Gerät, das ich gestern gekauft habe, kaputt ist»." },
       { type: "choice", q: "¿Qué quiere?", options: ["Que le devuelvan el dinero", "Otro aparato igual", "Una reparación gratuita", "Un descuento"], answer: "Que le devuelvan el dinero", why: "«Ich möchte mein Geld zurück»." },
       { type: "tf", q: "No leyó las instrucciones.", answer: false, why: "«Obwohl ich die Anleitung gelesen habe»." },
       { type: "tf", q: "Termina con un saludo formal.", answer: true, why: "«Mit freundlichen Grüßen»." },
@@ -811,7 +811,7 @@ export const READINGS: Record<string, Lesson> = {
     [
       {"type": "choice", "q": "¿Qué dice la vocera?", "options": ["Que solo tiene un resfrío", "Que está en el hospital", "Que renuncia", "Que viaja"], "answer": "Que solo tiene un resfrío", "why": "«er habe nur eine Erkältung»."},
       {"type": "tf", "q": "La fuente del diario dice que el ministro está sano.", "answer": false, "why": "«er müsse im Krankenhaus bleiben»."},
-      {"type": "choice", "q": "¿Quién confirmó la noticia?", "options": ["Nadie", "La vocera", "El diario", "El ministro"], "answer": "Nadie", "why": "«niemand hat die Nachricht bestätigt»."},
+      {"type": "choice", "q": "¿Quién confirmó la noticia?", "options": ["Nadie", "La vocera", "El diario", "El ministro"], "answer": "Nadie", "why": "«Bisher hat niemand die Nachricht bestätigt»."},
       {"type": "choice", "q": "¿Por qué faltó ayer al parlamento, según la vocera?", "options": ["Tenía una cita importante", "Estaba de vacaciones", "Estaba en el hospital", "Se olvidó"], "answer": "Tenía una cita importante", "why": "«er habe einen wichtigen Termin gehabt»."},
       {"type": "choice", "q": "¿Qué informa la televisión por la noche?", "options": ["Que el ministro ya dejó el hospital", "Que el ministro renunció", "Que el ministro sigue grave", "Que el ministro viajó"], "answer": "Que el ministro ya dejó el hospital", "why": "«habe das Krankenhaus bereits verlassen»."},
       {"type": "tf", "q": "El ministro quiere trabajar con normalidad el lunes.", "answer": true, "why": "«er wolle am Montag normal weiterarbeiten»."},
@@ -882,7 +882,7 @@ export const READINGS: Record<string, Lesson> = {
     ["En la obra se trabaja desde hace meses. El techo ya se reparó, y las ventanas se colocarán la semana que viene. El permiso se dio hace un año. Dicen que la casa estará lista pronto, y el problema del ruido se puede resolver. La calle frente a la casa se cortó la semana pasada porque se necesitaban máquinas pesadas. Por la noche ya no se puede trabajar, y los obreros tienen que parar a las seis.", "Antes había que cambiar los planos varias veces hasta que la ciudad dio su aprobación. Ahora el edificio pronto se podrá usar. Las ventanas se abren fácilmente, las paredes se pintan bien y a la casa se llega muy bien en colectivo. Algunos problemas ya no se pueden cambiar, por ejemplo la cocina chica. El dueño dice que después de la mudanza primero se va a festejar, y que también se va a invitar a los vecinos. Hasta el verano también se hará el jardín, y la calle volverá a abrirse. El resultado es digno de verse."],
     [
       {"type": "choice", "q": "¿Qué ya se hizo?", "options": ["Se reparó el techo", "Se hicieron las ventanas", "Se pintó la casa", "Se vendió la casa"], "answer": "Se reparó el techo", "why": "«Das Dach ist schon repariert worden»."},
-      {"type": "tf", "q": "Las ventanas ya están hechas.", "answer": false, "why": "«werden nächste Woche gemacht werden»."},
+      {"type": "tf", "q": "Las ventanas ya están hechas.", "answer": false, "why": "«die Fenster werden nächste Woche eingebaut werden»."},
       {"type": "choice", "q": "¿Cuándo se dio el permiso?", "options": ["Hace un año", "Hace un mes", "Ayer", "Hace diez años"], "answer": "Hace un año", "why": "«vor einem Jahr»."},
       {"type": "choice", "q": "¿Por qué se cortó la calle?", "options": ["Porque hacían falta máquinas pesadas", "Porque había una fiesta", "Porque hubo un accidente", "Porque faltaba un permiso"], "answer": "Porque hacían falta máquinas pesadas", "why": "«weil schwere Maschinen gebraucht wurden»."},
       {"type": "choice", "q": "¿A qué hora tienen que parar los obreros?", "options": ["A las seis", "A las ocho", "A las diez", "A las cuatro"], "answer": "A las seis", "why": "«um sechs Uhr aufhören»."},

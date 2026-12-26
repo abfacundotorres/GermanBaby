@@ -326,7 +326,7 @@ const L: Record<string, Lesson> = {
     ch("¿A qué hora?", ["A las diez", "A las ocho", "A las doce", "A las cuatro"], "«um zehn Uhr»"),
     ch("¿Qué debe traer?", ["La tarjeta de seguro", "Una receta", "Dinero", "Una radiografía"], "«Versichertenkarte»"),
     tf("Mañana hay turnos libres.", false, "«morgen ist leider alles voll»"),
-    tf("Herr Neumann dejará su número.", true, "«hinterlassen Sie Ihre Nummer»"),
+    tf("Herr Neumann dejará su número.", true, "«Hinterlassen Sie bitte Ihre Nummer»"),
   ]),
 };
 

@@ -560,7 +560,7 @@ export const UNITS_B2_PART9: Unit[] = [
           ],
           questions: [
             { type: "choice", q: "¿Cómo fue la tormenta?", options: ["Corta y suave", "Fría y seca", "Rara pero inofensiva", "Violenta y devastadora"], answer: "Violenta y devastadora", why: "«heftig und verheerend»" },
-            { type: "choice", q: "¿Qué fue impresionante?", options: ["El precio", "La música", "El viaje", "La ayuda"], answer: "La ayuda", why: "«die Hilfe war eindrucksvoll»" },
+            { type: "choice", q: "¿Qué fue impresionante?", options: ["El precio", "La música", "El viaje", "La ayuda"], answer: "La ayuda", why: "«aber die Hilfe war eindrucksvoll»" },
             { type: "tf", q: "La ciudad no planea ningún cambio.", answer: false, why: "«plant tiefgreifende und einschneidende Änderungen»" },
           ],
         },

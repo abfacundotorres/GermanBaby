@@ -94,7 +94,7 @@ export const READINGS_B2P: Record<string, Lesson> = {
       { type: "choice", q: "¿Cómo fue aprobada la propuesta?", options: ["Por mayoría", "Con dudas", "Por unanimidad", "Sin votar"], answer: "Por unanimidad", why: "«einstimmig angenommen»" },
       { type: "choice", q: "¿Cómo es la inscripción?", options: ["Cara y sin plazo", "Opcional", "Gratuita y con plazo", "Secreta"], answer: "Gratuita y con plazo", why: "«gebührenfrei … fristgerecht»" },
       { type: "choice", q: "¿Quién estaba ausente?", options: ["El encargado", "El administrador", "Todos", "Nadie"], answer: "El administrador", why: "«nur der Verwalter war abwesend»" },
-      { type: "tf", q: "La regla antes era conocida por todos.", answer: false, why: "«war geheim»" },
+      { type: "tf", q: "La regla antes era conocida por todos.", answer: false, why: "«Früher war die Regel geheim»" },
       { type: "tf", q: "Los lugares siguen disponibles.", answer: false, why: "«nicht mehr verfügbar»" },
     ],
   ),

@@ -611,7 +611,7 @@ const L: Record<string, Lesson> = {
     ch("¿Con qué se comprometen?", ["Con un parque limpio", "Con un banco", "Con una escuela", "Con un museo"], "«sauberen Park»"),
     ch("¿Qué hace Herr Brandt para el encuentro?", ["Se prepara y se concentra", "Cancela", "Se va", "Duerme"], "«bereite mich … konzentriere mich»"),
     tf("Frau Lenz sigue quejándose al final.", false, "«beschwere ich mich nicht mehr»"),
-    tf("Herr Brandt invita un café.", true, "«Ich lade dich ein»"),
+    tf("Herr Brandt invita un café.", true, "«Ich lade Sie ein»"),
   ]),
   umgangssprache: listening("una charla entre amigos", "Seguir una conversación larga en lengua coloquial.", "Después del trabajo", "Dos amigos charlan después del trabajo", [
     ["m", "Ben", "Na, wie war dein Tag? Du siehst fertig aus.", "¿Y? ¿Cómo estuvo tu día? Se te ve agotada."],

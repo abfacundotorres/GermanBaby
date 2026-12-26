@@ -97,7 +97,7 @@ export const READINGS_C1: Record<string, Lesson> = {
     ["Según el estudio, el uso de bicicletas aumentó notablemente. En especial en las ciudades, muchas personas cambiaron, por lo tanto el tránsito se volvió más tranquilo. Los autores exponen que los costos bajan, siempre que la ciudad construya nuevos caminos. Se trata de una evolución que se puede demostrar."],
     [
       { type: "choice", q: "¿Qué muestra el estudio?", options: ["Que aumentó el uso de bicicletas", "Que bajó", "Que no cambió", "Que hay menos ciudades"], answer: "Que aumentó el uso de bicicletas", why: "«die Nutzung von Fahrrädern deutlich zugenommen»." },
-      { type: "tf", q: "El tránsito se volvió más ruidoso.", answer: false, why: "«der Verkehr ist ruhiger geworden»." },
+      { type: "tf", q: "El tránsito se volvió más ruidoso.", answer: false, why: "«ist der Verkehr ruhiger geworden»." },
       { type: "choice", q: "¿Cuándo bajan los costos según los autores?", options: ["Si la ciudad construye caminos nuevos", "Si suben los precios", "Si hay más autos", "Nunca"], answer: "Si la ciudad construye caminos nuevos", why: "«sofern die Stadt neue Wege baut»." },
     ],
   ),
@@ -162,7 +162,7 @@ export const READINGS_C1: Record<string, Lesson> = {
     [
       { type: "choice", q: "¿Cómo trabaja la médica?", options: ["Incansablemente", "Con lentitud", "Poco", "Con miedo"], answer: "Incansablemente", why: "«unermüdlich»." },
       { type: "tf", q: "El tratamiento cuesta mucho.", answer: false, why: "«kostenlos»." },
-      { type: "choice", q: "¿Qué impresiona a todos?", options: ["Su amabilidad y su serenidad", "Su sueldo", "Su juventud", "Su coche"], answer: "Su amabilidad y su serenidad", why: "«Freundlichkeit und Gelassenheit»." },
+      { type: "choice", q: "¿Qué impresiona a todos?", options: ["Su amabilidad y su serenidad", "Su sueldo", "Su juventud", "Su coche"], answer: "Su amabilidad y su serenidad", why: "«Ihre Freundlichkeit und ihre Gelassenheit»." },
     ],
   ),
   funktionsverben: reading(

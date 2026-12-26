@@ -148,7 +148,7 @@ const R: Record<string, Lesson> = {
     ["Herr Roth hat ein neues Gerät gekauft. Die Ware ist defekt: Der Bildschirm bleibt schwarz. Er geht ins Geschäft und sagt: Ich möchte das Gerät umtauschen. Die Verkäuferin fragt nach dem Kassenbon.", "Leider hat Herr Roth den Kassenbon nicht mehr. Aber die Garantie läuft noch, und er hat die Karte. Die Verkäuferin gibt ihm einen Ersatz. Er bedankt sich und geht zufrieden nach Hause."],
     ["El señor Roth compró un aparato nuevo. La mercadería está defectuosa: la pantalla queda negra. Va a la tienda y dice: quisiera cambiar el aparato. La vendedora pide el ticket.", "Lamentablemente el señor Roth ya no tiene el ticket. Pero la garantía sigue vigente y tiene la tarjeta. La vendedora le da un reemplazo. Él agradece y se va contento a casa."],
     [{ type: "choice", q: "¿Qué problema tiene el aparato?", options: ["La pantalla queda negra", "Está roto el cable", "No enciende nunca", "Es lento"], answer: "La pantalla queda negra", why: "«Bildschirm bleibt schwarz»" },
-     { type: "choice", q: "¿Qué no tiene Herr Roth?", options: ["El ticket", "La garantía", "La tarjeta", "El aparato"], answer: "El ticket", why: "«Kassenbon nicht mehr»" },
+     { type: "choice", q: "¿Qué no tiene Herr Roth?", options: ["El ticket", "La garantía", "La tarjeta", "El aparato"], answer: "El ticket", why: "«Haben Sie den Kassenbon?» — «Leider nicht mehr»" },
      { type: "choice", q: "¿Qué recibe al final?", options: ["Un reemplazo", "Dinero", "Un vale", "Nada"], answer: "Un reemplazo", why: "«Ersatz»" },
      { type: "tf", q: "La garantía ya no vale.", answer: false, why: "«läuft noch»" },
      { type: "tf", q: "Herr Roth se va enojado.", answer: false, why: "«zufrieden»" },
@@ -156,7 +156,7 @@ const R: Record<string, Lesson> = {
   "film-b1": reading("Ein Abend im Kino", "Leer una reseña oral.", [], [], "Sehenswert oder nicht?",
     ["Eva und Jan kommen aus dem Kino. Eva sagt: Der Film ist sehenswert. Die Schauspieler waren überzeugend, besonders die Hauptrolle. Die Kritik war sehr positiv, und sie würde ihn weiterempfehlen.", "Jan ist nicht ganz so begeistert. Er sagt: Das Ende war vorhersehbar. Er hat das Buch gelesen, und das Buch hat ihn mehr gefesselt. Trotzdem meint er, dass der Film einen Besuch wert ist."],
     ["Eva y Jan salen del cine. Eva dice: la película vale la pena. Los actores fueron convincentes, especialmente el papel principal. La crítica fue muy positiva y ella se la recomendaría a otros.", "Jan no está tan entusiasmado. Dice: el final era previsible. Leyó el libro y el libro lo atrapó más. Aun así opina que vale la pena ver la película."],
-    [{ type: "choice", q: "¿Qué elogia Eva?", options: ["A los actores", "El final", "El precio", "La música"], answer: "A los actores", why: "«Schauspieler überzeugend»" },
+    [{ type: "choice", q: "¿Qué elogia Eva?", options: ["A los actores", "El final", "El precio", "La música"], answer: "A los actores", why: "«Die Schauspieler waren überzeugend»" },
      { type: "choice", q: "¿Qué critica Jan?", options: ["El final previsible", "A los actores", "El sonido", "El precio"], answer: "El final previsible", why: "«vorhersehbar»" },
      { type: "choice", q: "¿Qué lo atrapó más?", options: ["El libro", "La película", "La música", "La crítica"], answer: "El libro", why: "«das Buch … gefesselt»" },
      { type: "tf", q: "La crítica fue negativa.", answer: false, why: "«sehr positiv»" },
@@ -237,7 +237,7 @@ const P: Record<string, Lesson> = {
     ["f", "Lea", "Ich würde ihn trotzdem weiterempfehlen.", "Igual se la recomendaría a otros."],
     ["m", "Tom", "Ich auch. Die Kritik war sehr positiv.", "Yo también. La crítica fue muy positiva."],
   ], [
-    ch("¿Qué atrapó a Lea?", ["El libro", "La película", "La música", "La crítica"], "«Buch gefesselt»"),
+    ch("¿Qué atrapó a Lea?", ["El libro", "La película", "La música", "La crítica"], "«Das Buch hat mich gefesselt»"),
     ch("¿Qué critica Tom?", ["El final previsible", "Los actores", "El sonido", "El precio"], "«vorhersehbar»"),
     tf("Ambas recomiendan la película.", true, "«Ich auch»"),
   ]),
@@ -301,7 +301,7 @@ const L: Record<string, Lesson> = {
     ["f", "Frau Beck", "Gern geschehen. Unterschreiben Sie bitte hier.", "De nada. Firme aquí, por favor."],
   ], [
     ch("¿Qué problema tiene el aparato?", ["La pantalla queda negra", "No carga", "Es lento", "Está roto"], "«Bildschirm bleibt schwarz»"),
-    ch("¿Qué no tiene Herr Roth?", ["El ticket", "La tarjeta", "La garantía", "El aparato"], "«Kassenbon nicht mehr»"),
+    ch("¿Qué no tiene Herr Roth?", ["El ticket", "La tarjeta", "La garantía", "El aparato"], "«Leider hat Herr Roth den Kassenbon nicht mehr»"),
     ch("¿Qué solución recibe?", ["Un reemplazo", "Dinero", "Una reparación", "Nada"], "«Ersatz»"),
     ch("¿Qué debe hacer al final?", ["Firmar", "Pagar", "Llamar", "Esperar"], "«Unterschreiben»"),
     tf("La garantía ya venció.", false, "«läuft noch»"),
@@ -347,7 +347,7 @@ const T: Record<string, Lesson> = {
     ["f", "Frau Dietz", "Wir müssen mehr tun.", "Tenemos que hacer más."],
   ], [
     ch("¿Dónde empieza la reducción de basura?", ["En casa", "En la escuela", "En la fábrica", "En el parque"], "«zu Hause»"),
-    ch("¿Cómo es la carga ambiental?", ["Malo", "Bueno", "Perfecto", "Dudoso"], "«schlecht»"),
+    ch("¿Cómo es la carga ambiental?", ["Todavía alta", "Muy baja", "Nula", "Desconocida"], "«die Umweltbelastung ist noch hoch»"),
     tf("La lámpara no ahorra electricidad.", false, "«spart Strom»"),
   ]),
   "mieten-b1": thema("palabras de alquiler", "🔑", "Sumar palabras de alquiler.", ["Estas palabras aparecen en cualquier contrato de alquiler."], ["Alquiler."], [

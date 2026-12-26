@@ -59,7 +59,7 @@ export const READINGS_B1Y: Record<string, Lesson> = {
       { type: "choice", q: "¿De qué depende la cosecha?", options: ["Del clima", "Del precio", "De las máquinas", "De la ley"], answer: "Del clima", why: "«hängt stark vom Klima ab»" },
       { type: "choice", q: "¿Qué pasó el año pasado?", options: ["Una tormenta destruyó parte de los campos", "Hubo sequía", "Hubo un incendio", "Se inundó el pueblo"], answer: "Una tormenta destruyó parte de los campos", why: "«ein Sturm zerstörte einen Teil der Felder»" },
       { type: "choice", q: "¿Qué quieren reducir?", options: ["El consumo de recursos", "La población", "Las escuelas", "El transporte"], answer: "El consumo de recursos", why: "«Verbrauch von Ressourcen reduzieren»" },
-      { type: "tf", q: "El ruido de las máquinas no es un tema.", answer: false, why: "«ist auch ein Thema»" },
+      { type: "tf", q: "El ruido de las máquinas no es un tema.", answer: false, why: "«Auch der Lärm der Maschinen ist ein Thema»" },
       { type: "tf", q: "La protección de la naturaleza es una tarea para todos.", answer: true, why: "«Aufgabe für alle Bewohner»" },
     ],
   ),

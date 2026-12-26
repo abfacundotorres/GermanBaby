@@ -98,7 +98,7 @@ export const UNITS_B2_PART11: Unit[] = [
             { who: "m", name: "Ole", de: "Ja, und sie zeigt Rücksichtnahme. Von Desinteresse spüre ich nichts mehr.", es: "Sí, y muestra consideración. Ya no noto nada de desinterés." },
           ],
           questions: [
-            { type: "choice", q: "¿Qué encontró la familia al principio?", options: ["Aplausos", "Regalos", "Premios", "Rechazo"], answer: "Rechazo", why: "«stieß zuerst auf Ablehnung»" },
+            { type: "choice", q: "¿Qué encontró la familia al principio?", options: ["Aplausos", "Regalos", "Premios", "Rechazo"], answer: "Rechazo", why: "«Die neue Familie stieß zuerst auf Ablehnung»" },
             { type: "choice", q: "¿Qué cambió la actitud de los vecinos?", options: ["Su dinero", "Su compromiso", "Su idioma", "Su auto"], answer: "Su compromiso", why: "«Ihr Engagement im Haus hat das geändert»" },
             { type: "tf", q: "Ole sigue sintiendo desinterés.", answer: false, why: "«Von Desinteresse spüre ich nichts mehr»" },
           ],
@@ -521,7 +521,7 @@ export const UNITS_B2_PART11: Unit[] = [
             { who: "m", name: "Ben", de: "Der Brennpunkt ist das Viertel am Bahnhof. Eine weitere Zuspitzung hätte ein Nachspiel.", es: "El foco conflictivo es el barrio junto a la estación. Un nuevo agravamiento tendría consecuencias." },
           ],
           questions: [
-            { type: "choice", q: "¿Qué hubo después del escándalo?", options: ["Un festejo", "Una fiesta", "Un aumento", "Una gran pérdida de confianza"], answer: "Una gran pérdida de confianza", why: "«großer Vertrauensverlust»" },
+            { type: "choice", q: "¿Qué hubo después del escándalo?", options: ["Un festejo", "Una fiesta", "Un aumento", "Una gran pérdida de confianza"], answer: "Una gran pérdida de confianza", why: "«Es gab einen großen Vertrauensverlust»" },
             { type: "choice", q: "¿Qué amenaza?", options: ["Una boda", "Un viaje", "Un colapso", "Un premio"], answer: "Un colapso", why: "«droht ein Zusammenbruch»" },
             { type: "tf", q: "El barrio de la estación es tranquilo.", answer: false, why: "«Der Brennpunkt ist das Viertel am Bahnhof»" },
           ],

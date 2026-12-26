@@ -179,7 +179,7 @@ export const A1_DIALOGUES: Record<string, Dialogue> = {
       L("f", "Lena", "Ja, zwei. Und du?", "Sí, dos. ¿Y vos?"),
     ],
     questions: [
-      { type: "choice", q: "¿De quién es la familia que se muestra?", options: ["De Lena", "De Tom", "De la maestra", "De un amigo"], answer: "De Lena", why: "Lena dice «meine Mutter, mein Vater»." },
+      { type: "choice", q: "¿De quién es la familia que se muestra?", options: ["De Lena", "De Tom", "De la maestra", "De un amigo"], answer: "De Lena", why: "Lena dice «Das ist meine Mutter» y «Das ist mein Vater»." },
       { type: "choice", q: "¿Cuántos hermanos tiene Lena?", options: ["Dos", "Uno", "Tres", "Ninguno"], answer: "Dos", why: "«Ja, zwei»." },
       { type: "tf", q: "Lena tiene un hermano y una hermana.", answer: true, why: "«mein Bruder» y «meine Schwester»." },
     ],

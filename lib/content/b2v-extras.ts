@@ -116,7 +116,7 @@ export const READINGS_B2V: Record<string, Lesson> = {
       { type: "choice", q: "¿Cómo era su experiencia al empezar?", options: ["Poca", "Mucha", "Ninguna", "Media"], answer: "Poca", why: "«Berufserfahrung gering»" },
       { type: "choice", q: "¿Qué lo ayudó después de los rechazos?", options: ["El asesoramiento de la agencia de empleo", "Un amigo", "Un curso", "Un préstamo"], answer: "El asesoramiento de la agencia de empleo", why: "«die Beratung der Arbeitsagentur half mir weiter»" },
       { type: "choice", q: "¿Qué amenaza a la empresa?", options: ["Una supresión de puestos", "Una huelga", "Una mudanza", "Una fusión"], answer: "Una supresión de puestos", why: "«droht ein Stellenabbau»" },
-      { type: "choice", q: "¿Qué piensa hacer para fortalecer su competencia?", options: ["Una capacitación", "Cambiar de empresa", "Estudiar medicina", "Viajar"], answer: "Una capacitación", why: "«eine Fortbildung nachdenken»" },
+      { type: "choice", q: "¿Qué piensa hacer para fortalecer su competencia?", options: ["Una capacitación", "Cambiar de empresa", "Estudiar medicina", "Viajar"], answer: "Una capacitación", why: "«Deshalb denke ich über eine Fortbildung nach»" },
       { type: "tf", q: "Las condiciones laborales son peores que en su pasantía.", answer: false, why: "«besser als in meinem Praktikum»" },
       { type: "tf", q: "Quizás más adelante trabaje por cuenta propia.", answer: true, why: "«wage ich später sogar die Selbstständigkeit»" },
     ],

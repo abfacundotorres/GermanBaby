@@ -439,7 +439,7 @@ export const UNITS_A1_PART7: Unit[] = [
           questions: [
             { type: "choice", q: "¿Qué trae Jan?", options: ["Un vaso", "Una taza", "Una botella", "Un plato"], answer: "Un vaso", why: "«ein Glas»" },
             { type: "choice", q: "¿Dónde está la botella?", options: ["En la heladera", "En la mesa", "En el piso", "En el estante"], answer: "En la heladera", why: "«im Kühlschrank»" },
-            { type: "choice", q: "¿Qué pide Jan al final?", options: ["Que prenda la luz", "Que abra la ventana", "Que cierre la puerta", "Que apague el horno"], answer: "Que prenda la luz", why: "«Mach das Licht an»" },
+            { type: "choice", q: "¿Qué pide Jan al final?", options: ["Que prenda la luz", "Que abra la ventana", "Que cierre la puerta", "Que apague el horno"], answer: "Que prenda la luz", why: "«Mach bitte das Licht an»" },
           ],
         },
       },

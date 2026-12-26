@@ -466,7 +466,7 @@ export const UNITS_A2_PART7: Unit[] = [
           ],
           questions: [
             { type: "choice", q: "¿Qué debe ingresar Eva?", options: ["Su dirección", "Su edad", "Su trabajo", "Su peso"], answer: "Su dirección", why: "«Anschrift eingeben»" },
-            { type: "choice", q: "¿Qué imprime Eva?", options: ["El documento", "La foto", "El mapa", "La cuenta"], answer: "El documento", why: "«Dokument … ausdrucken»" },
+            { type: "choice", q: "¿Qué imprime Eva?", options: ["El documento", "La foto", "El mapa", "La cuenta"], answer: "El documento", why: "«Das Dokument drucke ich aus»" },
             { type: "tf", q: "Max no menciona el prefijo del teléfono.", answer: false, why: "«die Vorwahl»" },
           ],
         },

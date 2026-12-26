@@ -461,7 +461,7 @@ const T: Record<string, Lesson> = {
     ["f", "Frau Dietz", "Die Schirmherrschaft übernimmt die Stadt.", "El patrocinio de honor lo asume la ciudad."],
   ], [
     ch("¿Quién diseñó la instalación?", ["El curador", "El alcalde", "El visitante", "El crítico"], "«Der Kurator hat die Installation»"),
-    ch("¿Qué limita los cambios?", ["La protección de monumentos", "El presupuesto", "El tiempo", "El clima"], "«Denkmalschutz erlaubt kaum Änderungen»"),
+    ch("¿Qué limita los cambios?", ["La protección de monumentos", "El presupuesto", "El tiempo", "El clima"], "«Der Denkmalschutz erlaubt hier kaum Änderungen»"),
     tf("La ciudad asume el patrocinio de honor.", true, "«Schirmherrschaft übernimmt die Stadt»"),
   ]),
   "recht-c1": thema("la sala de audiencias", "👨‍⚖️", "Sumar palabras del tribunal.", ["En las noticias judiciales aparecen estas palabras."], ["Tribunal."], [

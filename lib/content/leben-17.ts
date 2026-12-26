@@ -283,7 +283,7 @@ const L: Record<string, Lesson> = {
     ch("¿Qué trata primero?", ["Las causas", "Las consecuencias", "Las soluciones", "El precio"], "«Ursachen»"),
     ch("¿Cómo son los resultados?", ["Claros", "Confusos", "Malos", "Dudosos"], "«eindeutig»"),
     ch("¿Qué resume al final?", ["Tres causas, dos consecuencias y un resultado claro", "Solo las causas", "Solo los costos", "Nada"], "«drei Ursachen, zwei Folgen»"),
-    tf("En la práctica se ve igual que lo planeado.", false, "«anders als geplant»"),
+    tf("En la práctica se ve igual que lo planeado.", false, "«sieht das anders aus als geplant»"),
     tf("El tema sigue siendo importante.", true, "«wichtig bleibt»"),
   ]),
   "absage-b2": listening("una negociación larga", "Seguir una conversación larga de rechazo formal.", "Una llamada", "Una gerente y un proveedor", [
@@ -323,7 +323,7 @@ const L: Record<string, Lesson> = {
   ], [
     ch("¿Qué consulta Frau Aydin?", ["Si la oferta sigue vigente", "Un precio", "Una dirección", "Un horario"], "«ob das Angebot noch gilt»"),
     ch("¿Hasta cuándo vale la oferta?", ["Hasta fin de mes", "Hasta el lunes", "Hasta el viernes", "Hasta mañana"], "«Ende des Monats»"),
-    ch("¿Qué información pide?", ["Precios y plazos de entrega", "Solo precios", "Solo plazos", "Nada"], "«Preise und Lieferzeiten»"),
+    ch("¿Qué información pide?", ["Precios y plazos de entrega", "Solo precios", "Solo plazos", "Nada"], "«Die Preise und die Lieferzeiten»"),
     ch("¿Cuándo recibe la información?", ["Hasta el viernes", "Hoy", "El lunes", "Nunca"], "«bis Freitag»"),
     tf("La oferta ya no vale.", false, "«gilt noch»"),
     tf("Frau Aydin agradece.", true, "«Vielen Dank»"),

@@ -115,7 +115,7 @@ export const READINGS_B2W: Record<string, Lesson> = {
     [
       { type: "choice", q: "¿Sobre quién escribe el reportaje?", options: ["Un escritor que publicó su primer libro de poemas", "Un político", "Un actor", "Un pintor"], answer: "Un escritor que publicó su primer libro de poemas", why: "«seinen ersten Gedichtband»" },
       { type: "choice", q: "¿Para qué debe servir el título?", options: ["Para despertar curiosidad", "Para resumir todo", "Para confundir", "Para cumplir el espacio"], answer: "Para despertar curiosidad", why: "«soll die Leser neugierig machen»" },
-      { type: "choice", q: "¿Qué fue difícil según el autor?", options: ["La traducción de sus poemas", "La publicación", "La lectura", "La corrección"], answer: "La traducción de sus poemas", why: "«Übersetzung … war schwierig»" },
+      { type: "choice", q: "¿Qué fue difícil según el autor?", options: ["La traducción de sus poemas", "La publicación", "La lectura", "La corrección"], answer: "La traducción de sus poemas", why: "«dass die Übersetzung seiner Gedichte ins Deutsche schwierig war»" },
       { type: "choice", q: "¿Qué debe crearse si aumenta la soledad?", options: ["Lugares de encuentro con arte y literatura", "Más trabajo", "Más reglas", "Más tecnología"], answer: "Lugares de encuentro con arte y literatura", why: "«Orte der Begegnung»" },
       { type: "tf", q: "Para la autora, la tolerancia es solo una consigna.", answer: false, why: "«keine Schlagworte, sondern Aufgaben»" },
       { type: "tf", q: "Quiere que el lector entienda más al final que al principio.", answer: true, why: "«mehr verstehen als vorher»" },

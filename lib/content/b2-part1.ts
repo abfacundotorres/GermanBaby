@@ -339,7 +339,7 @@ export const UNITS_B2_PART1: Unit[] = [
           ],
           questions: [
             { type: "fill", q: "¿Hace cuántos años se construyó el puente?", answers: ["2", "zwei"], hint: "un número", why: "«die vor zwei Jahren gebaute Brücke»." },
-            { type: "choice", q: "¿Por qué nadie cruza el puente?", options: ["Lleva a un parque que todavía no existe", "Está roto", "Está prohibido", "Es muy caro"], answer: "Lleva a un parque que todavía no existe", why: "«sie führt zu einem noch nicht gebauten Park»." },
+            { type: "choice", q: "¿Por qué nadie cruza el puente?", options: ["Lleva a un parque que todavía no existe", "Está roto", "Está prohibido", "Es muy caro"], answer: "Lleva a un parque que todavía no existe", why: "«Weil sie zu einem noch nicht gebauten Park führt»." },
             { type: "choice", q: "¿Qué es el negocio que abrió ayer?", options: ["Una librería", "Un café", "Una panadería", "Una farmacia"], answer: "Una librería", why: "«Ein Buchladen»." },
             { type: "tf", q: "La dueña vive en el barrio.", answer: false, why: "«Die in Berlin lebende Besitzerin kommt nur am Wochenende»." },
           ],

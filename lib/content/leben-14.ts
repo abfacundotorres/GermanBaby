@@ -279,7 +279,7 @@ const L: Record<string, Lesson> = {
     ["f", "Frau Lenz", "Insgesamt lässt sich sagen, dass der Trend positiv ist, aber wir müssen sicherer werden.", "En total se puede decir que la tendencia es positiva, pero tenemos que ser más seguros."],
     ["m", "Herr Hahn", "Vielen Dank. Das war sehr klar.", "Muchas gracias. Fue muy claro."],
   ], [
-    ch("¿Qué muestra el gráfico?", ["El tránsito de bicicletas desde 2010", "Los precios", "La población", "El clima"], "«Fahrradverkehr seit 2010»"),
+    ch("¿Qué muestra el gráfico?", ["El tránsito de bicicletas desde 2010", "Los precios", "La población", "El clima"], "«die Entwicklung des Fahrradverkehrs seit 2010»"),
     ch("¿Cuál es la proporción actual?", ["El veinte por ciento", "El diez por ciento", "El cuarenta por ciento", "El cinco por ciento"], "«zwanzig Prozent»"),
     ch("¿Por qué creció?", ["Nuevas rutas y bicicletas más baratas", "Más lluvia", "Más autos", "Más turismo"], "«neue Wege … billiger»"),
     ch("¿Qué problema aparece?", ["Más accidentes", "Menos rutas", "Más ruido", "Más costos"], "«bei Unfällen»"),

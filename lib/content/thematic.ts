@@ -1359,7 +1359,7 @@ export const THEMATIC_B1: Record<string, Lesson> = {
       ["f", "Eva", "Die wichtigste Zutat ist Geduld, nicht weniger Salz.", "El ingrediente más importante es la paciencia, no menos sal."],
       ["m", "Nils", "Dann bereite ich morgen die Suppe zu. Mit nur einem Gramm Salz.", "Entonces mañana la preparo yo. Con un solo gramo de sal."],
     ],
-    [qc("¿Qué opina Nils de la sopa?", ["Que está demasiado salada", "Que está fría", "Que es perfecta", "Que está dulce"], "«zu salzig»."), qt("Eva piensa que la sopa está mal.", false, "«sie ist perfekt»."), qc("¿Qué va a hacer Nils mañana?", ["Preparar la sopa él", "Comprar una sopa", "No comer sopa", "Salir a comer"], "«bereite ich morgen die Suppe zu»."),
+    [qc("¿Qué opina Nils de la sopa?", ["Que está demasiado salada", "Que está fría", "Que es perfecta", "Que está dulce"], "«zu salzig»."), qt("Eva piensa que la sopa está mal.", false, "«Meiner Meinung nach ist sie perfekt»."), qc("¿Qué va a hacer Nils mañana?", ["Preparar la sopa él", "Comprar una sopa", "No comer sopa", "Salir a comer"], "«bereite ich morgen die Suppe zu»."),
     ]),
   "praeposition-verben": thema("naturaleza y paisaje", "⛰️", "Hablar de montañas, lagos, bosques y del clima en la naturaleza.",
     ["Los verbos con preposición se aprenden bien con situaciones: «sich auf die Wanderung freuen», «von den Bergen träumen». Este vocabulario cubre el paisaje y el clima que hace falta para contar una salida."],
