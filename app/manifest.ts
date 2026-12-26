@@ -12,9 +12,9 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#fffaf0",
     lang: "es",
     icons: [
-      { src: "/icons/donki-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
-      { src: "/icons/donki-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
-      { src: "/icons/donki-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+      { src: "/icons/burro-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: "/icons/burro-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
+      { src: "/icons/burro-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
   };
 }

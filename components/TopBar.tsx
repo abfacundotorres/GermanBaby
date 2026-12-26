@@ -31,7 +31,7 @@ export default function TopBar() {
     <header className="topbar">
       <div className="topbar-inner">
         <Link href="/" className="brand-mini">
-          <img src="/icons/donki-face.png" alt="" width={40} height={40} /> <span>DankeDonkey</span>
+          <img src="/icons/burro-face.png" alt="" width={40} height={40} /> <span>DankeDonkey</span>
         </Link>
         <span className="stat-chip chip-fire" title="Racha de días">🔥 {currentStreak(p)}</span>
         <span className="stat-chip chip-gem" title="Gemas">💎 {p.gems}</span>

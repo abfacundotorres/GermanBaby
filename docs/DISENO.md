@@ -64,7 +64,7 @@ localStorage: XP, racha, lecciones, cajas de repaso, logros
 
 Pensada para el celular, con un diseño de juego tipo Duolingo (mecánicas propias, mascota propia). La app se llama **DankeDonkey** (de «danke» y «donkey», burro en inglés).
 
-- **Logo:** insignia de Donki, el burro, con sombrero tirolés y el nombre. Completo en el ícono de la app y en la entrada (`public/icons/donki-*.png`, `app/apple-icon.png`); solo la cara en la barra superior y la pestaña (`donki-face.png`, `app/icon.png`), donde el texto no se leería. Dentro de la app, Donki es el dibujo animado de `Mascot.tsx`.
+- **Logo:** burro de perfil en línea azul marino, con la bandera alemana en una oreja. Completo, con el nombre, en la entrada (`public/icons/burro-logo.png`); solo el burro en los íconos, la barra superior y la pestaña (`burro-*.png`, `app/icon.png`, `app/apple-icon.png`). Dentro de la app, Donki es el dibujo animado de `Mascot.tsx`.
 - **Camino de lecciones:** nodos en zigzag por unidad, con globo «EMPEZAR» en la lección actual, estrellas en las completadas y candados. Tocar un nodo abre una tarjeta con el objetivo, para no entrar por error.
 - **Mascota Donki**, un burrito alemán dibujado en SVG con sombrero tirolés y bufanda negro-rojo-dorado: cambia de cara y de orejas según el momento (contento, festejando, triste, pensando, dormido), parpadea y mueve las orejas. Acompaña la lección actual en el camino.
 - **Corazones:** 5 por lección. Cada error resta uno. Sin corazones se ofrece reintentar la lección: no se pierden XP ni progreso (sin castigo real).
