@@ -78,7 +78,7 @@ export const UNITS_B1_PART6: Unit[] = [
           lines: [
             { who: "f", name: "Lena", de: "Hast du die Sitzung schon vorbereitet? Die Tagesordnung ist noch nicht fertig.", es: "¿Ya preparaste la reunión? El orden del día todavía no está listo." },
             { who: "m", name: "Paul", de: "Fast. Ich organisiere noch den Raum. Wer nimmt teil?", es: "Casi. Todavía organizo la sala. ¿Quién participa?" },
-            { who: "f", name: "Lena", de: "Acht Personen. Sie müssen sich bis Mittwoch melden, das ist die Frist.", es: "Ocho personas. Tienen que avisar hasta el miércoles; ese es el plazo." },
+            { who: "f", name: "Lena", de: "Acht Personen. Sie müssen sich bis Mittwoch melden, das ist die Frist.", es: "Ocho personas. Tienen que avisar para el miércoles; ese es el plazo." },
             { who: "m", name: "Paul", de: "Dann vereinbare ich den Termin gleich mit der Chefin.", es: "Entonces acuerdo la fecha enseguida con la jefa." },
           ],
           questions: [

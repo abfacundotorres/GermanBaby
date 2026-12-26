@@ -32,7 +32,7 @@ ex("sieben", "Sieben plus eins ist acht.", "Siete más uno es ocho.");
 ex("acht", "Acht plus eins ist neun.", "Ocho más uno es nueve.");
 ex("neun", "Neun plus eins ist zehn.", "Nueve más uno es diez.");
 ex("zehn", "Zehn minus eins ist neun.", "Diez menos uno es nueve.");
-ex("das Jahr", "Zehn Jahre sind viel.", "Diez años son mucho.");
+ex("das Jahr", "Zehn Jahre sind eine lange Zeit.", "Diez años es mucho tiempo.");
 ex("alt", "Max ist acht Jahre alt.", "Max tiene ocho años.");
 ex("jung", "Lena ist jung.", "Lena es joven.");
 
@@ -549,7 +549,7 @@ ex("der Umsatz", "Der Umsatz ist deutlich besser.", "Las ventas son notablemente
 ex("deutlich", "Das Wetter ist deutlich besser.", "El tiempo está notablemente mejor.");
 
 // ---------- Unidad 9: Aussprache (pronunciación)
-ex("über", "Der Kaffee ist über zehn Euro.", "El café cuesta más de diez euros.");
+ex("über", "Der Kaffee kostet über zehn Euro.", "El café cuesta más de diez euros.");
 ex("für", "Der Kaffee ist für Anna.", "El café es para Anna.");
 ex("das Büro", "Ich arbeite im Büro.", "Trabajo en la oficina.");
 ex("hören", "Ich möchte Tom hören.", "Quiero escuchar a Tom.");

@@ -292,7 +292,7 @@ const R: Record<string, Lesson> = {
     ]),
   "feste-phrasen": reading("Weihnachten und Silvester", "Leer un texto sencillo sobre las fiestas de fin de año.", [], [], "Feiern im Winter",
     [
-      "Im Dezember feiert man in Deutschland Weihnachten. Die Familie sitzt zusammen und isst. Es gibt Geschenke und Kerzen. Man sagt: Frohe Weihnachten! Auch die Nachbarn wünschen sich Schöne Feiertage.",
+      "Im Dezember feiert man in Deutschland Weihnachten. Die Familie sitzt zusammen und isst. Es gibt Geschenke und Kerzen. Man sagt: Frohe Weihnachten! Auch die Nachbarn wünschen sich schöne Feiertage.",
       "Am letzten Tag des Jahres feiert man Silvester. Um Mitternacht gibt es ein Feuerwerk. Man sagt: Guten Rutsch! und Frohes neues Jahr! Viele Freunde laden sich ein und feiern zusammen. Es ist immer ein schöner Abend.",
     ],
     [
@@ -394,7 +394,7 @@ const L: Record<string, Lesson> = {
   "einkaufen-phrasen": listening("una compra más larga", "Seguir una conversación larga en el supermercado.", "Una compra grande", "Una clienta y una vendedora conversan", [
     ["f", "Frau Aydin", "Guten Morgen. Ich brauche Brot, Käse und Milch. Wo finde ich das?", "Buen día. Necesito pan, queso y leche. ¿Dónde lo encuentro?"],
     ["m", "Herr Frei", "Das Brot ist hier vorn. Käse und Milch sind im Regal links.", "El pan está acá adelante. El queso y la leche están en la góndola de la izquierda."],
-    ["f", "Frau Aydin", "Danke. Haben Sie Brötchen noch? Ich möchte sechs.", "Gracias. ¿Tiene panecillos todavía? Quiero seis."],
+    ["f", "Frau Aydin", "Danke. Haben Sie noch Brötchen? Ich möchte sechs.", "Gracias. ¿Tiene panecillos todavía? Quiero seis."],
     ["m", "Herr Frei", "Ja, ganz frisch. Sonst noch etwas?", "Sí, bien frescos. ¿Algo más?"],
     ["f", "Frau Aydin", "Was kostet das Kilo Äpfel?", "¿Cuánto cuesta el kilo de manzanas?"],
     ["m", "Herr Frei", "Drei Euro. Heute sind sie im Angebot.", "Tres euros. Hoy están en oferta."],
@@ -445,7 +445,7 @@ const L: Record<string, Lesson> = {
     ["m", "Herr Said", "Können Sie das reparieren? Es ist ziemlich kalt.", "¿Puede repararlo? Hace bastante frío."],
     ["f", "Frau Keller", "Ja, der Techniker kommt morgen früh. Wann möchten Sie einziehen?", "Sí, el técnico viene mañana temprano. ¿Cuándo quiere mudarse?"],
     ["m", "Herr Said", "Ab dem ersten Mai wäre gut.", "Desde el uno de mayo estaría bien."],
-    ["f", "Frau Keller", "Das passt. Ich schicke Ihnen den Vertrag per Post.", "Eso calza. Le mando el contrato por correo."],
+    ["f", "Frau Keller", "Das passt. Ich schicke Ihnen den Vertrag per Post.", "Está bien. Le mando el contrato por correo."],
   ], [
     ch("¿Qué hay en la cocina?", ["Todo lo necesario", "Nada", "Solo una mesa", "Un horno roto"], "«alles ist da»"),
     ch("¿Cómo es el balcón?", ["Chico y hacia el sur", "Grande y al norte", "No hay", "Cerrado"], "«kleinen Balkon … nach Süden»"),

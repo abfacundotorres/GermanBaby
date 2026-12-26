@@ -132,7 +132,7 @@ const U = [
       cz("Ein wichtiger ___ ist die Gesundheit.", "Un punto importante es la salud.", ["Punkt", "Tag", "Ort", "Raum"], "Punkt", "Punto clave."),
       cz("Zum ___ fasse ich zusammen.", "Al final resumo.", ["Schluss", "Anfang", "Beispiel", "Glück"], "Schluss", "Cierre."),
       { kind: "build", es: "Muchas gracias por su atención", answer: "Vielen Dank für Ihre Aufmerksamkeit", extra: ["Danke", "Ihr", "Fragen"] },
-      { kind: "write", es: "Decí que querés hablar sobre el medio ambiente.", references: ["Ich möchte über das Thema Umwelt sprechen", "Ich möchte über Umwelt sprechen"] },
+      { kind: "write", es: "Decí que querés hablar sobre el medio ambiente.", references: ["Ich möchte über das Thema Umwelt sprechen", "Ich möchte über die Umwelt sprechen"] },
       { kind: "dictation", de: "Zum Schluss fasse ich zusammen", es: "Al final resumo" },
       { kind: "speak", de: "Gibt es noch Fragen", es: "¿Hay más preguntas?" },
     ], "En clase", "Una estudiante presenta", [
@@ -393,7 +393,7 @@ const L: Record<string, Lesson> = {
   "vortrag-b1": listening("una exposición con preguntas", "Seguir una exposición larga y sus preguntas.", "Una clase", "Una estudiante y un docente", [
     ["f", "Frau Dietz", "Guten Morgen. Ich möchte über das Thema Recycling sprechen.", "Buen día. Quisiera hablar sobre el tema del reciclaje."],
     ["f", "Frau Dietz", "Zuerst möchte ich erklären, was Recycling bedeutet.", "Primero quisiera explicar qué significa reciclaje."],
-    ["m", "Herr Roth", "Das ist ein wichtiger Punkt für unsere Stadt.", "Es un punto importante para nuestra ciudad."],
+    ["m", "Herr Roth", "Das ist ein aktuelles Thema für unsere Stadt.", "Es un tema actual para nuestra ciudad."],
     ["f", "Frau Dietz", "Ein wichtiger Punkt ist die Mülltrennung. Sie spart Ressourcen.", "Un punto importante es la separación de residuos. Ahorra recursos."],
     ["m", "Herr Roth", "Haben Sie Beispiele aus dem Alltag?", "¿Tiene ejemplos de la vida diaria?"],
     ["f", "Frau Dietz", "Ja. Papier, Glas und Plastik trennen wir in verschiedene Behälter.", "Sí. Papel, vidrio y plástico los separamos en distintos contenedores."],
@@ -415,13 +415,13 @@ const L: Record<string, Lesson> = {
     ["m", "Herr Neumann", "Erzähl mal, wie war deine Reise nach Italien?", "Contame, ¿cómo fue tu viaje a Italia?"],
     ["f", "Frau Ott", "Letzten Sommer war ich in Rom. Am Anfang war ich nervös, weil ich allein reiste.", "El verano pasado estuve en Roma. Al principio estaba nerviosa porque viajaba sola."],
     ["m", "Herr Neumann", "Und wie war das Wetter?", "¿Y cómo estuvo el clima?"],
-    ["f", "Frau Ott", "Leider hat es den ganzen ersten Tag geregnet. Wir blieben im Hotel.", "Lamentablemente llovió todo el primer día. Nos quedamos en el hotel."],
+    ["f", "Frau Ott", "Leider hat es den ganzen ersten Tag geregnet. Ich blieb im Hotel.", "Lamentablemente llovió todo el primer día. Me quedé en el hotel."],
     ["m", "Herr Neumann", "Und danach?", "¿Y después?"],
-    ["f", "Frau Ott", "Plötzlich verpasste ich den Zug zum Flughafen. Zuerst dachte ich, dass alles verloren ist.", "De repente perdí el tren al aeropuerto. Al principio pensé que todo estaba perdido."],
+    ["f", "Frau Ott", "Am letzten Tag verpasste ich den Zug zum Flughafen. Zuerst dachte ich, dass alles verloren ist.", "El último día perdí el tren al aeropuerto. Al principio pensé que todo estaba perdido."],
     ["m", "Herr Neumann", "Und was hast du gemacht?", "¿Y qué hiciste?"],
     ["f", "Frau Ott", "Zum Glück half mir ein Taxifahrer. Er fuhr mich schnell hin.", "Por suerte me ayudó un taxista. Me llevó rápido."],
     ["m", "Herr Neumann", "Wow. Hast du dein Flugzeug noch bekommen?", "Wow. ¿Alcanzaste tu avión?"],
-    ["f", "Frau Ott", "Ja, gerade noch. Danach waren wir alle erleichtert.", "Sí, justo. Después todos estábamos aliviados."],
+    ["f", "Frau Ott", "Ja, gerade noch. Danach war ich sehr erleichtert.", "Sí, justo. Después sentí un gran alivio."],
     ["m", "Herr Neumann", "Das war sicher ein unvergessliches Erlebnis.", "Seguro fue una experiencia inolvidable."],
     ["f", "Frau Ott", "Ja. Am Ende hat sich die Reise gelohnt. Das werde ich nie vergessen.", "Sí. Al final el viaje valió la pena. Eso nunca lo voy a olvidar."],
   ], [
@@ -441,7 +441,7 @@ const T: Record<string, Lesson> = {
     w("die Anrede", "el saludo inicial", "🙋", "Die Anrede lautet Sehr geehrte Frau Weber.", "El saludo inicial es Estimada señora Weber."),
   ], [
     cz("Im ___ finden Sie den Vertrag.", "En el adjunto encuentra el contrato.", ["Anhang", "Anrede", "Grußformel", "Brief"], "Anhang", "Archivo adjunto."),
-    cz("Die ___ am Anfang des Mails ist Sehr geehrte Frau Weber.", "El saludo inicial del mail es Estimada señora Weber.", ["Anrede", "Grußformel", "Anhang", "Antwort"], "Anrede", "Primer renglón."),
+    cz("Die ___ am Anfang der Mail ist Sehr geehrte Frau Weber.", "El saludo inicial del mail es Estimada señora Weber.", ["Anrede", "Grußformel", "Anhang", "Antwort"], "Anrede", "Primer renglón."),
     { kind: "build", es: "La fórmula de despedida debe ser cortés", answer: "Die Grußformel muss höflich sein", extra: ["Anhang", "müssen", "frech"] },
     { kind: "write", es: "Decí que en el adjunto está el contrato.", references: ["Im Anhang finden Sie den Vertrag", "Im Anhang ist der Vertrag"] },
     { kind: "dictation", de: "Die Anrede muss höflich sein", es: "El saludo inicial debe ser cortés" },

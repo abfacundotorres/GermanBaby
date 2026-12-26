@@ -55,7 +55,7 @@ export const READINGS: Record<string, Lesson> = {
       { kind: "write", es: "el número de la casa", references: ["die Hausnummer"] },
     ],
     "Mi vida en números",
-    ["Hallo! Ich heiße Tom. Ich bin zehn Jahre alt. Meine Hausnummer ist sieben. Meine Zimmernummer ist acht. Meine Telefonnummer ist null, eins, zwei, drei, vier, fünf. Mein Bruder ist sechs Jahre alt. Er ist jung. Wie alt bist du? Und was ist deine Nummer?"],
+    ["Hallo! Ich heiße Tom. Ich bin zehn Jahre alt. Meine Hausnummer ist sieben. Meine Zimmernummer ist acht. Meine Telefonnummer ist null, eins, zwei, drei, vier, fünf. Mein Bruder ist sechs Jahre alt. Er ist jung. Wie alt bist du? Und wie ist deine Nummer?"],
     ["¡Hola! Me llamo Tom. Tengo diez años. El número de mi casa es siete. El número de mi habitación es ocho. Mi número de teléfono es cero, uno, dos, tres, cuatro, cinco. Mi hermano tiene seis años. Es chico. ¿Cuántos años tenés vos? ¿Y cuál es tu número?"],
     [
       { type: "fill", q: "¿Cuántos años tiene Tom?", answers: ["10", "zehn"], hint: "un número", why: "«zehn Jahre alt»." },
@@ -125,7 +125,7 @@ export const READINGS: Record<string, Lesson> = {
     ],
     "Nora y Paul",
     ["Ich heiße Nora. Ich wohne in Berlin und arbeite dort. Mein Freund Paul wohnt in München. Er ist Schüler und spielt gern Fußball. Wir sind Freunde, aber wir wohnen nicht zusammen. Ich koche gern, und er kocht nicht gern. Was machst du gern? Wo wohnst du?"],
-    ["Me llamo Nora. Vivo en Berlín y trabajo allí. Mi amigo Paul vive en Múnich. Es alumno y juega con gusto al fútbol. Somos amigos, pero no vivimos juntos. A mí me gusta cocinar y a él no le gusta cocinar. ¿Qué te gusta hacer? ¿Dónde vivís?"],
+    ["Me llamo Nora. Vivo en Berlín y trabajo allí. Mi amigo Paul vive en Múnich. Es alumno y le gusta jugar al fútbol. Somos amigos, pero no vivimos juntos. A mí me gusta cocinar y a él no le gusta cocinar. ¿Qué te gusta hacer? ¿Dónde vivís?"],
     [
       { type: "choice", q: "¿Dónde vive Nora?", options: ["En Berlín", "En Múnich", "En Viena", "En Hamburgo"], answer: "En Berlín", why: "«Ich wohne in Berlin»." },
       { type: "choice", q: "¿Dónde vive Paul?", options: ["En Múnich", "En Berlín", "En Colonia", "En Zúrich"], answer: "En Múnich", why: "«Paul wohnt in München»." },
@@ -169,9 +169,9 @@ export const READINGS: Record<string, Lesson> = {
       cz("Die Tomaten sind ___.", "Los tomates son caros.", ["teuer", "billig", "klein", "alt"], "teuer", "En el texto: «die Tomaten sind teuer»."),
       { kind: "write", es: "el kilo", references: ["das Kilo"] },
     ],
-    "Eine Einkaufstour",
+    "Auf dem Markt",
     ["Heute gehe ich auf den Markt. Ich nehme ein Kilo Äpfel und zwei Kilo Tomaten. Die Äpfel sind billig, aber die Tomaten sind teuer. Das macht zwölf Euro. Ich habe zwanzig Euro. Die Verkäuferin gibt mir acht Euro zurück. Danke und auf Wiedersehen!"],
-    ["Hoy voy al mercado. Llevo un kilo de manzanas y dos kilos de tomates. Las manzanas son baratas, pero los tomates son caros. Eso hace doce euros. Tengo veinte euros. La vendedora me devuelve ocho euros. ¡Gracias y hasta luego!"],
+    ["Hoy voy al mercado. Llevo un kilo de manzanas y dos kilos de tomates. Las manzanas son baratas, pero los tomates son caros. Son doce euros. Tengo veinte euros. La vendedora me devuelve ocho euros. ¡Gracias y hasta luego!"],
     [
       { type: "choice", q: "¿Qué lleva?", options: ["Manzanas y tomates", "Solo manzanas", "Pan y leche", "Café"], answer: "Manzanas y tomates", why: "«Äpfel und Tomaten»." },
       { type: "fill", q: "¿Cuántos kilos de tomates lleva?", answers: ["2", "zwei"], hint: "un número", why: "«zwei Kilo Tomaten»." },
@@ -300,12 +300,12 @@ export const READINGS: Record<string, Lesson> = {
     ],
     [
       cz("Ich ___ mit dem Zug gefahren.", "Viajé en tren.", ["bin", "habe", "hat", "ist"], "bin", "«fahren» usa «sein»."),
-      cz("Ich ___ ein Museum gesehen.", "Vi un museo.", ["habe", "bin", "ist", "hat"], "habe", "«sehen» usa «haben»."),
+      cz("Ich ___ ein Museum besucht.", "Visité un museo.", ["habe", "bin", "ist", "hat"], "habe", "«besuchen» usa «haben»."),
       { kind: "write", es: "la excursión", references: ["der Ausflug"] },
     ],
     "Ein Ausflug",
-    ["Am Samstag habe ich einen Ausflug gemacht. Ich bin mit dem Zug nach Hamburg gefahren. Dort habe ich ein Museum gesehen und viele Fotos gemacht. Am Abend habe ich Fisch gegessen. Das war ein schöner Tag!"],
-    ["El sábado hice una excursión. Viajé en tren a Hamburgo. Allá vi un museo y saqué muchas fotos. A la noche comí pescado. ¡Fue un lindo día!"],
+    ["Am Samstag habe ich einen Ausflug gemacht. Ich bin mit dem Zug nach Hamburg gefahren. Dort habe ich ein Museum besucht und viele Fotos gemacht. Am Abend habe ich Fisch gegessen. Das war ein schöner Tag!"],
+    ["El sábado hice una excursión. Viajé en tren a Hamburgo. Allá visité un museo y saqué muchas fotos. A la noche comí pescado. ¡Fue un lindo día!"],
     [
       { type: "choice", q: "¿Cómo viajó?", options: ["En tren", "En bus", "En auto", "En avión"], answer: "En tren", why: "«mit dem Zug»." },
       { type: "choice", q: "¿Qué comió a la noche?", options: ["Pescado", "Carne", "Sopa", "Pizza"], answer: "Pescado", why: "«Fisch gegessen»." },

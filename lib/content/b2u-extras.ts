@@ -395,7 +395,7 @@ export const THEMATIC_B2U: Record<string, Lesson> = {
           w("der Engpass", "el cuello de botella", "🚧", "Es gibt einen Engpass bei den Fachkräften.", "Hay escasez de personal calificado.")
     ],
     [
-      cz("Wegen eines ___ in der Lieferkette fehlen viele Teile.", "Por un cuello de botella en la cadena de suministro faltan muchas piezas.", ["Engpass", "Wirtschaftszweig", "Kostenfaktor", "Wohlfahrt"], "Engpass", "«der Engpass» = cuello de botella."),
+      cz("Es gibt einen ___ in der Lieferkette, deshalb fehlen viele Teile.", "Hay un cuello de botella en la cadena de suministro, por eso faltan muchas piezas.", ["Engpass", "Wirtschaftszweig", "Kostenfaktor", "Wohlfahrt"], "Engpass", "«der Engpass» = cuello de botella."),
       cz("In einer ___ bestimmen Angebot und Nachfrage die Preise.", "En una economía de mercado la oferta y la demanda determinan los precios.", ["Marktwirtschaft", "Leistungsgesellschaft", "Wohlfahrt", "Wachstumsrate"], "Marktwirtschaft", "«die Marktwirtschaft» = economía de mercado."),
       { kind: "write", es: "la tasa de crecimiento", references: ["die Wachstumsrate"] },
       { kind: "write", es: "el sector económico", references: ["der Wirtschaftszweig"] },
@@ -552,7 +552,7 @@ export const LONG_B2U: Record<string, Lesson> = {
       ["f", "Frau Lang", "Ja. Er hat zugesichert, dass alles in einer Woche fertig ist. Die Frist hat er nicht eingehalten.", "Sí. Aseguró que todo estaría listo en una semana. No respetó el plazo."],
       ["m", "Herr Krüger", "Dann können wir verhandeln. Wenn er sich weigert, ist eine Klage möglich.", "Entonces podemos negociar. Si se niega, es posible una demanda."],
       ["f", "Frau Lang", "Er verweigert jede Entschädigung und sagt, die Zuständigkeit liege bei der Hausverwaltung.", "Se niega a toda indemnización y dice que la competencia es de la administración del edificio."],
-      ["m", "Herr Krüger", "Das stimmt so nicht. Die Haftung liegt beim Vermieter. Ich schicke ihm eine Verfügung.", "Eso no es así. La responsabilidad es del propietario. Le envío una disposición."],
+      ["m", "Herr Krüger", "Das stimmt so nicht. Die Haftung liegt beim Vermieter. Ich schicke ihm ein Schreiben.", "Eso no es así. La responsabilidad es del propietario. Le mando una carta."],
       ["f", "Frau Lang", "Brauche ich einen Nachweis für die Schäden? Fotos habe ich.", "¿Necesito un comprobante de los daños? Tengo fotos."],
       ["m", "Herr Krüger", "Fotos sind ein guter Nachweis. Zusätzlich kann eine Behörde die Wohnung kontrollieren.", "Las fotos son una buena prueba. Además un organismo puede controlar la vivienda."],
       ["f", "Frau Lang", "Die Bürokratie schreckt mich ab. Ich will keine lange Verhandlung.", "La burocracia me asusta. No quiero una negociación larga."],

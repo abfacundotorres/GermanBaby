@@ -464,7 +464,7 @@ export const LONG_LISTENINGS_B1Z: Record<string, Lesson> = {
       ["m", "Tom", "Gibt es Unterhaltung für alle?", "¿Hay entretenimiento para todos?"],
       ["f", "Anna", "Ja, ein Komiker, er ist wirklich witzig und ein bisschen verrückt.", "Sí, un humorista, es realmente gracioso y un poco loco."],
       ["m", "Tom", "Ich bin begeistert! Wer verbringt den Abend sonst noch mit uns?", "¡Estoy entusiasmado! ¿Quién más pasa la noche con nosotros?"],
-      ["f", "Anna", "Zwanzig Kollegen. Alle sind ordentlich eingeladen.", "Veinte colegas. Todos están invitados formalmente."],
+      ["f", "Anna", "Zwanzig Kollegen. Alle sind offiziell eingeladen.", "Veinte colegas. Todos están invitados formalmente."],
       ["m", "Tom", "Perfekt. Bis Samstag!", "Perfecto. ¡Hasta el sábado!"],
     ],
     [
@@ -510,7 +510,7 @@ export const LONG_LISTENINGS_B1Z: Record<string, Lesson> = {
     "Un negocio",
     "Una asesora habla con un emprendedor",
     [
-      ["f", "Beraterin", "Guten Tag, Herr Maier. Sie möchten eine Firma gründen?", "Buenas tardes, Herr Maier. ¿Quiere fundar una empresa?"],
+      ["f", "Beraterin", "Guten Tag, Herr Maier. Sie möchten eine Firma gründen?", "Buenas tardes, señor Maier. ¿Quiere fundar una empresa?"],
       ["m", "Herr Maier", "Ja. Wir wollen Kleidung aus Bio-Stoff herstellen und anbieten.", "Sí. Queremos fabricar y ofrecer ropa de tela orgánica."],
       ["f", "Beraterin", "Wie ist die finanzielle Lage? Was brauchen Sie an Ausrüstung?", "¿Cómo es la situación financiera? ¿Qué necesita de equipo?"],
       ["m", "Herr Maier", "Wir erwerben gebrauchte Maschinen. Das senkt die Kosten.", "Adquirimos máquinas usadas. Eso baja los costos."],
@@ -566,7 +566,7 @@ export const LONG_LISTENINGS_B1Z: Record<string, Lesson> = {
     "En la comisaría",
     "Una policía habla con un vecino que sufrió un robo",
     [
-      ["f", "Polizistin", "Guten Tag, Herr Klein. Was ist passiert?", "Buenas tardes, Herr Klein. ¿Qué pasó?"],
+      ["f", "Polizistin", "Guten Tag, Herr Klein. Was ist passiert?", "Buenas tardes, señor Klein. ¿Qué pasó?"],
       ["m", "Herr Klein", "Bei mir wurde eingebrochen. Die Tür wurde aufgestoßen.", "En mi casa entraron a robar. Empujaron la puerta."],
       ["f", "Polizistin", "Haben Sie etwas Auffälliges bemerkt?", "¿Notó algo llamativo?"],
       ["m", "Herr Klein", "Nein. Ich will niemanden verdächtigen oder mit jemandem verwechseln.", "No. No quiero sospechar de nadie ni confundirlo con otra persona."],

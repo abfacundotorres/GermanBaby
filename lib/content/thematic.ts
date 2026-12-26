@@ -417,7 +417,7 @@ export const THEMATIC: Record<string, Lesson> = {
       cz("Der Bundestag hat gestern über das Gesetz ___.", "El Bundestag votó ayer la ley.", ["abgestimmt", "gewählt", "versprochen", "regiert"], "abgestimmt", "Sobre un tema puntual se usa «abstimmen über»; «wählen» es elegir personas o partidos."),
       cz("Die ___ kritisiert die Pläne der Regierung.", "La oposición critica los planes del gobierno.", ["Opposition", "Mehrheit", "Koalition", "Wahl"], "Opposition", "Criticar al gobierno es el papel de la «Opposition»."),
       { kind: "quiz", question: "«Wir haben einen Kompromiss gefunden.» ¿Qué pasó?", options: ["Cada parte cedió algo y llegaron a un acuerdo", "Asumieron una obligación", "Ganó una de las partes", "Se pelearon"], answer: "Cada parte cedió algo y llegaron a un acuerdo", explanation: "«Kompromiss» es un falso amigo: es un acuerdo intermedio, no una obligación (que es «die Verpflichtung»).", category: "vocabulario" },
-      { kind: "build", es: "El que no vota no se puede quejar", answer: "Wer nicht wählt darf sich nicht beschweren", extra: ["kann", "wählen", "Wen"] },
+      { kind: "build", es: "El que no vota no se puede quejar", answer: "Wer nicht wählt, darf sich nicht beschweren", extra: ["kann", "wählen", "Wen"] },
       { kind: "write", es: "El gobierno no tiene mayoría", references: ["Die Regierung hat keine Mehrheit"] },
       { kind: "speak", de: "Im Wahlkampf versprechen alle Parteien dasselbe.", es: "En la campaña todos los partidos prometen lo mismo." },
       { kind: "dictation", de: "Die Abgeordneten stimmen heute ab.", es: "Los diputados votan hoy." },

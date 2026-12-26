@@ -514,7 +514,7 @@ export const LONG_B2W: Record<string, Lesson> = {
     "Die Betriebsversammlung",
     "La representante del personal habla con el gerente",
     [
-      ["m", "Herr Kranz", "Frau Berger, danke, dass Sie gekommen sind. Wie ist die Stimmung im Betrieb?", "Frau Berger, gracias por venir. ¿Cómo está el ánimo en la empresa?"],
+      ["m", "Herr Kranz", "Frau Berger, danke, dass Sie gekommen sind. Wie ist die Stimmung im Betrieb?", "Señora Berger, gracias por venir. ¿Cómo está el ánimo en la empresa?"],
       ["f", "Frau Berger", "Ehrlich gesagt nervös. Viele Arbeitnehmer haben Angst vor einer Rezession.", "Sinceramente nervioso. Muchos empleados temen una recesión."],
       ["m", "Herr Kranz", "Die Konjunktur ist tatsächlich schwach, aber unsere Produktion läuft stabil.", "La coyuntura es realmente débil, pero nuestra producción funciona estable."],
       ["f", "Frau Berger", "Und der Export? Bei uns hängen viele Stellen daran.", "¿Y la exportación? Aquí dependen de ella muchos puestos."],
@@ -620,7 +620,7 @@ export const LONG_B2W: Record<string, Lesson> = {
       ["m", "Student", "Was ist mit der Artenvielfalt?", "¿Y qué hay de la biodiversidad?"],
       ["f", "Dr. Schmidt", "Wir verlieren Arten, weil Ökosysteme zerstört werden, zum Beispiel durch Abholzung.", "Perdemos especies porque se destruyen ecosistemas, por ejemplo por la tala."],
       ["m", "Student", "Was kann jeder Einzelne tun?", "¿Qué puede hacer cada persona?"],
-      ["f", "Dr. Schmidt", "Weniger verschwenden, mehr Wiederverwertung und Nachhaltigkeit im Alltag. Und die Politik muss mit dem Umweltschutz ernst machen.", "Derrochar menos, más reciclaje y sostenibilidad en la vida diaria. Y la política tiene que tomarse en serio la protección ambiental."],
+      ["f", "Dr. Schmidt", "Weniger verschwenden, mehr Wiederverwertung und Nachhaltigkeit im Alltag. Und die Politik muss mit dem Umweltschutz Ernst machen.", "Derrochar menos, más reciclaje y sostenibilidad en la vida diaria. Y la política tiene que tomarse en serio la protección ambiental."],
     ],
     [
       { type: "choice", q: "¿Qué efecto refuerza el calentamiento global?", options: ["El efecto invernadero", "La lluvia", "El viento", "El hielo"], answer: "El efecto invernadero", why: "«verstärkt den Treibhauseffekt»" },

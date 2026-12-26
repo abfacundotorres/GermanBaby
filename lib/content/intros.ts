@@ -62,7 +62,7 @@ export const INTROS: Record<string, LessonNotes> = {
   },
   "zahlen/sechs-zehn": {
     intro: [
-      "Del 6 al 10. «sechs» suena «seks»; «sieben» empieza con una «s» zumbada, como una «z» inglesa; «acht» lleva la «ch» raspada de garganta; y «neun» suena «noin», porque «eu» se lee «oi».",
+      "Del 6 al 10. «sechs» suena «zeks», con la primera «s» zumbada; «sieben» empieza con una «s» zumbada, como una «z» inglesa; «acht» lleva la «ch» raspada de garganta; y «neun» suena «noin», porque «eu» se lee «oi».",
       "Con estos números ya podés hacer cuentas en alemán: «Drei plus vier ist sieben».",
     ],
     summary: [
@@ -528,7 +528,7 @@ export const INTROS: Record<string, LessonNotes> = {
   },
   "pruefung/geburtstag": {
     intro: [
-      "Para las fechas se usan los números ordinales: 1.º es «erste», 2.º «zweite», 3.º «dritte», del 4.º al 19.º se agrega «-te» al número y desde el 20.º se agrega «-ste». Con «am» terminan en «-n»: «am ersten Mai».",
+      "Para las fechas se usan los números ordinales: 1.º es «erste», 2.º «zweite», 3.º «dritte», del 4.º al 19.º se agrega «-te» al número (con dos cambios: 7.º «siebte» y 8.º «achte») y desde el 20.º se agrega «-ste». Con «am» terminan en «-n»: «am ersten Mai».",
       "Para preguntar: «Wann hast du Geburtstag?», literalmente «¿cuándo tenés cumpleaños?».",
     ],
     summary: [

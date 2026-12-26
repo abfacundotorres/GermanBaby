@@ -210,7 +210,7 @@ export const UNITS_A2_PART6: Unit[] = [
           lines: [
             { who: "m", name: "Paul", de: "Wir müssen noch tanken. Dort ist eine Tankstelle.", es: "Todavía tenemos que cargar nafta. Ahí hay una estación de servicio." },
             { who: "f", name: "Lisa", de: "Gut. Danach fahren wir auf die Autobahn.", es: "Bien. Después vamos a la autopista." },
-            { who: "m", name: "Paul", de: "Hast du den Sicherheitsgurt angeschnallt?", es: "¿Te abrochaste el cinturón de seguridad?" },
+            { who: "m", name: "Paul", de: "Hast du den Sicherheitsgurt angelegt?", es: "¿Te abrochaste el cinturón de seguridad?" },
             { who: "f", name: "Lisa", de: "Ja. Wir können losfahren!", es: "Sí. ¡Podemos salir!" },
           ],
           questions: [

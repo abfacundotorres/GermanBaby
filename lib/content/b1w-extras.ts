@@ -485,11 +485,11 @@ export const LONG_LISTENINGS_B1W: Record<string, Lesson> = {
     "Un reencuentro",
     "Lena y Tom se encuentran por casualidad después de años",
     [
-      ["m", "Tom", "Lena! Wir sind uns zufällig begegnet. Wie geht es dir?", "¡Lena! Nos encontramos por casualidad. ¿Cómo estás?"],
+      ["m", "Tom", "Lena! So ein Zufall, dass wir uns begegnen! Wie geht es dir?", "¡Lena! ¡Qué casualidad encontrarnos! ¿Cómo estás?"],
       ["f", "Lena", "Sehr gut. Ich habe meinen Job aufgegeben und etwas Neues ausprobiert.", "Muy bien. Dejé mi trabajo y probé algo nuevo."],
       ["m", "Tom", "Wirklich? Das ist keine Lüge, oder?", "¿De verdad? No es mentira, ¿no?"],
       ["f", "Lena", "Nein, die Wahrheit. Ich berate jetzt Firmen und bilde junge Leute aus.", "No, la verdad. Ahora asesoro empresas y formo a jóvenes."],
-      ["m", "Tom", "Wow. Wie hast du das erlebt, der Verlauf der Dinge?", "Wow. ¿Cómo viviste el curso de las cosas?"],
+      ["m", "Tom", "Wow. Wie hast du den Verlauf der Dinge erlebt?", "Wow. ¿Cómo viviste el curso de las cosas?"],
       ["f", "Lena", "Am Anfang war es schwer. Meine Rolle war klein, und ich habe mich zuerst bei vielen Firmen beworben.", "Al principio fue difícil. Mi papel era chico y primero me postulé a muchas empresas."],
       ["m", "Tom", "Und der Zufall hat geholfen?", "¿Y la casualidad ayudó?"],
       ["f", "Lena", "Ja, ein alter Freund hat mich benachrichtigt, als eine Stelle frei wurde.", "Sí, un viejo amigo me avisó cuando se liberó un puesto."],
@@ -499,7 +499,7 @@ export const LONG_LISTENINGS_B1W: Record<string, Lesson> = {
       ["f", "Lena", "Klingt gut. Wir bleiben in Kontakt!", "Suena bien. ¡Nos mantenemos en contacto!"],
     ],
     [
-      { type: "choice", q: "¿Cómo se encontraron?", options: ["Por casualidad", "Por una cita", "Por trabajo", "Por una invitación"], answer: "Por casualidad", why: "«zufällig begegnet»" },
+      { type: "choice", q: "¿Cómo se encontraron?", options: ["Por casualidad", "Por una cita", "Por trabajo", "Por una invitación"], answer: "Por casualidad", why: "«So ein Zufall»" },
       { type: "choice", q: "¿Qué hizo Lena?", options: ["Dejó su trabajo y probó algo nuevo", "Se mudó", "Viajó", "Se casó"], answer: "Dejó su trabajo y probó algo nuevo", why: "«Job aufgegeben … ausprobiert»" },
       { type: "choice", q: "¿A qué se dedica ahora?", options: ["Asesora empresas y forma jóvenes", "Vende", "Estudia", "Cocina"], answer: "Asesora empresas y forma jóvenes", why: "«berate jetzt Firmen und bilde junge Leute aus»" },
       { type: "choice", q: "¿Quién le avisó del puesto?", options: ["Un viejo amigo", "Una empresa", "Un diario", "Su familia"], answer: "Un viejo amigo", why: "«ein alter Freund hat mich benachrichtigt»" },
@@ -513,7 +513,7 @@ export const LONG_LISTENINGS_B1W: Record<string, Lesson> = {
     "En la oficina",
     "Una jefa de área y un empleado hablan del trabajo de la semana",
     [
-      ["f", "Frau Roth", "Guten Morgen, Herr Klein. Haben Sie den Bericht erstellt?", "Buen día, Herr Klein. ¿Elaboró el informe?"],
+      ["f", "Frau Roth", "Guten Morgen, Herr Klein. Haben Sie den Bericht erstellt?", "Buen día, señor Klein. ¿Elaboró el informe?"],
       ["m", "Herr Klein", "Fast. Ich sichere noch die Daten und prüfe die Ergebnisse.", "Casi. Todavía aseguro los datos y reviso los resultados."],
       ["f", "Frau Roth", "Gut. Ich schätze es, wenn Sie nicht schweigen, sondern Fragen stellen.", "Bien. Aprecio que no se calle, sino que haga preguntas."],
       ["m", "Herr Klein", "Manchmal kommt ein Fehler vor, deshalb wiederhole ich die Messungen.", "A veces pasa un error, por eso repito las mediciones."],
@@ -551,7 +551,7 @@ export const LONG_LISTENINGS_B1W: Record<string, Lesson> = {
       ["m", "Ben", "Gemeinsam entscheiden wir besser. Wesentlich ist, dass du zufrieden bist.", "Decidimos mejor en conjunto. Lo esencial es que estés conforme."],
       ["f", "Lisa", "Danke. Die Teilnahme an dem Projekt ist freiwillig, ich muss nicht.", "Gracias. La participación en el proyecto es voluntaria, no tengo que hacerlo."],
       ["m", "Ben", "Dann ist die Freiheit groß. Allgemein klingt das Angebot gut.", "Entonces la libertad es grande. En general la oferta suena bien."],
-      ["f", "Lisa", "Entsprechend vorsichtig bin ich. Ich rufe Montag an.", "Por eso soy cuidadosa. Llamo el lunes."],
+      ["f", "Lisa", "Entsprechend vorsichtig bin ich. Ich rufe am Freitag an.", "Por eso soy cuidadosa. Llamo el viernes."],
       ["m", "Ben", "Gute Idee. Beliebt ist die Firma jedenfalls.", "Buena idea. De todos modos la empresa es popular."],
     ],
     [

@@ -174,7 +174,7 @@ export const UNITS_A1_PART7: Unit[] = [
         exercises: [
           cz("Ich ___ es nicht.", "No lo sé.", ["weiß", "weißt", "wissen", "wisst"], "weiß", "«wissen» con «ich»: weiß."),
           cz("Er ___ ein Buch.", "Él lee un libro.", ["liest", "lese", "lest", "lesen"], "liest", "«lesen» con «er»: liest."),
-          cz("Ich ___ gern Pizza.", "Me gusta la pizza.", ["mag", "magst", "mögen", "mögt"], "mag", "«mögen» con «ich»: mag."),
+          cz("Ich ___ Pizza.", "Me gusta la pizza.", ["mag", "magst", "mögen", "mögt"], "mag", "«mögen» con «ich»: mag."),
           { kind: "write", es: "Escribo una carta.", references: ["Ich schreibe einen Brief"] },
           { kind: "speak", de: "Ich lerne jeden Tag Deutsch", es: "Aprendo alemán todos los días" },
         ],
@@ -307,12 +307,12 @@ export const UNITS_A1_PART7: Unit[] = [
           lines: [
             { who: "f", name: "Frau Roth", de: "Mein Fuß tut weh.", es: "Me duele el pie." },
             { who: "m", name: "Arzt", de: "Und das Ohr?", es: "¿Y la oreja?" },
-            { who: "f", name: "Frau Roth", de: "Das Ohr ist gut, aber mein Herz klopft schnell.", es: "La oreja está bien, pero el corazón me late rápido." },
+            { who: "f", name: "Frau Roth", de: "Das Ohr tut nicht weh, aber mein Herz klopft schnell.", es: "La oreja no me duele, pero el corazón me late rápido." },
             { who: "m", name: "Arzt", de: "Wir machen einen Test.", es: "Hacemos un estudio." },
           ],
           questions: [
             { type: "choice", q: "¿Qué le duele?", options: ["El pie", "La oreja", "El ojo", "La nariz"], answer: "El pie", why: "«Mein Fuß tut weh»" },
-            { type: "choice", q: "¿Cómo está la oreja?", options: ["Bien", "Mal", "Roja", "Inflamada"], answer: "Bien", why: "«Das Ohr ist gut»" },
+            { type: "choice", q: "¿Cómo está la oreja?", options: ["Bien", "Mal", "Roja", "Inflamada"], answer: "Bien", why: "«Das Ohr tut nicht weh»" },
             { type: "tf", q: "El corazón late lento.", answer: false, why: "«klopft schnell»" },
           ],
         },

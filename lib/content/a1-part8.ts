@@ -303,13 +303,13 @@ export const UNITS_A1_PART8: Unit[] = [
           title: "Un plan",
           setting: "Anna y Tom hablan de la semana",
           lines: [
-            { who: "f", name: "Anna", de: "Wie lange dauert dein Urlaub?", es: "¿Cuánto dura tu vacación?" },
+            { who: "f", name: "Anna", de: "Wie lange dauert dein Urlaub?", es: "¿Cuánto duran tus vacaciones?" },
             { who: "m", name: "Tom", de: "Eine Woche. Das sind sieben Tage.", es: "Una semana. Son siete días." },
             { who: "f", name: "Anna", de: "Und dein Kurs? Dauert er einen Monat?", es: "¿Y tu curso? ¿Dura un mes?" },
             { who: "m", name: "Tom", de: "Ja, und am Abend lerne ich.", es: "Sí, y a la noche estudio." },
           ],
           questions: [
-            { type: "choice", q: "¿Cuánto dura la vacación?", options: ["Una semana", "Un mes", "Un día", "Dos semanas"], answer: "Una semana", why: "«Eine Woche»" },
+            { type: "choice", q: "¿Cuánto duran las vacaciones?", options: ["Una semana", "Un mes", "Un día", "Dos semanas"], answer: "Una semana", why: "«Eine Woche»" },
             { type: "choice", q: "¿Cuánto dura el curso?", options: ["Un mes", "Una semana", "Un año", "Tres días"], answer: "Un mes", why: "«einen Monat»" },
             { type: "tf", q: "Tom estudia a la noche.", answer: true, why: "«am Abend lerne ich»" },
           ],

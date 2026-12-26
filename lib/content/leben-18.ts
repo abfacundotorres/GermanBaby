@@ -56,7 +56,7 @@ const U = [
       { kind: "speak", de: "Ich lerne seit einem Jahr Deutsch", es: "Aprendo alemán desde hace un año" },
     ], "Después de clase", "Un alumno y la docente", [
       ["m", "Tom", "Entschuldigung, ich habe die Hausaufgabe vergessen.", "Disculpe, me olvidé de la tarea."],
-      ["f", "Frau Lenz", "Kein Problem. Bringen Sie sie am Dienstag.", "No hay problema. Tráigala el martes."],
+      ["f", "Frau Lenz", "Kein Problem. Bringen Sie sie am Dienstag mit.", "No hay problema. Tráigala el martes."],
       ["m", "Tom", "Können Sie das noch einmal erklären? Wann ist die Prüfung?", "¿Puede explicar eso otra vez? ¿Cuándo es el examen?"],
       ["f", "Frau Lenz", "Die Prüfung ist nächste Woche.", "El examen es la semana próxima."],
     ], [
@@ -268,11 +268,11 @@ const L: Record<string, Lesson> = {
   "kurs-a2": listening("una conversación de curso larga", "Seguir una charla larga entre alumno y docente.", "Después de clase", "Un alumno y la docente", [
     ["f", "Frau Lenz", "Guten Abend, Tom. Wie war der Kurs heute?", "Buenas noches, Tom. ¿Cómo estuvo el curso hoy?"],
     ["m", "Tom", "Gut, aber schwer. Ich habe die Hausaufgabe vergessen.", "Bien, pero difícil. Me olvidé de la tarea."],
-    ["f", "Frau Lenz", "Kein Problem. Bringen Sie sie am Dienstag.", "No hay problema. Tráigala el martes."],
+    ["f", "Frau Lenz", "Kein Problem. Bringen Sie sie am Dienstag mit.", "No hay problema. Tráigala el martes."],
     ["m", "Tom", "Danke. Können Sie das noch einmal erklären?", "Gracias. ¿Puede explicar eso otra vez?"],
     ["f", "Frau Lenz", "Natürlich. Welches Thema meinen Sie?", "Por supuesto. ¿Qué tema quiere decir?"],
     ["m", "Tom", "Das Perfekt. Ich verstehe die Verben nicht gut.", "El pretérito perfecto. No entiendo bien los verbos."],
-    ["f", "Frau Lenz", "Wir üben es morgen. Lernen Sie seit einem Jahr Deutsch?", "Lo practicamos mañana. ¿Aprende alemán desde hace un año?"],
+    ["f", "Frau Lenz", "Wir üben es am Dienstag. Lernen Sie seit einem Jahr Deutsch?", "Lo practicamos el martes. ¿Aprende alemán desde hace un año?"],
     ["m", "Tom", "Ja, seit einem Jahr. Wann ist die Prüfung?", "Sí, desde hace un año. ¿Cuándo es el examen?"],
     ["f", "Frau Lenz", "Nächste Woche, am Freitag um neun Uhr.", "La semana próxima, el viernes a las nueve."],
     ["m", "Tom", "So bald! Ich muss viel lernen.", "¡Tan pronto! Tengo que estudiar mucho."],

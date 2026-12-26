@@ -779,7 +779,7 @@ export const EXAMS: Exam[] = [
           fi("¿Cuántos euros cuesta el alquiler con calefacción y agua?", ["920", "neunhundertzwanzig"], "«neunhundertzwanzig Euro warm»."),
           c("¿Cuánto tarda caminando hasta la parada?", ["Cinco minutos", "Diez minutos", "Quince minutos", "Una hora"], "«fünf Minuten zu Fuß»."),
           c("¿Qué necesitan para tener el perro?", ["La autorización del propietario del edificio", "Pagar un depósito", "Nada", "Un certificado veterinario"], "«Genehmigung vom Hausbesitzer»."),
-          c("¿Qué deben enviar hasta el viernes?", ["Sus documentos", "El primer alquiler", "Una carta de recomendación", "Fotos del perro"], "«Ihre Unterlagen»."),
+          c("¿Qué deben enviar para el viernes?", ["Sus documentos", "El primer alquiler", "Una carta de recomendación", "Fotos del perro"], "«Ihre Unterlagen»."),
         ],
       },
     ],

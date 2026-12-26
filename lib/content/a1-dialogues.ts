@@ -46,7 +46,7 @@ export const A1_DIALOGUES: Record<string, Dialogue> = {
       L("m", "Tom", "Sehr gut, danke! Und dir?", "¡Muy bien, gracias! ¿Y vos?"),
       L("f", "Lena", "Nicht so gut.", "No tan bien."),
       L("m", "Tom", "Schade!", "¡Qué pena!"),
-      L("f", "Lena", "Danke!", "¡Gracias!"),
+      L("f", "Lena", "Kein Problem!", "¡No pasa nada!"),
     ],
     questions: [
       { type: "choice", q: "¿Cómo está Tom?", options: ["Muy bien", "No tan bien", "Mal", "Más o menos"], answer: "Muy bien", why: "«Sehr gut, danke!»" },
@@ -144,7 +144,7 @@ export const A1_DIALOGUES: Record<string, Dialogue> = {
       L("f", "Lena", "Zusammen, bitte.", "Juntos, por favor."),
       L("m", "Herr Huber", "Das kostet fünf Euro.", "Son cinco euros."),
       L("f", "Lena", "Hier, bitte. Stimmt so!", "Tome. ¡Quédese con el cambio!"),
-      L("m", "Herr Huber", "Danke! Tschüss!", "¡Gracias! ¡Chau!"),
+      L("m", "Herr Huber", "Danke schön! Auf Wiedersehen!", "¡Muchas gracias! ¡Hasta luego!"),
     ],
     questions: [
       { type: "fill", q: "¿Cuánto cuesta? (en euros)", answers: ["5", "fünf"], hint: "Un número", why: "«fünf Euro»." },
@@ -192,12 +192,12 @@ export const A1_DIALOGUES: Record<string, Dialogue> = {
       L("f", "Lena", "Ja, ich habe einen Bruder und eine Schwester. Und du?", "Sí, tengo un hermano y una hermana. ¿Y vos?"),
       L("m", "Tom", "Ich habe keine Geschwister.", "No tengo hermanos."),
       L("f", "Lena", "Wirklich? Keine?", "¿De verdad? ¿Ninguno?"),
-      L("m", "Tom", "Nein, ich habe nur Eltern!", "No, ¡solo tengo padres!"),
+      L("m", "Tom", "Nein, ich habe keine Kinder. Aber ich habe Eltern!", "No, no tengo hijos. ¡Pero tengo padres!"),
     ],
     questions: [
       { type: "choice", q: "¿Qué tiene Lena?", options: ["Un hermano y una hermana", "Dos hermanas", "Solo un hermano", "Ningún hermano"], answer: "Un hermano y una hermana", why: "«einen Bruder und eine Schwester»." },
       { type: "tf", q: "Tom tiene hermanos.", answer: false, why: "«Ich habe keine Geschwister»." },
-      { type: "tf", q: "Tom tiene padres.", answer: true, why: "«ich habe nur Eltern»." },
+      { type: "tf", q: "Tom tiene padres.", answer: true, why: "«ich habe Eltern»." },
     ],
   },
   "verben/ich-du": {
@@ -257,7 +257,7 @@ export const A1_DIALOGUES: Record<string, Dialogue> = {
     ],
     questions: [
       { type: "choice", q: "¿Qué día es hoy?", options: ["Lunes", "Martes", "Miércoles", "Domingo"], answer: "Lunes", why: "«Heute ist Montag»." },
-      { type: "choice", q: "¿Qué día es mañana?", options: ["Martes", "Lunes", "Jueves", "Sábado"], answer: "Martes", why: "«Und morgen? Dienstag?»" },
+      { type: "choice", q: "¿Qué día es mañana?", options: ["Martes", "Lunes", "Jueves", "Sábado"], answer: "Martes", why: "«Ist morgen Dienstag?»" },
       { type: "tf", q: "Nombran los siete días de la semana.", answer: true, why: "De lunes a domingo." },
     ],
   },

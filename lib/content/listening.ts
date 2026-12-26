@@ -359,7 +359,7 @@ export const LISTENING: ListenPiece[] = [
         L("f", "Mara", "Vierhundertzwanzig Euro warm, inklusive Internet. Die Kaution beträgt zwei Monatsmieten.", "Cuatrocientos veinte euros con todo incluido, internet también. La garantía son dos meses de alquiler."),
         L("m2", "Felix", "Und noch eine Frage: Hast du Haustiere oder spielst du ein Instrument?", "Y una pregunta más: ¿tenés mascotas o tocás algún instrumento?"),
         L("m", "Jonas", "Ich spiele Gitarre, aber nur abends mit Kopfhörern. Haustiere habe ich keine.", "Toco la guitarra, pero solo a la noche con auriculares. Mascotas no tengo."),
-        L("f", "Mara", "Das passt. Wir melden uns bis Freitag bei dir.", "Eso va bien. Te avisamos hasta el viernes."),
+        L("f", "Mara", "Das passt. Wir melden uns bis Freitag bei dir.", "Eso va bien. Te avisamos para el viernes."),
       ],
       questions: [
         c("¿Qué estudia Jonas?", ["Informática", "Medicina", "Diseño gráfico", "Derecho"], "«Informatik»."),

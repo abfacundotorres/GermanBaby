@@ -11,7 +11,7 @@ const U = [
   // ───────────────────────── Clima y energía
   unit("klima-c1", "Clima y energía", "🌍", "C1", "Hablar de emisiones, energía renovable y economía circular con precisión.", [
     lesson("c1-kl-ziele", "Objetivos climáticos", "Describir metas y causas del cambio climático.", "🌡️", [
-      v("die Klimaneutralität", "la neutralidad climática", "⚖️", "Die Klimaneutralität soll bis 2045 erreicht werden.", "La neutralidad climática debe alcanzarse hasta 2045."),
+      v("die Klimaneutralität", "la neutralidad climática", "⚖️", "Die Klimaneutralität soll bis 2045 erreicht werden.", "La neutralidad climática debe alcanzarse para 2045."),
       v("die Emission", "la emisión", "🏭", "Jede Emission aus der Industrie belastet die Luft.", "Cada emisión de la industria afecta el aire."),
       v("die Dekarbonisierung", "la descarbonización", "🔋", "Die Dekarbonisierung verändert die gesamte Wirtschaft.", "La descarbonización cambia toda la economía."),
       v("das Treibhausgas", "el gas de efecto invernadero", "☁️", "Kohlendioxid ist das wichtigste Treibhausgas.", "El dióxido de carbono es el gas de efecto invernadero más importante."),
@@ -22,7 +22,7 @@ const U = [
       cz("Kohlendioxid und Methan zählen zu den wichtigsten ___.", "El dióxido de carbono y el metano cuentan entre los gases de efecto invernadero más importantes.", ["Treibhausgasen", "Emissionen", "Ressourcen", "Wirtschaften"], "Treibhausgasen", "Gases que calientan."),
       cz("In der ___ wird jedes Produkt am Ende wieder zum Rohstoff.", "En la economía circular cada producto vuelve a ser materia prima al final.", ["Kreislaufwirtschaft", "Dekarbonisierung", "Klimaneutralität", "Emission"], "Kreislaufwirtschaft", "Sin residuos."),
       cz("Die ___ bedeutet den Abschied von Kohle, Öl und Gas.", "La descarbonización significa el adiós al carbón, al petróleo y al gas.", ["Dekarbonisierung", "Kreislaufwirtschaft", "Klimaneutralität", "Emission"], "Dekarbonisierung", "Sin carbono fósil."),
-      { kind: "build", es: "La neutralidad climática debe alcanzarse hasta 2045", answer: "Die Klimaneutralität soll bis 2045 erreicht werden", extra: ["Emission", "sollen", "verlassen"] },
+      { kind: "build", es: "La neutralidad climática debe alcanzarse para 2045", answer: "Die Klimaneutralität soll bis 2045 erreicht werden", extra: ["Emission", "sollen", "verlassen"] },
       { kind: "write", es: "Decí que la economía circular quiere evitar residuos.", references: ["Die Kreislaufwirtschaft will Abfall vermeiden", "Die Kreislaufwirtschaft will Müll vermeiden"] },
       { kind: "dictation", de: "Kohlendioxid ist das wichtigste Treibhausgas", es: "El dióxido de carbono es el gas de efecto invernadero más importante" },
       { kind: "speak", de: "Die Dekarbonisierung verändert die gesamte Wirtschaft", es: "La descarbonización cambia toda la economía" },
@@ -368,7 +368,7 @@ const L: Record<string, Lesson> = {
     ["f", "Frau Beck", "Wie denken Sie über die Kreislaufwirtschaft?", "¿Qué piensa de la economía circular?"],
     ["m", "Herr Neumann", "Sie senkt den Ressourcenverbrauch und den Flächenverbrauch.", "Reduce el consumo de recursos y el consumo de suelo."],
     ["f", "Frau Beck", "Und die Treibhausgase? Wann erreichen wir Neutralität?", "¿Y los gases de efecto invernadero? ¿Cuándo alcanzamos la neutralidad?"],
-    ["m", "Herr Neumann", "Bis 2045, wenn alle Maßnahmen greifen.", "Hasta 2045, si todas las medidas funcionan."],
+    ["m", "Herr Neumann", "Bis 2045, wenn alle Maßnahmen greifen.", "Para 2045, si todas las medidas funcionan."],
   ], [
     ch("¿A cuántos hogares abastece el aerogenerador?", ["A mil", "A cien", "A diez mil", "A diez"], "«tausend Haushalte»"),
     ch("¿Qué avanza lentamente?", ["La ampliación de la red", "La construcción de caminos", "El turismo", "La enseñanza"], "«Netzausbau»"),

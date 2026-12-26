@@ -28,7 +28,7 @@ const U = [
       art("___ Frühling ist meine liebste Jahreszeit.", "La primavera es mi estación favorita.", "Der", "Estaciones, meses y días: siempre der."),
       art("___ Journalismus fasziniert mich seit Jahren.", "El periodismo me fascina desde hace años.", "Der", "-ismus: der."),
       art("___ Liebling meiner Oma bin ich.", "El favorito de mi abuela soy yo.", "Der", "-ling: der."),
-      art("Ich kaufe ___ neuen BMW nächste Woche.", "Compro el BMW nuevo la semana próxima.", "Der", "Marcas de autos: der (der BMW, der VW).", false),
+      art("___ BMW ist mir zu teuer.", "El BMW es demasiado caro para mí.", "Der", "Marcas de autos: der (der BMW, der VW).", false),
       { kind: "build", es: "El optimismo ayuda en una crisis", answer: "Der Optimismus hilft in einer Krise", extra: ["Die", "helfen", "Realismus"] },
       { kind: "write", es: "Decí que tu gemelo vive en Berlín.", references: ["Mein Zwilling wohnt in Berlin", "Mein Zwillingsbruder wohnt in Berlin"] },
       { kind: "dictation", de: "Der Mechanismus ist kaputt", es: "El mecanismo está roto" },
@@ -236,7 +236,7 @@ const R: Record<string, Lesson> = {
 const P: Record<string, Lesson> = {
   genus: practice("el género", "Repasar las pistas de género y plural con frases nuevas.", [
     pcz("___ Wohnung ist im vierten Stock.", "El departamento está en el cuarto piso.", ["Die", "Der", "Das", "Den"], "Die", "-ung: die."),
-    pcz("Wir treffen uns im ___ Mai.", "Nos encontramos en el mes de mayo.", ["Mai", "Mais", "Maie", "Maien"], "Mai", "Meses: der. Sin cambio en este uso."),
+    pcz("Wir treffen uns ___ Mai.", "Nos encontramos en mayo.", ["im", "in der", "am", "ins"], "im", "Meses: siempre der; «in dem Mai» = «im Mai»."),
     pcz("___ Optimismus tut gut.", "El optimismo hace bien.", ["Der", "Die", "Das", "Den"], "Der", "-ismus: der."),
     qz("¿Qué artículo lleva «Gesundheit»?", ["die", "der", "das", "den"], "die", "-heit: siempre die."),
     { kind: "build", es: "La casita está en la montaña", answer: "Das Häuschen steht in den Bergen", extra: ["Der", "stehen", "Haus"] },
@@ -286,7 +286,7 @@ const L: Record<string, Lesson> = {
     ["f", "Ida", "Und neutrale Wörter? Gibt es dafür auch Endungen?", "¿Y las palabras neutras? ¿Hay también terminaciones para eso?"],
     ["m", "Noel", "Ja: -chen, -lein, -ment, -um. Zum Beispiel das Häuschen, das Dokument, das Museum.", "Sí: -chen, -lein, -ment, -um. Por ejemplo das Häuschen, das Dokument, das Museum."],
     ["f", "Ida", "Und beim Plural? Das ist doch auch schwierig.", "¿Y en el plural? Eso también es difícil."],
-    ["m", "Noel", "Frauenwörter nehmen meistens -n oder -en: die Frau, die Frauen.", "Las palabras femeninas toman casi siempre -n o -en: die Frau, die Frauen."],
+    ["m", "Noel", "Feminine Wörter nehmen meistens -n oder -en: die Frau, die Frauen.", "Las palabras femeninas toman casi siempre -n o -en: die Frau, die Frauen."],
     ["f", "Ida", "Und Wörter aus anderen Sprachen? Das Auto?", "¿Y las palabras de otros idiomas? ¿Das Auto?"],
     ["m", "Noel", "Die bekommen meist ein -s. Also die Autos, die Cafés.", "Esas suelen recibir una s final. Por ejemplo los autos y los cafés."],
   ], [

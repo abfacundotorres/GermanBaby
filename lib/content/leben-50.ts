@@ -191,7 +191,7 @@ const P: Record<string, Lesson> = {
   ]),
   "mietwagen-a2": practice("alquiler de autos", "Repasar el alquiler con situaciones nuevas.", [
     pcz("Das Zimmer hat ___ Balkon.", "La habitación tiene un balcón.", ["einen", "ein", "eine", "einem"], "einen", "«der Balkon», acusativo."),
-    pcz("Ich muss das Buch bis Freitag ___.", "Tengo que devolver el libro hasta el viernes.", ["zurückgeben", "zurückgegeben", "zurückkommen", "ausgeben"], "zurückgeben", "Devolver una cosa."),
+    pcz("Ich muss das Buch bis Freitag ___.", "Tengo que devolver el libro para el viernes.", ["zurückgeben", "zurückgegeben", "zurückkommen", "ausgeben"], "zurückgeben", "Devolver una cosa."),
     pcz("Ist das Frühstück ___ Preis inbegriffen?", "¿El desayuno está incluido en el precio?", ["im", "am", "beim", "zum"], "im", "«im Preis inbegriffen»."),
     qz("Ves un rayón antes de salir. ¿Qué hacés?", ["Ich sage es sofort.", "Ich fahre schnell weg.", "Ich wasche das Auto.", "Ich sage nichts."], "Ich sage es sofort.", "Si no, después te lo cobran."),
     { kind: "build", es: "¿Dónde puedo devolver el auto?", answer: "Wo kann ich das Auto zurückgeben", extra: ["Wann", "den", "gebe"] },

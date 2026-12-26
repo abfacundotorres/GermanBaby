@@ -42,7 +42,7 @@ export const UNITS_B1_PART9: Unit[] = [
           lines: [
             { who: "f", name: "Anna", de: "Die Firma will die Arbeit verbessern und neue Methoden entwickeln.", es: "La empresa quiere mejorar el trabajo y desarrollar métodos nuevos." },
             { who: "m", name: "Tom", de: "Das verändert vieles. Die Mitarbeiter fordern mehr Zeit zum Lernen.", es: "Eso cambia mucho. Los empleados exigen más tiempo para aprender." },
-            { who: "f", name: "Anna", de: "Wir erwarten bis Freitag eine Entscheidung. Vorher müssen wir noch ein paar Fragen klären.", es: "Esperamos una decisión hasta el viernes. Antes tenemos que aclarar unas preguntas." },
+            { who: "f", name: "Anna", de: "Wir erwarten bis Freitag eine Entscheidung. Vorher müssen wir noch ein paar Fragen klären.", es: "Esperamos una decisión para el viernes. Antes tenemos que aclarar unas preguntas." },
             { who: "m", name: "Tom", de: "Die Chefin führt die Gespräche. Sie handelt immer schnell.", es: "La jefa conduce las conversaciones. Siempre actúa rápido." },
           ],
           questions: [

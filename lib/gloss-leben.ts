@@ -2,6 +2,8 @@
 export const PROPER_LEBEN: string[] = ["marc", "jana", "tim", "haase", "okafor", "ivanov", "santos", "tarek", "krause", "dresden", "sara", "pablo", "mimi", "kassel", "berta", "hannelore", "rosario", "hannover", "emil", "bruno", "nürnberg", "kunibert", "goethe", "evas", "bremen", "fulda", "paris", "kreta", "pisa", "erika", "uwe", "petra", "annas", "laura", "linda", "sevilla", "kalk", "aleppo", "drachenherz77", "mount", "everest", "klaus", "elke", "marie", "montevideo", "cuchara", "fischers", "fritz"];
 
 export const GLOSS_LEBEN: Record<string, string> = {
+  zeit: "tiempo", tun: "hacen (weh tun = doler)", herumgehen: "dar la vuelta",
+  offiziell: "oficialmente", feminine: "femeninas", unverbindlich: "no vinculante, sin compromiso",
   vergeben: "ocupado (turnos)",
   beamtin: "funcionaria",
   handyvertrag: "contrato de celular",

@@ -40,7 +40,7 @@ export const LISTENING_CX: ListenPiece[] = [
         L("m", "Herr Weber", "Man darf dabei nicht außer Acht lassen, dass es genug Freiwillige gibt. Zwölf haben sich gemeldet.", "No hay que perder de vista que hay suficientes voluntarios. Doce se anotaron."),
         L("m2", "Herr Keller", "Zwölf! Das überzeugt mich nicht. Im Sommer sind es dann drei, und im Herbst keiner.", "¡Doce! Eso no me convence. En verano serán tres y en otoño ninguno."),
         L("f", "Verwalterin", "Entscheidend ist letztlich, ob alle Beteiligten zustimmen. Ich stimme zu, sofern es einen Pflegeplan gibt.", "Lo decisivo es, al final, si todos los implicados están de acuerdo. Yo estoy de acuerdo siempre que haya un plan de cuidado."),
-        L("m", "Herr Weber", "Den schreibe ich bis Freitag.", "Ese lo escribo hasta el viernes."),
+        L("m", "Herr Weber", "Den schreibe ich bis Freitag.", "Ese lo escribo para el viernes."),
       ],
       questions: [
         c("¿Qué se vota hoy?", ["El jardín en el techo", "Un ascensor", "La calefacción", "Un cambio de administrador"], "«Garten auf dem Dach»."),
@@ -82,7 +82,7 @@ export const LISTENING_CX: ListenPiece[] = [
         L("f", "Dr. Lang", "Zugegeben, das Argument greift zu kurz, wenn wir nur eine Stadt betrachten. Aber die Zeit reicht nicht.", "Es verdad que el argumento se queda corto si solo miramos una ciudad. Pero el tiempo no alcanza."),
         L("m", "Dr. Roth", "Dann schreiben wir es vorsichtig: Der Studie zufolge sind die Zahlen gesunken, und es lässt sich vermuten, dass die Mieten eine Rolle spielen.", "Entonces lo escribimos con cautela: según el estudio, las cifras bajaron y se puede suponer que los alquileres influyen."),
         L("f2", "Dr. Klein", "Einverstanden. Und im Ausblick nennen wir die zweite Stadt als nächsten Schritt.", "De acuerdo. Y en las perspectivas mencionamos la segunda ciudad como próximo paso."),
-        L("f", "Dr. Lang", "Gut. Ich schicke den Entwurf bis Freitag.", "Bien. Mando el borrador hasta el viernes."),
+        L("f", "Dr. Lang", "Gut. Ich schicke den Entwurf bis Freitag.", "Bien. Mando el borrador para el viernes."),
       ],
       questions: [
         c("¿Qué resultado inesperado hubo?", ["Bajó la cantidad de participantes", "Subió la cantidad", "No hubo datos", "Hubo errores"], "«die Zahl der Teilnehmer gesunken»."),

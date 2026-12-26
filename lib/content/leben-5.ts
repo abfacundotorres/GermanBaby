@@ -519,10 +519,10 @@ const L: Record<string, Lesson> = {
   "konj2-vergangenheit": listening("una charla de arrepentimientos", "Seguir una conversación larga con Konjunktiv II del pasado.", "Un viaje que no fue", "Dos amigos hablan de un viaje cancelado", [
     ["f", "Mia", "Wenn ich früher gebucht hätte, wären wir nach Spanien geflogen.", "Si hubiera reservado antes, habríamos volado a España."],
     ["m", "Ben", "Wir hätten es früher planen sollen. Jetzt sind alle Flüge ausgebucht.", "Deberíamos haberlo planeado antes. Ahora todos los vuelos están llenos."],
-    ["f", "Mia", "Ich wäre so gern ans Meer gefahren.", "Me habría ido tanto a la playa."],
+    ["f", "Mia", "Ich wäre so gern ans Meer gefahren.", "Me habría encantado ir al mar."],
     ["m", "Ben", "Wir hätten auch einfach mit dem Zug fahren können.", "También podríamos haber ido en tren."],
-    ["f", "Mia", "Das hätte ich nicht gedacht. Die Fahrt dauert zu lange!", "Eso no lo habría pensado. ¡El viaje dura demasiado!"],
-    ["m", "Ben", "Es wäre besser gewesen, jetzt noch etwas zu suchen.", "Habría sido mejor buscar algo todavía ahora."],
+    ["f", "Mia", "Das hätte ich nicht gemacht. Die Fahrt dauert zu lange!", "Eso no lo habría hecho. ¡El viaje dura demasiado!"],
+    ["m", "Ben", "Es wäre besser gewesen, schon im Januar zu suchen.", "Habría sido mejor buscar ya en enero."],
     ["f", "Mia", "Hätte ich nur nicht so lange gewartet!", "¡Ojalá no hubiera esperado tanto!"],
     ["m", "Ben", "Hätten wir doch gleich ein Hotel genommen.", "Si al menos hubiéramos tomado un hotel enseguida."],
     ["f", "Mia", "Dann wären wir jetzt schon unterwegs.", "Entonces ya estaríamos en camino."],
@@ -535,7 +535,7 @@ const L: Record<string, Lesson> = {
     ch("¿Qué alternativa propone Ben?", ["Ir en tren", "Ir en auto", "Quedarse", "Ir en colectivo"], "«mit dem Zug fahren können»"),
     ch("¿Cuándo planean viajar?", ["En otoño", "En invierno", "Mañana", "Nunca"], "«im Herbst»"),
     tf("Mia habría aceptado dinero prestado.", false, "«Das hätte ich nie angenommen»"),
-    tf("Ben dice que habría sido mejor buscar algo ahora.", true, "«besser gewesen, jetzt noch etwas zu suchen»"),
+    tf("Ben dice que habría sido mejor buscar en enero.", true, "«besser gewesen, schon im Januar zu suchen»"),
   ]),
   "lassen-plus": listening("un día de tareas", "Seguir una conversación larga con «lassen».", "Cosas para delegar", "Dos amigos organizan el fin de semana", [
     ["f", "Lea", "Ich lasse mein Fahrrad reparieren, weil das Licht nicht geht.", "Mando a reparar mi bicicleta porque la luz no anda."],

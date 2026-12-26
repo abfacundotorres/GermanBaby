@@ -393,7 +393,7 @@ export const UNITS_A2_PART1: Unit[] = [
           { kind: "quiz", question: "___ Sie viel Wasser! (trinken)", options: ["Trinken", "Trinkt", "Trink", "Trinke"], answer: "Trinken", explanation: "Con «Sie»: infinitivo + Sie.", category: "gramática" },
           { kind: "quiz", question: "___ schnell! (kommen, a un amigo)", options: ["Komm", "Kommen", "Kommt", "Kommst"], answer: "Komm", explanation: "Con «du»: se saca la terminación.", category: "gramática" },
           { kind: "quiz", question: "___ bitte Brot! (essen, a un amigo)", options: ["Iss", "Ess", "Isst", "Esse"], answer: "Iss", explanation: "«essen» mantiene el cambio e → i: Iss!", category: "gramática" },
-          { kind: "quiz", question: "___ dich! (sich beeilen, a un amigo)", options: ["Beeil", "Beeile", "Beeilt", "Beeilen"], answer: "Beeil", explanation: "Con «du»: Beeil dich!", category: "gramática" },
+          { kind: "quiz", question: "___ dich! (sich beeilen, a un amigo)", options: ["Beeil", "Beeilst", "Beeilt", "Beeilen"], answer: "Beeil", explanation: "Con «du»: Beeil dich!", category: "gramática" },
           { kind: "build", es: "¡Levantate!", answer: "Steh auf", extra: ["Stehen", "Sie", "Steht"] },
           { kind: "build", es: "¡Apúrese!", answer: "Beeilen Sie sich", extra: ["dich", "Beeil", "euch"] },
           { kind: "write", es: "¡Tomá agua!", references: ["Trink Wasser"] },

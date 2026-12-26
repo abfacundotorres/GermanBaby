@@ -120,7 +120,7 @@ export const LISTENING_A1B: ListenPiece[] = [
       ],
       questions: [
         c("¿De dónde es Eva?", ["De Austria", "De Alemania", "De Argentina", "De España"], "«aus Österreich»."),
-        c("¿Dónde vive?", ["En Viena", "En Berlín", "En Madrid", "En Köln"], "«Ich wohne in Wien»."),
+        c("¿Dónde vive?", ["En Viena", "En Berlín", "En Madrid", "En Colonia"], "«Ich wohne in Wien»."),
         c("¿Cuántos años tiene?", ["Cuarenta", "Catorce", "Cuarenta y cinco", "Treinta"], "«vierzig Jahre alt»."),
         tf("Eva tiene dos hermanas.", false, "«einen Bruder und eine Schwester»."),
         c("¿Qué le gusta hacer el fin de semana?", ["Cocinar", "Jugar al fútbol", "Dormir", "Trabajar"], "«koche ich gern»."),

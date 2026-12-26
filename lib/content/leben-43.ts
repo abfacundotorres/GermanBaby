@@ -302,7 +302,7 @@ const L: Record<string, Lesson> = {
     ["m", "Tom", "Und das Geschenk?", "¿Y el regalo?"],
     ["f", "Lea", "Statt Geschenken wünscht sich das Paar Geld. Wir sammeln in der Gruppe.", "En lugar de regalos, la pareja prefiere dinero. Juntamos entre el grupo."],
     ["m", "Tom", "Wie viel gibt jeder?", "¿Cuánto pone cada uno?"],
-    ["f", "Lea", "Dreißig Euro. Kannst du sie mir bis Freitag schicken?", "Treinta euros. ¿Me los podés mandar hasta el viernes?"],
+    ["f", "Lea", "Dreißig Euro. Kannst du sie mir bis Freitag schicken?", "Treinta euros. ¿Me los podés mandar para el viernes?"],
     ["m", "Tom", "Mache ich. Wenn du mir bei der Rede hilfst!", "Lo hago. ¡Si vos me ayudás con el discurso!"],
   ], [
     ch("¿Cuánto debería durar el discurso?", ["Cinco minutos como máximo", "Quince minutos", "Media hora", "Dos minutos"], "«Höchstens fünf Minuten»"),

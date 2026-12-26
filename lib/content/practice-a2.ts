@@ -65,7 +65,7 @@ export const PRACTICE_A2: Record<string, Lesson> = {
     [
       cz("Meine Beine ___ weh.", "Me duelen las piernas.", ["tun", "tut", "tust", "tue"], "tun", "«Meine Beine» es plural: «tun weh»."),
       cz("Er freut ___ auf das Wochenende.", "Él tiene ganas de que llegue el fin de semana.", ["sich", "mich", "dich", "uns"], "sich", "Con «er»: «sich»."),
-      cz("___ viel Wasser!", "¡Tomá mucha agua! (a un amigo)", ["Trink", "Trinkt", "Trinken", "Trinke"], "Trink", "Imperativo con «du»: se saca la terminación."),
+      cz("___ viel Wasser!", "¡Tomá mucha agua! (a un amigo)", ["Trink", "Trinkt", "Trinken", "Trinkst"], "Trink", "Imperativo con «du»: se saca la terminación."),
       qz("¿Cuál oración es correcta? (a un médico o a una desconocida)", ["Bleiben Sie im Bett!", "Bleibe Sie im Bett!", "Bleibt Sie im Bett!", "Sie bleiben im Bett!"], "Bleiben Sie im Bett!", "Con «Sie»: infinitivo + Sie, el verbo primero."),
       { kind: "build", es: "Me lavo y me visto", answer: "Ich wasche mich und ziehe mich an", extra: ["dich", "sich", "euch"] },
       { kind: "write", es: "Decile a tu jefe que estás enfermo: tenés fiebre y tos.", references: ["Ich bin krank. Ich habe Fieber und Husten.", "Ich habe Fieber und Husten. Ich bin krank.", "Ich bin krank, ich habe Fieber und Husten."] },

@@ -367,7 +367,7 @@ const UNITS_A1_PART1: Unit[] = [
           { kind: "build", es: "Quisiera un café, por favor", answer: "Ich möchte einen Kaffee bitte", extra: ["ein", "eine", "Tee"] },
           { kind: "speak", de: "Ich möchte einen Tee, bitte", es: "Quisiera un té, por favor" },
           { kind: "write", es: "Quisiera un pancito", references: ["Ich möchte ein Brötchen"], hint: "Brötchen es neutro." },
-          { kind: "write", es: "Quisiera una torta", references: ["Ich möchte einen Kuchen"], hint: "Kuchen es masculino. En alemán «una torta» es «einen Kuchen»." },
+          { kind: "write", es: "Quisiera una torta", references: ["Ich möchte einen Kuchen", "Ich möchte ein Stück Kuchen", "Ich hätte gern einen Kuchen"], hint: "Kuchen es masculino. En alemán «una torta» es «einen Kuchen»." },
           { kind: "speak", de: "Nein, danke", es: "No, gracias" },
         ],
       },
@@ -380,7 +380,7 @@ const UNITS_A1_PART1: Unit[] = [
           { de: "Was kostet das?", es: "¿Cuánto cuesta?", emoji: "💶" },
           { de: "Das kostet drei Euro", es: "Cuesta tres euros", emoji: "3️⃣" },
           { de: "Zusammen oder getrennt?", es: "¿Juntos o separado?", emoji: "👥", note: "En Alemania es muy común pagar cada uno lo suyo." },
-          { de: "Stimmt so", es: "Quedate con el cambio", emoji: "🪙", note: "Se dice al redondear para dejar propina." },
+          { de: "Stimmt so", es: "Quédese con el cambio", emoji: "🪙", note: "Se dice al redondear para dejar propina." },
         ],
         exercises: [
           { kind: "speak", de: "Die Rechnung, bitte", es: "La cuenta, por favor" },

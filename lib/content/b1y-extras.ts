@@ -458,7 +458,7 @@ export const LONG_LISTENINGS_B1Y: Record<string, Lesson> = {
       ["m", "Paul", "Ja, ich habe eine kleine Wohnung gemietet. Der Vermieter hat mir die Hausordnung gegeben.", "Sí, alquilé un departamento chico. El propietario me dio el reglamento del edificio."],
       ["f", "Eva", "Und wer repariert, wenn etwas kaputtgeht?", "¿Y quién arregla si algo se rompe?"],
       ["m", "Paul", "Der Hausmeister. Er wohnt im Haus und ist sehr nett.", "El encargado. Vive en el edificio y es muy amable."],
-      ["f", "Eva", "Super. Und die Möbel? Hast du schon bestellt?", "Genial. ¿Y los muebles? ¿Ya pedí?"],
+      ["f", "Eva", "Super. Und die Möbel? Hast du schon bestellt?", "Genial. ¿Y los muebles? ¿Ya los pediste?"],
       ["m", "Paul", "Ja, aber die Bestellung ist noch nicht angekommen. Die Lieferung dauert drei Wochen.", "Sí, pero el pedido todavía no llegó. La entrega tarda tres semanas."],
       ["f", "Eva", "Das ist lang. Hast du reklamiert?", "Es mucho. ¿Reclamaste?"],
       ["m", "Paul", "Ja, ich habe meine Anfrage an die Firma geschickt und den Kassenzettel angehängt.", "Sí, mandé mi consulta a la empresa y adjunté el ticket de compra."],

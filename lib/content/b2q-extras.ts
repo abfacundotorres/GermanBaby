@@ -61,7 +61,7 @@ export const READINGS_B2Q: Record<string, Lesson> = {
     "Die Abschlussarbeit",
     [
       "Frau Hoffmann möchte ihre Studenten gut ausbilden. Sie erklärt, dass eine Abschlussarbeit in mehrere Teile gegliedert sein muss. Der Text soll alle wichtigen Ergebnisse beinhalten, und die Zahlen sollen die Wirklichkeit widerspiegeln. Wer forscht, muss seine Quellen offenlegen und die Daten genau eintragen und aufführen. Außerdem sollte man nichts übersehen, denn wichtige Details können sonst verloren gehen. Die Arbeit setzt gute Kenntnisse voraus, und die Studenten müssen neue Methoden erlernen. Wer unsicher ist, kann jederzeit nachfragen, denn die Dozentin nimmt sich gern Zeit für jede einzelne Frage.",
-      "Ein guter Text muss den Stoff so vermitteln, dass man die Gedanken nachvollziehen kann. Wer einen Fehler macht, darf berichtigt werden. Man kann ein Thema aus mehreren Seiten beleuchten, aber man darf nicht einfach abschreiben. Stattdessen soll man sich etwas Eigenes ausdenken und das Gelände neugierig erkunden. Nicht alles lässt sich voraussagen, und manche Regeln lassen sich auf zwei Arten auslegen. Wer die Aufgaben sorgfältig bearbeitet, kann am Ende bezeugen, dass er alles selbst erarbeitet hat.",
+      "Ein guter Text muss den Stoff so vermitteln, dass man die Gedanken nachvollziehen kann. Wer einen Fehler macht, darf berichtigt werden. Man kann ein Thema von mehreren Seiten beleuchten, aber man darf nicht einfach abschreiben. Stattdessen soll man sich etwas Eigenes ausdenken und das Gelände neugierig erkunden. Nicht alles lässt sich voraussagen, und manche Regeln lassen sich auf zwei Arten auslegen. Wer die Aufgaben sorgfältig bearbeitet, kann am Ende bezeugen, dass er alles selbst erarbeitet hat.",
     ],
     [
       "Frau Hoffmann quiere formar bien a sus estudiantes. Explica que un trabajo final debe estar dividido en varias partes. El texto debe contener todos los resultados importantes y las cifras deben reflejar la realidad. Quien investiga tiene que transparentar sus fuentes y registrar y enumerar los datos con exactitud. Además no se debe pasar nada por alto, pues de lo contrario pueden perderse detalles importantes. El trabajo presupone buenos conocimientos y los estudiantes deben aprender métodos nuevos. Quien tiene dudas puede preguntar en cualquier momento, pues la docente se toma con gusto tiempo para cada pregunta.",
@@ -140,7 +140,7 @@ export const PRACTICE_B2Q: Record<string, Lesson> = {
     "Una reunión de equipo",
     "Una jefa habla con su equipo sobre un proyecto demorado",
     [
-      ["f", "Frau Albrecht", "Wir wollen bis Mai einen Erfolg erzielen. Wir dürfen nichts aufschieben.", "Queremos lograr un éxito hasta mayo. No podemos postergar nada."],
+      ["f", "Frau Albrecht", "Wir wollen bis Mai einen Erfolg erzielen. Wir dürfen nichts aufschieben.", "Queremos lograr un éxito para mayo. No podemos postergar nada."],
       ["m", "Herr Lenz", "Die Baustelle behindert uns. Die Daten konnte ein Kollege gerade noch abfangen.", "La obra nos entorpece. Un colega pudo interceptar los datos por poco."],
       ["f", "Frau Albrecht", "Dann müssen wir einschreiten und das Problem anpacken.", "Entonces tenemos que intervenir y encarar el problema."],
       ["m", "Herr Lenz", "Ich werde eine Prüfung veranlassen. Wir dürfen keine Frist versäumen.", "Voy a disponer una revisión. No podemos perder ningún plazo."],
@@ -513,7 +513,7 @@ export const LONG_B2Q: Record<string, Lesson> = {
     "La entrevista",
     "Un periodista entrevista a una coach profesional sobre cómo alcanzar metas",
     [
-      ["m", "Reporter", "Guten Tag, Frau Albrecht. Viele Menschen wollen ein großes Ziel erzielen, scheitern aber. Warum?", "Buenos días, Frau Albrecht. Mucha gente quiere lograr una gran meta, pero fracasa. ¿Por qué?"],
+      ["m", "Reporter", "Guten Tag, Frau Albrecht. Viele Menschen wollen ein großes Ziel erreichen, scheitern aber. Warum?", "Buenos días, señora Albrecht. Mucha gente quiere lograr una gran meta, pero fracasa. ¿Por qué?"],
       ["f", "Frau Albrecht", "Oft schieben sie die ersten Schritte auf. Dabei muss man das Problem anpacken.", "A menudo posponen los primeros pasos. Sin embargo hay que encarar el problema."],
       ["m", "Reporter", "Was soll man als Erstes tun?", "¿Qué se debe hacer primero?"],
       ["f", "Frau Albrecht", "Ein klares Konzept erarbeiten und genau überlegen, was man anstrebt und was man damit bezweckt.", "Elaborar un concepto claro y pensar con exactitud a qué se aspira y qué se propone con ello."],
@@ -525,7 +525,7 @@ export const LONG_B2Q: Record<string, Lesson> = {
       ["f", "Frau Albrecht", "Eine gute Methode kann man in vielen Bereichen anwenden, wenn man sie richtig handhabt.", "Un buen método puede aplicarse en muchos ámbitos si se maneja bien."],
       ["m", "Reporter", "Sollte man Streit mit Kollegen vermeiden?", "¿Se debería evitar la disputa con colegas?"],
       ["f", "Frau Albrecht", "Man kann ihn beilegen, wenn man abwartet und zuhört. Erzwingen lässt sich nichts.", "Se puede resolver si se espera y se escucha. No se puede forzar nada."],
-      ["m", "Reporter", "Was erwartet den Erfolg?", "¿Qué espera al éxito?"],
+      ["m", "Reporter", "Und was führt zum Erfolg?", "¿Y qué lleva al éxito?"],
       ["f", "Frau Albrecht", "Mit Geduld kann man Erfolg erlangen und den Beweis erbringen, dass es möglich ist.", "Con paciencia se puede alcanzar el éxito y aportar la prueba de que es posible."],
     ],
     [
@@ -544,7 +544,7 @@ export const LONG_B2Q: Record<string, Lesson> = {
     "Una charla",
     "Una vecina conversa con Herr Winter, un vecino mayor, sobre su familia",
     [
-      ["f", "Frau Kern", "Guten Tag, Herr Winter. Sie wirken nachdenklich. Bedauern Sie etwas?", "Buenos días, Herr Winter. Se lo ve pensativo. ¿Lamenta algo?"],
+      ["f", "Frau Kern", "Guten Tag, Herr Winter. Sie wirken nachdenklich. Bedauern Sie etwas?", "Buenos días, señor Winter. Se lo ve pensativo. ¿Lamenta algo?"],
       ["m", "Herr Winter", "Ja, ich habe meine Tochter lange vernachlässigt. Jetzt grübele ich oft darüber.", "Sí, descuidé mucho a mi hija. Ahora le doy vueltas a menudo."],
       ["f", "Frau Kern", "Das ist ehrlich. Wie geht es ihr?", "Eso es honesto. ¿Cómo está ella?"],
       ["m", "Herr Winter", "Gut. Sie pflegt jetzt meine Frau. Ich bewundere ihre Geduld.", "Bien. Ahora cuida a mi esposa. Admiro su paciencia."],
@@ -575,14 +575,14 @@ export const LONG_B2Q: Record<string, Lesson> = {
     "La consulta",
     "Una docente universitaria y un estudiante hablan de su trabajo final",
     [
-      ["f", "Frau Hoffmann", "Guten Tag, Herr Brandt. Wie wollen Sie Ihre Arbeit gliedern?", "Buenos días, Herr Brandt. ¿Cómo quiere estructurar su trabajo?"],
+      ["f", "Frau Hoffmann", "Guten Tag, Herr Brandt. Wie wollen Sie Ihre Arbeit gliedern?", "Buenos días, señor Brandt. ¿Cómo quiere estructurar su trabajo?"],
       ["m", "Herr Brandt", "In drei Teile. Sie soll alle wichtigen Ergebnisse beinhalten.", "En tres partes. Debe contener todos los resultados importantes."],
       ["f", "Frau Hoffmann", "Gut. Sie müssen die Quellen offenlegen und die Daten genau eintragen.", "Bien. Tiene que transparentar las fuentes y registrar los datos con exactitud."],
       ["m", "Herr Brandt", "Ich kann die Zahlen auch in eine Tabelle übertragen. Sie sollen die Wirklichkeit widerspiegeln.", "También puedo pasar las cifras a una tabla. Deben reflejar la realidad."],
       ["f", "Frau Hoffmann", "Das setzt gute Kenntnisse voraus. Haben Sie sie schon erlernt?", "Eso presupone buenos conocimientos. ¿Ya los aprendió?"],
       ["m", "Herr Brandt", "Ja, die Uni hat mich gut ausgebildet. Ich möchte weiter forschen.", "Sí, la universidad me formó bien. Quiero seguir investigando."],
       ["f", "Frau Hoffmann", "Sie dürfen nicht abschreiben. Denken Sie sich lieber etwas Eigenes aus.", "No debe copiar. Mejor invéntese algo propio."],
-      ["m", "Herr Brandt", "Natürlich. Ich will das Thema aus mehreren Seiten beleuchten.", "Por supuesto. Quiero iluminar el tema desde varios lados."],
+      ["m", "Herr Brandt", "Natürlich. Ich will das Thema von mehreren Seiten beleuchten.", "Por supuesto. Quiero iluminar el tema desde varios lados."],
       ["f", "Frau Hoffmann", "Sehr gut. Wenn ich etwas Falsches sage, dürfen Sie mich berichtigen.", "Muy bien. Si digo algo incorrecto, puede corregirme."],
       ["m", "Herr Brandt", "Danke. Ich kann Ihre Hinweise gut nachvollziehen.", "Gracias. Puedo entender bien sus indicaciones."],
       ["f", "Frau Hoffmann", "Man kann nicht alles voraussagen. Manche Regeln lassen sich auf zwei Arten auslegen.", "No se puede predecir todo. Algunas reglas se pueden interpretar de dos maneras."],
@@ -606,7 +606,7 @@ export const LONG_B2Q: Record<string, Lesson> = {
     "La reunión",
     "Un director financiero habla con una gerente sobre el presupuesto",
     [
-      ["m", "Herr Brandt", "Guten Tag, Frau Kern. Wo können wir dieses Jahr Kosten einsparen?", "Buenos días, Frau Kern. ¿Dónde podemos ahorrar costos este año?"],
+      ["m", "Herr Brandt", "Guten Tag, Frau Kern. Wo können wir dieses Jahr Kosten einsparen?", "Buenos días, señora Kern. ¿Dónde podemos ahorrar costos este año?"],
       ["f", "Frau Kern", "Bei der Energie. Die Kosten belaufen sich auf fast 80 000 Euro.", "En la energía. Los costos ascienden a casi 80 000 euros."],
       ["m", "Herr Brandt", "Können wir einige Arbeiten auslagern?", "¿Podemos tercerizar algunas tareas?"],
       ["f", "Frau Kern", "Ja, aber das kann den guten Ruf schmälern. Außerdem müssen wir Stellen besetzen.", "Sí, pero eso puede perjudicar la buena reputación. Además tenemos que cubrir puestos."],
@@ -637,8 +637,8 @@ export const LONG_B2Q: Record<string, Lesson> = {
     "La entrevista",
     "Una periodista entrevista a un jefe de proyecto sobre una obra en la ciudad",
     [
-      ["f", "Reporterin", "Guten Tag, Herr Jäger. Das Projekt dauert schon zwei Jahre an. Wie geht es weiter?", "Buenos días, Herr Jäger. El proyecto ya dura dos años. ¿Cómo sigue?"],
-      ["m", "Herr Jäger", "Wir wollen die Arbeiten fortführen und bis Mai beenden.", "Queremos continuar las obras y terminarlas hasta mayo."],
+      ["f", "Reporterin", "Guten Tag, Herr Jäger. Das Projekt dauert schon zwei Jahre an. Wie geht es weiter?", "Buenos días, señor Jäger. El proyecto ya dura dos años. ¿Cómo sigue?"],
+      ["m", "Herr Jäger", "Wir wollen die Arbeiten fortführen und bis Mai beenden.", "Queremos continuar las obras y terminarlas para mayo."],
       ["f", "Reporterin", "Gibt es Probleme?", "¿Hay problemas?"],
       ["m", "Herr Jäger", "Es können jederzeit Probleme auftreten. Wenn zum Beispiel ein Feuer ausbricht, müssen wir die Arbeit abbrechen.", "Pueden aparecer problemas en cualquier momento. Si por ejemplo estalla un incendio, tenemos que interrumpir el trabajo."],
       ["f", "Reporterin", "Sind alle Bewohner zufrieden?", "¿Están conformes todos los vecinos?"],
@@ -654,7 +654,7 @@ export const LONG_B2Q: Record<string, Lesson> = {
     ],
     [
       { type: "choice", q: "¿Cuánto dura ya el proyecto?", options: ["Dos años", "Un año", "Cinco años", "Seis meses"], answer: "Dos años", why: "«schon zwei Jahre»" },
-      { type: "choice", q: "¿Cuándo quieren terminar?", options: ["Hasta marzo", "Hasta fin de año", "Hasta agosto", "Hasta mayo"], answer: "Hasta mayo", why: "«bis Mai beenden»" },
+      { type: "choice", q: "¿Cuándo quieren terminar?", options: ["Para marzo", "Para fin de año", "Para agosto", "Para mayo"], answer: "Para mayo", why: "«bis Mai beenden»" },
       { type: "choice", q: "¿Qué temen algunos vecinos?", options: ["Que suban los alquileres", "Que cierren la calle", "Que la situación empeore", "Que falte agua"], answer: "Que la situación empeore", why: "«dass sich die Lage verschlechtert»" },
       { type: "choice", q: "¿Qué renovaron?", options: ["El parque", "El hospital", "La escuela", "La calle y la oferta de viviendas"], answer: "La calle y la oferta de viviendas", why: "«Die Straße und das Angebot an Wohnungen»" },
       { type: "choice", q: "¿Qué falta definir en el tribunal?", options: ["Una multa", "Un contrato", "Un precio", "Una fecha"], answer: "Una fecha", why: "«einen Termin festsetzen»" },

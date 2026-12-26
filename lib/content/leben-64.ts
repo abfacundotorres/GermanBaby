@@ -29,7 +29,7 @@ const U = [
       ["m", "Max", "Warte! Eine schwarze Katze. Wir gehen außen herum.", "¡Esperá! Un gato negro. Damos la vuelta."],
       ["f", "Lea", "Du bist Physiker, Max. Du glaubst doch nicht an so etwas.", "Sos físico, Max. No vas a creer en eso."],
       ["m", "Max", "Ich bin nicht abergläubisch, aber sicher ist sicher.", "No soy supersticioso, pero por las dudas."],
-      ["f", "Lea", "Wenn wir außen herum gehen, kommen wir zu spät.", "Si damos la vuelta, llegamos tarde."],
+      ["f", "Lea", "Wenn wir außen herumgehen, kommen wir zu spät.", "Si damos la vuelta, llegamos tarde."],
       ["m", "Max", "Siehst du? Die Katze bringt schon Unglück.", "¿Ves? El gato ya trae mala suerte."],
     ], [
       ch("¿Por qué es irónica la actitud de Max?", ["Es físico y actúa como supersticioso", "Tiene un gato negro", "Odia las reuniones", "Quiere llegar temprano"], "«Du bist Physiker, Max»"),

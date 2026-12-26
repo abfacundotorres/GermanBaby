@@ -397,7 +397,7 @@ export const UNITS_A1_PART4: Unit[] = [
           { kind: "quiz", question: "Du ___ gut. (schlafen)", options: ["schläfst", "schlafst", "schläft", "schlafen"], answer: "schläfst", explanation: "Con «du», la «a» pasa a «ä»: du schläfst.", category: "gramática" },
           { kind: "quiz", question: "Ich ___ keinen Fisch. (mögen)", options: ["mag", "magst", "mögt", "mögen"], answer: "mag", explanation: "Con «ich»: ich mag.", category: "gramática" },
           { kind: "quiz", question: "Er ___ mit dem Zug. (fahren)", options: ["fährt", "fahrt", "fährst", "fahre"], answer: "fährt", explanation: "Con «er»: fährt (a → ä).", category: "gramática" },
-          { kind: "build", es: "Vos comés con gusto queso", answer: "Du isst gern Käse", extra: ["esst", "esse", "Fisch"], alts: ["Du isst Käse gern"] },
+          { kind: "build", es: "Te gusta comer queso", answer: "Du isst gern Käse", extra: ["esst", "esse", "Fisch"], alts: ["Du isst Käse gern"] },
           { kind: "build", es: "Él se queda con la sopa", answer: "Er nimmt die Suppe", extra: ["nehmt", "den", "Salat"] },
           { kind: "write", es: "Ella habla alemán", references: ["Sie spricht Deutsch"] },
           { kind: "write", es: "Vos comés pan", references: ["Du isst Brot"], hint: "«du isst»." },

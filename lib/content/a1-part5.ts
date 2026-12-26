@@ -156,7 +156,7 @@ export const UNITS_A1_PART5: Unit[] = [
           },
           {
             title: "Cómo se conjugan",
-            body: ["Con «ich» y «er/sie/es» la forma es igual y no lleva terminación. Fijate que «können» y «müssen» pierden la diéresis (ä/ü) en singular."],
+            body: ["Con «ich» y «er/sie/es» la forma es igual y no lleva terminación. Fijate que «können» y «müssen» pierden la diéresis (ö/ü) en singular."],
             table: {
               head: ["", "können", "müssen", "wollen"],
               rows: [
@@ -277,7 +277,7 @@ export const UNITS_A1_PART5: Unit[] = [
           title: "El lunes en la oficina",
           setting: "Herr Koch y Frau Weber hablan de su noche",
           lines: [
-            { who: "m", name: "Herr Koch", de: "Guten Morgen, Frau Weber! Haben Sie gut geschlafen?", es: "¡Buenos días, Frau Weber! ¿Durmió bien?" },
+            { who: "m", name: "Herr Koch", de: "Guten Morgen, Frau Weber! Haben Sie gut geschlafen?", es: "¡Buenos días, señora Weber! ¿Durmió bien?" },
             { who: "f", name: "Frau Weber", de: "Ja, danke. Und Sie?", es: "Sí, gracias. ¿Y usted?" },
             { who: "m", name: "Herr Koch", de: "Nein, nicht so gut. Ich habe einen Film gesehen.", es: "No, no tan bien. Vi una película." },
             { who: "f", name: "Frau Weber", de: "Ich habe ein Buch gelesen und Tee getrunken.", es: "Yo leí un libro y tomé té." },

@@ -421,7 +421,7 @@ const L: Record<string, Lesson> = {
   ]),
   "psychologie-c1": listening("una sesión larga", "Seguir una sesión larga con un psicólogo.", "En el consultorio", "Un psicólogo y una paciente hablan", [
     ["m", "Herr Brandt", "Guten Tag, Frau Aydin. Wie geht es Ihnen heute?", "Buen día, señora Aydin. ¿Cómo está hoy?"],
-    ["f", "Frau Aydin", "Nicht gut. Der Stressor in der Arbeit wird immer größer.", "No bien. El factor de estrés en el trabajo es cada vez mayor."],
+    ["f", "Frau Aydin", "Nicht gut. Der Stressor in der Arbeit wird immer größer.", "Mal. El factor de estrés en el trabajo es cada vez mayor."],
     ["m", "Herr Brandt", "Welche Bewältigungsstrategie haben Sie bisher versucht?", "¿Qué estrategia de afrontamiento ha intentado hasta ahora?"],
     ["f", "Frau Aydin", "Sport und Achtsamkeit. Aber mein Perfektionismus macht alles schwer.", "Deporte y atención plena. Pero mi perfeccionismo lo complica todo."],
     ["m", "Herr Brandt", "Das verstehe ich. Sie müssen lernen, sich abzugrenzen.", "Lo entiendo. Tiene que aprender a poner límites."],

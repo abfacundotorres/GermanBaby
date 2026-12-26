@@ -303,8 +303,8 @@ const L: Record<string, Lesson> = {
     ["m", "Max", "Gartenstraße zwölf, zweiter Stock, bei Weber.", "Gartenstraße doce, segundo piso, en Weber."],
     ["f", "Frau Lenz", "Gartenstraße zwölf? Das ist direkt über uns!", "¿Gartenstraße doce? ¡Es justo arriba de nosotros!"],
     ["m", "Max", "Ja. Aber ich habe schon meinen Schlafanzug an.", "Sí. Pero ya tengo puesto el pijama."],
-    ["f", "Frau Lenz", "Das macht achtundvierzig Euro und zwanzig Treppen.", "Son cuarenta y ocho euros y veinte escalones."],
-    ["m", "Max", "Für die Treppen gebe ich Trinkgeld.", "Por los escalones doy propina."],
+    ["f", "Frau Lenz", "Das macht achtundvierzig Euro und zwanzig Stufen.", "Son cuarenta y ocho euros y veinte escalones."],
+    ["m", "Max", "Für die Stufen gebe ich Trinkgeld.", "Por los escalones doy propina."],
   ], [
     ch("¿Qué se había terminado?", ["La sopa", "La ensalada", "El pescado", "Los fideos"], "«Die Suppe ist leider aus»"),
     ch("¿Cuánto tarda el envío?", ["Unos 40 minutos", "Unos 14 minutos", "Una hora", "Diez minutos"], "«Etwa vierzig Minuten»"),

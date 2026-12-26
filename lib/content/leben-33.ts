@@ -22,13 +22,13 @@ const U = [
       { kind: "speak", de: "Ich nehme die Schuhe", es: "Llevo los zapatos" },
     ], "En la tienda", "Una clienta y un vendedor", [
       ["f", "Anna", "Guten Tag. Die Hose ist zu lang. Haben Sie eine kürzere?", "Buen día. El pantalón es demasiado largo. ¿Tiene uno más corto?"],
-      ["m", "Herr Roth", "Ja, hier bitte. Das Hemd gefällt Ihnen auch?", "Sí, aquí tiene. ¿La camisa también le gusta?"],
+      ["m", "Herr Roth", "Ja, hier bitte. Gefällt Ihnen das Hemd auch?", "Sí, aquí tiene. ¿También le gusta la camisa?"],
       ["f", "Anna", "Ja. Ich nehme die Hose und das Hemd.", "Sí. Llevo el pantalón y la camisa."],
       ["m", "Herr Roth", "Danke. Die Kasse ist dort.", "Gracias. La caja está allí."],
     ], [
       ch("¿Qué problema tiene el pantalón?", ["Es demasiado largo", "Es demasiado caro", "Es rojo", "Está roto"], "«zu lang»"),
       ch("¿Qué lleva Anna?", ["El pantalón y la camisa", "Solo zapatos", "Un abrigo", "Nada"], "«die Hose und das Hemd»"),
-      tf("La caja está lejos.", false, "«dort»"),
+      tf("El vendedor no tiene otro pantalón.", false, "«Ja, hier bitte»"),
     ], ["«zu + adjetivo» significa demasiado: «zu groß», «zu lang», «zu teuer»."], []),
   ], "Sos un/a vendedor/a alemán/a. Tratás de usted. Hablás despacio con el usuario y le preguntás qué prenda busca y si le queda bien.", "Guten Tag! Was suchen Sie?", "¡Buen día! ¿Qué busca?"),
 
@@ -85,7 +85,7 @@ const U = [
       ["f", "Eva", "Gut. Bis Sonntag!", "Bien. ¡Hasta el domingo!"],
     ], [
       ch("¿Qué deporte juega Jan?", ["Fútbol", "Tenis", "Natación", "Básquet"], "«Fußball»"),
-      ch("¿Qué hace Eva los lunes?", ["Va a nadar", "Juega al fútbol", "Estudia", "Duerme"], "«montag schwimmen»"),
+      ch("¿Qué hace Eva los lunes?", ["Va a nadar", "Juega al fútbol", "Estudia", "Duerme"], "«jeden Montag schwimmen»"),
       tf("El partido empieza a las cinco.", false, "«um zehn»"),
     ], ["«Hast du Lust auf …?» es una forma simple de invitar a hacer algo."], []),
   ], "Sos un/a amigo/a alemán/a. Tuteás (du). Hablás despacio con el usuario y le preguntás qué deporte le gusta y cuándo lo practica.", "Hallo! Welchen Sport machst du gern?", "¡Hola! ¿Qué deporte te gusta hacer?"),

@@ -19,7 +19,7 @@ export const THEMATIC_A1: Record<string, Lesson> = {
     ],
     ["Con «spielen» se juega a un deporte o a un juego y también se toca un instrumento.", "«gern» + verbo = hacer algo con gusto: «Ich spiele gern Schach»."],
     [
-      w("das Tennis", "el tenis", "🎾", "Ich spiele gern Tennis.", "Me gusta jugar al tenis.", "No lleva plural y no se usa con «der»: «Tennis spielen»."),
+      w("das Tennis", "el tenis", "🎾", "Ich spiele gern Tennis.", "Me gusta jugar al tenis.", "Con «spielen» va sin artículo: «Tennis spielen»."),
       w("das Schach", "el ajedrez", "♟️", "Mein Vater spielt gut Schach.", "Mi padre juega bien al ajedrez."),
       w("der Fußball", "el fútbol / la pelota", "⚽", "Am Samstag spielen wir Fußball.", "El sábado jugamos al fútbol.", "Es el deporte y también la pelota."),
       w("das Klavier", "el piano", "🎹", "Meine Schwester spielt Klavier.", "Mi hermana toca el piano."),
@@ -33,7 +33,7 @@ export const THEMATIC_A1: Record<string, Lesson> = {
       w("segeln", "navegar a vela", "⛵", "Im Sommer segeln wir am See.", "En verano navegamos a vela en el lago."),
     ],
     [
-      cz("Ich spiele ___ Klavier.", "Toco el piano con gusto.", ["gern", "sehr", "viel", "gut"], "gern", "«gern» = con gusto, va después del verbo."),
+      cz("Ich spiele ___ Klavier.", "Me gusta tocar el piano.", ["gern", "sehr", "viel", "gut"], "gern", "«gern» = con gusto, va después del verbo."),
       cz("Wir spielen am Abend ein ___.", "A la noche jugamos un juego de mesa.", ["Brettspiel", "Klavier", "Schach", "Geige"], "Brettspiel", "«das Brettspiel» = juego de mesa."),
       cz("Meine Oma ___ einen Schal.", "Mi abuela teje una bufanda.", ["strickt", "stricke", "stricken", "strickst"], "strickt", "Con «sie»: «strickt»."),
       { kind: "write", es: "Me gusta jugar al ajedrez.", references: ["Ich spiele gern Schach"] },
@@ -68,7 +68,7 @@ export const THEMATIC_A1: Record<string, Lesson> = {
     [
       w("die Ärztin", "la médica", "👩‍⚕️", "Meine Mutter ist Ärztin.", "Mi madre es médica.", "El médico es «der Arzt»."),
       w("die Köchin", "la cocinera", "👩‍🍳", "Die Köchin arbeitet im Restaurant.", "La cocinera trabaja en el restaurante.", "El cocinero es «der Koch»."),
-      w("die Krankenschwester", "la enfermera", "💉", "Die Krankenschwester ist sehr freundlich.", "La enfermera es muy amable."),
+      w("die Krankenschwester", "la enfermera", "💉", "Die Krankenschwester ist sehr freundlich.", "La enfermera es muy amable.", "Hoy el nombre oficial es «die Pflegefachfrau» o «die Pflegerin»; «Krankenschwester» se sigue oyendo mucho."),
       w("die Friseurin", "la peluquera", "💇‍♀️", "Meine Tante ist Friseurin.", "Mi tía es peluquera.", "El peluquero es «der Friseur»."),
       w("die Musikerin", "la música", "🎼", "Die Musikerin spielt jeden Abend.", "La música toca todas las noches.", "El músico es «der Musiker»."),
       w("der Taxifahrer", "el taxista", "🚕", "Der Taxifahrer ist nett.", "El taxista es amable."),
@@ -152,7 +152,7 @@ export const THEMATIC_A1: Record<string, Lesson> = {
     "Nombrar partes del cuerpo que no están en otras lecciones y contar qué te duele.",
     [
       "Para decir qué te duele se usa «mein/e … tut weh» o «ich habe … schmerzen». Las partes del cuerpo llevan artículo: «der Nacken», «die Brust».",
-      "En alemán no se dice «mi cuello me duele» con un pronombre aparte: se dice «Mein Nacken tut weh».",
+      "Lo más simple es «Mein Nacken tut weh» (literal: «mi nuca hace mal»). También vas a oír «Mir tut der Nacken weh», más parecido al español.",
     ],
     ["«Mein … tut weh» = me duele…: «Mein Nacken tut weh».", "Las partes del cuerpo llevan artículo (der, die, das) igual que otros sustantivos."],
     [
@@ -178,7 +178,7 @@ export const THEMATIC_A1: Record<string, Lesson> = {
       ["f", "Ärztin", "Was tut Ihnen weh?", "¿Qué le duele?"],
       ["m", "Herr Roth", "Mein Nacken tut weh, und meine Stirn ist heiß.", "Me duele la nuca y la frente está caliente."],
       ["f", "Ärztin", "Zeigen Sie mir bitte die Zunge.", "Muéstreme la lengua, por favor."],
-      ["m", "Herr Roth", "Ja, bitte.", "Sí, por favor."],
+      ["m", "Herr Roth", "Ja, gern. Ist alles gut?", "Sí, claro. ¿Está todo bien?"],
       ["f", "Ärztin", "Das sieht gut aus. Sie haben nur Fieber.", "Eso se ve bien. Solo tiene fiebre."],
     ],
     [
@@ -220,7 +220,7 @@ export const THEMATIC_A1: Record<string, Lesson> = {
     "Un llamado",
     "Nina llama a Tom pero no lo encuentra",
     [
-      ["f", "Nina", "Hallo Tom! Hier ist Nina. Ich bin nicht erreichbar, bitte sprich auf den Anrufbeantworter.", "¡Hola Tom! Habla Nina. No estoy localizable; por favor, dejá un mensaje en el contestador."],
+      ["f", "Nina", "Hallo Tom! Hier ist Nina. Du bist nicht erreichbar. Rufst du mich bitte zurück?", "¡Hola, Tom! Habla Nina. No estás localizable. ¿Me devolvés la llamada, por favor?"],
       ["m", "Tom", "Hallo Nina! Ich rufe dich heute Abend zurück.", "¡Hola Nina! Te devuelvo la llamada hoy a la noche."],
       ["f", "Nina", "Gut. Und schick mir bitte eine SMS mit deiner Handynummer.", "Bien. Y mandame por favor un mensaje con tu número de celular."],
       ["m", "Tom", "Ja, mache ich. Bis später!", "Sí, lo hago. ¡Hasta luego!"],
@@ -229,7 +229,7 @@ export const THEMATIC_A1: Record<string, Lesson> = {
     [
       { type: "choice", q: "¿Qué quiere Nina que Tom haga?", options: ["Que le mande un mensaje con su número", "Que la visite", "Que llame al médico", "Que no llame"], answer: "Que le mande un mensaje con su número", why: "«schick mir eine SMS»." },
       { type: "choice", q: "¿Cuándo la va a llamar Tom?", options: ["Hoy a la noche", "Mañana", "Ahora", "El lunes"], answer: "Hoy a la noche", why: "«heute Abend»." },
-      { type: "tf", q: "Nina está localizable.", answer: false, why: "Dice: «ich bin nicht erreichbar»." },
+      { type: "tf", q: "Nina encontró a Tom enseguida.", answer: false, why: "Dice: «Du bist nicht erreichbar»." },
     ],
   ),
 };

@@ -237,7 +237,7 @@ const L: Record<string, Lesson> = {
     ["f", "Frau Keller", "Hier sehe ich noch Verbesserungsbedarf: Die Folien sind zu voll.", "Aquí todavía veo margen de mejora: las diapositivas están demasiado llenas."],
     ["m", "Herr Said", "Das stimmt. Ich wollte nichts vergessen.", "Es cierto. No quería olvidar nada."],
     ["f", "Frau Keller", "Ich würde noch ein Beispiel ergänzen und den Text kürzen.", "Yo agregaría un ejemplo más y acortaría el texto."],
-    ["m", "Herr Said", "Gute Idee. Das kam bei mir nicht ganz an, als ich es geübt habe.", "Buena idea. No me llegó del todo cuando lo practiqué."],
+    ["m", "Herr Said", "Gute Idee. Als ich es geübt habe, hat mir auch etwas gefehlt.", "Buena idea. Cuando lo practiqué, a mí también me faltaba algo."],
     ["f", "Frau Keller", "Dann üben Sie es noch einmal mit einem Kollegen.", "Entonces practíquelo otra vez con un colega."],
     ["m", "Herr Said", "Mache ich. Danke für Ihre offene Rückmeldung.", "Lo haré. Gracias por su comentario sincero."],
     ["f", "Frau Keller", "Gern. Ich glaube, Sie schaffen das gut.", "Con gusto. Creo que lo logrará muy bien."],

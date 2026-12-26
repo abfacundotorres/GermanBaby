@@ -102,7 +102,7 @@ export const UNITS_AUSSPRACHE: Unit[] = [
           tip("¿Cómo suena la «j» en «ja»?", ["Como «sh»", "Como una «i» corta", "Como la «j» de «Juan»", "Como «ch»"], "Como una «i» corta", "La «j» es una «i» corta: «ia»."),
           { kind: "speak", de: "Ich habe keine Zeit", es: "No tengo tiempo" },
           { kind: "speak", de: "Wo ist Anna?", es: "¿Dónde está Anna?" },
-          { kind: "speak", de: "Wer ist das?", es: "¿Quién es eso?" },
+          { kind: "speak", de: "Wer ist das?", es: "¿Quién es ese?" },
           { kind: "speak", de: "Ja, das ist Tom", es: "Sí, ese es Tom" },
           { kind: "dictation", de: "Ich möchte Zucker, bitte", es: "Quiero azúcar, por favor" },
           { kind: "write", es: "¿Dónde está Anna?", references: ["Wo ist Anna?"] },
@@ -149,7 +149,7 @@ export const UNITS_AUSSPRACHE: Unit[] = [
           { de: "der Ring", es: "el anillo", emoji: "💍", note: "«ng» es una sola nasal, como en «ring» del inglés: no se oye una «g» aparte: «riŋ»." },
           { de: "die Pfanne", es: "la sartén", emoji: "🍳", note: "«pf» se dice de una vez: los labios hacen una «p» y enseguida una «f»: «pfane»." },
           { de: "der Blitz", es: "el rayo", emoji: "⚡", note: "«tz» suena «ts», igual que la «z»: «blits»." },
-          { de: "die Bohne", es: "el poroto", emoji: "🫘", note: "La «h» entre vocales no suena: solo alarga la vocal anterior: «booone»." },
+          { de: "die Bohne", es: "el poroto", emoji: "🫘", note: "La «h» después de una vocal no suena: solo la alarga: «booone»." },
           { de: "die Ruhe", es: "la calma / el silencio", emoji: "🤫", note: "Otra «h» muda que alarga la vocal: «ruue». Pasa también en «gehen», «sehen» y «Lehrer»." },
         ],
         exercises: [

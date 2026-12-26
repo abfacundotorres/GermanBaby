@@ -254,7 +254,7 @@ const L: Record<string, Lesson> = {
     ["m", "Herr Roth", "Wie hoch ist die Gebühr?", "¿Cuánto es la comisión?"],
     ["f", "Frau Beck", "Zehn Euro. Die Karte kommt in fünf Tagen.", "Diez euros. La tarjeta llega en cinco días."],
     ["m", "Herr Roth", "Und bis dahin? Ich brauche Geld.", "¿Y hasta entonces? Necesito dinero."],
-    ["f", "Frau Beck", "Sie können hier am Schalter Geld abholen.", "Puede retirar dinero aquí en el mostrador."],
+    ["f", "Frau Beck", "Sie können hier am Schalter Geld abheben.", "Puede retirar dinero aquí en el mostrador."],
     ["m", "Herr Roth", "Danke. Ich möchte auch Geld überweisen.", "Gracias. También quiero transferir dinero."],
     ["f", "Frau Beck", "Das geht gleich. Haben Sie die Nummer?", "Eso se hace enseguida. ¿Tiene el número?"],
   ], [
@@ -263,7 +263,7 @@ const L: Record<string, Lesson> = {
     ch("¿Cuánto es la comisión?", ["Diez euros", "Un euro", "Cien euros", "Es gratis"], "«Zehn Euro»"),
     ch("¿Qué más quiere hacer?", ["Transferir dinero", "Cerrar la cuenta", "Pedir un préstamo", "Nada"], "«Geld überweisen»"),
     tf("Bloqueó la tarjeta anoche.", true, "«gestern Abend»"),
-    tf("No puede retirar dinero hasta que llegue la tarjeta.", false, "«am Schalter Geld abholen»"),
+    tf("No puede retirar dinero hasta que llegue la tarjeta.", false, "«am Schalter Geld abheben»"),
   ]),
   "wohnungssuche-a2": listening("una conversación larga sobre un alquiler", "Seguir una conversación larga sobre un departamento.", "Por teléfono", "Un interesado y una propietaria", [
     ["m", "Tom", "Guten Tag, Frau Lenz. Ich rufe wegen der Wohnung an.", "Buen día, señora Lenz. Llamo por el departamento."],

@@ -115,7 +115,7 @@ export const INTROS_A2: Record<string, LessonNotes> = {
   "kleidung/kleider": {
     intro: [
       "Los nombres de las prendas tienen su artículo, y no siempre coincide con el español: «die Hose» (el pantalón) es femenino y singular, mientras que «die Schuhe» (los zapatos) es plural. El singular de los zapatos es «der Schuh».",
-      "El vendedor te va a preguntar «Kann ich Ihnen helfen?» (¿puedo ayudarlo?). «Ihnen» es el dativo formal de «Sie»: lo vas a ver con más detalle en la unidad 20.",
+      "El vendedor te va a preguntar «Kann ich Ihnen helfen?» (¿puedo ayudarlo?). «Ihnen» es el dativo formal de «Sie»: lo vas a ver con más detalle más adelante.",
     ],
     summary: [
       "das T-Shirt · die Hose · die Jacke · der Pullover · das Kleid · die Schuhe · der Rock.",
@@ -126,7 +126,7 @@ export const INTROS_A2: Record<string, LessonNotes> = {
   "kleidung/farben": {
     intro: [
       "Los colores son adjetivos: «rot», «blau», «grün», «gelb», «schwarz», «weiß» y «braun». Después de «ist» no cambian: «Die Jacke ist rot».",
-      "Pronunciación: «blau» suena parecido a «blau» en español, la «ü» de «grün» se dice con los labios de «u» y la lengua de «i», y «sch» de «schwarz» suena como «sh».",
+      "Pronunciación: «blau» se lee tal como lo leerías en español, la «ü» de «grün» se dice con los labios de «u» y la lengua de «i», y «sch» de «schwarz» suena como «sh».",
       "Para preguntar por el color: «Welche Farbe?» (¿qué color?), de «die Farbe».",
     ],
     summary: [

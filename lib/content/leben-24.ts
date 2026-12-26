@@ -12,14 +12,14 @@ const U = [
     lesson("b2-ve-bedingung", "Condiciones y compromisos", "Negociar con firmeza y apertura.", "📑", [
       v("Wir sollten die Bedingungen noch einmal prüfen.", "Deberíamos revisar las condiciones otra vez.", "🔍", "Wir sollten die Bedingungen noch einmal prüfen. Manches ist unklar.", "Deberíamos revisar las condiciones otra vez. Algo no está claro."),
       v("Das Angebot liegt deutlich über unserem Budget.", "La oferta está claramente por encima de nuestro presupuesto.", "💶", "Das Angebot liegt deutlich über unserem Budget. Wir brauchen einen besseren Preis.", "La oferta está claramente por encima de nuestro presupuesto. Necesitamos un mejor precio."),
-      v("Wir wären bereit, Ihnen entgegenzukommen.", "Estaríamos dispuestos a venirle al encuentro.", "🤲", "Wir wären bereit, Ihnen entgegenzukommen. Dafür erwarten wir etwas.", "Estaríamos dispuestos a venirle al encuentro. A cambio esperamos algo."),
+      v("Wir wären bereit, Ihnen entgegenzukommen.", "Estaríamos dispuestos a hacerle una concesión.", "🤲", "Wir wären bereit, Ihnen entgegenzukommen. Dafür erwarten wir etwas.", "Estaríamos dispuestos a hacerle una concesión. A cambio esperamos algo."),
       v("Das lässt sich vertraglich festhalten.", "Eso se puede dejar fijado en el contrato.", "✍️", "Das lässt sich vertraglich festhalten. Wir schreiben es auf.", "Eso se puede dejar fijado en el contrato. Lo ponemos por escrito."),
       v("Ich schlage einen Kompromiss vor.", "Propongo un punto medio.", "⚖️", "Ich schlage einen Kompromiss vor. Beide geben etwas nach.", "Propongo un punto medio. Los dos cedemos algo."),
       v("Das ist für uns nicht verhandelbar.", "Eso para nosotros no es negociable.", "🚫", "Das ist für uns nicht verhandelbar. Wir bleiben dabei.", "Eso para nosotros no es negociable. Nos mantenemos en eso."),
     ], [
       cz("Wir sollten die ___ noch einmal prüfen.", "Deberíamos revisar las condiciones otra vez.", ["Bedingungen", "Gabeln", "Jacken", "Straßen"], "Bedingungen", "Términos."),
       cz("Das Angebot liegt deutlich über unserem ___.", "La oferta está claramente por encima de nuestro presupuesto.", ["Budget", "Fenster", "Wetter", "Essen"], "Budget", "Presupuesto."),
-      cz("Wir wären bereit, Ihnen ___.", "Estaríamos dispuestos a venirle al encuentro.", ["entgegenzukommen", "wegzugehen", "einzukaufen", "aufzuwachen"], "entgegenzukommen", "Ceder un poco."),
+      cz("Wir wären bereit, Ihnen ___.", "Estaríamos dispuestos a hacerle una concesión.", ["entgegenzukommen", "wegzugehen", "einzukaufen", "aufzuwachen"], "entgegenzukommen", "Ceder un poco."),
       cz("Ich schlage einen ___ vor.", "Propongo un punto medio.", ["Kompromiss", "Schrank", "Teller", "Garten"], "Kompromiss", "Acuerdo mutuo."),
       { kind: "build", es: "Eso se puede dejar fijado en el contrato", answer: "Das lässt sich vertraglich festhalten", extra: ["Dies", "lassen", "mündlich"] },
       { kind: "write", es: "Decí con firmeza que algo no es negociable.", references: ["Das ist für uns nicht verhandelbar", "Das ist nicht verhandelbar"] },
@@ -27,7 +27,7 @@ const U = [
       { kind: "speak", de: "Das Angebot liegt deutlich über unserem Budget", es: "La oferta está claramente por encima de nuestro presupuesto" },
     ], "En una sala de reuniones", "Dos negociadores discuten un contrato", [
       ["f", "Frau Dietz", "Das Angebot liegt deutlich über unserem Budget. Wir sollten die Bedingungen noch einmal prüfen.", "La oferta está claramente por encima de nuestro presupuesto. Deberíamos revisar las condiciones otra vez."],
-      ["m", "Herr Neumann", "Wir wären bereit, Ihnen entgegenzukommen. Ich schlage einen Kompromiss vor.", "Estaríamos dispuestos a venirle al encuentro. Propongo un punto medio."],
+      ["m", "Herr Neumann", "Wir wären bereit, Ihnen entgegenzukommen. Ich schlage einen Kompromiss vor.", "Estaríamos dispuestos a hacerle una concesión. Propongo un punto medio."],
       ["f", "Frau Dietz", "Einverstanden, aber die Lieferzeit ist für uns nicht verhandelbar.", "De acuerdo, pero el plazo de entrega para nosotros no es negociable."],
       ["m", "Herr Neumann", "Das lässt sich vertraglich festhalten.", "Eso se puede dejar fijado en el contrato."],
     ], [
@@ -128,7 +128,7 @@ const U = [
 const R: Record<string, Lesson> = {
   "verhandlung-b2": reading("Ein schwieriges Angebot", "Leer sobre una negociación.", [], [], "Am Verhandlungstisch",
     ["Frau Dietz und Herr Neumann verhandeln einen neuen Vertrag. Das Angebot liegt deutlich über dem Budget. Frau Dietz sagt, man sollte die Bedingungen noch einmal prüfen. Herr Neumann antwortet, seine Firma wäre bereit, entgegenzukommen.", "Er schlägt einen Kompromiss vor: ein etwas niedrigerer Preis bei längerer Laufzeit. Die Lieferzeit ist für Frau Dietz aber nicht verhandelbar. Das lässt sich vertraglich festhalten. Am Ende einigen sie sich."],
-    ["La señora Dietz y el señor Neumann negocian un contrato nuevo. La oferta está claramente por encima del presupuesto. La señora Dietz dice que habría que revisar las condiciones otra vez. El señor Neumann responde que su empresa estaría dispuesta a venirle al encuentro.", "Propone un punto medio: un precio algo menor con un plazo más largo. Pero el plazo de entrega para la señora Dietz no es negociable. Eso se puede dejar fijado en el contrato. Al final llegan a un acuerdo."],
+    ["La señora Dietz y el señor Neumann negocian un contrato nuevo. La oferta está claramente por encima del presupuesto. La señora Dietz dice que habría que revisar las condiciones otra vez. El señor Neumann responde que su empresa estaría dispuesta a hacerle una concesión.", "Propone un punto medio: un precio algo menor con un plazo más largo. Pero el plazo de entrega para la señora Dietz no es negociable. Eso se puede dejar fijado en el contrato. Al final llegan a un acuerdo."],
     [{ type: "choice", q: "¿Qué problema tiene el precio?", options: ["Supera el presupuesto", "Es muy bajo", "Es ilegal", "Es incierto"], answer: "Supera el presupuesto", why: "«über dem Budget»" },
      { type: "choice", q: "¿Qué propone Herr Neumann?", options: ["Un compromiso", "Cancelar", "Dividir el equipo", "Esperar"], answer: "Un compromiso", why: "«Kompromiss»" },
      { type: "choice", q: "¿Qué no es negociable?", options: ["El plazo de entrega", "El precio", "El color", "El lugar"], answer: "El plazo de entrega", why: "«Lieferzeit … nicht verhandelbar»" },
@@ -173,7 +173,7 @@ const P: Record<string, Lesson> = {
     { kind: "build", es: "Eso para nosotros no es negociable", answer: "Das ist für uns nicht verhandelbar", extra: ["Dies", "sind", "sehr"] },
     { kind: "write", es: "Decí que estarían dispuestos a ceder.", references: ["Wir wären bereit, Ihnen entgegenzukommen", "Wir wären bereit entgegenzukommen"] },
     { kind: "dictation", de: "Das lässt sich vertraglich festhalten", es: "Eso se puede dejar fijado en el contrato" },
-    { kind: "speak", de: "Wir wären bereit, Ihnen entgegenzukommen", es: "Estaríamos dispuestos a venirle al encuentro" },
+    { kind: "speak", de: "Wir wären bereit, Ihnen entgegenzukommen", es: "Estaríamos dispuestos a hacerle una concesión" },
   ], "En la oficina", "Una compradora y un vendedor", [
     ["f", "Frau Aydin", "Das Angebot liegt über unserem Budget. Wir sollten die Bedingungen prüfen.", "La oferta está por encima de nuestro presupuesto. Deberíamos revisar las condiciones."],
     ["m", "Herr Roth", "Ich schlage einen Kompromiss vor: zehn Prozent weniger.", "Propongo un punto medio: diez por ciento menos."],
@@ -248,7 +248,7 @@ const L: Record<string, Lesson> = {
     ["f", "Frau Dietz", "Guten Tag, Herr Neumann. Wir haben Ihr Angebot geprüft.", "Buen día, señor Neumann. Revisamos su oferta."],
     ["m", "Herr Neumann", "Und was ist Ihr Eindruck?", "¿Y cuál es su impresión?"],
     ["f", "Frau Dietz", "Es liegt deutlich über unserem Budget.", "Está claramente por encima de nuestro presupuesto."],
-    ["m", "Herr Neumann", "Wir wären bereit, Ihnen entgegenzukommen.", "Estaríamos dispuestos a venirle al encuentro."],
+    ["m", "Herr Neumann", "Wir wären bereit, Ihnen entgegenzukommen.", "Estaríamos dispuestos a hacerle una concesión."],
     ["f", "Frau Dietz", "Wie genau stellen Sie sich das vor?", "¿Cómo se lo imagina exactamente?"],
     ["m", "Herr Neumann", "Ich schlage einen Kompromiss vor: zehn Prozent weniger bei zwei Jahren Laufzeit.", "Propongo un punto medio: diez por ciento menos con dos años de plazo."],
     ["f", "Frau Dietz", "Das klingt interessant. Wir sollten die Bedingungen noch einmal prüfen.", "Suena interesante. Deberíamos revisar las condiciones otra vez."],

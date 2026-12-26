@@ -29,15 +29,15 @@ export const READINGS_A1X: Record<string, Lesson> = {
     [],
     [],
     "No me siento bien",
-    ["Heute geht es mir nicht gut. Mein Fuß tut weh und mein Ohr auch. Ich habe Hunger und Durst, und ich bin sehr müde. Ich rufe den Arzt an. Er ist nett und erklärt: «Dein Körper braucht Wasser und Brot. Gesundheit ist wichtig.» Dann komme ich ins Krankenhaus und der Arzt sieht meine Augen. Mein Herz ist gut."],
-    ["Hoy no me siento bien. Me duele el pie y también la oreja. Tengo hambre y sed, y estoy muy cansado. Llamo al médico. Es amable y explica: «Tu cuerpo necesita agua y pan. La salud es importante». Después voy al hospital y el médico me mira los ojos. Mi corazón está bien."],
+    ["Heute geht es mir nicht gut. Mein Fuß tut weh und mein Ohr auch. Ich habe Hunger und Durst, und ich bin sehr müde. Ich rufe den Arzt an. Er ist nett und erklärt: «Ihr Körper braucht Wasser und Brot. Gesundheit ist wichtig.» Dann gehe ich ins Krankenhaus und der Arzt sieht sich meine Augen an. Mein Herz ist gesund."],
+    ["Hoy no me siento bien. Me duele el pie y también la oreja. Tengo hambre y sed, y estoy muy cansado. Llamo al médico. Es amable y explica: «Su cuerpo necesita agua y pan. La salud es importante». Después voy al hospital y el médico me mira los ojos. Mi corazón está sano."],
     [
       { type: "choice", q: "¿Qué le duele?", options: ["El pie y la oreja", "La nariz", "El ojo", "La boca"], answer: "El pie y la oreja", why: "«Fuß … Ohr»." },
       { type: "choice", q: "¿A quién llama?", options: ["Al médico", "A su madre", "A un amigo", "A la jefa"], answer: "Al médico", why: "«rufe den Arzt an»." },
       { type: "choice", q: "¿Cómo es el médico?", options: ["Amable", "Enojado", "Gracioso", "Aburrido"], answer: "Amable", why: "«Er ist nett»." },
       { type: "choice", q: "¿Qué necesita el cuerpo?", options: ["Agua y pan", "Café", "Cola", "Fruta"], answer: "Agua y pan", why: "«Wasser und Brot»." },
       { type: "tf", q: "Tiene sed.", answer: true, why: "«Ich habe … Durst»." },
-      { type: "choice", q: "¿Cómo está su corazón?", options: ["Bien", "Mal", "Rápido", "Lento"], answer: "Bien", why: "«Mein Herz ist gut»." },
+      { type: "choice", q: "¿Cómo está su corazón?", options: ["Bien", "Mal", "Rápido", "Lento"], answer: "Bien", why: "«Mein Herz ist gesund»." },
     ],
   ),
   haus2: reading(
@@ -63,7 +63,7 @@ export const READINGS_A1X: Record<string, Lesson> = {
     [],
     [],
     "En el mercado",
-    ["Am Samstag gehe ich auf den Markt. Dort gibt es Obst: Äpfel, Bananen und Orangen. Ich nehme auch Butter, eine Wurst und ein Hähnchen. Die Preise sind gut. Der Kunde vor mir bezahlt mit Kreditkarte, ich bezahle mit Geld. Dann kaufe ich Schuhe und einen Mantel. Zu Hause trinke ich eine Cola."],
+    ["Am Samstag gehe ich auf den Markt. Dort gibt es Obst: Äpfel, Bananen und Orangen. Ich nehme auch Butter, eine Wurst und ein Hähnchen. Die Preise sind gut. Der Kunde vor mir bezahlt mit Kreditkarte, ich bezahle bar. Dann kaufe ich Schuhe und einen Mantel. Zu Hause trinke ich eine Cola."],
     ["El sábado voy al mercado. Ahí hay fruta: manzanas, bananas y naranjas. También llevo manteca, una salchicha y un pollo. Los precios son buenos. El cliente delante mío paga con tarjeta de crédito; yo pago con efectivo. Después compro zapatos y un abrigo. En casa tomo una gaseosa."],
     [
       { type: "choice", q: "¿Adónde va?", options: ["Al mercado", "Al hospital", "Al cine", "A la escuela"], answer: "Al mercado", why: "«auf den Markt»." },

@@ -91,7 +91,7 @@ const U = [
       cz("Wer ohne Fahrschein fährt, zahlt eine ___.", "Quien viaja sin boleto paga una multa.", ["Strafgebühr", "Monatskarte", "Fahrplanauskunft", "Fahrscheinautomat"], "Strafgebühr", "«Strafe» = castigo."),
       cz("Beim ___ muss ich mein Ticket zeigen.", "En el control de boletos tengo que mostrar mi pasaje.", ["Fahrkartenkontrolle", "Schwarzfahren", "Entwerter", "Fahrgast"], "Fahrkartenkontrolle", "«Kontrolle» = control."),
       { kind: "build", es: "Compro un abono mensual", answer: "Ich kaufe eine Monatskarte", extra: ["kauft", "ein", "Fahrplan"] },
-      { kind: "write", es: "Preguntá dónde está la máquina de boletos.", references: ["Wo ist der Fahrscheinautomat", "Wo finde ich den Fahrscheinautomat", "Wo steht der Fahrscheinautomat"] },
+      { kind: "write", es: "Preguntá dónde está la máquina de boletos.", references: ["Wo ist der Fahrscheinautomat", "Wo finde ich den Fahrscheinautomaten", "Wo steht der Fahrscheinautomat"] },
       { kind: "dictation", de: "Schwarzfahren kostet sechzig Euro", es: "Viajar sin boleto cuesta sesenta euros" },
       { kind: "speak", de: "Gilt das Ticket auch in der Straßenbahn", es: "¿El boleto vale también en el tranvía?" },
     ], "Un control inesperado", "Dos pasajeros hablan después de un control", [
@@ -501,7 +501,7 @@ const L: Record<string, Lesson> = {
     ["m", "Tarek", "Da komme ich mit. Ich brauche eine Lampe.", "Voy con vos. Necesito una lámpara."],
     ["f", "Hanna", "Bist du eigentlich schon im Verein?", "Por cierto, ¿ya sos socio de la asociación?"],
     ["m", "Tarek", "Noch nicht. Aber die Nachbarschaftshilfe interessiert mich.", "Todavía no. Pero la ayuda entre vecinos me interesa."],
-    ["f", "Hanna", "Dann sprich doch Frau Krause an. Sie leitet das Ganze.", "Entonces hablale a Frau Krause. Ella dirige todo."],
+    ["f", "Hanna", "Dann sprich doch Frau Krause an. Sie leitet das Ganze.", "Entonces hablale a la señora Krause. Ella dirige todo."],
     ["m", "Tarek", "Mache ich. Bis Freitag!", "Lo hago. ¡Hasta el viernes!"],
   ], [
     ch("¿Adónde viaja Tarek?", ["A Dresde", "A Berlín", "A Viena", "A Colonia"], "«nach Dresden»"),

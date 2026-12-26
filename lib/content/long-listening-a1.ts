@@ -99,7 +99,7 @@ export const LONG_LISTENINGS_A1: Record<string, Lesson> = {
       { type: "fill", q: "¿Cuántos euros cuesta todo?", answers: ["7", "sieben"], hint: "un número", why: "«Das macht sieben Euro»." },
       { type: "fill", q: "¿Con cuántos euros paga?", answers: ["10", "zehn"], hint: "un número", why: "«zehn Euro»." },
       { type: "fill", q: "¿Cuántos euros de vuelto le dan?", answers: ["3", "drei"], hint: "un número", why: "«Drei Euro zurück»." },
-      { type: "tf", q: "El cliente se queda con el cambio.", answer: true, why: "«Stimmt so!»." },
+      { type: "tf", q: "El cliente deja el vuelto de propina.", answer: true, why: "«Stimmt so!» = quédese con el cambio." },
     ],
   ),
   familie: listening(
@@ -341,8 +341,8 @@ export const LONG_LISTENINGS_A1: Record<string, Lesson> = {
       ["f", "Lena", "Ich will lieber ins Café gehen. Ich muss auch Brot kaufen.", "Yo prefiero ir al café. También tengo que comprar pan."],
       ["m", "Tom", "Gut, dann gehen wir zusammen. Wann?", "Bien, entonces vamos juntos. ¿A qué hora?"],
       ["f", "Lena", "Um zehn Uhr. Kannst du früh aufstehen?", "A las diez. ¿Podés levantarte temprano?"],
-      ["m", "Tom", "Ja, kein Problem. Ich muss nur um neun Uhr einen Anruf machen.", "Sí, no hay problema. Solo tengo que hacer una llamada a las nueve."],
-      ["f", "Lena", "Super! Dann bis Sonntag.", "¡Genial! Entonces hasta el domingo."],
+      ["m", "Tom", "Ja, kein Problem. Ich muss nur um neun Uhr meine Mutter anrufen.", "Sí, no hay problema. Solo tengo que llamar a mi mamá a las nueve."],
+      ["f", "Lena", "Super! Dann bis Sonntag.", "¡Genial! Entonces para el domingo."],
       ["m", "Tom", "Tschüss, Lena!", "¡Chau, Lena!"],
     ],
     [
@@ -350,7 +350,7 @@ export const LONG_LISTENINGS_A1: Record<string, Lesson> = {
       { type: "choice", q: "¿Por qué no puede Lena el sábado?", options: ["Tiene que trabajar", "Está enferma", "No quiere", "Va a viajar"], answer: "Tiene que trabajar", why: "«Ich muss arbeiten»." },
       { type: "choice", q: "¿Adónde prefiere ir Lena el domingo?", options: ["Al café", "Al parque", "Al cine", "A la estación"], answer: "Al café", why: "«lieber ins Café gehen»." },
       { type: "fill", q: "¿A qué hora quedan el domingo?", answers: ["10", "zehn"], hint: "un número", why: "«Um zehn Uhr»." },
-      { type: "fill", q: "¿A qué hora tiene Tom que hacer una llamada?", answers: ["9", "neun"], hint: "un número", why: "«um neun Uhr»." },
+      { type: "fill", q: "¿A qué hora tiene Tom que llamar a su mamá?", answers: ["9", "neun"], hint: "un número", why: "«um neun Uhr»." },
       { type: "tf", q: "Lena también tiene que comprar pan.", answer: true, why: "«Ich muss auch Brot kaufen»." },
     ],
   ),

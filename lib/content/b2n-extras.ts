@@ -313,7 +313,7 @@ export const LONG_B2N: Record<string, Lesson> = {
     "La entrevista",
     "Una coordinadora entrevista a un candidato para un voluntariado en un banco de alimentos",
     [
-      ["f", "Frau Hartmann", "Guten Tag, Herr Kuhn. Möchten Sie sich an unserem Projekt beteiligen?", "Buenos días, Herr Kuhn. ¿Quiere participar en nuestro proyecto?"],
+      ["f", "Frau Hartmann", "Guten Tag, Herr Kuhn. Möchten Sie sich an unserem Projekt beteiligen?", "Buenos días, señor Kuhn. ¿Quiere participar en nuestro proyecto?"],
       ["m", "Herr Kuhn", "Ja. Ich habe mich schon erkundigt und mich für die Arbeit entschlossen.", "Sí. Ya me informé y me decidí por el trabajo."],
       ["f", "Frau Hartmann", "Was haben Sie sich dafür angeeignet?", "¿Qué aprendió para ello?"],
       ["m", "Herr Kuhn", "Ich beherrsche den Umgang mit Kühlräumen und kann die Geräte bedienen.", "Domino el trabajo con cámaras frías y sé manejar los aparatos."],
@@ -344,7 +344,7 @@ export const LONG_B2N: Record<string, Lesson> = {
     "En la agencia",
     "Una empleada de una agencia de viajes conversa con un cliente sobre un viaje con problemas",
     [
-      ["f", "Frau Weber", "Guten Tag, Herr Dietz. Wie war Ihre Reise, und was hat Sie unterwegs aufgehalten?", "Buenos días, Herr Dietz. ¿Cómo fue su viaje y qué lo demoró en el camino?"],
+      ["f", "Frau Weber", "Guten Tag, Herr Dietz. Wie war Ihre Reise, und was hat Sie unterwegs aufgehalten?", "Buenos días, señor Dietz. ¿Cómo fue su viaje y qué lo demoró en el camino?"],
       ["m", "Herr Dietz", "Ein Stau. Wir wollten früh aufbrechen, aber wir kamen spät an der Grenze an.", "Un embotellamiento. Queríamos partir temprano, pero llegamos tarde a la frontera."],
       ["f", "Frau Weber", "Konnten Sie einreisen?", "¿Pudieron ingresar?"],
       ["m", "Herr Dietz", "Erst nach Stunden. Wir mussten ein Papier einholen.", "Recién después de horas. Tuvimos que gestionar un papel."],
@@ -375,7 +375,7 @@ export const LONG_B2N: Record<string, Lesson> = {
     "En el museo",
     "Un guía de museo conversa con una visitante sobre el castillo y el premio anual",
     [
-      ["m", "Herr Lang", "Guten Tag, Frau Berg. Kennen Sie sich in unserem Museum schon aus, und möchten Sie das Schloss besichtigen?", "Buenos días, Frau Berg. ¿Ya se ubica en nuestro museo y quiere recorrer el castillo?"],
+      ["m", "Herr Lang", "Guten Tag, Frau Berg. Kennen Sie sich in unserem Museum schon aus, und möchten Sie das Schloss besichtigen?", "Buenos días, señora Berg. ¿Ya se ubica en nuestro museo y quiere recorrer el castillo?"],
       ["f", "Frau Berg", "Ja gern. Ich habe mir den Plan eingeprägt. Darf man die Bilder anfassen?", "Sí, con gusto. Me grabé el plano. ¿Se pueden tocar los cuadros?"],
       ["m", "Herr Lang", "Nein, bitte nicht. Es soll nichts beschädigt werden.", "No, por favor. No debe dañarse nada."],
       ["f", "Frau Berg", "Worauf beziehen sich Ihre Informationen?", "¿En qué se basan sus informaciones?"],
@@ -387,7 +387,7 @@ export const LONG_B2N: Record<string, Lesson> = {
       ["f", "Frau Berg", "Das Museum muss doch mit großen Häusern konkurrieren.", "El museo tiene que competir con las grandes casas."],
       ["m", "Herr Lang", "Ja. Die Region ist dünn besiedelt. Wir wollen uns nicht mit Mittelmaß begnügen.", "Sí. La región es poco poblada. No queremos conformarnos con la mediocridad."],
       ["f", "Frau Berg", "Ist es ein schwieriges Unterfangen?", "¿Es una empresa difícil?"],
-      ["m", "Herr Lang", "Ja, aber die Stadt kommt uns entgegen. Sie will das Dach reparieren, das der Hagel beschädigt hat.", "Sí, pero la ciudad nos viene al encuentro. Quiere reparar el techo que dañó el granizo."],
+      ["m", "Herr Lang", "Ja, aber die Stadt kommt uns entgegen. Sie will das Dach reparieren, das der Hagel beschädigt hat.", "Sí, pero la ciudad nos facilita las cosas. Quiere reparar el techo que dañó el granizo."],
       ["f", "Frau Berg", "Das freut mich. Ich komme wieder.", "Me alegra. Voy a volver."],
     ],
     [

@@ -333,7 +333,7 @@ export const UNITS_B2_PART14: Unit[] = [
           setting: "Dos vecinos hablan de una asociación",
           lines: [
             { who: "f", name: "Rita", de: "Die Beteiligung am Fest war hoch. Alle Beteiligten waren zufrieden.", es: "La participación en la fiesta fue alta. Todos los involucrados quedaron conformes." },
-            { who: "m", name: "Dieter", de: "Die Leitung hat die Organisation gut gemacht. Die Initiative kam von Frau Roth.", es: "La dirección hizo bien la organización. La iniciativa vino de Frau Roth." },
+            { who: "m", name: "Dieter", de: "Die Leitung hat die Organisation gut gemacht. Die Initiative kam von Frau Roth.", es: "La dirección hizo bien la organización. La iniciativa vino de la señora Roth." },
             { who: "f", name: "Rita", de: "Wer übernimmt die Nachfolge? Die Teilnahme an der Wahl ist offen.", es: "¿Quién asume la sucesión? La participación en la elección está abierta." },
             { who: "m", name: "Dieter", de: "Politische Partizipation ist wichtig. Der Empfänger der Einladung bin ich.", es: "La participación política es importante. El destinatario de la invitación soy yo." },
           ],
@@ -501,7 +501,7 @@ export const UNITS_B2_PART14: Unit[] = [
         exercises: [
           cz("Der weiche Boden ist eine natürliche ___, auf die man beim Bau Rücksicht nehmen muss.", "El suelo blando es una circunstancia natural que hay que tener en cuenta al construir.", ["Gesamtheit", "Vielzahl", "Erscheinung", "Gegebenheit"], "Gegebenheit", "«Gegebenheit» = la circunstancia."),
           cz("Der ___ der Diskussion war die Rente.", "El tema de la discusión fue la jubilación.", ["Umfang", "Bandbreite", "Großteil", "Gegenstand"], "Gegenstand", "«Gegenstand» = el objeto / el tema."),
-          cz("Sein ___ wirkt sehr gepflegt: Der Anzug sitzt perfekt.", "Su aspecto es muy cuidado: el traje le queda perfecto.", ["Erscheinung", "Gegenstand", "Umfang", "Bandbreite"], "Erscheinung", "«Erscheinung» = el fenómeno / la apariencia."),
+          cz("Seine ___ wirkt sehr gepflegt: Der Anzug sitzt perfekt.", "Su aspecto es muy cuidado: el traje le queda perfecto.", ["Erscheinung", "Gegenstand", "Umfang", "Bandbreite"], "Erscheinung", "«Erscheinung» = el fenómeno / la apariencia."),
           cz("Das Nordlicht ist ein faszinierendes ___.", "La aurora boreal es un fenómeno fascinante.", ["Phänomen", "Gegenstand", "Umfang", "Vielzahl"], "Phänomen", "«Phänomen» = el fenómeno."),
           cz("Der ___ des Buches beträgt fünfhundert Seiten.", "La extensión del libro es de quinientas páginas.", ["Umfang", "Gegenstand", "Bandbreite", "Großteil"], "Umfang", "«Umfang» = el alcance / el volumen."),
           cz("Das Angebot reicht von günstig bis luxuriös: Es hat eine große ___.", "La oferta va de lo barato a lo lujoso: tiene una gran gama.", ["Gesamtheit", "Bandbreite", "Gegenstand", "Phänomen"], "Bandbreite", "«Bandbreite» = la gama."),

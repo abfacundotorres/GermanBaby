@@ -107,7 +107,7 @@ const U = [
       { kind: "write", es: "Decí que te gusta nadar.", references: ["Ich schwimme gern", "Ich schwimme gern."] },
       { kind: "dictation", de: "Ich spiele Gitarre", es: "Toco la guitarra" },
       { kind: "speak", de: "Mein Hund ist groß", es: "Mi perro es grande" },
-    ], "En el parque", "Dos amigas hablan de sus gustos", [
+    ], "En el parque", "Dos amigos hablan de sus gustos", [
       ["f", "Lea", "Ich mag Musik. Ich spiele Gitarre.", "Me gusta la música. Toco la guitarra."],
       ["m", "Jan", "Ich schwimme gern. Ich lese viele Bücher.", "Me gusta nadar. Leo muchos libros."],
       ["f", "Lea", "Ich tanze gern. Mein Hund ist groß.", "Me gusta bailar. Mi perro es grande."],

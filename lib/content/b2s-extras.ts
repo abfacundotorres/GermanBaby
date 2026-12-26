@@ -144,7 +144,7 @@ export const PRACTICE_B2S: Record<string, Lesson> = {
       ["m", "Ben", "Du solltest die Kosten bedenken und die Angebote abwägen.", "Deberías tener en cuenta los costos y sopesar las ofertas."],
       ["f", "Mara", "Ich bevorzuge eine kleine Stadt. Teure Städte schließe ich aus.", "Prefiero una ciudad chica. Las ciudades caras las descarto."],
       ["m", "Ben", "Dann leg einen Termin fest, bis wann du dich entscheidest.", "Entonces fijá una fecha hasta cuándo te decidís."],
-      ["f", "Mara", "Gute Idee. Ich überdenke alles bis Freitag und sage dann Bescheid.", "Buena idea. Lo reconsidero todo hasta el viernes y después te aviso."],
+      ["f", "Mara", "Gute Idee. Ich überdenke alles bis Freitag und sage dann Bescheid.", "Buena idea. Lo reconsidero todo para el viernes y después te aviso."],
     ],
     [
       { type: "choice", q: "¿Qué tiene que hacer Mara pronto?", options: ["Mudarse", "Buscar trabajo", "Viajar", "Elegir su universidad"], answer: "Elegir su universidad", why: "«meine Universität auswählen»" },
@@ -190,7 +190,7 @@ export const PRACTICE_B2S: Record<string, Lesson> = {
       cz("Das Gesetz soll die Rechte der Arbeiter ___.", "La ley debe dejar establecidos los derechos de los trabajadores.", ["gelten", "festschreiben", "herrschen", "verhängen"], "festschreiben", "«festschreiben» = dejar establecido."),
       qz("¿Qué verbo significa «reembolsar»?", ["einreichen", "ernennen", "erstatten", "beitreten"], "erstatten", "«erstatten» = reembolsar."),
       qz("¿Cuál oración es correcta?", ["Er tritt bei dem Verein.", "Er tritt dem Verein bei.", "Er beitritt dem Verein.", "Er tritt den Verein bei."], "Er tritt dem Verein bei.", "«beitreten» es separable y rige dativo: «tritt dem Verein bei»."),
-      { kind: "build", es: "Debes presentar la solicitud hasta el viernes", answer: "Du musst den Antrag bis Freitag einreichen", extra: ["einreichst", "ernennen", "Montag"] },
+      { kind: "build", es: "Debes presentar la solicitud para el viernes", answer: "Du musst den Antrag bis Freitag einreichen", extra: ["einreichst", "ernennen", "Montag"] },
       { kind: "write", es: "Esta regla rige para todos.", references: ["Diese Regel gilt für alle"] },
       { kind: "dictation", de: "Die Stadt will die Geschwindigkeit begrenzen", es: "La ciudad quiere limitar la velocidad" },
       { kind: "speak", de: "Niemand darf ausgegrenzt werden", es: "Nadie debe ser excluido" },
@@ -248,7 +248,7 @@ export const PRACTICE_B2S: Record<string, Lesson> = {
       cz("Die Probleme sind auf Fehler in der Planung ___.", "Los problemas se deben a errores de planificación.", ["hinauszulaufen", "herbeizuführen", "zurückzuführen", "anzuregen"], "zurückzuführen", "zurückführen"),
       qz("¿Qué verbo significa «desenmascarar»?", ["verfassen", "bedingen", "festhalten", "entlarven"], "entlarven", "«entlarven» = desenmascarar."),
       qz("¿Cuál oración es correcta?", ["Das Buch anregt zum Nachdenken.", "Das Buch regt zum Nachdenken an.", "Das Buch regt an zum Nachdenken.", "Das Buch regt zum Nachdenken."], "Das Buch regt zum Nachdenken an.", "«anregen» es separable: «regt … an»; el prefijo va al final de la oración."),
-      { kind: "build", es: "Ella quiere redactar el informe hasta el lunes", answer: "Sie will den Bericht bis Montag verfassen", extra: ["verfasst", "dokumentieren", "Freitag"] },
+      { kind: "build", es: "Ella quiere redactar el informe para el lunes", answer: "Sie will den Bericht bis Montag verfassen", extra: ["verfasst", "dokumentieren", "Freitag"] },
       { kind: "write", es: "El éxito se puede atribuir al trabajo duro.", references: ["Der Erfolg lässt sich auf harte Arbeit zurückführen", "Man kann den Erfolg auf harte Arbeit zurückführen"] },
       { kind: "dictation", de: "Die Spenden sollen den Kindern zugutekommen", es: "Las donaciones deben beneficiar a los chicos" },
       { kind: "speak", de: "Eine kleine Spende kann viel bewirken", es: "Una pequeña donación puede lograr mucho" },
@@ -349,7 +349,7 @@ export const THEMATIC_B2S: Record<string, Lesson> = {
       w("einfügen", "insertar", "📥", "Wir wollen einen Satz einfügen.", "Queremos insertar una oración.")
     ],
     [
-      cz("Das Team muss bis Montag einen Vorschlag ___.", "El equipo tiene que elaborar una propuesta hasta el lunes.", ["inszenieren", "sanieren", "ausarbeiten", "einfügen"], "ausarbeiten", "«ausarbeiten» = elaborar."),
+      cz("Das Team muss bis Montag einen Vorschlag ___.", "El equipo tiene que elaborar una propuesta para el lunes.", ["inszenieren", "sanieren", "ausarbeiten", "einfügen"], "ausarbeiten", "«ausarbeiten» = elaborar."),
       cz("Die Stadt will das alte Schwimmbad ___.", "La ciudad quiere rehabilitar la vieja pileta.", ["ausarbeiten", "ergänzen", "sanieren", "erproben"], "sanieren", "«sanieren» = rehabilitar."),
       { kind: "write", es: "probar, poner a prueba", references: ["erproben"] },
       { kind: "write", es: "poner en escena", references: ["inszenieren"] },
@@ -357,7 +357,7 @@ export const THEMATIC_B2S: Record<string, Lesson> = {
     "Un teatro nuevo",
     "Dos colegas hablan de un proyecto cultural",
     [
-      ["f", "Ida", "Wir arbeiten das Konzept bis Freitag aus und erproben es im Sommer.", "Elaboramos el concepto hasta el viernes y lo probamos en verano."],
+      ["f", "Ida", "Wir arbeiten das Konzept bis Freitag aus und erproben es im Sommer.", "Elaboramos el concepto para el viernes y lo probamos en verano."],
       ["m", "Karl", "Das alte Theater wird saniert. Dann können wir ein neues Stück inszenieren.", "El viejo teatro se rehabilita. Entonces podemos poner en escena una obra nueva."],
       ["f", "Ida", "Wir ergänzen das Programm und fügen noch ein Konzert hinzu.", "Completamos el programa y agregamos además un concierto."],
       ["m", "Karl", "Ich füge die Termine in den Kalender ein. So erschließen wir neues Publikum.", "Inserto las fechas en el calendario. Así abrimos un nuevo público."],
@@ -524,7 +524,7 @@ export const LONG_B2S: Record<string, Lesson> = {
       ["m", "Herr Fischer", "Viele würden ihre Zweifel relativieren. Du solltest sie ernst nehmen.", "Muchos relativizarían sus dudas. Vos deberías tomarlas en serio."],
       ["f", "Sara", "Ich gestehe ein, dass ich Angst habe. Das will ich nicht ausblenden.", "Admito que tengo miedo. No lo quiero ignorar."],
       ["m", "Herr Fischer", "Dann leg einen Termin fest, bis wann du dich entscheidest.", "Entonces fijá una fecha hasta cuándo te decidís."],
-      ["f", "Sara", "Ich bevorzuge Ende der Woche. Bis dahin schließe ich nichts aus.", "Prefiero el fin de semana. Hasta entonces no descarto nada."],
+      ["f", "Sara", "Ich bevorzuge das Ende der Woche. Bis dahin schließe ich nichts aus.", "Prefiero el final de la semana. Hasta entonces no descarto nada."],
       ["m", "Herr Fischer", "Gut. Und danach steht hoffentlich fest, was du willst.", "Bien. Y después, ojalá quede decidido lo que querés."],
       ["f", "Sara", "Ja. Ich erkenne an, dass du mir sehr geholfen hast.", "Sí. Reconozco que me ayudaste mucho."],
     ],
@@ -588,7 +588,7 @@ export const LONG_B2S: Record<string, Lesson> = {
       ["m", "Herr Maurer", "Ja, für neue Betriebe. Wir wollen niemanden ausgrenzen und alle gleich einbeziehen.", "Sí, para negocios nuevos. No queremos excluir a nadie y queremos incluir a todos por igual."],
       ["f", "Frau Berg", "Und wer bescheinigt, dass ich die Bedingungen erfülle?", "¿Y quién certifica que cumplo las condiciones?"],
       ["m", "Herr Maurer", "Das Amt prüft es und stellt eine Bescheinigung aus. Die Gebühr erstatten wir nicht.", "La oficina lo verifica y emite un certificado. La tarifa no se reembolsa."],
-      ["f", "Frau Berg", "Gut. Ich reiche den Antrag bis Freitag ein. Vielen Dank!", "Bien. Presento la solicitud hasta el viernes. ¡Muchas gracias!"],
+      ["f", "Frau Berg", "Gut. Ich reiche den Antrag bis Freitag ein. Vielen Dank!", "Bien. Presento la solicitud para el viernes. ¡Muchas gracias!"],
     ],
     [
       { type: "choice", q: "¿Qué quiere abrir la vecina?", options: ["Una librería", "Un taller", "Una escuela", "Un café"], answer: "Un café", why: "«ein kleines Café eröffnen»" },
@@ -597,7 +597,7 @@ export const LONG_B2S: Record<string, Lesson> = {
       { type: "choice", q: "¿Puede poner mesas en la vereda?", options: ["No, nunca", "Sí, si queda espacio", "Solo en verano", "Solo con permiso del vecino"], answer: "Sí, si queda espacio", why: "«lassen wir zu, wenn genug Platz bleibt»" },
       { type: "choice", q: "¿Qué concede la ciudad a los negocios nuevos?", options: ["Un local", "Un permiso gratis", "Un teléfono", "Un subsidio"], answer: "Un subsidio", why: "«einen Zuschuss … für neue Betriebe»" },
       { type: "tf", q: "La tarifa del trámite se reembolsa.", answer: false, why: "«Die Gebühr erstatten wir nicht»" },
-      { type: "tf", q: "La vecina presentará la solicitud hasta el viernes.", answer: true, why: "«bis Freitag ein»" },
+      { type: "tf", q: "La vecina presentará la solicitud para el viernes.", answer: true, why: "«bis Freitag ein»" },
     ],
   ),
   "spannung-b2": listening(
@@ -606,7 +606,7 @@ export const LONG_B2S: Record<string, Lesson> = {
     "La mediación",
     "Una mediadora conversa con un vecino sobre una disputa en su edificio",
     [
-      ["f", "Frau Albrecht", "Guten Tag, Herr Wolf. Erzählen Sie bitte: Was hat den Streit ausgelöst?", "Buenos días, Herr Wolf. Cuénteme, por favor: ¿qué desencadenó la pelea?"],
+      ["f", "Frau Albrecht", "Guten Tag, Herr Wolf. Erzählen Sie bitte: Was hat den Streit ausgelöst?", "Buenos días, señor Wolf. Cuénteme, por favor: ¿qué desencadenó la pelea?"],
       ["m", "Herr Wolf", "Es ging um einen Parkplatz. Dann hat sich alles zugespitzt.", "Se trataba de un estacionamiento. Después todo se agudizó."],
       ["f", "Frau Albrecht", "Ist jemand angegriffen worden?", "¿Alguien fue atacado?"],
       ["m", "Herr Wolf", "Fast. Mein Nachbar wollte mich angreifen, und die Polizei musste eingreifen.", "Casi. Mi vecino quiso atacarme y la policía tuvo que intervenir."],
@@ -618,7 +618,7 @@ export const LONG_B2S: Record<string, Lesson> = {
       ["m", "Herr Wolf", "Eindämmen. Ich scheue keine Mühe, aber ich will nicht nachgeben, wenn er mich beschuldigt.", "Contener. No rehúyo esfuerzos, pero no quiero ceder si él me acusa."],
       ["f", "Frau Albrecht", "Das ist verständlich. Wir können einen Plan ausarbeiten, der beide entlastet.", "Es comprensible. Podemos elaborar un plan que alivie a los dos."],
       ["m", "Herr Wolf", "Wenn das hilft, kann ich meine Wut überwinden und mich versöhnen.", "Si eso ayuda, puedo superar mi enojo y reconciliarme."],
-      ["f", "Frau Albrecht", "Eine neue Regel soll vorbeugen, dass es wieder passiert. Das erleichtert alles.", "Una regla nueva debe prevenir que vuelva a pasar. Eso lo facilita todo."],
+      ["f", "Frau Albrecht", "Eine neue Regel soll verhindern, dass es wieder passiert. Das erleichtert alles.", "Una regla nueva debe prevenir que vuelva a pasar. Eso lo facilita todo."],
       ["m", "Herr Wolf", "Gut. Ich schwanke nicht mehr. Ich möchte mich versöhnen und den Plan unterschreiben.", "Bien. Ya no dudo. Quiero reconciliarme y firmar el plan."],
     ],
     [
@@ -637,7 +637,7 @@ export const LONG_B2S: Record<string, Lesson> = {
     "La entrevista",
     "Una periodista entrevista a un testigo de un caso de fraude",
     [
-      ["f", "Frau Lindner", "Guten Tag, Herr Wolf. Sie waren an dem Fall beteiligt. Was konnten Sie aufklären?", "Buenos días, Herr Wolf. Usted participó en el caso. ¿Qué pudo esclarecer?"],
+      ["f", "Frau Lindner", "Guten Tag, Herr Wolf. Sie waren an dem Fall beteiligt. Was konnten Sie aufklären?", "Buenos días, señor Wolf. Usted participó en el caso. ¿Qué pudo esclarecer?"],
       ["m", "Herr Wolf", "Ich konnte zeigen, dass die Firma wichtige Mängel verschwiegen hat.", "Pude mostrar que la empresa calló defectos importantes."],
       ["f", "Frau Lindner", "Hat die Firma auch etwas verborgen?", "¿La empresa ocultó también algo?"],
       ["m", "Herr Wolf", "Ja. Sie hat Dokumente verborgen, die den Betrug zeigen. Ich habe alles dokumentiert.", "Sí. Ocultó documentos que muestran el fraude. Yo lo documenté todo."],
@@ -649,7 +649,7 @@ export const LONG_B2S: Record<string, Lesson> = {
       ["m", "Herr Wolf", "Auf die Zusammenarbeit vieler Helfer. Eine kleine Information kann viel bewirken.", "A la colaboración de muchos ayudantes. Una pequeña información puede lograr mucho."],
       ["f", "Frau Lindner", "Was resultiert daraus für die Kunden?", "¿Qué resulta de esto para los clientes?"],
       ["m", "Herr Wolf", "Die Entschädigung soll den Familien zugutekommen. Das Gesetz zwingt die Firmen, Produkte zu kennzeichnen.", "La indemnización debe beneficiar a las familias. La ley obliga a las empresas a rotular los productos."],
-      ["f", "Frau Lindner", "Hat Sie der Fall persönlich beeindruckt?", "¿El caso la impresionó a usted personalmente?"],
+      ["f", "Frau Lindner", "Hat Sie der Fall persönlich beeindruckt?", "¿El caso lo impresionó a usted personalmente?"],
       ["m", "Herr Wolf", "Sehr. Er hat mich geprägt und bestärkt, immer die Wahrheit zu sagen.", "Mucho. Me marcó y me reafirmó en decir siempre la verdad."],
     ],
     [

@@ -62,7 +62,7 @@ export const PRACTICE2_A2B: Record<string, Lesson> = {
     [
       ["f", "Lena", "Wir müssen tanken. Dort ist eine Tankstelle.", "Tenemos que cargar nafta. Ahí hay una estación de servicio."],
       ["m", "Paul", "Gut. Danach fahren wir auf die Autobahn.", "Bien. Después vamos a la autopista."],
-      ["f", "Lena", "Hast du den Sicherheitsgurt angeschnallt?", "¿Te pusiste el cinturón de seguridad?"],
+      ["f", "Lena", "Hast du den Sicherheitsgurt angelegt?", "¿Te pusiste el cinturón de seguridad?"],
       ["m", "Paul", "Ja. Schau, vorne gibt es einen Stau.", "Sí. Mirá, adelante hay un embotellamiento."],
       ["f", "Lena", "Dann biegen wir an der Kreuzung links ab.", "Entonces doblamos a la izquierda en el cruce."],
     ],
@@ -178,7 +178,7 @@ export const PRACTICE2_A2B: Record<string, Lesson> = {
     [
       ["f", "Lena", "Morgen schreiben wir einen Test. Hast du alles gelernt?", "Mañana tenemos un examen. ¿Estudiaste todo?"],
       ["m", "Max", "Fast alles. Die letzte Übung war sehr schwer.", "Casi todo. El último ejercicio fue muy difícil."],
-      ["f", "Lena", "Ich habe die Aufgabe im Wörterbuch nachgesehen.", "Yo busqué la consigna en el diccionario."],
+      ["f", "Lena", "Ich habe die neuen Wörter im Wörterbuch nachgesehen.", "Yo busqué las palabras nuevas en el diccionario."],
       ["m", "Max", "Gute Idee. Ich schreibe die Regeln in mein Heft.", "Buena idea. Yo escribo las reglas en mi cuaderno."],
       ["f", "Lena", "Und danach machen wir eine Pause.", "Y después hacemos una pausa."],
     ],

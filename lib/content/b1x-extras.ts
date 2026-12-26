@@ -510,7 +510,7 @@ export const LONG_LISTENINGS_B1X: Record<string, Lesson> = {
     "Una consulta",
     "Un paciente habla con su médica de cabecera",
     [
-      ["f", "Ärztin", "Guten Tag, Herr Roth. Was kann ich für Sie tun?", "Buenas tardes, Herr Roth. ¿Qué puedo hacer por usted?"],
+      ["f", "Ärztin", "Guten Tag, Herr Roth. Was kann ich für Sie tun?", "Buenas tardes, señor Roth. ¿Qué puedo hacer por usted?"],
       ["m", "Herr Roth", "Ich bin seit Wochen erschöpft und schlafe schlecht.", "Hace semanas que estoy agotado y duermo mal."],
       ["f", "Ärztin", "Haben Sie viel Stress bei der Arbeit?", "¿Tiene mucho estrés en el trabajo?"],
       ["m", "Herr Roth", "Ja, die Arbeit ist sehr anstrengend. Außerdem habe ich zugenommen.", "Sí, el trabajo es muy agotador. Además aumenté de peso."],

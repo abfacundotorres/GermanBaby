@@ -304,7 +304,7 @@ export const UNITS_B2_PART8: Unit[] = [
         exercises: [
           cz("Wer unter der ___ lebt, hat sehr wenig Geld zum Leben.", "Quien vive bajo la línea de pobreza tiene muy poco dinero para vivir.", ["Armutsgrenze", "Überfluss", "Wohlstand", "Zusammenhalt"], "Armutsgrenze", "«die Armutsgrenze» = línea de pobreza."),
           cz("In Ländern mit großem ___ wird viel Essen weggeworfen.", "En países con gran abundancia se tira mucha comida.", ["Überfluss", "Mangel", "Verzicht", "Ungleichheit"], "Überfluss", "«der Überfluss» = abundancia."),
-          cz("Wegen des ___ an Wasser leiden viele Dörfer.", "Por la falta de agua muchos pueblos sufren.", ["Mangel", "Überfluss", "Wohlstand", "Zusammenhalt"], "Mangel", "«der Mangel an» = falta de."),
+          cz("Der ___ an Wasser ist für viele Dörfer ein Problem.", "La falta de agua es un problema para muchos pueblos.", ["Mangel", "Überfluss", "Wohlstand", "Zusammenhalt"], "Mangel", "«der Mangel an» = falta de."),
           cz("Nach der Krise zeigte sich der ___ in der Nachbarschaft: Alle halfen einander.", "Después de la crisis se vio la cohesión en el vecindario: todos se ayudaban.", ["Zusammenhalt", "Mangel", "Verzicht", "Überfluss"], "Zusammenhalt", "«der Zusammenhalt» = cohesión."),
           cz("Gute Arbeit, saubere Luft und Zeit für die Familie erhöhen die ___.", "Buen trabajo, aire limpio y tiempo para la familia aumentan la calidad de vida.", ["Lebensqualität", "Armutsgrenze", "Ungleichheit", "Verzicht"], "Lebensqualität", "«die Lebensqualität» = calidad de vida."),
           cz("Wenn Reiche immer reicher und Arme immer ärmer werden, wächst die soziale ___.", "Cuando los ricos son cada vez más ricos y los pobres más pobres, crece la desigualdad social.", ["Ungleichheit", "Lebensqualität", "Wohlstand", "Zusammenhalt"], "Ungleichheit", "«die Ungleichheit» = desigualdad."),
@@ -571,7 +571,7 @@ export const UNITS_B2_PART8: Unit[] = [
           { de: "schlussfolgern", es: "concluir", example: { de: "Man kann daraus schlussfolgern.", es: "De eso se puede concluir." } },
           { de: "folgern", es: "deducir", example: { de: "Wir können daraus nichts folgern.", es: "De eso no podemos deducir nada." } }],
         exercises: [
-          cz("Die Forscher wollen die Daten bis Freitag ___.", "Los investigadores quieren evaluar los datos hasta el viernes.", ["auswerten", "befragen", "beobachten", "beziffern"], "auswerten", "«auswerten» = evaluar datos."),
+          cz("Die Forscher wollen die Daten bis Freitag ___.", "Los investigadores quieren evaluar los datos para el viernes.", ["auswerten", "befragen", "beobachten", "beziffern"], "auswerten", "«auswerten» = evaluar datos."),
           cz("Für die Studie wollen wir tausend Passanten auf der Straße ___.", "Para el estudio queremos entrevistar a mil transeúntes en la calle.", ["befragen", "auswerten", "belegen", "beziffern"], "befragen", "«befragen» = encuestar, interrogar."),
           cz("Mit einem Fernglas kann man Vögel aus der Ferne ___.", "Con unos prismáticos se pueden observar aves desde lejos.", ["beobachten", "erheben", "folgern", "beziffern"], "beobachten", "«beobachten» = observar."),
           cz("Kein Experte kann den Schaden schon genau ___.", "Ningún experto puede cuantificar ya el daño con precisión.", ["beziffern", "beobachten", "befragen", "schlussfolgern"], "beziffern", "«beziffern» = expresar en cifras."),

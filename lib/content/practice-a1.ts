@@ -12,7 +12,7 @@ export const PRACTICE_A1: Record<string, Lesson> = {
     "saludos y presentaciones",
     "Repasar los saludos, presentarte y preguntar cómo está alguien con frases nuevas.",
     [
-      cz("Guten ___, Herr Klein!", "¡Buen día, señor Klein!", ["Morgen", "Abend", "Nacht", "Tschüss"], "Morgen", "Por la mañana: «Guten Morgen»."),
+      cz("Guten ___, Herr Klein!", "¡Buenos días, señor Klein! (a la mañana)", ["Morgen", "Abend", "Nacht", "Tschüss"], "Morgen", "Por la mañana: «Guten Morgen»."),
       cz("Ich ___ Anna. Und du?", "Me llamo Anna. ¿Y vos?", ["heiße", "heißt", "heißen", "heiß"], "heiße", "Con «ich»: heiße."),
       cz("Ich ___ aus Argentinien.", "Soy de Argentina.", ["komme", "kommst", "kommt", "kommen"], "komme", "Con «ich»: komme."),
       qz("¿Cuál oración es correcta?", ["Wie heißt du?", "Wie heiße du?", "Wie du heißt?", "Wie heißen du?"], "Wie heißt du?", "Con «du» el verbo termina en -t: heißt."),
@@ -55,8 +55,8 @@ export const PRACTICE_A1: Record<string, Lesson> = {
       ["f", "Lena", "Max, wie alt bist du?", "Max, ¿cuántos años tenés?"],
       ["m", "Max", "Ich bin neun Jahre alt. Und du?", "Tengo nueve años. ¿Y vos?"],
       ["f", "Lena", "Ich bin zehn. Meine Schwester ist fünf.", "Yo tengo diez. Mi hermana tiene cinco."],
-      ["m", "Max", "Fünf? Das ist klein!", "¿Cinco? ¡Es chica!"],
-      ["f", "Lena", "Ja. Fünf plus fünf ist zehn. Wir sind zusammen fünfzehn.", "Sí. Cinco más cinco es diez."],
+      ["m", "Max", "Fünf? Sie ist klein!", "¿Cinco? ¡Es chica!"],
+      ["f", "Lena", "Ja, sie ist klein. Und ich bin zehn. Fünf plus fünf ist zehn!", "Sí, es chica. Y yo tengo diez. ¡Cinco más cinco es diez!"],
     ],
     [
       { type: "fill", q: "¿Cuántos años tiene Max?", answers: ["9", "neun"], hint: "un número", why: "«neun Jahre alt»." },
@@ -129,7 +129,7 @@ export const PRACTICE_A1: Record<string, Lesson> = {
       cz("Wir ___ Deutsch.", "Aprendemos alemán.", ["lernen", "lerne", "lernst", "lernt"], "lernen", "Con «wir»: lernen."),
       qz("¿Cuál oración es correcta?", ["Du arbeitest in einem Büro.", "Du arbeite in einem Büro.", "Du arbeitet in einem Büro.", "Du arbeiten in einem Büro."], "Du arbeitest in einem Büro.", "Con «du»: arbeitest."),
       { kind: "write", es: "Vivo en Berlín y trabajo en una oficina.", references: ["Ich wohne in Berlin und arbeite in einem Büro"] },
-      { kind: "write", es: "Nosotros cocinamos gern.", references: ["Wir kochen gern"] },
+      { kind: "write", es: "Nos gusta cocinar.", references: ["Wir kochen gern"] },
       { kind: "speak", de: "Ich wohne in Berlin", es: "Vivo en Berlín" },
       { kind: "speak", de: "Wir lernen Deutsch", es: "Aprendemos alemán" },
     ],

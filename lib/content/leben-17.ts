@@ -100,7 +100,7 @@ const U = [
       v("Ich möchte nachfragen, ob das Angebot noch gilt.", "Quisiera consultar si la oferta sigue vigente.", "❓", "Ich möchte nachfragen, ob das Angebot noch gilt. Es ist wichtig für mich.", "Quisiera consultar si la oferta sigue vigente. Es importante para mí."),
       v("Könnten Sie mir bitte weitere Informationen zusenden?", "¿Podría enviarme más información, por favor?", "📬", "Könnten Sie mir bitte weitere Informationen zusenden? Ich brauche die Preise.", "¿Podría enviarme más información, por favor? Necesito los precios."),
       v("Ich melde mich in dieser Angelegenheit.", "Me comunico por este asunto.", "📌", "Ich melde mich in dieser Angelegenheit. Es geht um meinen Vertrag.", "Me comunico por este asunto. Se trata de mi contrato."),
-      v("Ich wäre Ihnen dankbar, wenn Sie das bis Montag prüfen würden.", "Le agradecería que lo revisara hasta el lunes.", "🙏", "Ich wäre Ihnen dankbar, wenn Sie das bis Montag prüfen würden. Es ist dringend.", "Le agradecería que lo revisara hasta el lunes. Es urgente."),
+      v("Ich wäre Ihnen dankbar, wenn Sie das bis Montag prüfen würden.", "Le agradecería que lo revisara para el lunes.", "🙏", "Ich wäre Ihnen dankbar, wenn Sie das bis Montag prüfen würden. Es ist dringend.", "Le agradecería que lo revisara para el lunes. Es urgente."),
       v("Bis wann kann ich mit einer Antwort rechnen?", "¿Para cuándo puedo contar con una respuesta?", "⏳", "Bis wann kann ich mit einer Antwort rechnen? Ich muss planen.", "¿Para cuándo puedo contar con una respuesta? Tengo que planificar."),
       v("Vielen Dank für Ihre Bemühungen.", "Muchas gracias por sus esfuerzos.", "🤝", "Vielen Dank für Ihre Bemühungen. Das weiß ich zu schätzen.", "Muchas gracias por sus esfuerzos. Lo aprecio."),
     ], [
@@ -120,7 +120,7 @@ const U = [
     ], [
       ch("¿Qué consulta Frau Aydin?", ["Si la oferta sigue vigente", "El precio", "La dirección", "El horario"], "«ob das Angebot noch gilt»"),
       ch("¿Hasta cuándo vale la oferta?", ["Hasta fin de mes", "Hasta mañana", "Hasta el lunes", "Siempre"], "«Ende des Monats»"),
-      tf("Herr Neumann responde hasta el viernes.", true, "«Bis Freitag»"),
+      tf("Herr Neumann responde para el viernes.", true, "«Bis Freitag»"),
     ], ["Una consulta formal B2: asunto claro, pedido concreto y plazo."], []),
   ], "Sos un/a empleado/a alemán/a de atención. Tratás de usted. El usuario hace una consulta formal; pedís precisiones y prometés una respuesta con plazo.", "Guten Tag! Sie haben eine Anfrage? Worum geht es?", "¡Buen día! ¿Tiene una consulta? ¿De qué se trata?"),
 ];
@@ -155,7 +155,7 @@ const R: Record<string, Lesson> = {
      { type: "tf", q: "El proveedor acepta el cambio.", answer: true, why: "«nimmt den Vorschlag an»" }]),
   "nachfrage-b2": reading("Eine Anfrage per Mail", "Leer una consulta formal por mail.", [], [], "Eine Nachfrage mit Frist",
     ["Frau Aydin schreibt: Ich melde mich in dieser Angelegenheit. Ich möchte nachfragen, ob das Angebot noch gilt. Könnten Sie mir bitte weitere Informationen zusenden? Ich wäre Ihnen dankbar, wenn Sie das bis Montag prüfen würden.", "Sie fragt außerdem: Bis wann kann ich mit einer Antwort rechnen? Herr Neumann antwortet: Das Angebot gilt bis Ende des Monats. Sie bekommen die Informationen bis Freitag. Frau Aydin bedankt sich für seine Bemühungen."],
-    ["La señora Aydin escribe: me comunico por este asunto. Quisiera consultar si la oferta sigue vigente. ¿Podría enviarme más información, por favor? Le agradecería que lo revisara hasta el lunes.", "También pregunta: ¿para cuándo puedo contar con una respuesta? El señor Neumann responde: la oferta vale hasta fin de mes. Recibirá la información hasta el viernes. La señora Aydin agradece sus esfuerzos."],
+    ["La señora Aydin escribe: me comunico por este asunto. Quisiera consultar si la oferta sigue vigente. ¿Podría enviarme más información, por favor? Le agradecería que lo revisara para el lunes.", "También pregunta: ¿para cuándo puedo contar con una respuesta? El señor Neumann responde: la oferta vale hasta fin de mes. Recibirá la información para el viernes. La señora Aydin agradece sus esfuerzos."],
     [{ type: "choice", q: "¿Qué consulta Frau Aydin?", options: ["Si la oferta sigue vigente", "Un precio", "Un horario", "Una dirección"], answer: "Si la oferta sigue vigente", why: "«ob das Angebot noch gilt»" },
      { type: "choice", q: "¿Hasta cuándo vale la oferta?", options: ["Hasta fin de mes", "Hasta el lunes", "Hasta el viernes", "Hasta mañana"], answer: "Hasta fin de mes", why: "«Ende des Monats»" },
      { type: "choice", q: "¿Cuándo recibirá la información?", options: ["Hasta el viernes", "Hoy", "El lunes", "Nunca"], answer: "Hasta el viernes", why: "«bis Freitag»" },
@@ -229,7 +229,7 @@ const P: Record<string, Lesson> = {
     qz("¿Qué significa «zusenden»?", ["enviar", "recibir", "borrar", "leer"], "enviar", "Verbo separable."),
     { kind: "build", es: "¿Para cuándo puedo contar con una respuesta?", answer: "Bis wann kann ich mit einer Antwort rechnen", extra: ["Wer", "kannst", "Frage"] },
     { kind: "write", es: "Pedí más información por escrito.", references: ["Könnten Sie mir bitte weitere Informationen zusenden", "Könnten Sie mir weitere Informationen zusenden"] },
-    { kind: "dictation", de: "Ich wäre Ihnen dankbar, wenn Sie das bis Montag prüfen würden", es: "Le agradecería que lo revisara hasta el lunes" },
+    { kind: "dictation", de: "Ich wäre Ihnen dankbar, wenn Sie das bis Montag prüfen würden", es: "Le agradecería que lo revisara para el lunes" },
     { kind: "speak", de: "Bis wann kann ich mit einer Antwort rechnen", es: "¿Para cuándo puedo contar con una respuesta?" },
   ], "Una consulta", "Un cliente y una empleada", [
     ["m", "Herr Said", "Ich melde mich in dieser Angelegenheit. Ich möchte nachfragen, ob der Termin noch frei ist.", "Me comunico por este asunto. Quisiera consultar si el turno sigue libre."],
@@ -316,7 +316,7 @@ const L: Record<string, Lesson> = {
     ["f", "Frau Aydin", "Könnten Sie mir bitte weitere Informationen zusenden?", "¿Podría enviarme más información, por favor?"],
     ["m", "Herr Neumann", "Natürlich. Welche Informationen brauchen Sie?", "Por supuesto. ¿Qué información necesita?"],
     ["f", "Frau Aydin", "Die Preise und die Lieferzeiten.", "Los precios y los plazos de entrega."],
-    ["m", "Herr Neumann", "Ich schicke Ihnen alles bis Freitag.", "Le envío todo hasta el viernes."],
+    ["m", "Herr Neumann", "Ich schicke Ihnen alles bis Freitag.", "Le envío todo para el viernes."],
     ["f", "Frau Aydin", "Bis wann kann ich mit einer Antwort rechnen?", "¿Para cuándo puedo contar con una respuesta?"],
     ["m", "Herr Neumann", "Spätestens am Montag. Vielen Dank für Ihre Geduld.", "A más tardar el lunes. Muchas gracias por su paciencia."],
     ["f", "Frau Aydin", "Vielen Dank für Ihre Bemühungen.", "Muchas gracias por sus esfuerzos."],

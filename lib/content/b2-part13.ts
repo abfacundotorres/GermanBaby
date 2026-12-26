@@ -505,7 +505,7 @@ export const UNITS_B2_PART13: Unit[] = [
           cz("Seine politischen Ansichten sind ___ und gar nicht radikal.", "Sus opiniones políticas son moderadas y para nada radicales.", ["gewaltsam", "geheim", "verbreitet", "gemäßigt"], "gemäßigt", "«gemäßigt» = moderado."),
           cz("Dieses Wort ist heute kaum noch ___.", "Esta palabra ya casi no se usa hoy.", ["stillschweigend", "gebräuchlich", "gemäßigt", "gewaltsam"], "gebräuchlich", "«gebräuchlich» = usual."),
           cz("Der Name Müller ist jedem ___.", "El nombre Müller le es familiar a todo el mundo.", ["geläufig", "gewaltsam", "geheim", "gemäßigt"], "geläufig", "«geläufig» = corriente."),
-          cz("Man heizt hier noch auf ___ Weise: mit Holz.", "Aquí todavía se calefacciona de forma convencional: con leña.", ["gewaltsamer", "herkömmlicher", "geheimer", "gemäßigter"], "herkömmlicher", "«herkömmlich» = convencional."),
+          cz("Man heizt hier noch auf ___ Weise: mit Holz.", "Acá todavía se calefacciona de forma convencional: con leña.", ["gewaltsame", "herkömmliche", "geheime", "gemäßigte"], "herkömmliche", "«herkömmlich» = convencional."),
           cz("Diese Krankheit ist in warmen Ländern weit ___.", "Esta enfermedad está muy extendida en países cálidos.", ["geheim", "gewaltsam", "stillschweigend", "verbreitet"], "verbreitet", "«verbreitet» = difundido."),
           cz("Solche Probleme sind für uns ganz ___.", "Esos problemas son para nosotros totalmente cotidianos.", ["gewaltsam", "geheim", "gemäßigt", "alltäglich"], "alltäglich", "«alltäglich» = cotidiano."),
           { kind: "write", es: "Esta palabra ya casi no se usa hoy.", references: ["Dieses Wort ist heute kaum noch gebräuchlich"] },

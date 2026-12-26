@@ -228,7 +228,7 @@ const P: Record<string, Lesson> = {
     pcz("Ich erwarte eine ___.", "Espero una disculpa.", ["Entschuldigung", "Tomate", "Wolke", "Tasche"], "Entschuldigung", "Pedir perdón."),
     qz("¿Qué significa «Einzelfall»?", ["caso aislado", "regla", "ejemplo", "error"], "caso aislado", "Una sola vez."),
     { kind: "build", es: "La comida estaba fría", answer: "Das Essen war kalt", extra: ["Der", "waren", "heiß"] },
-    { kind: "write", es: "Decí que pagaste de más.", references: ["Ich habe zu viel bezahlt", "Ich habe zuviel bezahlt"] },
+    { kind: "write", es: "Decí que pagaste de más.", references: ["Ich habe zu viel bezahlt", "Ich habe zu viel gezahlt"] },
     { kind: "dictation", de: "Ich erwarte eine Entschuldigung", es: "Espero una disculpa" },
     { kind: "speak", de: "Die Rechnung stimmt nicht", es: "La cuenta no está bien" },
   ], "En un hotel", "Una huésped y el recepcionista", [

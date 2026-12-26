@@ -245,7 +245,7 @@ const P: Record<string, Lesson> = {
 
 const L: Record<string, Lesson> = {
   "wetter-a2": listening("una charla larga sobre el clima", "Seguir una charla larga sobre el tiempo y la ropa.", "En la parada", "Dos vecinos esperan el colectivo", [
-    ["f", "Frau Beck", "Guten Morgen! Ist das ein Wetter!", "¡Buen día! ¡Vaya tiempo!"],
+    ["f", "Frau Beck", "Guten Morgen! Ist das ein Wetter!", "¡Buen día! ¡Qué tiempo!"],
     ["m", "Herr Said", "Ja, es ist windig und kalt.", "Sí, hace viento y frío."],
     ["f", "Frau Beck", "Wie viele Grad sind es heute?", "¿Cuántos grados hay hoy?"],
     ["m", "Herr Said", "Nur zehn Grad. Gestern waren es zwanzig.", "Solo diez grados. Ayer había veinte."],

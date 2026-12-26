@@ -355,7 +355,7 @@ export const UNITS_B2_PART15: Unit[] = [
           { de: "sich begnügen", es: "conformarse", example: { de: "Wir wollen uns nicht begnügen.", es: "No nos queremos conformar." } },
           { de: "sich benehmen", es: "comportarse", example: { de: "Wir müssen uns gut benehmen.", es: "Tenemos que portarnos bien." } },
           { de: "behalten", es: "quedarse con", example: { de: "Wir dürfen das Geschenk behalten.", es: "Podemos quedarnos con el regalo." } },
-          { de: "entgegenkommen", es: "ir al encuentro", example: { de: "Wir wollen den Kunden entgegenkommen.", es: "Queremos ir al encuentro de los clientes." } },
+          { de: "entgegenkommen", es: "hacer una concesión, ceder", example: { de: "Wir wollen den Kunden entgegenkommen.", es: "Queremos hacerles una concesión a los clientes." } },
           { de: "dazugehören", es: "formar parte", example: { de: "Wir wollen dazugehören.", es: "Queremos formar parte." } }],
         exercises: [
           cz("Der Hagel kann das Auto schwer ___.", "El granizo puede dañar gravemente el auto.", ["beschädigen", "ausrotten", "durchdringen", "behalten"], "beschädigen", "«beschädigen» = dañar."),
@@ -365,7 +365,7 @@ export const UNITS_B2_PART15: Unit[] = [
           cz("Er will sich nicht mit wenig ___.", "No quiere conformarse con poco.", ["widersetzen", "benehmen", "dazugehören", "begnügen"], "begnügen", "«begnügen» = conformarse."),
           cz("Kinder sollten sich im Restaurant gut ___.", "Los chicos deberían comportarse bien en el restaurante.", ["widersetzen", "begnügen", "dazugehören", "benehmen"], "benehmen", "«benehmen» = comportarse."),
           cz("Du kannst das Buch ___: Ich brauche es nicht mehr.", "Podés quedarte con el libro: ya no lo necesito.", ["ausrotten", "durchdringen", "beschädigen", "behalten"], "behalten", "«behalten» = quedarse con."),
-          cz("Der Verkäufer will dem Kunden beim Preis ___.", "El vendedor quiere venirle al encuentro al cliente con el precio.", ["behalten", "dazugehören", "beschädigen", "entgegenkommen"], "entgegenkommen", "«entgegenkommen» = ir al encuentro."),
+          cz("Der Verkäufer will dem Kunden beim Preis ___.", "El vendedor quiere hacerle una concesión al cliente con el precio.", ["behalten", "dazugehören", "beschädigen", "entgegenkommen"], "entgegenkommen", "«entgegenkommen» = hacer una concesión."),
           cz("Zum Team will er unbedingt ___.", "Quiere a toda costa formar parte del equipo.", ["entgegenkommen", "dazugehören", "behalten", "benehmen"], "dazugehören", "«dazugehören» = formar parte."),
           { kind: "write", es: "Quiere formar parte del equipo.", references: ["Er will zum Team dazugehören"] },
           { kind: "speak", de: "Der Hagel kann das Auto beschädigen", es: "El granizo puede dañar el auto" },
@@ -375,7 +375,7 @@ export const UNITS_B2_PART15: Unit[] = [
           setting: "Dos vecinos hablan de un proyecto en el parque",
           lines: [
             { who: "f", name: "Hanne", de: "Die Bauarbeiten können den Park beschädigen. Wir wollen uns dem Projekt widersetzen.", es: "Las obras pueden dañar el parque. Queremos oponernos al proyecto." },
-            { who: "m", name: "Rolf", de: "Die Stadt kommt uns entgegen. Sie will den alten Baumbestand behalten.", es: "La ciudad nos viene al encuentro. Quiere conservar los árboles viejos." },
+            { who: "m", name: "Rolf", de: "Die Stadt kommt uns entgegen. Sie will den alten Baumbestand behalten.", es: "La ciudad nos facilita las cosas. Quiere conservar los árboles viejos." },
             { who: "f", name: "Hanne", de: "Wir wollen uns nicht mit halben Lösungen begnügen. Jeder soll sich gut benehmen.", es: "No queremos conformarnos con soluciones a medias. Todos deben comportarse bien." },
             { who: "m", name: "Rolf", de: "Wer dazugehören will, kommt am Samstag. Schädlinge wollen wir ausrotten.", es: "Quien quiera formar parte viene el sábado. Las plagas queremos exterminarlas." },
           ],

@@ -513,7 +513,7 @@ export const LONG_B2O: Record<string, Lesson> = {
     "La entrevista",
     "Una periodista entrevista a un urbanista sobre un cambio en la ciudad",
     [
-      ["f", "Frau Brandt", "Guten Tag, Herr Winter. Welche Auswirkungen hatte die Veränderung, und was war der Hauptgrund?", "Buenos días, Herr Winter. ¿Qué efectos tuvo el cambio y cuál fue el motivo principal?"],
+      ["f", "Frau Brandt", "Guten Tag, Herr Winter. Welche Auswirkungen hatte die Veränderung, und was war der Hauptgrund?", "Buenos días, señor Winter. ¿Qué efectos tuvo el cambio y cuál fue el motivo principal?"],
       ["m", "Herr Winter", "Der Hauptgrund war der Umzug der Universität. Das war der Ausgangspunkt der Erneuerung.", "El motivo principal fue la mudanza de la universidad. Ese fue el punto de partida de la renovación."],
       ["f", "Frau Brandt", "Wer gab den ersten Impuls?", "¿Quién dio el primer impulso?"],
       ["m", "Herr Winter", "Die Anwohner. Ihr Einfluss war groß, und ihr Antrieb war der Wunsch nach mehr Leben.", "Los vecinos. Su influencia fue grande, y lo que los movía era el deseo de más vida."],
@@ -544,7 +544,7 @@ export const LONG_B2O: Record<string, Lesson> = {
     "En la oficina",
     "Un empleado de una oficina atiende a una clienta que quiere organizar un evento",
     [
-      ["m", "Herr Keller", "Guten Tag, Frau Weiß. Welche Anforderungen gelten für Ihren Antrag, und gibt es eine Ausnahme?", "Buenos días, Frau Weiß. ¿Qué requisitos rigen para su solicitud y hay alguna excepción?"],
+      ["m", "Herr Keller", "Guten Tag, Frau Weiß. Worum geht es in Ihrem Antrag?", "Buenos días, señora Weiß. ¿De qué se trata su solicitud?"],
       ["f", "Frau Weiß", "Ich möchte ein Straßenfest organisieren. Gibt es eine Ausnahme für kleine Feste?", "Quiero organizar una fiesta callejera. ¿Hay una excepción para fiestas chicas?"],
       ["m", "Herr Keller", "Leider nein. Der Grundsatz lautet: Alle Feste brauchen eine Freigabe.", "Lamentablemente no. El principio es: todas las fiestas necesitan una autorización."],
       ["f", "Frau Weiß", "Brauche ich die Einwilligung der Nachbarn?", "¿Necesito el consentimiento de los vecinos?"],
@@ -575,7 +575,7 @@ export const LONG_B2O: Record<string, Lesson> = {
     "La charla",
     "Un coordinador conversa con una vecina sobre un proyecto en el pueblo",
     [
-      ["m", "Herr Albers", "Guten Tag, Frau Lenz. Wie hoch ist die Beteiligung an Ihrem Projekt, und wer hat die Leitung?", "Buenos días, Frau Lenz. ¿Qué tan alta es la participación en su proyecto y quién lo dirige?"],
+      ["m", "Herr Albers", "Guten Tag, Frau Lenz. Wie hoch ist die Beteiligung an Ihrem Projekt, und wer hat die Leitung?", "Buenos días, señora Lenz. ¿Qué tan alta es la participación en su proyecto y quién lo dirige?"],
       ["f", "Frau Lenz", "Die Beteiligung ist gut. Die Leitung habe ich, die Initiative kam aber von den Nachbarn.", "La participación es buena. La dirección la tengo yo, pero la iniciativa vino de los vecinos."],
       ["m", "Herr Albers", "Warum hat das Dorf ein Problem mit der Abwanderung?", "¿Por qué el pueblo tiene un problema con la emigración?"],
       ["f", "Frau Lenz", "Die Mobilität ist schlecht, und die Versorgung wird schwächer. Junge Leute denken an eine Auswanderung.", "La movilidad es mala y el abastecimiento se debilita. Los jóvenes piensan en irse del país."],
@@ -606,7 +606,7 @@ export const LONG_B2O: Record<string, Lesson> = {
     "La mesa redonda",
     "Una moderadora conversa con un planificador urbano sobre una propuesta de movilidad",
     [
-      ["f", "Frau Ritter", "Guten Tag, Herr Sommer. Welche Position vertreten Sie, und welche Perspektive sehen Sie für Ihren Vorschlag?", "Buenos días, Herr Sommer. ¿Qué posición defiende usted y qué perspectiva ve para su propuesta?"],
+      ["f", "Frau Ritter", "Guten Tag, Herr Sommer. Welche Position vertreten Sie, und welche Perspektive sehen Sie für Ihren Vorschlag?", "Buenos días, señor Sommer. ¿Qué posición defiende usted y qué perspectiva ve para su propuesta?"],
       ["m", "Herr Sommer", "Aus meiner Sicht hat die Stadt viel Potenzial. Mein Konzept bietet eine neue Alternative zum Auto.", "Desde mi punto de vista la ciudad tiene mucho potencial. Mi concepto ofrece una nueva alternativa al auto."],
       ["f", "Frau Ritter", "Wie ist der Plan aufgebaut?", "¿Cómo está estructurado el plan?"],
       ["m", "Herr Sommer", "Die Struktur ist klar. Der Leitfaden erklärt die Reihenfolge der Schritte.", "La estructura es clara. La guía explica el orden de los pasos."],
@@ -637,7 +637,7 @@ export const LONG_B2O: Record<string, Lesson> = {
     "La charla",
     "Una arquitecta conversa con un propietario sobre la renovación de su casa",
     [
-      ["f", "Frau Lindner", "Guten Tag, Herr Brandt. In welchem Zustand ist Ihr Haus, und wann ist der richtige Zeitpunkt für die Renovierung?", "Buenos días, Herr Brandt. ¿En qué estado está su casa y cuándo es el momento adecuado para renovarla?"],
+      ["f", "Frau Lindner", "Guten Tag, Herr Brandt. In welchem Zustand ist Ihr Haus, und wann ist der richtige Zeitpunkt für die Renovierung?", "Buenos días, señor Brandt. ¿En qué estado está su casa y cuándo es el momento adecuado para renovarla?"],
       ["m", "Herr Brandt", "Der Zustand ist schlecht. Der Zeitpunkt ist jetzt, denn die Stadt unterstützt das Projekt.", "El estado es malo. El momento es ahora, porque la ciudad apoya el proyecto."],
       ["f", "Frau Lindner", "Was ist der wichtigste Bestandteil der Arbeit?", "¿Cuál es el componente más importante del trabajo?"],
       ["m", "Herr Brandt", "Das Dach. Neue Fenster wären eine gute Ergänzung.", "El techo. Ventanas nuevas serían un buen complemento."],

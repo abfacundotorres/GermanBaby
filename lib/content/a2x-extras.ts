@@ -294,7 +294,7 @@ export const THEMATIC_A2X: Record<string, Lesson> = {
       cz("Ich schreibe die Einkaufsliste auf einen ___.", "Escribo la lista de compras en un papelito.", ["Zettel", "Kalender", "Abfall", "Zuhause"], "Zettel", "«der Zettel» = el papelito."),
       cz("Nach der Reise müssen wir die Koffer ___.", "Después del viaje tenemos que desempacar las valijas.", ["auspacken", "einpacken", "packen", "ausruhen"], "auspacken", "«auspacken» = desempacar; con modal va en infinitivo."),
       { kind: "write", es: "Tiro la basura.", references: ["Ich werfe den Abfall weg", "Ich werfe den Abfall in die Mülltonne"] },
-      { kind: "write", es: "Después del trabajo me descanso en casa.", references: ["Nach der Arbeit ruhe ich mich zu Hause aus", "Nach der Arbeit ruhe ich mich zuhause aus"] },
+      { kind: "write", es: "Después del trabajo descanso en casa.", references: ["Nach der Arbeit ruhe ich mich zu Hause aus", "Nach der Arbeit ruhe ich mich zuhause aus"] },
     ],
     "Antes del viaje", "Eva y Max preparan el viaje",
     [
@@ -462,7 +462,7 @@ export const LONG_LISTENINGS_A2X: Record<string, Lesson> = {
       ["m", "Max", "Die Waschmaschine ist noch an. Ich schalte sie aus.", "El lavarropas todavía está prendido. Lo apago."],
       ["f", "Eva", "Danke. Ich nehme den Staubsauger und reinige den Boden.", "Gracias. Yo uso la aspiradora y limpio el piso."],
       ["m", "Max", "Und die Mülltonne? Sie ist ganz voll.", "¿Y el tacho de basura? Está lleno."],
-      ["f", "Eva", "Bring sie in die Garage und nimm einen Topf mit Wasser mit.", "Llevalo a la cochera y llevate una olla con agua."],
+      ["f", "Eva", "Bring sie bitte in die Garage.", "Llevalo a la cochera, por favor."],
       ["m", "Max", "Gut. Ich mache auch die Heizung an, denn es ist kalt.", "Bien. También prendo la calefacción, porque hace frío."],
       ["f", "Eva", "Super! Danach kochen wir eine Suppe auf dem Herd.", "¡Genial! Después cocinamos una sopa en la cocina."],
       ["m", "Max", "Das ist ein guter Plan. Wir fangen gleich an!", "Es un buen plan. ¡Empezamos enseguida!"],
@@ -483,7 +483,7 @@ export const LONG_LISTENINGS_A2X: Record<string, Lesson> = {
     "Paul y Lisa viajan en auto",
     [
       ["m", "Paul", "Wir müssen tanken. Dort ist eine Tankstelle.", "Tenemos que cargar nafta. Ahí hay una estación de servicio."],
-      ["f", "Lisa", "Gut. Hast du den Sicherheitsgurt angeschnallt?", "Bien. ¿Te abrochaste el cinturón de seguridad?"],
+      ["f", "Lisa", "Gut. Hast du den Sicherheitsgurt angelegt?", "Bien. ¿Te abrochaste el cinturón de seguridad?"],
       ["m", "Paul", "Ja. Jetzt fahren wir auf die Autobahn.", "Sí. Ahora vamos a la autopista."],
       ["f", "Lisa", "Schau, vorne gibt es einen langen Stau.", "Mirá, adelante hay un embotellamiento largo."],
       ["m", "Paul", "Das ist ärgerlich. Wie lange dauert das?", "Qué fastidio. ¿Cuánto va a durar?"],

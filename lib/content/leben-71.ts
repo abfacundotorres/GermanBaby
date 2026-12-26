@@ -326,7 +326,7 @@ const L: Record<string, Lesson> = {
     ["m", "Max", "Ich will nicht umtauschen, ich will die anderen Türen!", "¡No quiero cambiarlo, quiero las otras puertas!"],
     ["f", "Frau Aydin", "Einen Moment … Ah, die stehen noch hier.", "Un momento… Ah, todavía están acá."],
     ["m", "Max", "Können Sie sie mir schicken?", "¿Me las puede mandar?"],
-    ["f", "Frau Aydin", "Ja, das kostet dreißig Euro. Oder Sie holen sie bis Samstag ab.", "Sí, cuesta treinta euros. O las pasa a buscar hasta el sábado."],
+    ["f", "Frau Aydin", "Ja, das kostet dreißig Euro. Oder Sie holen sie bis Samstag ab.", "Sí, cuesta treinta euros. O las pasa a buscar para el sábado."],
     ["m", "Max", "Ich komme sofort. Bitte zeigen Sie mir keine Angebote mehr!", "Voy ya mismo. ¡Por favor, no me muestre más ofertas!"],
   ], [
     ch("¿Qué compró Max?", ["Un armario", "Una cama", "Una mesa", "Una puerta"], "«einen Schrank gekauft»"),

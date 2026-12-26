@@ -47,7 +47,7 @@ const U = [
       cz("___ schwer ist deine Tasche?", "¿Cuánto pesa tu bolso?", ["Wie", "Was", "Wer", "Wo"], "Wie", "«wie schwer» = cuánto pesa."),
       cz("Der Koffer ist ___ voll.", "La valija está demasiado llena.", ["zu", "auf", "mit", "an"], "zu", "«zu» + adjetivo = demasiado."),
       { kind: "build", es: "Mi cepillo de dientes ya está en la valija", answer: "Meine Zahnbürste ist schon im Koffer", extra: ["Mein", "in", "sind"] },
-      { kind: "write", es: "Decile a un amigo que no se olvide el pasaporte.", references: ["Vergiss deinen Pass nicht", "Vergiss nicht deinen Pass"] },
+      { kind: "write", es: "Decile a un amigo que no se olvide el pasaporte.", references: ["Vergiss deinen Pass nicht", "Vergiss den Pass nicht"] },
       { kind: "dictation", de: "Der Koffer ist zu voll", es: "La valija está demasiado llena" },
       { kind: "speak", de: "Brauchst du wirklich fünf Pullover", es: "¿De verdad necesitás cinco pulóveres?" },
     ], "La valija pesada", "Una pareja antes del viaje", [
