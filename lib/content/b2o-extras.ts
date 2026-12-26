@@ -433,7 +433,7 @@ export const THEMATIC_B2O: Record<string, Lesson> = {
       w("die Lehre", "la enseñanza / la doctrina", "🎓", "Aus der Krise ziehen wir eine Lehre.", "De la crisis sacamos una enseñanza."),
       w("das Selbstverständnis", "la autocomprensión", "🪞", "Das Selbstverständnis der Partei ändert sich.", "La autocomprensión del partido cambia."),
       w("das Vorzeichen", "el signo / el indicio", "🔮", "Die Zahl hat ein negatives Vorzeichen.", "El número tiene signo negativo."),
-      w("der Einblick", "la mirada hacia adentro", "👀", "Der Film gibt einen Einblick in den Alltag.", "La película da una mirada a la vida cotidiana."),
+      w("der Einblick", "una idea desde adentro, un vistazo", "👀", "Der Film gibt einen Einblick in den Alltag.", "La película da una mirada a la vida cotidiana."),
       w("der Freiraum", "el margen de libertad", "🕊️", "Wir geben den Mitarbeitern Freiraum.", "Les damos margen de libertad a los empleados."),
       w("der Rückhalt", "el respaldo", "🤝", "Er hat den Rückhalt der Partei.", "Tiene el respaldo del partido."),
       w("die Entlastung", "el alivio", "🧘", "Die Steuerreform bringt eine Entlastung.", "La reforma tributaria trae un alivio.")

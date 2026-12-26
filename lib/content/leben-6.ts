@@ -178,7 +178,7 @@ const U = [
   unit("arbeit-de", "El mundo laboral alemán", "🛠️", "B2", "Formación dual, falta de especialistas, convenios y nuevos modelos de jornada: lo que se lee en la prensa económica.", [
     lesson("b2-ad-ausbildung", "La formación dual", "Hablar del sistema de formación profesional.", "🎓", [
       v("die duale Ausbildung", "la formación dual", "🎓", "Die duale Ausbildung verbindet Schule und Betrieb.", "La formación dual une escuela y empresa."),
-      v("die Lehrstelle", "el puesto de aprendiz", "🪪", "Viele Betriebe suchen noch eine Lehrstelle zu besetzen.", "Muchas empresas todavía buscan cubrir un puesto de aprendiz."),
+      v("die Lehrstelle", "el puesto de aprendiz", "🪪", "Viele Betriebe haben noch eine Lehrstelle frei.", "Muchas empresas todavía tienen un puesto de aprendiz libre."),
       v("die Gesellenprüfung", "el examen de oficial", "📝", "Nach drei Jahren folgt die Gesellenprüfung.", "Después de tres años sigue el examen de oficial."),
       v("der Meisterbrief", "el título de maestro", "🏅", "Mit dem Meisterbrief darf man einen Betrieb führen.", "Con el título de maestro se puede dirigir una empresa."),
       v("der Geselle", "el oficial (artesano)", "🔨", "Der Geselle arbeitet schon selbständig.", "El oficial ya trabaja con autonomía.", "Femenino: die Gesellin."),

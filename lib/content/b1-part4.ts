@@ -191,7 +191,7 @@ export const UNITS_B1_PART4: Unit[] = [
           { kind: "quiz", question: "Der Zug ist günstig. ___ ist er bequem.", options: ["Außerdem", "Obwohl", "Damit", "Weil"], answer: "Außerdem", explanation: "Para sumar un argumento: außerdem.", category: "gramática" },
           { kind: "quiz", question: "Ich weiß nicht, wann er ___. (kommen)", options: ["kommt", "kommen", "kommst", "kommt er"], answer: "kommt", explanation: "El verbo conjugado va al final.", category: "orden de palabras" },
           { kind: "quiz", question: "¿Cuál oración es correcta?", options: ["Ich weiß nicht, ob er kommt.", "Ich weiß nicht, ob kommt er.", "Ich weiß nicht, ob er kommen.", "Ich weiß nicht, er ob kommt."], answer: "Ich weiß nicht, ob er kommt.", explanation: "Después de «ob», el verbo va al final.", category: "orden de palabras" },
-          { kind: "build", es: "Es zwar rápido, pero caro", answer: "Das Auto ist zwar schnell, aber teuer", extra: ["obwohl", "trotzdem", "denn"] },
+          { kind: "build", es: "El auto es rápido, pero caro", answer: "Das Auto ist zwar schnell, aber teuer", extra: ["obwohl", "trotzdem", "denn"] },
           { kind: "build", es: "No estoy seguro de que sea verdad", answer: "Ich bin nicht sicher, ob das stimmt", extra: ["dass", "weil", "stimmen"] },
           { kind: "write", es: "No sé si viene", references: ["Ich weiß nicht, ob er kommt"] },
           { kind: "write", es: "Además es cómodo", references: ["Außerdem ist es bequem"] },

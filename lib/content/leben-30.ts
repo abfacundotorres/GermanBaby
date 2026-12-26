@@ -43,7 +43,7 @@ const U = [
       v("Ich brauche Umzugskartons.", "Necesito cajas de mudanza.", "📦", "Ich brauche Umzugskartons. Mindestens dreißig.", "Necesito cajas de mudanza. Por lo menos treinta."),
       v("Wer hilft uns beim Tragen?", "¿Quién nos ayuda a cargar?", "💪", "Wer hilft uns beim Tragen? Das Sofa ist schwer.", "¿Quién nos ayuda a cargar? El sofá es pesado."),
       v("Der Möbelwagen kommt um neun.", "El camión de mudanzas llega a las nueve.", "🚚", "Der Möbelwagen kommt um neun. Wir müssen bereit sein.", "El camión de mudanzas llega a las nueve. Tenemos que estar listos."),
-      v("Ich habe meine Adresse geändert.", "Cambié mi dirección.", "📬", "Ich habe meine Adresse geändert. Die Post kommt jetzt neu.", "Cambié mi dirección. La correspondencia llega ahora a la nueva."),
+      v("Ich habe meine Adresse geändert.", "Cambié mi dirección.", "📬", "Ich habe meine Adresse geändert. Die Post kommt jetzt an die neue.", "Cambié mi dirección. La correspondencia llega ahora a la nueva."),
       v("Die Wohnung muss sauber sein.", "El departamento tiene que estar limpio.", "🧽", "Die Wohnung muss sauber sein. Der Vermieter kontrolliert sie.", "El departamento tiene que estar limpio. El propietario lo controla."),
     ], [
       cz("Wir ziehen nächsten Monat ___.", "Nos mudamos el mes próximo.", ["um", "ab", "an", "zu"], "um", "«umziehen»."),
@@ -72,8 +72,8 @@ const U = [
       v("Die Lieferung ist noch nicht angekommen.", "La entrega todavía no llegó.", "📦", "Die Lieferung ist noch nicht angekommen. Ich warte seit einer Woche.", "La entrega todavía no llegó. Espero hace una semana."),
       v("Ich möchte die Bestellung stornieren.", "Quiero cancelar el pedido.", "❌", "Ich möchte die Bestellung stornieren. Ich brauche es nicht mehr.", "Quiero cancelar el pedido. Ya no lo necesito."),
       v("Die Ware ist beschädigt.", "La mercadería está dañada.", "💥", "Die Ware ist beschädigt. Der Karton war schon kaputt.", "La mercadería está dañada. La caja ya estaba rota."),
-      v("Wo finde ich die Bestellnummer?", "¿Dónde encuentro el número de pedido?", "🔢", "Wo finde ich die Bestellnummer? Ich suche sie in der E-Mail.", "¿Dónde encuentro el número de pedido? La busco en el correo."),
-      v("Ich schicke die Ware zurück.", "Devuelvo la mercadería.", "↩️", "Ich schicke die Ware zurück. Das Geld bekomme ich wieder.", "Devuelvo la mercadería. Me devuelven el dinero."),
+      v("Wo finde ich die Bestellnummer?", "¿Dónde encuentro el número de pedido?", "🔢", "Wo finde ich die Bestellnummer? Ich suche sie in der E-Mail.", "¿Dónde encuentro el número de pedido? Lo busco en el correo."),
+      v("Ich schicke die Ware zurück.", "Devuelvo la mercadería.", "↩️", "Ich schicke die Ware zurück. Das Geld bekomme ich zurück.", "Devuelvo la mercadería. Me devuelven el dinero."),
     ], [
       cz("Ich habe ___ bestellt.", "Compré por internet.", ["online", "kalt", "leise", "blau"], "online", "En la web."),
       cz("Die Lieferung ist noch nicht ___.", "La entrega todavía no llegó.", ["angekommen", "abgekocht", "aufgeräumt", "abgewaschen"], "angekommen", "Llegar."),

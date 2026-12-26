@@ -294,7 +294,7 @@ export const THEMATIC_B1Z: Record<string, Lesson> = {
       cz("___ habe ich keine Probleme mehr mit dem Rücken.", "Desde entonces ya no tengo problemas con la espalda.", ["Seitdem", "Weder", "Eben", "Sowohl"], "Seitdem", "«seitdem» = desde entonces."),
       cz("Ich mag weder Kaffee ___ Tee.", "No me gusta ni el café ni el té.", ["noch", "oder", "und", "aber"], "noch", "«weder … noch» = ni … ni."),
       { kind: "write", es: "Hoy en día todos usan el celular.", references: ["Heutzutage benutzen alle das Handy", "Heutzutage benutzt jeder ein Handy", "Heutzutage nutzen alle das Handy"] },
-      { kind: "write", es: "Ella siempre es amable.", references: ["Sie ist stets freundlich"] },
+      { kind: "write", es: "Ella siempre es amable.", references: ["Sie ist stets freundlich", "Sie ist immer freundlich"] },
     ],
     "Una charla", "Dos colegas hablan del pasado y del presente",
     [
@@ -352,7 +352,7 @@ export const THEMATIC_B1Z: Record<string, Lesson> = {
           { de: "betreffen", es: "concernir", example: { de: "Das könnte uns alle betreffen.", es: "Eso podría concernirnos a todos." } },
           { de: "bestehen", es: "aprobar / existir", example: { de: "Wir wollen die Prüfung bestehen.", es: "Queremos aprobar el examen." } },
           { de: "darstellen", es: "representar / presentar", example: { de: "Wir wollen das Problem darstellen.", es: "Queremos presentar el problema." } },
-          { de: "entsprechen", es: "corresponder", example: { de: "Das kann meiner Erwartung nicht entsprechen.", es: "Eso no puede corresponderse con mi expectativa." } },
+          { de: "entsprechen", es: "corresponder", example: { de: "Das soll unseren Erwartungen entsprechen.", es: "Eso tiene que corresponder a nuestras expectativas." } },
           { de: "erhalten", es: "recibir / conservar", example: { de: "Wir erhalten die Unterlagen morgen.", es: "Recibimos la documentación mañana." } },
           { de: "existieren", es: "existir", example: { de: "Das Problem existiert nicht mehr.", es: "El problema ya no existe." } },
           { de: "fehlen", es: "faltar", example: { de: "Uns fehlt noch ein Zimmer.", es: "Nos falta una habitación todavía." } },

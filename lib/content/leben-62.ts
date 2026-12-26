@@ -44,7 +44,7 @@ const U = [
       v("Leere Flaschen bringe ich zum Container.", "Las botellas vacías las llevo al contenedor.", "🍾", "Leere Flaschen bringe ich zum Container. Aber nie am Sonntag.", "Las botellas vacías las llevo al contenedor. Pero nunca el domingo."),
       v("Auf dieser Flasche ist Pfand.", "Por esta botella devuelven plata.", "🪙", "Auf dieser Flasche ist Pfand. Wirf sie nicht weg!", "Por esta botella devuelven plata. ¡No la tires!", "«das Pfand»: depósito que te devuelven al traer el envase."),
       v("Der Müll wird morgen abgeholt.", "Mañana pasan a buscar la basura.", "🚛", "Der Müll wird morgen abgeholt. Stell die Tonne an die Straße.", "Mañana pasan a buscar la basura. Poné el tacho en la calle."),
-      v("Wer ist heute mit dem Müll dran?", "¿A quién le toca hoy la basura?", "🙋", "Wer ist heute mit dem Müll dran? Ich war es gestern.", "¿A quién le toca hoy la basura? Ayer me tocó a mí."),
+      v("Wer ist heute mit dem Müll dran?", "¿A quién le toca hoy la basura?", "🙋", "Wer ist heute mit dem Müll dran? Ich war gestern dran.", "¿A quién le toca hoy la basura? Ayer me tocó a mí."),
     ], [
       cz("Papier kommt in ___ blaue Tonne.", "El papel va en el tacho azul.", ["die", "der", "den", "das"], "die", "Adónde: acusativo femenino."),
       cz("Der Müll ___ morgen abgeholt.", "Mañana pasan a buscar la basura.", ["wird", "werden", "ist", "hat"], "wird", "Pasiva, singular."),

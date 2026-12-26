@@ -149,7 +149,7 @@ const U = [
       v("Wir möchten zahlen.", "Queremos pagar.", "💳", "Wir möchten zahlen, bitte.", "Queremos pagar, por favor."),
       v("Getrennt, bitte.", "Separado, por favor.", "🧾", "Getrennt, bitte. Jeder zahlt selbst.", "Separado, por favor. Cada uno paga lo suyo."),
       v("Das Essen war sehr lecker.", "La comida estuvo muy rica.", "😋", "Das Essen war sehr lecker. Danke!", "La comida estuvo muy rica. ¡Gracias!"),
-      v("Das habe ich nicht bestellt.", "Esto no lo pedí.", "🙅", "Das habe ich nicht bestellt. Ich nehme den Salat.", "Esto no lo pedí. Pedí la ensalada."),
+      v("Das habe ich nicht bestellt.", "Esto no lo pedí.", "🙅", "Das habe ich nicht bestellt. Ich hatte den Salat.", "Esto no lo pedí. Pedí la ensalada."),
       v("Stimmt das so?", "¿Está bien así?", "❓", "Stimmt das so? Ja, danke.", "¿Está bien así? Sí, gracias."),
       v("Lassen Sie es sich schmecken!", "¡Que lo disfrute!", "🍴", "Lassen Sie es sich schmecken! Danke, gleichfalls.", "¡Que lo disfrute! Gracias, igualmente."),
     ], [
@@ -437,7 +437,7 @@ const L: Record<string, Lesson> = {
 const T: Record<string, Lesson> = {
   "arzt-phrasen": thema("salud en Alemania", "🏥", "Sumar palabras del consultorio.", ["En una consulta alemana vas a escuchar estas palabras."], ["Salud."], [
     w("der Gips", "el yeso", "🦴", "Das Bein bekommt einen Gips.", "A la pierna le ponen un yeso."),
-    w("die Nasentropfen", "las gotas para la nariz", "💧", "Ich nehme Nasentropfen gegen den Schnupfen.", "Tomo gotas para la nariz contra el resfrío."),
+    w("die Nasentropfen", "las gotas para la nariz", "💧", "Ich nehme Nasentropfen gegen den Schnupfen.", "Uso gotas para la nariz contra el resfrío."),
     w("die Wärmflasche", "la bolsa de agua caliente", "♨️", "Die Wärmflasche hilft gegen Bauchschmerzen.", "La bolsa de agua caliente ayuda contra el dolor de panza."),
     w("die Krücke", "la muleta", "🦯", "Ich gehe mit einer Krücke.", "Camino con una muleta."),
     w("die Sprechstundenhilfe", "la asistente del médico", "👩‍⚕️", "Die Sprechstundenhilfe gibt mir einen Termin.", "La asistente del médico me da un turno."),

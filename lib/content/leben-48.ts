@@ -22,7 +22,7 @@ const U = [
       cz("Wer ___ das Auto angewiesen ist, fühlt sich bestraft.", "Quien depende del auto se siente castigado.", ["auf", "an", "von", "für"], "auf", "«angewiesen sein auf» + acusativo."),
       cz("Die Autos ___ sich jeden Morgen bis zum Stadtrand.", "Todas las mañanas los autos hacen cola hasta las afueras.", ["stauen", "staunen", "stehen", "stoppen"], "stauen", "De «der Stau»; «staunen» es asombrarse."),
       { kind: "build", es: "El cambio solo funciona con buenas alternativas", answer: "Der Umstieg gelingt nur mit guten Alternativen", extra: ["gute", "gelingen", "ohne"] },
-      { kind: "write", es: "Decí que el centro quedaría en gran parte sin autos.", references: ["Die Innenstadt soll weitgehend autofrei werden", "Die Innenstadt soll zum großen Teil autofrei werden"] },
+      { kind: "write", es: "Decí que el centro debe quedar en gran parte sin autos.", references: ["Die Innenstadt soll weitgehend autofrei werden", "Die Innenstadt soll zum großen Teil autofrei werden"] },
       { kind: "dictation", de: "Radwege wurden jahrzehntelang vernachlässigt", es: "Durante décadas se descuidaron las bicisendas" },
       { kind: "speak", de: "Wer auf das Auto angewiesen ist, fühlt sich bestraft", es: "Quien depende del auto se siente castigado" },
     ], "Audiencia pública", "Una concejala y un comerciante", [

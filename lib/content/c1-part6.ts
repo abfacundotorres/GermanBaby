@@ -260,7 +260,7 @@ export const UNITS_C1_PART6: Unit[] = [
           { de: "Für die Bearbeitung meiner Anfrage danke ich Ihnen im Voraus", es: "Le agradezco de antemano por el trámite de mi consulta", emoji: "🙏", note: "«die Bearbeitung» = el trámite. «im Voraus» = de antemano." },
           { de: "Sollten Sie weitere Unterlagen benötigen, lasse ich sie Ihnen gern zukommen", es: "Si necesitara más documentos, con gusto se los haré llegar", emoji: "📎", note: "«Sollten Sie…» sin «wenn»: condición cortés, el verbo va primero. «zukommen lassen» = hacer llegar." },
           { de: "Ich bitte um Verständnis für die Verzögerung", es: "Pido comprensión por la demora", emoji: "⏳", note: "«bitten um» + acusativo. «die Verzögerung» = la demora." },
-          { de: "Mit vorzüglicher Hochachtung", es: "Con la mayor consideración", emoji: "🖋️", note: "Un cierre muy formal, para cartas oficiales." },
+          { de: "Mit vorzüglicher Hochachtung", es: "Con la mayor consideración", emoji: "🖋️", note: "Un cierre muy formal y ya anticuado: reconocelo, pero vos escribí «Mit freundlichen Grüßen»." },
         ],
         exercises: [
           { kind: "speak", de: "Ich bitte um Verständnis für die Verzögerung", es: "Pido comprensión por la demora" },
@@ -346,7 +346,7 @@ export const UNITS_C1_PART6: Unit[] = [
           { kind: "quiz", question: "Er tut so, als ob er krank ___.", options: ["wäre", "ist", "wird", "war"], answer: "wäre", explanation: "«als ob» + Konjunktiv II.", category: "gramática" },
           { kind: "quiz", question: "Obgleich es regnete, ___ wir spazieren.", options: ["gingen", "gehen", "gegangen", "ging"], answer: "gingen", explanation: "Subordinada: el verbo de la principal viene después de la coma.", category: "gramática" },
           { kind: "quiz", question: "Das ist der Mann, ___ Auto gestohlen wurde.", options: ["dessen", "deren", "den", "dem"], answer: "dessen", explanation: "Masculino: «dessen».", category: "gramática" },
-          { kind: "quiz", question: "Der Studie ___ sind die Preise gestiegen.", options: ["zufolge", "anhand", "mittels", "gemäß"], answer: "zufolge", explanation: "«zufolge» después del sustantivo.", category: "gramática" },
+          { kind: "quiz", question: "Der Studie ___ sind die Preise gestiegen.", options: ["zufolge", "anhand", "mittels", "trotz"], answer: "zufolge", explanation: "«zufolge» después del sustantivo.", category: "gramática" },
           { kind: "quiz", question: "Wir ziehen diese Möglichkeit ___ Betracht.", options: ["in", "an", "auf", "zu"], answer: "in", explanation: "«in Betracht ziehen».", category: "gramática" },
           { kind: "quiz", question: "Dem muss ich entschieden ___.", options: ["widersprechen", "zustimmen", "zusagen", "versprechen"], answer: "widersprechen", explanation: "«widersprechen» + dativo.", category: "vocabulario" },
           { kind: "build", es: "Aunque viniera, no hablaría con él", answer: "Selbst wenn er käme, würde ich nicht mit ihm reden", extra: ["kommt", "werde", "wäre"] },

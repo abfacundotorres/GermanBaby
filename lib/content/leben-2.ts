@@ -26,7 +26,7 @@ const U = [
       cz("Am ___ hebe ich Bargeld ab.", "En el cajero automático retiro efectivo.", ["Geldautomat", "Kontoauszug", "Sparkonto", "Dauerauftrag"], "Geldautomat", "«abheben» = retirar."),
       cz("Mit der ___ kann ich überall bezahlen.", "Con la tarjeta de débito puedo pagar en todos lados.", ["Girocard", "Kontoführungsgebühr", "Lastschrift", "IBAN"], "Girocard", "La tarjeta de débito alemana."),
       { kind: "build", es: "Acá está mi número de cuenta internacional", answer: "Hier ist meine IBAN", extra: ["mein", "Konto", "sind"] },
-      { kind: "write", es: "Preguntá si la cuenta tiene costo de mantenimiento.", references: ["Hat das Konto eine Kontoführungsgebühr", "Gibt es eine Kontoführungsgebühr", "Kostet das Konto eine Kontoführungsgebühr"] },
+      { kind: "write", es: "Preguntá si la cuenta tiene costo de mantenimiento.", references: ["Hat das Konto eine Kontoführungsgebühr", "Gibt es eine Kontoführungsgebühr", "Hat das Konto eine monatliche Gebühr"] },
       { kind: "dictation", de: "Ich möchte ein Girokonto eröffnen", es: "Quisiera abrir una cuenta corriente" },
       { kind: "speak", de: "Wo ist der nächste Geldautomat", es: "¿Dónde está el cajero automático más cercano?" },
     ], "En el banco", "Una empleada ayuda a un cliente nuevo", [
@@ -221,7 +221,7 @@ const U = [
       cz("Diese Woche habe ich ___ im ganzen Haus.", "Esta semana me toca la limpieza de todo el edificio.", ["Kehrwoche", "Mitfahrgelegenheit", "Nachbarschaftshilfe", "Flohmarkt"], "Kehrwoche", "Cada vecino limpia por turnos."),
       cz("Ich fahre morgen mit einer ___ nach Hamburg.", "Mañana viajo a Hamburgo en un viaje compartido.", ["Mitfahrgelegenheit", "Kehrwoche", "Stammtisch", "Schrebergarten"], "Mitfahrgelegenheit", "Un auto compartido entre varios."),
       { kind: "build", es: "Mi esposa tiene un huerto en una parcela comunitaria", answer: "Meine Frau hat einen Schrebergarten", extra: ["haben", "eine", "Verein"] },
-      { kind: "write", es: "Decí que sos socio de un club de fútbol.", references: ["Ich bin Mitglied in einem Fußballverein", "Ich bin Vereinsmitglied in einem Fußballverein", "Ich bin Mitglied in einem Verein für Fußball"] },
+      { kind: "write", es: "Decí que sos socio de un club de fútbol.", references: ["Ich bin Mitglied in einem Fußballverein", "Ich bin in einem Fußballverein", "Ich bin Mitglied in einem Verein für Fußball"] },
       { kind: "dictation", de: "Wir brauchen mehr Nachbarschaftshilfe", es: "Necesitamos más ayuda entre vecinos" },
       { kind: "speak", de: "Wann ist der nächste Flohmarkt", es: "¿Cuándo es la próxima feria de pulgas?" },
     ], "Invitación del barrio", "Una vecina invita a un recién llegado", [

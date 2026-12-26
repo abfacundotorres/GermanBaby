@@ -369,7 +369,7 @@ export const UNITS_B2_PART4: Unit[] = [
               rows: [
                 ["Al final", "da, zumal, sofern, solange, wohingegen, dass, ob"],
                 ["Enseguida", "folglich, somit, dennoch, jedoch, hingegen, zunächst, darüber hinaus"],
-                ["Dentro de la oración", "nämlich, allerdings"],
+                ["Dentro de la oración", "nämlich (y allerdings, que también puede abrirla)"],
               ],
             },
           },

@@ -67,7 +67,7 @@ export const UNITS_B2_PART10: Unit[] = [
         title: "Reconocer, dudar y reclamar",
         goal: "Usar anerkennen, einsehen, eingestehen, zugestehen, anzweifeln, beharren, bekunden, bemängeln y beklagen.",
         vocab: [{ de: "anerkennen", es: "reconocer", example: { de: "Wir müssen seine Leistung anerkennen.", es: "Tenemos que reconocer su logro." } },
-          { de: "einsehen", es: "entender / admitir", example: { de: "Er will seinen Fehler einsehen.", es: "Quiere admitir su error." } },
+          { de: "einsehen", es: "entender / admitir", example: { de: "Er will seinen Fehler nicht einsehen.", es: "No quiere admitir su error." } },
           { de: "eingestehen", es: "admitir", example: { de: "Sie muss ihren Fehler eingestehen.", es: "Ella tiene que admitir su error." } },
           { de: "zugestehen", es: "conceder", example: { de: "Ich muss ihm das zugestehen.", es: "Tengo que concederle eso." } },
           { de: "anzweifeln", es: "poner en duda", example: { de: "Wir wollen das nicht anzweifeln.", es: "No queremos ponerlo en duda." } },
@@ -115,7 +115,7 @@ export const UNITS_B2_PART10: Unit[] = [
           { de: "auswählen", es: "seleccionar", example: { de: "Wir müssen eins auswählen.", es: "Tenemos que seleccionar uno." } },
           { de: "bevorzugen", es: "favorecer / preferir", example: { de: "Man darf niemanden bevorzugen.", es: "No se debe favorecer a nadie." } },
           { de: "ausschließen", es: "excluir", example: { de: "Wir können das nicht ausschließen.", es: "No lo podemos excluir." } },
-          { de: "vorsehen", es: "prever (planificar)", example: { de: "Das Gesetz will Strafen vorsehen.", es: "La ley quiere prever sanciones." } },
+          { de: "vorsehen", es: "prever (planificar)", example: { de: "Das Gesetz soll Strafen vorsehen.", es: "La ley debe prever sanciones." } },
           { de: "zuordnen", es: "asignar", example: { de: "Wir müssen die Aufgaben zuordnen.", es: "Tenemos que asignar las tareas." } }],
         exercises: [
           cz("Wir müssen noch einen Termin für das Treffen ___.", "Todavía tenemos que fijar una fecha para la reunión.", ["einstufen", "zuordnen", "einordnen", "festlegen"], "festlegen", "«festlegen» = fijar."),
@@ -454,7 +454,7 @@ export const UNITS_B2_PART10: Unit[] = [
           { de: "eindämmen", es: "contener", example: { de: "Man will die Kosten eindämmen.", es: "Quieren contener los costos." } },
           { de: "eingreifen", es: "intervenir", example: { de: "Die Polizei muss eingreifen.", es: "La policía tiene que intervenir." } },
           { de: "lahmlegen", es: "paralizar", example: { de: "Der Streik kann den Verkehr lahmlegen.", es: "La huelga puede paralizar el tránsito." } },
-          { de: "herausfordern", es: "desafiar", example: { de: "Das Problem will uns herausfordern.", es: "El problema nos quiere desafiar." } },
+          { de: "herausfordern", es: "desafiar", example: { de: "Das Problem wird uns herausfordern.", es: "El problema nos va a desafiar." } },
           { de: "schüren", es: "atizar", example: { de: "Man darf keine Angst schüren.", es: "No se debe atizar el miedo." } }],
         exercises: [
           cz("Der Hund wollte den Briefträger plötzlich ___.", "El perro quiso atacar de repente al cartero.", ["auslösen", "eindämmen", "lahmlegen", "angreifen"], "angreifen", "«angreifen» = atacar."),
@@ -538,7 +538,7 @@ export const UNITS_B2_PART10: Unit[] = [
           { de: "versöhnen", es: "reconciliar", example: { de: "Wir wollen uns versöhnen.", es: "Queremos reconciliarnos." } },
           { de: "ausgleichen", es: "compensar", example: { de: "Das müssen wir irgendwie ausgleichen.", es: "Eso lo tenemos que compensar de algún modo." } },
           { de: "vorbeugen", es: "prevenir", example: { de: "Man kann Krankheiten vorbeugen.", es: "Se pueden prevenir enfermedades." } },
-          { de: "nachlassen", es: "disminuir", example: { de: "Der Regen soll bald nachlassen.", es: "La lluvia tiene que aflojar pronto." } },
+          { de: "nachlassen", es: "disminuir", example: { de: "Der Regen soll bald nachlassen.", es: "Dicen que la lluvia va a aflojar pronto." } },
           { de: "schwanken", es: "oscilar / vacilar", example: { de: "Die Preise können schwanken.", es: "Los precios pueden oscilar." } }],
         exercises: [
           cz("Im Streit wollte keiner ___; beide beharrten auf ihrer Meinung.", "En la pelea nadie quería ceder; los dos insistían en su opinión.", ["vorbeugen", "nachgeben", "schwanken", "beunruhigen"], "nachgeben", "«nachgeben» = ceder."),
@@ -593,7 +593,7 @@ export const UNITS_B2_PART10: Unit[] = [
           { de: "verschweigen", es: "callar / ocultar", example: { de: "Er wollte die Wahrheit verschweigen.", es: "Quería ocultar la verdad." } },
           { de: "verbergen", es: "ocultar", example: { de: "Er will nichts verbergen.", es: "No quiere ocultar nada." } },
           { de: "darlegen", es: "exponer", example: { de: "Wir wollen unsere Gründe darlegen.", es: "Queremos exponer nuestras razones." } },
-          { de: "entlarven", es: "desenmascarar", example: { de: "Der Bericht will den Betrug entlarven.", es: "El informe quiere desenmascarar el fraude." } },
+          { de: "entlarven", es: "desenmascarar", example: { de: "Der Bericht soll den Betrug entlarven.", es: "El informe tiene que desenmascarar el fraude." } },
           { de: "verweisen", es: "remitir / aludir", example: { de: "Wir möchten auf die Quelle verweisen.", es: "Queremos remitir a la fuente." } },
           { de: "unterbreiten", es: "presentar (una propuesta)", example: { de: "Wir wollen Ihnen ein Angebot unterbreiten.", es: "Le queremos presentar una oferta." } },
           { de: "vorführen", es: "presentar / exponer", example: { de: "Wir wollen das Gerät vorführen.", es: "Queremos presentar el aparato." } }],
@@ -637,7 +637,7 @@ export const UNITS_B2_PART10: Unit[] = [
           { de: "dokumentieren", es: "documentar", example: { de: "Wir müssen alles genau dokumentieren.", es: "Tenemos que documentarlo todo con precisión." } },
           { de: "festhalten", es: "retener / dejar constancia", example: { de: "Wir möchten das schriftlich festhalten.", es: "Queremos dejarlo por escrito." } },
           { de: "aufweisen", es: "presentar / mostrar", example: { de: "Das Gebäude kann viele Schäden aufweisen.", es: "El edificio puede presentar muchos daños." } },
-          { de: "enthalten", es: "contener", example: { de: "Das Paket kann Fehler enthalten.", es: "El paquete puede contener errores." } },
+          { de: "enthalten", es: "contener", example: { de: "Der Text kann Fehler enthalten.", es: "El texto puede contener errores." } },
           { de: "umfassen", es: "abarcar", example: { de: "Das Angebot soll alles umfassen.", es: "La oferta tiene que abarcarlo todo." } }],
         exercises: [
           cz("Man kann ihn als Pionier der Elektromobilität ___.", "Se lo puede designar como pionero de la electromovilidad.", ["verfassen", "bezeichnen", "aufweisen", "umfassen"], "bezeichnen", "«bezeichnen» = designar."),

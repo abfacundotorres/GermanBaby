@@ -170,8 +170,8 @@ export const UNITS_B2_PART12: Unit[] = [
           { de: "grübeln", es: "cavilar", example: { de: "Wir wollen nicht ständig grübeln.", es: "No queremos cavilar todo el tiempo." } },
           { de: "empfinden", es: "sentir", example: { de: "Wir empfinden große Freude.", es: "Sentimos mucha alegría." } },
           { de: "bewundern", es: "admirar", example: { de: "Wir bewundern seinen Mut.", es: "Admiramos su coraje." } },
-          { de: "gönnen", es: "conceder / desear algo bueno", example: { de: "Wir wollen dir das gönnen.", es: "Te lo queremos conceder." } },
-          { de: "entbehren", es: "prescindir de", example: { de: "Wir wollen nichts entbehren.", es: "No queremos prescindir de nada." } },
+          { de: "gönnen", es: "alegrarse por lo bueno de otro / darse un gusto", example: { de: "Wir gönnen dir den Erfolg.", es: "Nos alegramos por tu éxito." } },
+          { de: "entbehren", es: "prescindir de", example: { de: "Ich kann das Auto nicht entbehren.", es: "No puedo prescindir del auto." } },
           { de: "beschuldigen", es: "acusar", example: { de: "Wir wollen niemanden beschuldigen.", es: "No queremos acusar a nadie." } },
           { de: "brüllen", es: "rugir / gritar", example: { de: "Man muss nicht brüllen.", es: "No hace falta gritar." } }],
         exercises: [
@@ -452,7 +452,7 @@ export const UNITS_B2_PART12: Unit[] = [
           { de: "auslagern", es: "externalizar", example: { de: "Die Firma will die Produktion auslagern.", es: "La empresa quiere externalizar la producción." } },
           { de: "belaufen", es: "ascender a", example: { de: "Die Kosten belaufen sich auf 5.000 Euro.", es: "Los costos ascienden a 5.000 euros." } },
           { de: "vergüten", es: "remunerar", example: { de: "Die Überstunden werden vergütet.", es: "Las horas extra se remuneran." } },
-          { de: "auszahlen", es: "pagar (en efectivo)", example: { de: "Man kann das Geld auszahlen.", es: "Se puede pagar el dinero." } },
+          { de: "auszahlen", es: "pagar (en efectivo)", example: { de: "Die Bank kann das Geld auszahlen.", es: "El banco puede pagar el dinero." } },
           { de: "berechnen", es: "calcular / cobrar", example: { de: "Wir müssen die Kosten berechnen.", es: "Tenemos que calcular los costos." } },
           { de: "entlohnen", es: "remunerar", example: { de: "Man muss die Arbeit gut entlohnen.", es: "Hay que remunerar bien el trabajo." } },
           { de: "herabsetzen", es: "rebajar", example: { de: "Man will das Alter herabsetzen.", es: "Se quiere bajar la edad." } }],
@@ -497,7 +497,7 @@ export const UNITS_B2_PART12: Unit[] = [
           { de: "einstellen", es: "contratar / suspender", example: { de: "Man will neue Leute einstellen.", es: "Quieren contratar gente nueva." } },
           { de: "ersparen", es: "ahorrar (evitar)", example: { de: "Das kann uns viel Ärger ersparen.", es: "Eso nos puede ahorrar muchos problemas." } },
           { de: "anfallen", es: "surgir (costos, trabajo)", example: { de: "Dafür können zusätzliche Kosten anfallen.", es: "Para eso pueden surgir costos adicionales." } },
-          { de: "schmälern", es: "mermar", example: { de: "Das kann seinen Verdienst schmälern.", es: "Eso puede mermar su mérito." } }],
+          { de: "schmälern", es: "mermar", example: { de: "Das kann seinen Verdienst schmälern.", es: "Eso puede mermar sus ingresos." } }],
         exercises: [
           cz("Die Bäckerei ___ mehrere Cafés in der Stadt.", "La panadería abastece a varios cafés de la ciudad.", ["betreibt", "ansiedelt", "beliefert", "erspart"], "beliefert", "«beliefern» = abastecer."),
           cz("Die Familie ___ seit zehn Jahren ein kleines Hotel.", "La familia administra desde hace diez años un pequeño hotel.", ["beliefert", "betreibt", "schmälert", "besetzt"], "betreibt", "«betreiben» = operar / dedicarse a."),
@@ -537,7 +537,7 @@ export const UNITS_B2_PART12: Unit[] = [
           { de: "aufteilen", es: "repartir", example: { de: "Wir wollen die Kosten aufteilen.", es: "Queremos repartir los costos." } },
           { de: "absichern", es: "asegurar", example: { de: "Wir wollen uns absichern.", es: "Queremos asegurarnos." } },
           { de: "einlösen", es: "canjear / cumplir", example: { de: "Wir können den Gutschein einlösen.", es: "Podemos canjear el vale." } },
-          { de: "ansammeln", es: "acumular", example: { de: "Sich Schulden ansammeln lassen ist riskant.", es: "Dejar acumular deudas es riesgoso." } },
+          { de: "ansammeln", es: "acumular", example: { de: "Man sollte keine Schulden ansammeln.", es: "No habría que acumular deudas." } },
           { de: "auswandern", es: "emigrar", example: { de: "Viele wollen ins Ausland auswandern.", es: "Muchos quieren emigrar al exterior." } },
           { de: "einfordern", es: "exigir", example: { de: "Er kann sein Recht einfordern.", es: "Puede exigir su derecho." } }],
         exercises: [
@@ -594,7 +594,7 @@ export const UNITS_B2_PART12: Unit[] = [
           { de: "fortführen", es: "continuar", example: { de: "Wir wollen das Projekt fortführen.", es: "Queremos continuar el proyecto." } },
           { de: "fortfahren", es: "continuar", example: { de: "Wir wollen mit der Arbeit fortfahren.", es: "Queremos continuar con el trabajo." } },
           { de: "fortschreiten", es: "avanzar", example: { de: "Die Arbeit soll fortschreiten.", es: "El trabajo tiene que avanzar." } },
-          { de: "abbrechen", es: "interrumpir / cancelar", example: { de: "Wir müssen die Reise abbrechen.", es: "Tenemos que cancelar el viaje." } },
+          { de: "abbrechen", es: "interrumpir / cancelar", example: { de: "Wir müssen die Reise abbrechen.", es: "Tenemos que interrumpir el viaje." } },
           { de: "beenden", es: "terminar", example: { de: "Wir wollen die Sitzung beenden.", es: "Queremos terminar la reunión." } },
           { de: "andauern", es: "persistir", example: { de: "Der Streit kann noch lange andauern.", es: "La disputa puede persistir mucho tiempo." } }],
         exercises: [

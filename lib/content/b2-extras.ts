@@ -256,7 +256,7 @@ export const THEMATIC_B2X: Record<string, Lesson> = {
       w("die Etappe", "la etapa", "🛤️", "Die erste Etappe ist geschafft.", "La primera etapa está cumplida.", "Plural: «die Etappen»."),
       w("vorankommen", "avanzar", "🚶", "Wir wollen mit dem Projekt schneller vorankommen.", "Queremos avanzar más rápido con el proyecto.", "Separable."),
       w("der Neuanfang", "el nuevo comienzo", "🌅", "Nach der Krise wagte er einen Neuanfang.", "Después de la crisis se animó a un nuevo comienzo.", "Plural: «die Neuanfänge»."),
-      w("motiviert", "motivado", "⚡", "Heute bin ich richtig motiviert.", "Hoy estoy realmente motivado.", "Adjetivo invariable."),
+      w("motiviert", "motivado", "⚡", "Heute bin ich richtig motiviert.", "Hoy estoy realmente motivado.", "Como adjetivo lleva terminación: «ein motivierter Schüler»."),
       w("der Rückschlag", "el revés", "📉", "Nach dem Rückschlag hat er nicht aufgegeben.", "Después del revés no se rindió.", "Plural: «die Rückschläge»."),
     ],
     [

@@ -369,7 +369,7 @@ export const UNITS_B2_PART2: Unit[] = [
           {
             title: "Pasiva sin sujeto y con dativo",
             body: [
-              "Los verbos que piden dativo (helfen, gefallen, schenken…) mantienen el dativo en la pasiva: «Mir wurde geholfen». Si no hay un sujeto, la pasiva es impersonal, y el «es» solo se usa al principio de la frase: «Es wird getanzt», pero «Hier wird getanzt».",
+              "Los verbos que piden dativo (helfen, danken, schenken…) mantienen el dativo en la pasiva: «Mir wurde geholfen». Si no hay un sujeto, la pasiva es impersonal, y el «es» solo se usa al principio de la frase: «Es wird getanzt», pero «Hier wird getanzt».",
             ],
             examples: [
               { de: "Mir wurde geholfen.", es: "Me ayudaron." },

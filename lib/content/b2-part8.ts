@@ -109,8 +109,8 @@ export const UNITS_B2_PART8: Unit[] = [
           { de: "verkünden", es: "anunciar (oficialmente)", example: { de: "Man wird das Ergebnis verkünden.", es: "Se va a anunciar el resultado." } },
           { de: "bekräftigen", es: "reafirmar", example: { de: "Der Minister bekräftigte seine Position.", es: "El ministro reafirmó su postura." } },
           { de: "beteuern", es: "asegurar enfáticamente", example: { de: "Er beteuert seine Unschuld.", es: "Asegura enfáticamente su inocencia." } },
-          { de: "entgegnen", es: "replicar", example: { de: "Wir möchten darauf entgegnen.", es: "Quisiéramos replicar a eso." } },
-          { de: "erwidern", es: "responder / devolver", example: { de: "Wir wollen darauf erwidern.", es: "Queremos responder a eso." } },
+          { de: "entgegnen", es: "replicar", example: { de: "Was soll man darauf entgegnen?", es: "¿Qué se puede replicar a eso?" } },
+          { de: "erwidern", es: "responder / devolver", example: { de: "Darauf kann ich nichts erwidern.", es: "A eso no puedo responder nada." } },
           { de: "aussprechen", es: "pronunciar / expresar", example: { de: "Wir wollen das Wort richtig aussprechen.", es: "Queremos pronunciar bien la palabra." } },
           { de: "andeuten", es: "insinuar", example: { de: "Er wollte etwas andeuten.", es: "Quería insinuar algo." } }],
         exercises: [
@@ -568,7 +568,7 @@ export const UNITS_B2_PART8: Unit[] = [
           { de: "beobachten", es: "observar", example: { de: "Wir beobachten die Lage genau.", es: "Observamos la situación de cerca." } },
           { de: "belegen", es: "comprobar / ocupar", example: { de: "Wir können das belegen.", es: "Lo podemos comprobar." } },
           { de: "beziffern", es: "cuantificar", example: { de: "Man kann den Schaden schwer beziffern.", es: "El daño es difícil de cuantificar." } },
-          { de: "schlussfolgern", es: "concluir", example: { de: "Man kann daraus schlussfolgern.", es: "De eso se puede concluir." } },
+          { de: "schlussfolgern", es: "concluir", example: { de: "Was kann man daraus schlussfolgern?", es: "¿Qué se puede concluir de eso?" } },
           { de: "folgern", es: "deducir", example: { de: "Wir können daraus nichts folgern.", es: "De eso no podemos deducir nada." } }],
         exercises: [
           cz("Die Forscher wollen die Daten bis Freitag ___.", "Los investigadores quieren evaluar los datos para el viernes.", ["auswerten", "befragen", "beobachten", "beziffern"], "auswerten", "«auswerten» = evaluar datos."),

@@ -202,7 +202,7 @@ export const PRACTICE2_A2: Record<string, Lesson> = {
       { kind: "build", es: "El tren es más caro que el colectivo", answer: "Der Zug ist teurer als der Bus", extra: ["wie", "teuer"] },
       { kind: "build", es: "El hotel es lo mejor", answer: "Das Hotel ist am besten", extra: ["besser", "gut"] },
       { kind: "write", es: "Reservé una habitación doble para tres noches", references: ["Ich habe ein Doppelzimmer für drei Nächte reserviert"] },
-      { kind: "write", es: "En Argentina hace más calor que en Deutschland", references: ["In Argentinien ist es wärmer als in Deutschland"] },
+      { kind: "write", es: "En Argentina hace más calor que en Alemania", references: ["In Argentinien ist es wärmer als in Deutschland"] },
       { kind: "dictation", de: "Der Bus ist billiger als der Zug", es: "El colectivo es más barato que el tren" },
       { kind: "speak", de: "Am liebsten fahre ich mit dem Zug", es: "Lo que más me gusta es viajar en tren" },
     ],

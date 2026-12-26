@@ -81,7 +81,7 @@ export const WRITING_C2: WritingTask[] = [
 
 export const SPEAKING_C2: SpeakingTask[] = [
   { id: "s-c1-ki-schule", level: "C1", emoji: "🤖", title: "Inteligencia artificial en el aula", genre: "Argumentación", register: "neutral",
-    prompt: "Dá tu opinión sobre si los alumnos deberían poder usar herramientas de inteligencia artificial en la escuela: presentá tu postura, dos argumentos, una objeción posible y una regla que propondrías.",
+    prompt: "Da tu opinión sobre si los alumnos deberían poder usar herramientas de inteligencia artificial en la escuela: presentá tu postura, dos argumentos, una objeción posible y una regla que propondrías.",
     points: ["postura clara", "dos argumentos", "una objeción con respuesta", "una regla propuesta", "cierre"], minSeconds: 100, maxSeconds: 170, tip: "Ich bin der Meinung, dass …; Einerseits …, andererseits …; Man könnte einwenden, dass …" },
   { id: "s-c1-vortrag-ehrenamt", level: "C1", emoji: "🤝", title: "Charla breve sobre voluntariado", genre: "Presentación", register: "neutral",
     prompt: "Preparás una charla de tres minutos para jóvenes sobre por qué vale la pena hacer voluntariado: explicá beneficios para la persona y para la sociedad, mencioná un posible inconveniente y cerrá con una invitación.",

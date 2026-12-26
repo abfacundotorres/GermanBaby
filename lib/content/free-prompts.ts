@@ -55,7 +55,7 @@ export const FREE_PROMPTS: Record<string, FreePrompt> = {
   gruende: { prompt: "Explicá por qué estudiás alemán y qué hacés cuando no tenés ganas de estudiar.", focus: ["weil", "dass o wenn", "immer / oft / manchmal / nie"], minSentences: 3 },
   geschenke: { prompt: "Contá qué le regalarías a tres personas de tu familia o amigos y por qué.", focus: ["schenken / geben + dativo", "mir / dir / ihm / ihr", "meiner Mutter, meinem Bruder…"], minSentences: 3 },
   ort: { prompt: "Describí tu habitación o tu escritorio: qué hay y dónde está cada cosa.", focus: ["auf / unter / neben / hinter + dativo", "stehen / liegen / hängen", "stellen / legen + acusativo"], minSentences: 4 },
-  reise: { prompt: "Comparé dos lugares o dos medios de transporte y contá adónde querés viajar.", focus: ["comparativo con als", "so … wie", "am liebsten / am besten"], minSentences: 3 },
+  reise: { prompt: "Compará dos lugares o dos medios de transporte y contá adónde querés viajar.", focus: ["comparativo con als", "so … wie", "am liebsten / am besten"], minSentences: 3 },
   arbeit: { prompt: "Contá a qué te dedicás (o te gustaría dedicarte) y qué vas a hacer el año que viene.", focus: ["Ich bin / Ich arbeite als", "werden + infinitivo", "ich würde gern"], minSentences: 3 },
   "pruefung-a2": { prompt: "Escribí un correo corto a un conocido para proponerle una cita y acordar un día y una hora.", focus: ["saludo y cierre", "Wie wäre es mit …?", "Passt es dir …?"], minSentences: 4 },
 
@@ -66,7 +66,7 @@ export const FREE_PROMPTS: Record<string, FreePrompt> = {
   passiv: { prompt: "Describí cómo se hace algo que conocés bien (una receta, un trámite, una reparación).", focus: ["Passiv de presente (wird … gemacht)", "Passiv con modal (muss … werden)", "von + dativo o un pasado (wurde)"], minSentences: 4 },
   ziele: { prompt: "Contá qué metas tenés para este año y qué hacés (o no) para lograrlas.", focus: ["um … zu", "damit", "obwohl o trotzdem", "ohne … zu / statt … zu"], minSentences: 4 },
   genitiv: { prompt: "Describí la casa o el barrio de alguien que conocés y contá qué pasó por un problema del clima.", focus: ["genitivo (des / der)", "wegen / trotz + genitivo", "adjetivos con -en en dativo"], minSentences: 4 },
-  meinung: { prompt: "Dá tu opinión sobre el transporte en bici frente al auto, con ventajas y desventajas.", focus: ["Meiner Meinung nach", "einerseits … andererseits", "zwar … aber", "ob en una pregunta indirecta"], minSentences: 4 },
+  meinung: { prompt: "Da tu opinión sobre el transporte en bici frente al auto, con ventajas y desventajas.", focus: ["Meiner Meinung nach", "einerseits … andererseits", "zwar … aber", "ob en una pregunta indirecta"], minSentences: 4 },
   "praeposition-verben": { prompt: "Contá qué te interesa, a qué le tenés miedo, con qué soñás y por qué te enojás.", focus: ["sich interessieren für", "Angst haben vor", "träumen von", "sich ärgern über"], minSentences: 4 },
   "konjunktiv-vergangenheit": { prompt: "Contá algo que lamentás y qué habrías hecho distinto, y qué le reprocharías a un amigo.", focus: ["hätte / wäre + participio", "Wenn ich … gehabt hätte", "hättest … sollen / können"], minSentences: 4 },
   konnektoren: { prompt: "Explicá cómo aprendés alemán y qué cosas hacés según el tiempo que tengás.", focus: ["falls", "je … desto", "indem", "sondern o sowohl … als auch"], minSentences: 4 },
@@ -95,6 +95,6 @@ export const FREE_PROMPTS: Record<string, FreePrompt> = {
   "diskussion-c1": { prompt: "Escribí un breve diálogo de debate entre dos personas que no piensan igual sobre un tema que elijas.", focus: ["Zugegeben, … / Da muss ich Ihnen recht geben", "Dem muss ich widersprechen / Ich stimme dem nur bedingt zu", "Entscheidend ist, ob… / Fassen wir zusammen"], minSentences: 6 },
   textanalyse: { prompt: "Resumí y evaluá un texto o artículo que hayas leído, en presente.", focus: ["Der Text behandelt… / Der Autor vertritt die These, dass…", "sich stützen auf / gegliedert in", "una valoración (überzeugend, einseitig, schlüssig)"], minSentences: 6 },
   "medien-c1": { prompt: "Explicá cómo te informás y qué riesgos ves en las redes sociales y las noticias falsas.", focus: ["stärker / mehr … als + oración", "sich (genitivo) bewusst sein", "Es besteht die Gefahr, dass…"], minSentences: 5 },
-  "technik-c1": { prompt: "Dá tu opinión sobre la inteligencia artificial: oportunidades, riesgos y qué habrá que esperar.", focus: ["Es bleibt abzuwarten / ist zu beachten", "hängt davon ab, ob / wie", "ein Recht darauf, zu… o pasiva con modal"], minSentences: 6 },
+  "technik-c1": { prompt: "Da tu opinión sobre la inteligencia artificial: oportunidades, riesgos y qué habrá que esperar.", focus: ["Es bleibt abzuwarten / ist zu beachten", "hängt davon ab, ob / wie", "ein Recht darauf, zu… o pasiva con modal"], minSentences: 6 },
   "pruefung-c1": { prompt: "Escribí un ensayo corto con introducción, argumentos, una objeción y una conclusión sobre el home office.", focus: ["In der heutigen Zeit… / Die Frage, ob…", "Für diese Position sprechen… / Allerdings darf nicht übersehen werden", "Meines Erachtens / Abwägend lässt sich festhalten"], minSentences: 7 },
 };

@@ -244,7 +244,7 @@ const U = [
       v("kapieren", "entender / captar", "💡", "Hast du das kapiert?", "¿Lo captaste?"),
       v("meckern", "quejarse (sin motivo)", "😒", "Er meckert den ganzen Tag.", "Se queja todo el día."),
       v("rumhängen", "estar sin hacer nada", "😴", "Ich will heute nicht rumhängen.", "Hoy no quiero estar sin hacer nada."),
-      v("der Kumpel", "el compañero / amigo", "🤜", "Mein Kumpel hilft mir beim Umzug.", "Mi compañero me ayuda con la mudanza."),
+      v("der Kumpel", "el compañero / amigo", "🤜", "Mein Kumpel hilft mir beim Umzug.", "Mi amigo me ayuda con la mudanza."),
       v("die Knete", "la plata (coloquial)", "💵", "Ich habe keine Knete mehr.", "Ya no tengo plata.", "Muy coloquial."),
     ], [
       cs("Am Wochenende will ich nur ___ und nichts tun.", "El fin de semana quiero solo descansar y no hacer nada.", ["chillen", "zocken", "meckern", "labern"], "chillen", "«chillen» = relajarse."),
@@ -370,7 +370,7 @@ const U = [
       cs("Der erste Monat des Jahres heißt in Österreich ___.", "El primer mes del año se llama en Austria «Jänner».", ["Jänner", "Januar", "Semmel", "Topfen"], "Jänner", "Variante austríaca de Januar."),
       cs("Zum Kuchen passt ___ sehr gut.", "A la torta le va muy bien la crema.", ["Obers", "Topfen", "Erdäpfel", "Marille"], "Obers", "«Obers» = Sahne."),
       { kind: "build", es: "En enero hace mucho frío", answer: "Im Jänner ist es sehr kalt", extra: ["Januar", "war", "heiß"] },
-      { kind: "write", es: "Decí que comprás damascos en el mercado.", references: ["Ich kaufe Marillen auf dem Markt", "Auf dem Markt kaufe ich Marillen"] },
+      { kind: "write", es: "Estás en Austria: decí que comprás damascos en el mercado.", references: ["Ich kaufe Marillen auf dem Markt", "Auf dem Markt kaufe ich Marillen"] },
       { kind: "dictation", de: "Der Topfenstrudel ist sehr gut", es: "El strudel de ricota está muy rico" },
       { kind: "speak", de: "Im Jänner ist es kalt", es: "En enero hace frío" },
     ], "En un mercado de Viena", "Una turista compra en un puesto", [
@@ -400,7 +400,7 @@ const U = [
       cs("Mein ___ liegt noch im Auto.", "Mi celular todavía está en el auto.", ["Natel", "Trottoir", "Brötli", "Velo"], "Natel", "«das Natel» = celular."),
       cs("Zum ___ esse ich ein Gipfeli und trinke Tee.", "Para la colación de la mañana como una medialuna y tomo té.", ["Znüni", "Zmittag", "Sonnabend", "Billett"], "Znüni", "«Znüni» = a las nueve."),
       { kind: "build", es: "El boleto cuesta cuatro francos", answer: "Das Billett kostet vier Franken", extra: ["Velo", "kosten", "Natel"] },
-      { kind: "write", es: "Decí que desayunás una medialuna.", references: ["Zum Frühstück esse ich ein Gipfeli", "Ich esse zum Frühstück ein Gipfeli", "Ich frühstücke ein Gipfeli"] },
+      { kind: "write", es: "Estás en Suiza: decí que desayunás una medialuna.", references: ["Zum Frühstück esse ich ein Gipfeli", "Ich esse zum Frühstück ein Gipfeli", "Ich frühstücke ein Gipfeli"] },
       { kind: "dictation", de: "Mein Natel ist leer", es: "Mi celular está sin batería" },
       { kind: "speak", de: "Ich fahre mit dem Velo zur Arbeit", es: "Voy al trabajo en bicicleta" },
     ], "En una estación suiza", "Un turista pregunta en una ventanilla", [

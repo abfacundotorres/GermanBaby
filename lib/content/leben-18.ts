@@ -101,7 +101,7 @@ const U = [
       v("Wir treffen uns jeden Donnerstag.", "Nos juntamos todos los jueves.", "📅", "Wir treffen uns jeden Donnerstag. Um sieben Uhr.", "Nos juntamos todos los jueves. A las siete."),
       v("Ich interessiere mich für Fotografie.", "Me interesa la fotografía.", "📷", "Ich interessiere mich für Fotografie. Ich mache viele Bilder.", "Me interesa la fotografía. Saco muchas fotos."),
       v("Ich gehe zweimal pro Woche joggen.", "Salgo a correr dos veces por semana.", "🏃", "Ich gehe zweimal pro Woche joggen. Das tut gut.", "Salgo a correr dos veces por semana. Me hace bien."),
-      v("Das macht mir viel Spaß.", "Eso me divierte mucho.", "😄", "Das macht mir viel Spaß. Ich mache es lange.", "Eso me divierte mucho. Lo hago hace tiempo."),
+      v("Das macht mir viel Spaß.", "Eso me divierte mucho.", "😄", "Das macht mir viel Spaß. Ich mache es schon lange.", "Eso me divierte mucho. Lo hago hace tiempo."),
       v("Hast du Lust mitzukommen?", "¿Tenés ganas de venir?", "🙋", "Hast du Lust mitzukommen? Es ist kostenlos.", "¿Tenés ganas de venir? Es gratis."),
     ], [
       cz("Ich spiele gern Fußball im ___.", "Me gusta jugar al fútbol en un club.", ["Verein", "Garten", "Zimmer", "Laden"], "Verein", "Club."),
@@ -334,16 +334,16 @@ const T: Record<string, Lesson> = {
   "smalltalk-a2": thema("palabras de charla", "💬", "Sumar palabras de charla casual.", ["Estas palabras aparecen al conocer gente."], ["Charla."], [
     w("die Verabschiedung", "la despedida", "👋", "Die Verabschiedung war herzlich.", "La despedida fue cálida."),
     w("das Gesprächsthema", "el tema de conversación", "💬", "Das Gesprächsthema war das Wetter.", "El tema de conversación fue el clima."),
-    w("die Bekanntschaft", "el conocido", "🤝", "Die Bekanntschaft war angenehm.", "El encuentro fue agradable."),
+    w("die Bekanntschaft", "la persona que uno acaba de conocer", "🤝", "Die neue Bekanntschaft war angenehm.", "Fue agradable conocer a alguien nuevo."),
   ], [
     cz("Die ___ war herzlich.", "La despedida fue cálida.", ["Verabschiedung", "Bekanntschaft", "Gesprächsthema", "Gabel"], "Verabschiedung", "Decir adiós."),
     cz("Das ___ war das Wetter.", "El tema de conversación fue el clima.", ["Gesprächsthema", "Verabschiedung", "Bekanntschaft", "Brille"], "Gesprächsthema", "De qué hablan."),
-    { kind: "build", es: "El encuentro fue agradable", answer: "Die Bekanntschaft war angenehm", extra: ["Der", "waren", "schlecht"] },
+    { kind: "build", es: "Fue agradable conocer a alguien nuevo", answer: "Die neue Bekanntschaft war angenehm", extra: ["Der", "waren", "schlecht"] },
     { kind: "write", es: "Decí que la despedida fue cálida.", references: ["Die Verabschiedung war herzlich", "Die Verabschiedung war herzlich."] },
     { kind: "dictation", de: "Das Gesprächsthema war das Wetter", es: "El tema de conversación fue el clima" },
   ], "Después de la charla", "Dos vecinos comentan", [
     ["f", "Frau Beck", "Das Gesprächsthema war das Wetter.", "El tema de conversación fue el clima."],
-    ["m", "Herr Said", "Die Bekanntschaft war angenehm. Die Verabschiedung war herzlich.", "El encuentro fue agradable. La despedida fue cálida."],
+    ["m", "Herr Said", "Die neue Bekanntschaft war angenehm. Die Verabschiedung war herzlich.", "Fue agradable conocer a alguien nuevo. La despedida fue cálida."],
     ["f", "Frau Beck", "Wir sehen uns bald wieder.", "Nos vemos pronto."],
   ], [
     ch("¿Cuál fue el tema?", ["El clima", "El trabajo", "La comida", "La familia"], "«Wetter»"),
@@ -371,17 +371,17 @@ const T: Record<string, Lesson> = {
   ]),
   "post-a2": thema("palabras de correo", "📮", "Sumar palabras de correo.", ["Estas palabras aparecen en trámites de envío."], ["Correo."], [
     w("die Sendungsnummer", "el número de envío", "🔢", "Die Sendungsnummer steht auf dem Zettel.", "El número de envío está en el papel."),
-    w("die Packstation", "la estación de paquetes", "📬", "Die Packstation ist rund um die Uhr offen.", "La estación de paquetes está abierta todo el día."),
+    w("die Packstation", "la estación de paquetes", "📬", "Die Packstation ist rund um die Uhr offen.", "La estación de paquetes está abierta las 24 horas."),
     w("die Zustellzeit", "el horario de entrega", "⏰", "Die Zustellzeit ist am Vormittag.", "El horario de entrega es por la mañana."),
   ], [
     cz("Die ___ steht auf dem Zettel.", "El número de envío está en el papel.", ["Sendungsnummer", "Packstation", "Zustellzeit", "Jacke"], "Sendungsnummer", "Seguimiento."),
-    cz("Die ___ ist rund um die Uhr offen.", "La estación de paquetes está abierta todo el día.", ["Packstation", "Sendungsnummer", "Zustellzeit", "Gabel"], "Packstation", "Locker."),
+    cz("Die ___ ist rund um die Uhr offen.", "La estación de paquetes está abierta las 24 horas.", ["Packstation", "Sendungsnummer", "Zustellzeit", "Gabel"], "Packstation", "Locker."),
     { kind: "build", es: "El horario de entrega es por la mañana", answer: "Die Zustellzeit ist am Vormittag", extra: ["Der", "sind", "Abend"] },
     { kind: "write", es: "Decí que el número de envío está en el papel.", references: ["Die Sendungsnummer steht auf dem Zettel", "Die Sendungsnummer steht auf dem Zettel."] },
     { kind: "dictation", de: "Die Packstation ist rund um die Uhr offen", es: "La estación de paquetes está abierta todo el día" },
   ], "En el correo", "Dos clientes hablan", [
     ["f", "Frau Aydin", "Die Sendungsnummer steht auf dem Zettel.", "El número de envío está en el papel."],
-    ["m", "Herr Neumann", "Die Zustellzeit ist am Vormittag. Die Packstation ist rund um die Uhr offen.", "El horario de entrega es por la mañana. La estación de paquetes está abierta todo el día."],
+    ["m", "Herr Neumann", "Die Zustellzeit ist am Vormittag. Die Packstation ist rund um die Uhr offen.", "El horario de entrega es por la mañana. La estación de paquetes está abierta las 24 horas."],
     ["f", "Frau Aydin", "Das ist praktisch.", "Es práctico."],
   ], [
     ch("¿Dónde está el número?", ["En el papel", "En el sobre", "En el mail", "En la puerta"], "«auf dem Zettel»"),

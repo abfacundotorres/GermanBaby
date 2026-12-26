@@ -358,7 +358,7 @@ const T: Record<string, Lesson> = {
     cz("Die ___ ist noch dünn.", "Todavía hay pocos datos.", ["Datenlage", "Aussagekraft", "Stichprobengröße", "Gabel"], "Datenlage", "Qué datos hay."),
     cz("Die ___ ist begrenzt.", "El poder de demostración es limitado.", ["Aussagekraft", "Datenlage", "Stichprobengröße", "Suppe"], "Aussagekraft", "Fuerza probatoria."),
     { kind: "build", es: "El tamaño de la muestra era demasiado reducido", answer: "Die Stichprobengröße war zu gering", extra: ["Der", "waren", "hoch"] },
-    { kind: "write", es: "Decí que la situación de los datos todavía es escasa.", references: ["Die Datenlage ist noch dünn", "Die Datenlage ist noch dünn."] },
+    { kind: "write", es: "Decí que todavía hay pocos datos. (con «Datenlage»)", references: ["Die Datenlage ist noch dünn", "Die Datenlage ist noch dünn."] },
     { kind: "dictation", de: "Die Aussagekraft ist begrenzt", es: "El poder de demostración es limitado" },
   ], "En el seminario", "Dos colegas analizan", [
     ["f", "Dr. Lenz", "Die Datenlage ist noch dünn.", "Todavía hay pocos datos."],

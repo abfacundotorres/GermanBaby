@@ -114,7 +114,7 @@ export const UNITS_B2_PART9: Unit[] = [
           { de: "gründlich", es: "minucioso", example: { de: "Er arbeitet sehr gründlich.", es: "Trabaja con mucha minuciosidad." } },
           { de: "ausgewogen", es: "equilibrado", example: { de: "Die Ernährung ist ausgewogen.", es: "La alimentación es equilibrada." } },
           { de: "nüchtern", es: "sobrio / objetivo", example: { de: "Der Bericht ist sehr nüchtern.", es: "El informe es muy sobrio." } },
-          { de: "gewissenhaft", es: "escrupuloso", example: { de: "Er arbeitet gewissenhaft.", es: "Trabaja con escrúpulo." } }],
+          { de: "gewissenhaft", es: "escrupuloso", example: { de: "Er arbeitet gewissenhaft.", es: "Trabaja a conciencia." } }],
         exercises: [
           cz("Ein Richter muss ___ urteilen und darf keine Seite bevorzugen.", "Un juez tiene que juzgar con objetividad y no puede favorecer a ninguna parte.", ["subjektiv", "objektiv", "voreilig", "oberflächlich"], "objektiv", "«objektiv» = objetivo."),
           cz("Ob ein Film schön ist, ist ___: Jeder sieht es anders.", "Si una película es linda es subjetivo: cada uno lo ve distinto.", ["subjektiv", "objektiv", "gründlich", "gewissenhaft"], "subjektiv", "«subjektiv» = subjetivo."),

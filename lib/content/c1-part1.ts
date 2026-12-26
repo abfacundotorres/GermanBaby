@@ -400,7 +400,7 @@ export const UNITS_C1_PART1: Unit[] = [
           { kind: "quiz", question: "Es gibt nichts, ___ ich mich mehr freue.", options: ["worüber", "über das", "wovon", "wer"], answer: "worüber", explanation: "«sich freuen über» + «wo(r)-» después de «nichts»: «worüber».", category: "gramática" },
           { kind: "build", es: "El libro cuyo autor conozco es nuevo", answer: "Das Buch, dessen Autor ich kenne, ist neu", extra: ["deren", "das", "kennt"] },
           { kind: "write", es: "Describí a una amiga cuyos hijos juegan en el parque.", references: ["Meine Freundin, deren Kinder im Park spielen, ist nett", "Das ist meine Freundin, deren Kinder im Park spielen"] },
-          { kind: "write", es: "Decí que no hay nada que te guste más que viajar.", references: ["Es gibt nichts, was ich lieber mag als reisen", "Es gibt nichts, was mir mehr gefällt als reisen"] },
+          { kind: "write", es: "Decí que no hay nada que te guste más que viajar.", references: ["Es gibt nichts, was ich lieber mag als Reisen", "Es gibt nichts, was mir mehr gefällt als Reisen"] },
           { kind: "speak", de: "Das ist der Grund, warum ich nicht komme", es: "Esa es la razón por la que no vengo" },
           { kind: "dictation", de: "Die Firma, für die ich arbeite, ist groß", es: "La empresa para la que trabajo es grande" },
         ],

@@ -399,20 +399,20 @@ const T: Record<string, Lesson> = {
   "nebenjob-b1": thema("palabras del trabajo por horas", "🕘", "Sumar palabras sobre trabajos temporales.", ["Estas palabras aparecen cuando buscás un trabajo extra."], ["Trabajo extra."], [
     w("die Aushilfe", "el personal eventual", "🧑‍🍳", "Die Aushilfe kennt schon alle Stammgäste.", "La persona contratada por horas ya conoce a todos los clientes habituales."),
     w("der Einsatzplan", "el cronograma de turnos", "🗓️", "Der Einsatzplan hängt neben der Kaffeemaschine.", "El cronograma de turnos está colgado al lado de la máquina de café."),
-    w("die Spätschicht", "el turno noche", "🌃", "Die Spätschicht geht bis Mitternacht.", "El turno noche dura hasta la medianoche."),
+    w("die Spätschicht", "el turno tarde", "🌃", "Die Spätschicht geht bis Mitternacht.", "El turno tarde dura hasta la medianoche."),
   ], [
     cz("Der ___ hängt neben der Kaffeemaschine.", "El cronograma de turnos está colgado al lado de la máquina de café.", ["Einsatzplan", "Stadtplan", "Dienstag", "Fahrplan"], "Einsatzplan", "Dice quién trabaja y cuándo."),
-    cz("Die ___ geht bis Mitternacht.", "El turno noche dura hasta la medianoche.", ["Spätschicht", "Geschichte", "Nachricht", "Vorsicht"], "Spätschicht", "«spät» + «Schicht»."),
+    cz("Die ___ geht bis Mitternacht.", "El turno tarde dura hasta la medianoche.", ["Spätschicht", "Geschichte", "Nachricht", "Vorsicht"], "Spätschicht", "«spät» + «Schicht»."),
     { kind: "build", es: "El personal eventual ya conoce a todos los clientes habituales", answer: "Die Aushilfe kennt schon alle Stammgäste", extra: ["kennen", "weiß", "noch"] },
-    { kind: "write", es: "Decí que el turno noche dura hasta la medianoche.", references: ["Die Spätschicht geht bis Mitternacht", "Die Spätschicht dauert bis Mitternacht"] },
+    { kind: "write", es: "Decí que el turno tarde dura hasta la medianoche.", references: ["Die Spätschicht geht bis Mitternacht", "Die Spätschicht dauert bis Mitternacht"] },
     { kind: "dictation", de: "Der Einsatzplan hängt neben der Kaffeemaschine", es: "El cronograma de turnos está colgado al lado de la máquina de café" },
   ], "Un cronograma injusto", "Dos mozos en la pausa", [
-    ["m", "Max", "Schon wieder habe ich am Samstag die Spätschicht!", "¡Otra vez tengo el turno noche el sábado!"],
+    ["m", "Max", "Schon wieder habe ich am Samstag die Spätschicht!", "¡Otra vez tengo el turno tarde el sábado!"],
     ["f", "Anna", "Wer schreibt eigentlich den Einsatzplan?", "¿Quién hace el cronograma, en realidad?"],
     ["m", "Max", "Tom. Und der hat immer frei, wenn Fußball läuft.", "Tom. Y él siempre tiene franco cuando hay fútbol."],
     ["f", "Anna", "Dann lernen wir jetzt, wie man seine Unterschrift schreibt.", "Entonces ahora aprendemos a hacer su firma."],
   ], [
-    ch("¿De qué se queja Max?", ["Del turno del sábado a la noche", "Del sueldo", "De la propina", "De Anna"], "«am Samstag die Spätschicht!»"),
+    ch("¿De qué se queja Max?", ["Del turno tarde del sábado", "Del sueldo", "De la propina", "De Anna"], "«am Samstag die Spätschicht!»"),
     ch("¿Quién hace el cronograma?", ["Tom", "Anna", "Max", "El jefe"], "«Tom. Und der hat immer frei …»"),
     tf("Tom trabaja siempre durante los partidos.", false, "«der hat immer frei, wenn Fußball läuft»"),
   ]),

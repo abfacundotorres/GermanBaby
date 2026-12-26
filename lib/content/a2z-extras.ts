@@ -222,7 +222,7 @@ export const THEMATIC_A2Z: Record<string, Lesson> = {
           { de: "nirgendwo", es: "en ningún lugar", example: { de: "Ich finde es nirgendwo.", es: "No lo encuentro en ningún lado." } },
           { de: "dorthin", es: "hacia allá", example: { de: "Wir fahren morgen dorthin.", es: "Mañana vamos para allá." } },
           { de: "einmal", es: "una vez", example: { de: "Ich war schon einmal dort.", es: "Ya estuve una vez allí." } },
-          { de: "gern", es: "con gusto", example: { de: "Ich komme gern.", es: "Vengo con gusto." } },
+          { de: "gern", es: "con gusto", example: { de: "Ich komme gern.", es: "Voy con gusto." } },
           { de: "meist", es: "la mayoría de las veces", example: { de: "Am Wochenende schlafe ich meist lange.", es: "El fin de semana la mayoría de las veces duermo mucho." } },
           { de: "sonst", es: "si no / por lo demás", example: { de: "Beeil dich, sonst verpasst du den Zug.", es: "Apurate, o perdés el tren." } },
           { de: "irgendwie", es: "de algún modo", example: { de: "Irgendwie schaffen wir das.", es: "De algún modo lo logramos." } },

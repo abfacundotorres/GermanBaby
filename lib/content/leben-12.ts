@@ -69,7 +69,7 @@ const U = [
   unit("gesellschaft-c1", "Sociedad y demografía", "👥", "C1", "Analizar el envejecimiento, la integración y la justicia social.", [
     lesson("c1-ge-demografie", "Población e integración", "Describir cambios demográficos e integración.", "📊", [
       v("die Geburtenrate", "la tasa de natalidad", "👶", "Die Geburtenrate in Europa sinkt seit Jahrzehnten.", "La tasa de natalidad en Europa baja desde hace décadas."),
-      v("die Bevölkerungsentwicklung", "la evolución de la población", "📈", "Die Bevölkerungsentwicklung stellt den Staat vor Probleme.", "La evolución de la población plantea problemas al Estado."),
+      v("die Bevölkerungsentwicklung", "la evolución de la población", "📈", "Die Bevölkerungsentwicklung stellt den Staat vor Probleme.", "La evolución de la población nos plantea problemas al Estado."),
       v("die Integrationsmaßnahme", "la medida de integración", "🤝", "Die Integrationsmaßnahme umfasst einen Sprachkurs.", "La medida de integración incluye un curso de idioma."),
       v("die Mitgestaltung", "la participación activa", "🚪", "Die Mitgestaltung des Stadtlebens ist ein zentrales Ziel.", "La participación activa en la vida de la ciudad es un objetivo central."),
       v("die Chancengleichheit", "la igualdad de oportunidades", "⚖️", "Chancengleichheit beginnt schon in der Schule.", "La igualdad de oportunidades empieza ya en la escuela."),
@@ -79,7 +79,7 @@ const U = [
       cz("Ein Sprachkurs ist die wichtigste ___ für Neuankömmlinge.", "Un curso de idioma es la medida de integración más importante para recién llegados.", ["Integrationsmaßnahme", "Geburtenrate", "Zivilgesellschaft", "Teilhabe"], "Integrationsmaßnahme", "Paso hacia la integración."),
       cz("___ bedeutet, dass alle Kinder die gleichen Möglichkeiten bekommen.", "La igualdad de oportunidades significa que todos los chicos reciben las mismas posibilidades.", ["Chancengleichheit", "Geburtenrate", "Teilhabe", "Zivilgesellschaft"], "Chancengleichheit", "Mismas chances."),
       cz("Die ___ organisiert Hilfe, wenn der Staat nicht ausreicht.", "La sociedad civil organiza ayuda cuando el Estado no alcanza.", ["Zivilgesellschaft", "Geburtenrate", "Teilhabe", "Chancengleichheit"], "Zivilgesellschaft", "Ciudadanos organizados."),
-      { kind: "build", es: "La evolución de la población plantea problemas", answer: "Die Bevölkerungsentwicklung stellt vor Probleme", extra: ["Teilhabe", "stellen", "lösen"] },
+      { kind: "build", es: "La evolución de la población nos plantea problemas", answer: "Die Bevölkerungsentwicklung stellt uns vor Probleme", extra: ["Teilhabe", "stellen", "lösen"] },
       { kind: "write", es: "Decí que la igualdad de oportunidades empieza en la escuela.", references: ["Chancengleichheit beginnt schon in der Schule", "Chancengleichheit beginnt in der Schule"] },
       { kind: "dictation", de: "Die Geburtenrate in Europa sinkt seit Jahrzehnten", es: "La tasa de natalidad en Europa baja desde hace décadas" },
       { kind: "speak", de: "Teilhabe am Arbeitsmarkt ist ein zentrales Ziel", es: "La participación en el mercado laboral es un objetivo central" },

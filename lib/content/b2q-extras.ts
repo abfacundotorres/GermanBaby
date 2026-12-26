@@ -391,7 +391,7 @@ export const THEMATIC_B2Q: Record<string, Lesson> = {
       w("austauschen", "intercambiar", "🔄", "Wir wollen Erfahrungen austauschen.", "Queremos intercambiar experiencias."),
       w("anzeigen", "denunciar / mostrar", "🖥️", "Man kann den Diebstahl anzeigen.", "Se puede denunciar el robo."),
       w("erhärten", "confirmar (sospecha)", "🔎", "Neue Beweise können den Verdacht erhärten.", "Nuevas pruebas pueden confirmar la sospecha."),
-      w("einfallen", "ocurrírsele a uno", "💡", "Mir kann nichts einfallen.", "No se me puede ocurrir nada.")
+      w("einfallen", "ocurrírsele a uno", "💡", "Mir will nichts einfallen.", "No se me ocurre nada.")
     ],
     [
       cz("Wir müssen die Unterlagen schnell ___.", "Tenemos que solicitar los documentos rápido.", ["spiegeln", "einfallen", "erhärten", "anfordern"], "anfordern", "«anfordern» = solicitar."),
@@ -479,9 +479,9 @@ export const THEMATIC_B2Q: Record<string, Lesson> = {
       w("eintreten", "entrar / ocurrir", "🚪", "Das kann jederzeit eintreten.", "Eso puede ocurrir en cualquier momento."),
       w("enden", "terminar", "🏁", "Das Fest soll um zehn enden.", "La fiesta tiene que terminar a las diez."),
       w("gelangen", "llegar / alcanzar", "🏔️", "Wir wollen an das Ziel gelangen.", "Queremos llegar a la meta."),
-      w("greifen", "agarrar", "🤲", "Wir müssen schnell greifen.", "Tenemos que agarrar rápido."),
+      w("greifen", "agarrar", "🤲", "Das Kind will nach dem Glas greifen.", "El nene quiere agarrar el vaso."),
       w("genügen", "bastar", "✔️", "Das muss genügen.", "Eso tiene que bastar."),
-      w("erben", "heredar", "📜", "Wir wollen das Haus erben.", "Vamos a heredar la casa.")
+      w("erben", "heredar", "📜", "Wir werden das Haus erben.", "Vamos a heredar la casa.")
     ],
     [
       cz("Ein Ballon kann bis in große Höhen ___.", "Un globo puede ascender hasta grandes alturas.", ["enden", "aufsteigen", "erben", "genügen"], "aufsteigen", "«aufsteigen» = ascender / subir."),

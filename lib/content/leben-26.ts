@@ -13,7 +13,7 @@ const U = [
       v("Ich habe meine Karte verloren.", "Perdí mi tarjeta.", "😟", "Ich habe meine Karte verloren. Ich weiß nicht wo.", "Perdí mi tarjeta. No sé dónde."),
       v("Die Karte funktioniert nicht.", "La tarjeta no funciona.", "❌", "Die Karte funktioniert nicht. Der Automat gibt sie zurück.", "La tarjeta no funciona. El cajero la devuelve."),
       v("Ich habe die Karte gesperrt.", "Bloqueé la tarjeta.", "🔒", "Ich habe die Karte gesperrt. Das war am Abend.", "Bloqueé la tarjeta. Fue de noche."),
-      v("Ich brauche eine neue PIN.", "Necesito un PIN nuevo.", "🔢", "Ich brauche eine neue PIN. Die alte ist vergessen.", "Necesito un PIN nuevo. Olvidé el anterior."),
+      v("Ich brauche eine neue PIN.", "Necesito un PIN nuevo.", "🔢", "Ich brauche eine neue PIN. Die alte habe ich vergessen.", "Necesito un PIN nuevo. Olvidé el anterior."),
       v("Wie hoch ist die Gebühr?", "¿Cuánto es la comisión?", "💶", "Wie hoch ist die Gebühr? Ich möchte es wissen.", "¿Cuánto es la comisión? Quiero saberlo."),
       v("Ich möchte Geld überweisen.", "Quiero transferir dinero.", "🔁", "Ich möchte Geld überweisen. Die Nummer habe ich dabei.", "Quiero transferir dinero. Traigo el número."),
     ], [

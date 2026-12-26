@@ -99,7 +99,7 @@ const U = [
     lesson("b1-sm-klage", "Plantear la queja", "Describir qué salió mal y qué esperás.", "😠", [
       v("Ich bin mit dem Service nicht zufrieden.", "No estoy conforme con el servicio.", "😠", "Ich bin mit dem Service nicht zufrieden. Wir haben lange gewartet.", "No estoy conforme con el servicio. Esperamos mucho."),
       v("Das Essen war kalt.", "La comida estaba fría.", "🥶", "Das Essen war kalt. Der Kellner war unfreundlich.", "La comida estaba fría. El mozo fue antipático."),
-      v("Die Rechnung stimmt nicht.", "La cuenta no está bien.", "🧾", "Die Rechnung stimmt nicht. Ein Getränk fehlt auf dem Tisch.", "La cuenta no está bien. Falta una bebida en la mesa."),
+      v("Die Rechnung stimmt nicht.", "La cuenta no está bien.", "🧾", "Die Rechnung stimmt nicht. Wir hatten nur zwei Getränke.", "La cuenta no está bien. Pedimos solo dos bebidas."),
       v("Ich habe zu viel bezahlt.", "Pagué de más.", "💶", "Ich habe zu viel bezahlt. Ich möchte das Geld zurück.", "Pagué de más. Quiero que me devuelvan el dinero."),
       v("Ich erwarte eine Entschuldigung.", "Espero una disculpa.", "🙏", "Ich erwarte eine Entschuldigung. Das war nicht in Ordnung.", "Espero una disculpa. Eso no estuvo bien."),
       v("Das war leider kein Einzelfall.", "Lamentablemente no fue un caso aislado.", "📉", "Das war leider kein Einzelfall. Es passiert öfter.", "Lamentablemente no fue un caso aislado. Pasa seguido."),

@@ -12,7 +12,7 @@ const U = [
   unit("einkaufen-phrasen", "Frases para comprar", "🛒", "A2", "Preguntar dónde está algo, el precio y cómo pagar: las frases que usás en el super y en el negocio.", [
     lesson("a2-ek-fragen", "Preguntar y decidir", "Preguntar por productos y precios.", "🛒", [
       v("Wo finde ich die Milch?", "¿Dónde encuentro la leche?", "🥛", "Wo finde ich die Milch? Im Regal links.", "¿Dónde encuentro la leche? En la góndola de la izquierda."),
-      v("Haben Sie Brot noch?", "¿Tiene pan todavía?", "🍞", "Haben Sie Brot noch? Ja, ganz frisch.", "¿Tiene pan todavía? Sí, bien fresco."),
+      v("Haben Sie noch Brot?", "¿Tiene pan todavía?", "🍞", "Haben Sie noch Brot? Ja, ganz frisch.", "¿Tiene pan todavía? Sí, bien fresco."),
       v("Was kostet das Kilo?", "¿Cuánto cuesta el kilo?", "⚖️", "Was kostet das Kilo? Drei Euro.", "¿Cuánto cuesta el kilo? Tres euros."),
       v("Ich nehme das.", "Me llevo eso.", "👍", "Ich nehme das. Danke schön.", "Me llevo eso. Muchas gracias."),
       v("Das ist zu teuer.", "Eso es muy caro.", "💸", "Das ist zu teuer. Haben Sie etwas Billigeres?", "Eso es muy caro. ¿Tiene algo más barato?"),
@@ -156,7 +156,7 @@ const U = [
       v("Das Licht geht nicht.", "La luz no anda.", "💡", "Das Licht geht nicht. Haben Sie eine Kerze?", "La luz no anda. ¿Tiene una vela?"),
       v("Das Wasser ist kalt.", "El agua está fría.", "🚿", "Das Wasser ist kalt. Seit gestern.", "El agua está fría. Desde ayer."),
       v("Der Fahrstuhl ist kaputt.", "El ascensor está roto.", "🛗", "Der Fahrstuhl ist kaputt. Ich gehe zu Fuß.", "El ascensor está roto. Voy a pie."),
-      v("Können Sie das reparieren?", "¿Puede repararlo?", "🔧", "Können Sie das reparieren? Heute noch?", "¿Puede repararlo? ¿Hoy todavía?"),
+      v("Können Sie das reparieren?", "¿Puede repararlo?", "🔧", "Können Sie das reparieren? Heute noch?", "¿Puede repararlo? ¿Hoy mismo?"),
       v("Wann kommt der Techniker?", "¿Cuándo viene el técnico?", "👷", "Wann kommt der Techniker? Morgen früh.", "¿Cuándo viene el técnico? Mañana temprano."),
     ], [
       cz("Die Heizung ___ nicht.", "La calefacción no funciona.", ["funktioniert", "kommt", "macht", "geht"], "funktioniert", "«funktionieren» = funcionar."),

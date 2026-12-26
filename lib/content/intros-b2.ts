@@ -22,7 +22,7 @@ export const INTROS_B2: Record<string, LessonNotes> = {
   "indirekte-rede/nachrichten": {
     intro: [
       "En las noticias hay verbos y fórmulas fijas para citar: «sagen», «behaupten» (afirmar, con duda), «berichten» (informar), «mitteilen» (comunicar), y expresiones como «laut» (según), «angeblich» (supuestamente) y «es heißt, dass…» (se dice que).",
-      "Con «angeblich» o «laut» no hace falta el Konjunktiv I, porque la palabra ya marca la distancia: «Angeblich ist er reich», «Laut dem Bericht ist der Zug zu spät».",
+      "Con «angeblich» o «laut» no hace falta el Konjunktiv I, porque la palabra ya marca la distancia: «Angeblich ist er reich», «Laut dem Bericht kommt der Zug zu spät».",
     ],
     summary: [
       "«laut» + dativo = según · «angeblich» = supuestamente · «es heißt, dass…» = se dice que.",
@@ -228,12 +228,12 @@ export const INTROS_B2: Record<string, LessonNotes> = {
   },
   "konnektoren-b2/konnektoren-b2-regeln": {
     intro: [
-      "Esta lección ordena los conectores nuevos por lo que hacen con el verbo: algunos abren una subordinada y lo mandan al final (da, zumal, sofern, solange, wohingegen); otros ocupan el primer lugar y el verbo viene enseguida (folglich, somit, dennoch, jedoch, hingegen); y «nämlich» y «allerdings» van dentro de la oración.",
+      "Esta lección ordena los conectores nuevos por lo que hacen con el verbo: algunos abren una subordinada y lo mandan al final (da, zumal, sofern, solange, wohingegen); otros ocupan el primer lugar y el verbo viene enseguida (folglich, somit, dennoch, jedoch, hingegen); «nämlich» va dentro de la oración, y «allerdings» puede ir al principio o adentro.",
     ],
     summary: [
       "Verbo al final: da, zumal, sofern, solange, wohingegen.",
       "Verbo enseguida: folglich, somit, dennoch, jedoch, hingegen.",
-      "Dentro de la oración: nämlich, allerdings.",
+      "Dentro de la oración: nämlich (y también allerdings, que puede ir además al principio).",
     ],
   },
   "konnektoren-b2/lesen": reading("der Umzug, überzeugen"),
@@ -365,7 +365,7 @@ export const INTROS_B2: Record<string, LessonNotes> = {
   },
   "pruefung-b2/wiederholung-b2": {
     intro: [
-      "Repaso de B2: discurso indirecto (Konjunktiv I), participios como adjetivos, estilo nominal, pasiva completa, conectores avanzados y texto de opinión. Lo más importante, otra vez, es el lugar del verbo: al final tras «da», «zumal», «sofern», «solange», «wohingegen», «dass» y «ob»; enseguida tras «folglich», «somit», «dennoch», «jedoch», «hingegen», «zunächst» y «darüber hinaus»; y «nämlich» y «allerdings» van dentro de la oración.",
+      "Repaso de B2: discurso indirecto (Konjunktiv I), participios como adjetivos, estilo nominal, pasiva completa, conectores avanzados y texto de opinión. Lo más importante, otra vez, es el lugar del verbo: al final tras «da», «zumal», «sofern», «solange», «wohingegen», «dass» y «ob»; enseguida tras «folglich», «somit», «dennoch», «jedoch», «hingegen», «zunächst» y «darüber hinaus»; «nämlich» va dentro de la oración, y «allerdings» puede ir al principio o adentro.",
     ],
     summary: [
       "Konjunktiv I · participios · estilo nominal · pasiva completa · conectores · texto de opinión.",

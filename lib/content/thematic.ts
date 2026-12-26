@@ -1057,7 +1057,7 @@ export const THEMATIC: Record<string, Lesson> = {
     "Hablar de compras, ofertas, reclamos y de cómo la publicidad te empuja a comprar.",
     [
       "La publicidad y el consumo son parte del paisaje mediático: «die Werbung» está en la tele, en internet y en el buzón. Para hablar de compras alcanza con unas palabras precisas: «das Schnäppchen» (la ganga), «der Rabatt» (el descuento) y «der Kundendienst» (la atención al cliente).",
-      "Una trampa de vocabulario: «der Verbraucher» es el consumidor como figura legal; «der Kunde», el cliente concreto de un negocio. Y «die Garantie» es la que da el vendedor; «die Gewährleistung», la que impone la ley.",
+      "Una trampa de vocabulario: «der Verbraucher» es el consumidor como figura legal; «der Kunde», el cliente concreto de un negocio. Y «die Garantie» es la voluntaria, que suele dar el fabricante; «die Gewährleistung», la que impone la ley.",
     ],
     ["«im Angebot sein» = estar en oferta.", "«etwas zurückgeben» = devolver algo.", "«auf Rechnung bestellen» = pedir y pagar después."],
     [
@@ -1222,7 +1222,7 @@ export const THEMATIC_B1: Record<string, Lesson> = {
       w("heiraten", "casarse", "💍", "Sie wollen im Mai heiraten.", "Quieren casarse en mayo."),
       w("verlobt", "comprometido", "💑", "Die beiden sind seit einem Jahr verlobt.", "Los dos están comprometidos hace un año."),
       w("sich scheiden lassen", "divorciarse", "📄", "Meine Eltern haben sich scheiden lassen.", "Mis padres se divorciaron."),
-      w("das Geschwister", "el hermano / la hermana", "👫", "Ich habe drei Geschwister.", "Tengo tres hermanos.", "En plural: «die Geschwister» (hermanos y hermanas)."),
+      w("die Geschwister", "los hermanos (varones y mujeres)", "👫", "Ich habe drei Geschwister.", "Tengo tres hermanos.", "Se usa en plural: hermanos y hermanas en conjunto."),
     ],
     [
       cz("Das ist der Mann, ___ meine Schwester heiraten will.", "Es el hombre con el que mi hermana quiere casarse.", ["den", "dem", "der", "dessen"], "den", "«heiraten» lleva acusativo: «Sie heiratet ihn» → «den»."),
@@ -1396,13 +1396,13 @@ export const THEMATIC_B1: Record<string, Lesson> = {
     ["«der Notruf» = el llamado de emergencia.", "«verletzt sein» = estar herido."],
     [
       w("der Unfall", "el accidente", "💥", "Bei dem Unfall wurde zum Glück niemand verletzt.", "En el accidente por suerte no hubo heridos."),
-      w("der Notruf", "el llamado de emergencia", "📞", "Der Notruf hätte schneller kommen müssen.", "El llamado de emergencia tendría que haber llegado más rápido."),
+      w("der Notruf", "el llamado de emergencia", "📞", "Der Notruf ist kostenlos.", "El llamado de emergencia es gratis."),
       w("der Krankenwagen", "la ambulancia", "🚑", "Der Krankenwagen war nach zehn Minuten da.", "La ambulancia estuvo ahí a los diez minutos."),
       w("verletzt", "herido", "🩹", "Er war am Bein verletzt.", "Estaba herido en la pierna."),
       w("der Schaden", "el daño", "🔧", "Der Schaden am Auto kostet tausend Euro.", "El daño del auto cuesta mil euros.", "Plural: «die Schäden»."),
       w("der Zeuge", "el testigo", "👀", "Ein Zeuge hat alles gesehen.", "Un testigo lo vio todo.", "Femenino: «die Zeugin»."),
       w("bremsen", "frenar", "🛑", "Man muss bei Nebel rechtzeitig bremsen.", "Con niebla hay que frenar a tiempo."),
-      w("der Zusammenstoß", "la colisión", "🚗", "Bei dem Zusammenstoß brach das Licht.", "En la colisión se rompió la luz."),
+      w("der Zusammenstoß", "la colisión", "🚗", "Bei dem Zusammenstoß ging das Licht kaputt.", "En la colisión se rompió la luz."),
     ],
     [
       cz("Wenn ich früher ___ hätte, wäre es nicht passiert.", "Si hubiera frenado antes, no habría pasado.", ["gebremst", "gebellt", "gebraten", "geheiratet"], "gebremst", "Konjunktiv II del pasado: «hätte… gebremst»."),
@@ -1423,7 +1423,7 @@ export const THEMATIC_B1: Record<string, Lesson> = {
     ]),
   konnektoren: thema("la casa y las reparaciones", "🔧", "Hablar de problemas en casa y de cómo arreglarlos.",
     ["Los conectores sirven para explicar causas y soluciones: «Weil der Wasserhahn undicht ist, rufe ich den Handwerker». La vivienda da el vocabulario de arreglos que más se usa."],
-    ["«reparieren» y «streichen» son verbos regulares/irregulares: «Ich habe die Wand gestrichen».", "«undicht» = que pierde."],
+    ["«reparieren» es regular («hat repariert»); «streichen», irregular («hat gestrichen»).", "«undicht» = que pierde."],
     [
       w("reparieren", "arreglar", "🔧", "Mein Bruder kann fast alles reparieren.", "Mi hermano puede arreglar casi todo."),
       w("der Handwerker", "el artesano / el técnico", "👷", "Der Handwerker kommt erst am Montag.", "El técnico viene recién el lunes."),

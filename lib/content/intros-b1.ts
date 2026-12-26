@@ -429,12 +429,12 @@ export const INTROS_B1: Record<string, LessonNotes> = {
   "konjunktiv-vergangenheit/haette-gemacht": {
     intro: [
       "Para hablar de lo que habrías hecho (y no hiciste) se usa «hätte» + participio al final: «Ich hätte das gewusst». Es el condicional del pasado del español («lo habría sabido»).",
-      "La condición irreal del pasado lleva Konjunktiv II del pasado en las dos partes: «Wenn ich Zeit gehabt hätte, wäre ich gekommen». Y con el verbo al principio expresa un lamento: «Hättest du mich angerufen!» (¡si me hubieras llamado!).",
+      "La condición irreal del pasado lleva Konjunktiv II del pasado en las dos partes: «Wenn ich Zeit gehabt hätte, wäre ich gekommen». Y con el verbo al principio expresa un lamento: «Hättest du mich doch angerufen!» (¡si me hubieras llamado!).",
     ],
     summary: [
       "«hätte» + participio = habría + participio.",
       "«Wenn ich Zeit gehabt hätte, wäre ich gekommen.»",
-      "«Hättest du mich angerufen!» = ¡si me hubieras llamado!",
+      "«Hättest du mich doch angerufen!» = ¡si me hubieras llamado!",
     ],
   },
   "konjunktiv-vergangenheit/waere-gegangen": {

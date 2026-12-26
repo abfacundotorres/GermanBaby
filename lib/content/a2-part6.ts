@@ -316,7 +316,7 @@ export const UNITS_A2_PART6: Unit[] = [
         vocab: [
           { de: "die Gurke", es: "el pepino", example: { de: "Die Gurke ist frisch.", es: "El pepino está fresco." } },
           { de: "die Karotte", es: "la zanahoria", example: { de: "Die Karotte ist orange.", es: "La zanahoria es naranja." } },
-          { de: "die Zwiebel", es: "la cebolla", example: { de: "Die Zwiebel macht mich weinen.", es: "La cebolla me hace llorar." } },
+          { de: "die Zwiebel", es: "la cebolla", example: { de: "Bei Zwiebeln muss ich immer weinen.", es: "Con las cebollas siempre lloro." } },
           { de: "der Knoblauch", es: "el ajo", example: { de: "Ich mag Knoblauch.", es: "Me gusta el ajo." } },
           { de: "der Pilz", es: "el hongo", example: { de: "Die Pilze sind lecker.", es: "Los hongos están ricos." } },
           { de: "die Erdbeere", es: "la frutilla", example: { de: "Die Erdbeeren sind süß.", es: "Las frutillas son dulces." } },
@@ -489,7 +489,7 @@ export const UNITS_A2_PART6: Unit[] = [
           { de: "der Schmerz", es: "el dolor", example: { de: "Der Schmerz ist stark.", es: "El dolor es fuerte." } },
           { de: "die Medikamente", es: "los medicamentos", example: { de: "Er muss drei Medikamente nehmen.", es: "Tiene que tomar tres medicamentos." } },
           { de: "der Zahnarzt", es: "el dentista", example: { de: "Ich habe einen Termin beim Zahnarzt.", es: "Tengo turno con el dentista." } },
-          { de: "wehtun", es: "doler", example: { de: "Mein Kopf kann wehtun.", es: "Me puede doler la cabeza." } },
+          { de: "wehtun", es: "doler", example: { de: "Das kann ein bisschen wehtun.", es: "Eso puede doler un poco." } },
         ],
         exercises: [
           cz("Ich bin ___. Ich habe Schnupfen und Husten.", "Estoy resfriado. Tengo catarro y tos.", ["erkältet", "bestimmt", "bunt", "satt"], "erkältet", "«erkältet sein» = estar resfriado."),

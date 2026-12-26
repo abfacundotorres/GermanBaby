@@ -277,7 +277,7 @@ export const UNITS_B1_PART7: Unit[] = [
           { de: "das Netzwerk", es: "la red", example: { de: "Das Netzwerk ist langsam.", es: "La red está lenta." } },
           { de: "der Link", es: "el enlace", example: { de: "Ich schicke dir den Link.", es: "Te mando el enlace." } },
           { de: "die Erfindung", es: "el invento", example: { de: "Das Telefon war eine große Erfindung.", es: "El teléfono fue un gran invento." } },
-          { de: "erfinden", es: "inventar", example: { de: "Wer wollte das Telefon erfinden?", es: "¿Quién quería inventar el teléfono?" } },
+          { de: "erfinden", es: "inventar", example: { de: "Wer konnte so etwas erfinden?", es: "¿Quién pudo inventar algo así?" } },
           { de: "die Digitalisierung", es: "la digitalización", example: { de: "Die Digitalisierung verändert die Arbeitswelt.", es: "La digitalización cambia el mundo del trabajo." } },
           { de: "der Nutzer", es: "el usuario", example: { de: "Jeder Nutzer braucht ein Passwort.", es: "Cada usuario necesita una contraseña." } },
         ],

@@ -212,7 +212,7 @@ const U = [
       v("der Determinismus", "el determinismo", "⛓️", "Der Determinismus bestreitet, dass wir frei entscheiden.", "El determinismo niega que decidamos libremente."),
       v("der Relativismus", "el relativismo", "🌐", "Der Relativismus hält Werte für kulturabhängig.", "El relativismo considera que los valores dependen de la cultura."),
       v("die Verantwortungsethik", "la ética de la responsabilidad", "🏋️", "Die Verantwortungsethik bewertet Handlungen nach ihren Folgen.", "La ética de la responsabilidad evalúa las acciones según sus consecuencias."),
-      v("die Gesinnungsethik", "la ética de la convicción", "💡", "Die Gesinnungsethik zählt allein die Absicht.", "En la ética de la convicción cuenta solo la intención."),
+      v("die Gesinnungsethik", "la ética de la convicción", "💡", "Für die Gesinnungsethik zählt allein die Absicht.", "Para la ética de la convicción cuenta solo la intención."),
       v("der Pflichtenkonflikt", "el conflicto de deberes", "⚔️", "Ein Arzt gerät leicht in einen Pflichtenkonflikt.", "Un médico entra fácilmente en un conflicto de deberes."),
       v("die Selbstsucht", "el egoísmo", "🪞", "Die Selbstsucht steht oft im Gegensatz zur Gemeinschaft.", "El egoísmo suele oponerse a la comunidad."),
     ], [

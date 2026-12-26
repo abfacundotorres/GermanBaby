@@ -213,7 +213,7 @@ export const PRACTICE_A2Y: Record<string, Lesson> = {
       cz("Wir müssen die Daten ___ und dann abschicken.", "Tenemos que ingresar los datos y después enviarlos.", ["eingeben", "erzählen", "telefonieren", "diskutieren"], "eingeben", "«eingeben» = ingresar datos; con «müssen» va en infinitivo."),
       qz("¿Qué palabra significa «la ley»?", ["das Gesetz", "die Regel", "die Gefahr", "der Schutz"], "das Gesetz", "«das Gesetz» = la ley."),
       { kind: "build", es: "Quisiera hablar por teléfono con vos", answer: "Ich möchte mit dir telefonieren", extra: ["telefoniert", "Telefon"] },
-      { kind: "write", es: "El documento está en la Internetseite.", references: ["Das Dokument ist auf der Internetseite"] },
+      { kind: "write", es: "El documento está en la página web.", references: ["Das Dokument ist auf der Internetseite"] },
       { kind: "write", es: "Ella nos cuenta una historia.", references: ["Sie erzählt uns eine Geschichte"] },
       { kind: "dictation", de: "Die Diskussion war lang", es: "La discusión fue larga" },
       { kind: "speak", de: "Ich möchte etwas mitteilen", es: "Quiero comunicar algo" },
@@ -294,7 +294,7 @@ export const THEMATIC_A2Y: Record<string, Lesson> = {
       cz("Mit viel Übung macht man schnelle ___.", "Con mucha práctica se hacen progresos rápidos.", ["Fortschritte", "Löhne", "Pläne", "Regeln"], "Fortschritte", "Plural de «der Fortschritt»: «Fortschritte»."),
       cz("Das ist die letzte ___. Danach ist es zu spät.", "Esta es la última oportunidad. Después es tarde.", ["Gelegenheit", "Erklärung", "Entwicklung", "Veränderung"], "Gelegenheit", "«die Gelegenheit» = la oportunidad."),
       { kind: "write", es: "Tengo un plan para el año que viene.", references: ["Ich habe einen Plan für nächstes Jahr", "Ich habe einen Plan für das nächste Jahr"] },
-      { kind: "write", es: "El éxito llega con el esfuerzo.", references: ["Der Erfolg kommt mit der Arbeit", "Erfolg kommt mit Arbeit"] },
+      { kind: "write", es: "El éxito llega con el trabajo.", references: ["Der Erfolg kommt mit der Arbeit", "Erfolg kommt mit Arbeit"] },
     ],
     "Una entrevista", "Anna habla con su jefe sobre su futuro",
     [

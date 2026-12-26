@@ -261,7 +261,7 @@ const T: Record<string, Lesson> = {
     cz("Die ___ ist dünn.", "Hay pocas fuentes fiables.", ["Quellenlage", "Gegendarstellung", "Faktenprüfung", "Gabel"], "Quellenlage", "Pocas fuentes."),
     cz("Die ___ erscheint morgen.", "La réplica sale mañana.", ["Gegendarstellung", "Quellenlage", "Faktenprüfung", "Brille"], "Gegendarstellung", "Respuesta publicada."),
     { kind: "build", es: "La verificación de hechos lleva tiempo", answer: "Die Faktenprüfung dauert lange", extra: ["Der", "dauern", "kurz"] },
-    { kind: "write", es: "Decí que la situación de las fuentes es escasa.", references: ["Die Quellenlage ist dünn", "Die Quellenlage ist dünn."] },
+    { kind: "write", es: "Decí que hay pocas fuentes. (con «Quellenlage»)", references: ["Die Quellenlage ist dünn", "Die Quellenlage ist dünn."] },
     { kind: "dictation", de: "Die Gegendarstellung erscheint morgen", es: "La réplica sale mañana" },
   ], "En la redacción", "Dos periodistas hablan", [
     ["f", "Frau Aydin", "Die Quellenlage ist dünn.", "Hay pocas fuentes fiables."],

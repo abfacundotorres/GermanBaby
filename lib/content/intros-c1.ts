@@ -270,12 +270,12 @@ export const INTROS_C1: Record<string, LessonNotes> = {
   // ---------- Formación de palabras
   "wortbildung/substantive": {
     intro: [
-      "En alemán se pueden formar muchas palabras nuevas con sufijos, y el sufijo te dice el género. Los sustantivos en «-keit», «-heit», «-ung» y «-schaft» son femeninos («die Freundlichkeit», «die Schönheit», «die Entwicklung», «die Freundschaft»). «-tum» da masculinos («der Reichtum»), y «-nis», neutros o femeninos.",
+      "En alemán se pueden formar muchas palabras nuevas con sufijos, y el sufijo te dice el género. Los sustantivos en «-keit», «-heit», «-ung» y «-schaft» son femeninos («die Freundlichkeit», «die Schönheit», «die Entwicklung», «die Freundschaft»). Los en «-tum» suelen ser neutros («das Eigentum»), con dos excepciones frecuentes: «der Reichtum» y «der Irrtum». Los en «-nis» son neutros o femeninos.",
       "En las palabras compuestas, el género y el plural los da el último elemento («der Arbeitsplatz»), y a veces hay una «s» de unión.",
     ],
     summary: [
       "-keit / -heit / -ung / -schaft = femenino.",
-      "-tum = masculino · -nis = neutro o femenino.",
+      "-tum = casi siempre neutro (excepto der Reichtum y der Irrtum) · -nis = neutro o femenino.",
       "En un compuesto manda el último elemento.",
     ],
   },
@@ -294,7 +294,7 @@ export const INTROS_C1: Record<string, LessonNotes> = {
       "Esta lección junta la unidad: los sufijos de sustantivos con su género, los sufijos de adjetivos con su sentido y los prefijos de verbos. Con eso podés deducir el significado y el género de muchas palabras que nunca viste.",
     ],
     summary: [
-      "Sufijo → género: -keit / -heit / -ung / -schaft femenino, -tum masculino.",
+      "Sufijo → género: -keit / -heit / -ung / -schaft femenino; -tum neutro (salvo der Reichtum, der Irrtum).",
       "-bar / -los / -voll / -reich / -sam.",
       "ver- / zer- / ent- / miss-.",
     ],
@@ -523,7 +523,7 @@ export const INTROS_C1: Record<string, LessonNotes> = {
   },
   "pruefung-c1/korrespondenz-c1": {
     intro: [
-      "La correspondencia formal de C1 usa fórmulas fijas y estructuras cortés: «Ich wende mich an Sie, da…», «Hiermit möchte ich… einreichen», «Sollten Sie… benötigen, lasse ich… zukommen» (condición sin «wenn», con el verbo primero), «Ich bitte um Verständnis für…» y el cierre «Mit vorzüglicher Hochachtung».",
+      "La correspondencia formal de C1 usa fórmulas fijas y estructuras corteses: «Ich wende mich an Sie, da…», «Hiermit möchte ich… einreichen», «Sollten Sie… benötigen, lasse ich… zukommen» (condición sin «wenn», con el verbo primero), «Ich bitte um Verständnis für…» y el cierre «Mit vorzüglicher Hochachtung».",
     ],
     summary: [
       "sich wenden an · hiermit · einreichen.",

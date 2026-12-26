@@ -176,7 +176,7 @@ const U = [
       v("der Beipackzettel", "el prospecto", "📃", "Lesen Sie den Beipackzettel vor der Einnahme.", "Lea el prospecto antes de tomarlo."),
       v("rezeptfrei", "sin receta", "💊", "Dieses Mittel gibt es rezeptfrei.", "Este remedio se vende sin receta."),
       v("der Medikamentenplan", "el plan de medicación", "🗒️", "Auf dem Medikamentenplan steht, was Sie wann nehmen.", "En el plan de medicación figura qué toma y cuándo."),
-      v("die Blutabnahme", "la extracción de sangre", "🩸", "Die Blutabnahme ist nüchtern.", "La extracción de sangre es en ayunas."),
+      v("die Blutabnahme", "la extracción de sangre", "🩸", "Zur Blutabnahme kommt man nüchtern.", "A la extracción de sangre se va en ayunas."),
       v("das Röntgenbild", "la radiografía", "🩻", "Das Röntgenbild zeigt keinen Bruch.", "La radiografía no muestra fractura."),
       v("der Arztbrief", "el informe médico", "✉️", "Den Arztbrief bekommt auch der Hausarzt.", "El informe médico lo recibe también el médico de cabecera."),
       v("der Notdienst", "la guardia médica de emergencia", "🚑", "Am Wochenende ruft man den Notdienst.", "El fin de semana se llama a la guardia."),
@@ -444,7 +444,7 @@ const T: Record<string, Lesson> = {
   "gesundheit-de": thema("cuidados y estudios médicos", "🧑‍⚕️", "Ampliar el vocabulario de estudios, cuidados y protección.", ["Hay palabras que escuchás en el consultorio y que no siempre te explican: el médico de cabecera, la vacuna de refuerzo, el estudio de sangre. Esta lección las junta."], ["Estudios y cuidados."], [
     w("das Fieberthermometer", "el termómetro", "🌡️", "Das Fieberthermometer liegt im Bad.", "El termómetro está en el baño."),
     w("das Blutbild", "el hemograma", "🩸", "Das Blutbild ist unauffällig.", "El hemograma es normal."),
-    w("der Krankenschein", "el comprobante de seguro de enfermedad", "📋", "Ohne Krankenschein geht es nicht.", "Sin comprobante no se puede."),
+    w("der Krankenschein", "el certificado de enfermedad (coloquial)", "📋", "Ohne Krankenschein geht es nicht.", "Sin certificado no se puede."),
     w("die Auffrischung", "el refuerzo (de vacuna)", "💉", "Die Auffrischung ist nach zehn Jahren nötig.", "El refuerzo es necesario después de diez años."),
     w("die Zweitmeinung", "la segunda opinión", "👥", "Vor der Operation holt er eine Zweitmeinung ein.", "Antes de la operación pide una segunda opinión."),
     w("die Vorsorgeuntersuchung", "el chequeo preventivo", "🔍", "Die Vorsorgeuntersuchung zahlt die Kasse.", "El chequeo preventivo lo paga la obra social."),

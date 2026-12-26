@@ -143,8 +143,8 @@ export const UNITS_C1_PART5: Unit[] = [
         ],
         exercises: [
           { kind: "quiz", question: "Ich stimme ___ nur bedingt zu.", options: ["dem", "den", "der", "das"], answer: "dem", explanation: "«zustimmen» + dativo: «dem».", category: "gramática" },
-          { kind: "quiz", question: "Das ___ mich nicht.", options: ["überzeugt", "überzeugst", "überzeugen", "überzeugte"], answer: "überzeugt", explanation: "3.ª persona del singular con «das».", category: "gramática" },
-          { kind: "quiz", question: "Da muss ich Ihnen ___ geben.", options: ["recht", "rechts", "Recht", "richtig"], answer: "recht", explanation: "«recht geben» + dativo.", category: "gramática" },
+          { kind: "quiz", question: "Das ___ mich nicht. (presente)", options: ["überzeugt", "überzeugst", "überzeugen", "überzeugte"], answer: "überzeugt", explanation: "3.ª persona del singular con «das».", category: "gramática" },
+          { kind: "quiz", question: "Da muss ich Ihnen ___ geben.", options: ["recht", "rechts", "rechte", "richtig"], answer: "recht", explanation: "«recht geben» + dativo.", category: "gramática" },
           { kind: "quiz", question: "Entscheidend ist, ___ alle zustimmen.", options: ["ob", "dass", "weil", "wenn"], answer: "ob", explanation: "Pregunta indirecta de sí o no: «ob», verbo al final.", category: "gramática" },
           { kind: "quiz", question: "¿Qué fórmula sirve para reconocer un argumento?", options: ["Zugegeben, …", "Davon kann keine Rede sein", "Dem muss ich widersprechen", "Das greift zu kurz"], answer: "Zugegeben, …", explanation: "«zugegeben» = admito que.", category: "vocabulario" },
           { kind: "quiz", question: "¿Qué significa «Das Argument greift zu kurz»?", options: ["Es superficial", "Es muy largo", "Es nuevo", "Es perfecto"], answer: "Es superficial", explanation: "«zu kurz greifen» = quedarse corto.", category: "vocabulario" },
@@ -266,11 +266,11 @@ export const UNITS_C1_PART5: Unit[] = [
           {
             title: "El presente para describir un texto",
             body: [
-              "Al resumir o analizar un texto se usa siempre el presente, aunque el texto esté en pasado: «Der Autor vertritt die These…». Si querés citar lo que dice el autor, usá el discurso indirecto con Konjunktiv I o «laut» / «zufolge».",
+              "Al resumir o analizar un texto se usa siempre el presente, aunque el texto esté en pasado: «Der Autor vertritt die These…». Si querés citar lo que dice el autor, usá el discurso indirecto con Konjunktiv I, o «laut» / «zufolge» con indicativo.",
             ],
             examples: [
               { de: "Der Autor vertritt die These, dass Homeoffice produktiver macht.", es: "El autor sostiene la tesis de que el home office vuelve más productivo." },
-              { de: "Laut dem Autor sei die Arbeitswelt im Wandel.", es: "Según el autor, el mundo laboral estaría cambiando." },
+              { de: "Laut dem Autor ist die Arbeitswelt im Wandel.", es: "Según el autor, el mundo laboral está cambiando." },
             ],
           },
           {
@@ -300,7 +300,7 @@ export const UNITS_C1_PART5: Unit[] = [
           },
         ],
         exercises: [
-          { kind: "quiz", question: "Der Text ___ die Frage der Verantwortung.", options: ["behandelt", "behandeln", "behandelte", "behandelst"], answer: "behandelt", explanation: "Presente, 3.ª persona.", category: "gramática" },
+          { kind: "quiz", question: "Der Text ___ die Frage der Verantwortung. (presente)", options: ["behandelt", "behandeln", "behandelte", "behandelst"], answer: "behandelt", explanation: "Presente, 3.ª persona.", category: "gramática" },
           { kind: "quiz", question: "Er stützt sich ___ mehrere Studien.", options: ["auf", "an", "mit", "von"], answer: "auf", explanation: "«sich stützen auf» + acusativo.", category: "gramática" },
           { kind: "quiz", question: "Dem Text fehlt es ___ Beispielen.", options: ["an", "auf", "von", "für"], answer: "an", explanation: "«fehlen an» + dativo.", category: "gramática" },
           { kind: "quiz", question: "Der Text ist ___ drei Abschnitte gegliedert.", options: ["in", "an", "auf", "mit"], answer: "in", explanation: "«gegliedert in» + acusativo.", category: "gramática" },
@@ -391,7 +391,7 @@ export const UNITS_C1_PART5: Unit[] = [
           { kind: "build", es: "La protección de datos se descuida a menudo", answer: "Der Datenschutz wird oft vernachlässigt", extra: ["Die", "wurde", "vernachlässigen"] },
           { kind: "write", es: "Las redes sociales influyen en nuestra opinión más de lo que pensamos", references: ["Soziale Netzwerke beeinflussen unsere Meinung stärker, als wir denken"] },
           { kind: "write", es: "Un descanso de las pantallas le hace bien a mucha gente", references: ["Eine Pause von den Bildschirmen tut vielen gut"] },
-          { kind: "cloze", sentence: "Viele Nutzer sind sich der ___ kaum bewusst.", es: "Muchos usuarios casi no son conscientes de los riesgos.", options: ["Risiken", "Risiko", "Risikos", "Risikon"], answer: "Risiken", explanation: "«sich bewusst sein» + genitivo plural: «der Risiken».", category: "gramática" },
+          { kind: "cloze", sentence: "Viele Nutzer sind sich der ___ kaum bewusst.", es: "Muchos usuarios casi no son conscientes de los riesgos.", options: ["Risiken", "Risiko", "Risikens", "Risikon"], answer: "Risiken", explanation: "«sich bewusst sein» + genitivo plural: «der Risiken».", category: "gramática" },
           { kind: "dictation", de: "Es besteht die Gefahr, dass sich Falschinformationen schneller verbreiten als Fakten", es: "Existe el riesgo de que la desinformación se difunda más rápido que los hechos" },
         ],
         dialogue: {
@@ -459,8 +459,8 @@ export const UNITS_C1_PART5: Unit[] = [
         ],
         exercises: [
           { kind: "quiz", question: "Die Schlagzeile verspricht mehr, ___ der Artikel hält.", options: ["als", "wie", "dass", "ob"], answer: "als", explanation: "Comparativo + «als»: «mehr, als».", category: "gramática" },
-          { kind: "quiz", question: "Viele sind sich der ___ bewusst.", options: ["Risiken", "Risiko", "Risikos", "Risiker"], answer: "Risiken", explanation: "Genitivo plural.", category: "gramática" },
-          { kind: "quiz", question: "Die Pressefreiheit ___ als Grundpfeiler.", options: ["gilt", "gelte", "galt", "gelten"], answer: "gilt", explanation: "«gelten als» en presente.", category: "gramática" },
+          { kind: "quiz", question: "Viele sind sich der ___ bewusst.", options: ["Risiken", "Risiko", "Risikens", "Risiker"], answer: "Risiken", explanation: "Genitivo plural.", category: "gramática" },
+          { kind: "quiz", question: "Die Pressefreiheit ___ als Grundpfeiler. (presente)", options: ["gilt", "gelte", "galt", "gelten"], answer: "gilt", explanation: "«gelten als» en presente.", category: "gramática" },
           { kind: "quiz", question: "Medien tragen Verantwortung ___ die Meinungsbildung.", options: ["für", "von", "an", "auf"], answer: "für", explanation: "«Verantwortung tragen für».", category: "gramática" },
           { kind: "quiz", question: "Es besteht die Gefahr, ___ sich Falschmeldungen verbreiten.", options: ["dass", "ob", "wenn", "als"], answer: "dass", explanation: "«die Gefahr, dass» + verbo al final.", category: "gramática" },
           { kind: "quiz", question: "Plattformen sollen ___ Inhalte haften.", options: ["für", "mit", "zu", "bei"], answer: "für", explanation: "«haften für».", category: "gramática" },

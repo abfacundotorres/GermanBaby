@@ -344,7 +344,7 @@ export const THEMATIC_B2S: Record<string, Lesson> = {
       w("sanieren", "rehabilitar", "🏚️", "Die Stadt will das Schulhaus sanieren.", "La ciudad quiere rehabilitar la escuela."),
       w("inszenieren", "escenificar", "🎭", "Der Regisseur will das Stück neu inszenieren.", "El director quiere escenificar la obra de nuevo."),
       w("hervorbringen", "producir / dar origen a", "🌱", "Das Land kann viele Talente hervorbringen.", "El país puede producir muchos talentos."),
-      w("ergänzen", "complementar", "🧩", "Wir möchten kurz ergänzen.", "Quisiéramos agregar brevemente."),
+      w("ergänzen", "complementar", "🧩", "Wir möchten kurz etwas ergänzen.", "Quisiéramos agregar algo brevemente."),
       w("hinzufügen", "agregar", "➕", "Wir möchten etwas hinzufügen.", "Quisiéramos agregar algo."),
       w("einfügen", "insertar", "📥", "Wir wollen einen Satz einfügen.", "Queremos insertar una oración.")
     ],
@@ -389,7 +389,7 @@ export const THEMATIC_B2S: Record<string, Lesson> = {
       w("haften", "responder (legalmente)", "⚖️", "Wir können dafür nicht haften.", "No podemos responder por eso."),
       w("verteidigen", "defender", "🛡️", "Sie will ihre Meinung verteidigen.", "Quiere defender su opinión."),
       w("kontrollieren", "controlar", "🔍", "Wir wollen alles kontrollieren.", "Queremos controlarlo todo."),
-      w("verbürgen", "garantizar", "🤝", "Die Bank will die Schulden verbürgen.", "El banco quiere avalar las deudas."),
+      w("verbürgen", "garantizar", "🤝", "Das Gesetz soll dieses Recht verbürgen.", "La ley tiene que garantizar ese derecho."),
       w("bescheinigen", "certificar", "📄", "Der Arzt bescheinigt die Krankheit.", "El médico certifica la enfermedad."),
       w("protokollieren", "levantar acta", "🗒️", "Wir müssen die Sitzung protokollieren.", "Tenemos que levantar acta de la reunión.")
     ],
@@ -477,7 +477,7 @@ export const THEMATIC_B2S: Record<string, Lesson> = {
       w("prägen", "marcar / influir", "🏷️", "Das Erlebnis kann ihn prägen.", "La experiencia lo puede marcar."),
       w("begeistern", "entusiasmar", "🎉", "Wir wollen die Leute begeistern.", "Queremos entusiasmar a la gente."),
       w("berühren", "tocar / conmover", "🫶", "Das kann mich berühren.", "Eso me puede conmover."),
-      w("bestärken", "reafirmar", "💪", "Das kann uns bestärken.", "Eso nos puede reafirmar."),
+      w("bestärken", "reafirmar", "💪", "Das kann uns in unserer Meinung bestärken.", "Eso puede reafirmarnos en nuestra opinión."),
       w("erschüttern", "conmocionar", "🌋", "Die Nachricht kann uns erschüttern.", "La noticia nos puede conmocionar."),
       w("fesseln", "cautivar / atar", "🔗", "Das Buch kann uns fesseln.", "El libro nos puede cautivar."),
       w("empören", "indignar", "😡", "Das Urteil kann viele empören.", "La sentencia puede indignar a muchos."),

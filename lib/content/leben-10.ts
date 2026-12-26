@@ -15,7 +15,7 @@ const U = [
       v("Das passt mir nicht.", "Esto no me queda.", "🙅", "Das passt mir nicht. Es ist zu eng.", "Esto no me queda. Es muy ajustado."),
       v("Haben Sie das eine Nummer größer?", "¿Lo tiene un talle más grande?", "⬆️", "Haben Sie das eine Nummer größer? Ja, hier.", "¿Lo tiene un talle más grande? Sí, acá."),
       v("Die Farbe gefällt mir.", "El color me gusta.", "🎨", "Die Farbe gefällt mir. Ich nehme sie.", "El color me gusta. Me lo llevo."),
-      v("Das steht Ihnen gut.", "Eso le queda bien.", "😍", "Das steht Ihnen gut. Es passt zu Ihnen.", "Eso le queda bien. Le va con usted."),
+      v("Das steht Ihnen gut.", "Eso le queda bien.", "😍", "Das steht Ihnen gut. Es passt zu Ihnen.", "Eso le queda bien. Va con usted."),
     ], [
       cz("Haben Sie das in ___ M?", "¿Lo tiene en talle M?", ["Größe", "Farbe", "Preis", "Hose"], "Größe", "«Größe» = talle."),
       cz("Kann ich das ___?", "¿Puedo probármelo?", ["anprobieren", "kaufen", "waschen", "essen"], "anprobieren", "«anprobieren»."),
@@ -294,7 +294,7 @@ const P: Record<string, Lesson> = {
     pcz("Gibt es ___ im Zimmer?", "¿Hay wifi en la habitación?", ["WLAN", "Taxi", "Brot", "Tisch"], "WLAN", "«WLAN»."),
     qz("¿Qué significa «inklusive»?", ["incluido", "extra", "gratis", "lejos"], "incluido", "Está dentro del precio."),
     { kind: "build", es: "Necesito otra toalla", answer: "Ich brauche noch ein Handtuch", extra: ["Zimmer", "braucht", "Taxi"] },
-    { kind: "write", es: "Decí que la habitación es muy ruidosa.", references: ["Das Zimmer ist zu laut", "Mein Zimmer ist zu laut"] },
+    { kind: "write", es: "Decí que la habitación es demasiado ruidosa.", references: ["Das Zimmer ist zu laut", "Mein Zimmer ist zu laut"] },
     { kind: "dictation", de: "Kann ich mein Gepäck hierlassen", es: "¿Puedo dejar mi equipaje acá?" },
     { kind: "speak", de: "Können Sie mir ein Taxi rufen", es: "¿Puede llamarme un taxi?" },
   ], "En la recepción", "Un huésped pide algo", [

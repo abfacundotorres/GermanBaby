@@ -41,7 +41,7 @@ const U = [
     lesson("b1-mi-maengel", "Defectos y reclamos", "Pedir una reparación o una rebaja del alquiler.", "🛠️", [
       v("Die Wohnung hat Mängel.", "El departamento tiene defectos.", "🏚️", "Die Wohnung hat Mängel. Das Dach ist undicht.", "El departamento tiene defectos. El techo tiene goteras."),
       v("Der Vermieter muss das reparieren.", "El propietario debe repararlo.", "🔧", "Der Vermieter muss das reparieren. So steht es im Vertrag.", "El propietario debe repararlo. Así dice el contrato."),
-      v("Ich möchte die Miete mindern.", "Quisiera reducir el alquiler.", "💶", "Ich möchte die Miete mindern. Die Heizung fehlt.", "Quisiera reducir el alquiler. Falta la calefacción."),
+      v("Ich möchte die Miete mindern.", "Quisiera reducir el alquiler.", "💶", "Ich möchte die Miete mindern. Die Heizung geht nicht.", "Quisiera reducir el alquiler. La calefacción no anda."),
       v("Ich habe die Kaution bezahlt.", "Pagué el depósito.", "💰", "Ich habe die Kaution bezahlt. Ich habe die Quittung.", "Pagué el depósito. Tengo el recibo."),
       v("Ich habe den Mangel schriftlich gemeldet.", "Informé el defecto por escrito.", "📝", "Ich habe den Mangel schriftlich gemeldet. Es gab keine Antwort.", "Informé el defecto por escrito. No hubo respuesta."),
       v("Wann kommt der Handwerker?", "¿Cuándo viene el técnico?", "👷", "Wann kommt der Handwerker? Ich warte seit Tagen.", "¿Cuándo viene el técnico? Espero hace días."),
@@ -333,7 +333,7 @@ const L: Record<string, Lesson> = {
 const T: Record<string, Lesson> = {
   "umwelt-b1": thema("palabras de ecología", "🌿", "Sumar palabras de ecología.", ["Estas palabras aparecen en cualquier charla ambiental."], ["Ecología."], [
     w("die Müllvermeidung", "la reducción de basura", "🗑️", "Die Müllvermeidung beginnt zu Hause.", "La reducción de basura empieza en casa."),
-    w("die Umweltbelastung", "la carga ambiental", "🌡️", "Die Umweltbelastung ist schlecht.", "La carga ambiental es mala."),
+    w("die Umweltbelastung", "la carga ambiental", "🌡️", "Die Umweltbelastung ist hoch.", "La carga ambiental es alta."),
     w("die Energiesparlampe", "la lámpara de bajo consumo", "💡", "Die Energiesparlampe spart Strom.", "La lámpara de bajo consumo ahorra electricidad."),
   ], [
     cz("Die ___ beginnt zu Hause.", "La reducción de basura empieza en casa.", ["Müllvermeidung", "Umweltbelastung", "Energiesparlampe", "Gabel"], "Müllvermeidung", "Menos basura."),
@@ -372,7 +372,7 @@ const T: Record<string, Lesson> = {
   "umtausch-b1": thema("palabras de garantía", "🧾", "Sumar palabras de garantía.", ["Estas palabras aparecen al reclamar un producto."], ["Garantía."], [
     w("die Gewährleistung", "la garantía legal", "🛡️", "Die Gewährleistung gilt zwei Jahre.", "La garantía legal vale dos años."),
     w("der Kaufbeleg", "el comprobante de compra", "🧾", "Der Kaufbeleg ist wichtig.", "El comprobante de compra es importante."),
-    w("das Rückgaberecht", "el derecho de devolución", "↩️", "Das Rückgaberecht beträgt vierzehn Tage.", "El derecho de devolución es de catorce días."),
+    w("das Rückgaberecht", "el derecho de devolución", "↩️", "Das Rückgaberecht gilt vierzehn Tage.", "El derecho de devolución es de catorce días."),
   ], [
     cz("Die ___ gilt zwei Jahre.", "La garantía legal vale dos años.", ["Gewährleistung", "Kaufbeleg", "Rückgaberecht", "Gabel"], "Gewährleistung", "Garantía."),
     cz("Der ___ ist wichtig.", "El comprobante de compra es importante.", ["Kaufbeleg", "Gewährleistung", "Rückgaberecht", "Brief"], "Kaufbeleg", "Comprobante."),
@@ -381,7 +381,7 @@ const T: Record<string, Lesson> = {
     { kind: "dictation", de: "Die Gewährleistung gilt zwei Jahre", es: "La garantía legal vale dos años" },
   ], "En la tienda", "Dos vendedores hablan", [
     ["f", "Frau Beck", "Der Kaufbeleg ist wichtig.", "El comprobante de compra es importante."],
-    ["m", "Herr Neumann", "Die Gewährleistung gilt zwei Jahre. Das Rückgaberecht beträgt vierzehn Tage.", "La garantía legal vale dos años. El derecho de devolución es de catorce días."],
+    ["m", "Herr Neumann", "Die Gewährleistung gilt zwei Jahre. Das Rückgaberecht gilt vierzehn Tage.", "La garantía legal vale dos años. El derecho de devolución es de catorce días."],
     ["f", "Frau Beck", "Das erkläre ich den Kunden.", "Eso se lo explico a los clientes."],
   ], [
     ch("¿Cuánto vale la garantía legal?", ["Dos años", "Un año", "Seis meses", "Diez años"], "«zwei Jahre»"),

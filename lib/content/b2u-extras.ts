@@ -274,7 +274,7 @@ export const PRACTICE_B2U: Record<string, Lesson> = {
 export const FREE_PROMPTS_B2U: Record<string, FreePrompt> = {
   "rede-b2": { prompt: "Imaginá una reunión donde defendés una propuesta: planteá el tema, respondé a una objeción y anunciá qué decidiste.", focus: ["ansprechen, erläutern o betonen", "einwenden, bezweifeln o widerlegen", "bekanntgeben, verkünden o bekräftigen"], minSentences: 5 },
   "vertrag-b2": { prompt: "Describí un contrato o trámite que hiciste o te gustaría hacer: qué obligaciones hay y qué pasa si alguien incumple.", focus: ["Vereinbarung, Verpflichtung o Verstoß", "einhalten, befolgen o verweigern", "Behörde, Nachweis o Regelung"], minSentences: 5 },
-  "sozial-b2": { prompt: "Dá tu opinión sobre cómo debería el Estado reducir la desigualdad y cómo financiarlo.", focus: ["Ungleichheit, Kluft o Armutsgrenze", "Sozialstaat, Sozialleistung o Besteuerung", "Umverteilung, Verteilung o Würde"], minSentences: 5 },
+  "sozial-b2": { prompt: "Da tu opinión sobre cómo debería el Estado reducir la desigualdad y cómo financiarlo.", focus: ["Ungleichheit, Kluft o Armutsgrenze", "Sozialstaat, Sozialleistung o Besteuerung", "Umverteilung, Verteilung o Würde"], minSentences: 5 },
   "recht-b2": { prompt: "Contá o inventá un caso policial y explicá cómo debería actuar la justicia.", focus: ["festnehmen, gestehen o bestrafen", "Verbrechen, Gewalt o Fahrlässigkeit", "Berufung, Gutachten o Zivilcourage"], minSentences: 5 },
   "daten-b2": { prompt: "Explicá un estudio (real o inventado) sobre un tema que te interese: qué se preguntó, cómo se relevaron los datos y qué se concluyó.", focus: ["Fragestellung, Befragung o Erhebung", "Anstieg, Rückgang o Tendenz", "Analyse, Schlussfolgerung o Beleg"], minSentences: 5 },
 };
@@ -432,7 +432,7 @@ export const THEMATIC_B2U: Record<string, Lesson> = {
       w("ermahnen", "exhortar", "☝️", "Wir müssen ihn ermahnen.", "Tenemos que exhortarlo."),
           w("erwischen", "atrapar / pillar", "🪤", "Man kann ihn beim Rauchen erwischen.", "Lo pueden atrapar fumando."),
           w("entkommen", "escapar", "🏃‍♂️", "Der Täter konnte entkommen.", "El autor pudo escapar."),
-          w("vortäuschen", "simular", "🎭", "Er wollte Krankheit vortäuschen.", "Quería simular una enfermedad."),
+          w("vortäuschen", "simular", "🎭", "Er wollte eine Krankheit vortäuschen.", "Quería simular una enfermedad."),
           w("vertuschen", "tapar (un asunto)", "🧹", "Man wollte den Skandal vertuschen.", "Se quiso tapar el escándalo."),
           w("verheimlichen", "ocultar", "🤫", "Er wollte die Wahrheit verheimlichen.", "Quiso ocultar la verdad."),
           w("verschleiern", "encubrir", "🌫️", "Man wollte die Zahlen verschleiern.", "Se quiso encubrir las cifras."),

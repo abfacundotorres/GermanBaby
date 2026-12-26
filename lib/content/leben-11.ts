@@ -16,7 +16,7 @@ const U = [
       v("die Vernissage", "la inauguración de una muestra", "🥂", "Zur Vernissage kamen mehr als hundert Gäste.", "A la inauguración vinieron más de cien invitados."),
       v("das Exponat", "la pieza expuesta", "🗿", "Jedes Exponat trägt ein kleines Schild mit Erklärung.", "Cada pieza expuesta lleva un cartelito con explicación."),
       v("der Kunstkritiker", "el crítico de arte", "✍️", "Der Kunstkritiker lobte die Ausstellung in der Zeitung.", "El crítico de arte elogió la muestra en el diario.", "Femenino: die Kunstkritikerin."),
-      v("die Schaffensphase", "el período creativo", "🎨", "In seiner späten Schaffensphase malte er nur noch Blau.", "En su período creativo tardío pintó solo azul."),
+      v("die Schaffensphase", "el período creativo", "🎨", "In seiner späten Schaffensphase malte er nur noch in Blau.", "En su período creativo tardío pintó solo en azul."),
     ], [
       cz("Die ___ lenkt den Blick des Betrachters auf die Mitte des Bildes.", "La composición dirige la mirada del espectador al centro del cuadro.", ["Bildkomposition", "Vernissage", "Schaffensphase", "Kunstkritiker"], "Bildkomposition", "Cómo se organiza la imagen."),
       cz("Zur ___ lud das Museum alle Freunde der Kunst ein.", "A la inauguración el museo invitó a todos los amigos del arte.", ["Vernissage", "Bildkomposition", "Schaffensphase", "Pinselstrich"], "Vernissage", "Apertura de una muestra."),
@@ -73,7 +73,7 @@ const U = [
       v("der Kläger", "el demandante", "🧑‍💼", "Der Kläger verlangt eine Entschädigung.", "El demandante exige una indemnización.", "Femenino: die Klägerin."),
       v("der Schadenersatz", "la indemnización por daños", "💶", "Der Schadenersatz deckt die Kosten der Reparatur.", "La indemnización cubre los costos de la reparación."),
       v("die Verfassungsbeschwerde", "el recurso de amparo constitucional", "🏛️", "Er reichte eine Verfassungsbeschwerde in Karlsruhe ein.", "Presentó un recurso de amparo en Karlsruhe."),
-      v("der Freispruch", "la absolución", "🕊️", "Das Gericht erklärte den Freispruch des Angeklagten.", "El tribunal declaró la absolución del acusado."),
+      v("der Freispruch", "la absolución", "🕊️", "Der Freispruch des Angeklagten überraschte alle.", "La absolución del acusado sorprendió a todos."),
     ], [
       cz("Die ___ ist günstig, weil es klare Beweise gibt.", "La situación probatoria es favorable porque hay pruebas claras.", ["Beweislage", "Rechtsgrundlage", "Verfassungsbeschwerde", "Freispruch"], "Beweislage", "Estado de las pruebas."),
       cz("Der ___ geht vor Gericht, weil er sich benachteiligt fühlt.", "El demandante va a los tribunales porque se siente perjudicado.", ["Kläger", "Freispruch", "Schadenersatz", "Beweislast"], "Kläger", "Quien presenta la demanda."),
@@ -155,7 +155,7 @@ const U = [
       v("die Wortschöpfung", "la creación de palabras", "🆕", "Die Wortschöpfung „Sprachbild“ erklärt sich von selbst.", "La creación de palabras «Sprachbild» se explica sola."),
       v("die Rechtschreibreform", "la reforma ortográfica", "✏️", "Die Rechtschreibreform brachte neue Regeln für ß.", "La reforma ortográfica trajo nuevas reglas para la ß."),
       v("die Muttersprache", "la lengua materna", "👩‍👧", "Seine Muttersprache ist Spanisch, aber er lebt in Wien.", "Su lengua materna es el español, pero vive en Viena."),
-      v("das Sprachgefühl", "el sentido del idioma", "👂", "Ein gutes Sprachgefühl erkennt falsche Satzmelodien sofort.", "Un buen sentido del idioma reconoce enseguida entonaciones falsas."),
+      v("das Sprachgefühl", "el sentido del idioma", "👂", "Mit gutem Sprachgefühl erkennt man falsche Satzmelodien sofort.", "Con buen sentido del idioma uno reconoce enseguida las entonaciones falsas."),
       v("zweisprachig", "bilingüe", "🔀", "Die Kinder wachsen zweisprachig auf.", "Los chicos crecen bilingües."),
       v("aussterben", "extinguirse", "🦕", "Manche Sprachen werden bald aussterben.", "Algunas lenguas se extinguirán pronto."),
     ], [
@@ -507,7 +507,7 @@ const T: Record<string, Lesson> = {
     tf("Hay que citar con cuidado.", true, "«korrekt zitieren»"),
   ]),
   "psychologie-c1": thema("bienestar mental", "🧘", "Sumar palabras del bienestar emocional.", ["En textos de bienestar y psicología aparecen estas palabras."], ["Bienestar."], [
-    w("das Nervenkostüm", "la fortaleza de nervios", "🧵", "Ein dickes Nervenkostüm hilft im Beruf.", "Una buena fortaleza de nervios ayuda en la profesión."),
+    w("das Nervenkostüm", "la fortaleza de nervios", "🧵", "Ein starkes Nervenkostüm hilft im Beruf.", "Una buena fortaleza de nervios ayuda en la profesión."),
     w("den Kopf freibekommen", "despejar la cabeza", "🌬️", "Beim Spaziergang kann ich den Kopf freibekommen.", "En el paseo puedo despejar la cabeza."),
     w("sich Mut machen", "darse ánimo", "💬", "Vor der Prüfung muss ich mir Mut machen.", "Antes del examen tengo que darme ánimo."),
     w("in sich gehen", "reflexionar sobre uno mismo", "🔍", "Nach dem Streit ging er in sich.", "Después de la pelea reflexionó sobre sí mismo."),

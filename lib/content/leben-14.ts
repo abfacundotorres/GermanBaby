@@ -73,7 +73,7 @@ const U = [
       v("Das ist nicht hinnehmbar.", "Eso es inaceptable.", "🚫", "Das ist nicht hinnehmbar. Ich habe lange gewartet.", "Eso es inaceptable. Esperé mucho tiempo."),
       v("Ich fordere eine Erstattung.", "Exijo un reembolso.", "💶", "Ich fordere eine Erstattung. Das Produkt war defekt.", "Exijo un reembolso. El producto estaba defectuoso."),
       v("Ich erwarte eine schnelle Antwort.", "Espero una respuesta rápida.", "⏳", "Ich erwarte eine schnelle Antwort. Die Frist läuft ab.", "Espero una respuesta rápida. El plazo se vence."),
-      v("Ich bitte um Stellungnahme bis Freitag.", "Pido una respuesta formal para el viernes.", "📅", "Ich bitte um Stellungnahme bis Freitag. Danach gehe ich weiter.", "Pido una respuesta formal para el viernes. Después sigo adelante."),
+      v("Ich bitte um Stellungnahme bis Freitag.", "Pido una respuesta formal para el viernes.", "📅", "Ich bitte um Stellungnahme bis Freitag. Danach gehe ich zum Anwalt.", "Pido una respuesta formal para el viernes. Después voy a ver a un abogado."),
     ], [
       cz("Ich ___ mich auf Ihren Artikel vom 3. Mai.", "Me refiero a su artículo del 3 de mayo.", ["beziehe", "freue", "melde", "setze"], "beziehe", "«sich beziehen auf»."),
       cz("Ich möchte mich ___.", "Quisiera presentar un reclamo.", ["beschweren", "freuen", "melden", "setzen"], "beschweren", "Reclamar."),
@@ -371,17 +371,17 @@ const T: Record<string, Lesson> = {
     tf("El porcentaje es alto.", false, "«niedrig»"),
   ]),
   "leserbrief-b2": thema("cartas y reclamos", "📬", "Sumar palabras de cartas y reclamos.", ["Estas palabras aparecen en cartas formales."], ["Cartas."], [
-    w("die Zuschrift", "la carta recibida", "📩", "Die Zuschrift kam gestern.", "La carta recibida llegó ayer."),
+    w("die Zuschrift", "la carta de un lector", "📩", "Die Zuschrift kam gestern.", "La carta del lector llegó ayer."),
     w("das Schreiben", "el escrito", "📝", "Das Schreiben ist sehr höflich.", "El escrito es muy cortés."),
     w("die Rückmeldung", "la respuesta", "🔙", "Die Rückmeldung fehlt noch.", "La respuesta todavía falta."),
   ], [
-    cz("Die ___ kam gestern.", "La carta recibida llegó ayer.", ["Zuschrift", "Rückmeldung", "Schreiben", "Zeitung"], "Zuschrift", "Correspondencia."),
+    cz("Die ___ kam gestern.", "La carta del lector llegó ayer.", ["Zuschrift", "Rückmeldung", "Schreiben", "Zeitung"], "Zuschrift", "Correspondencia."),
     cz("Die ___ fehlt noch.", "La respuesta todavía falta.", ["Rückmeldung", "Zuschrift", "Schreiben", "Straße"], "Rückmeldung", "Reacción."),
     { kind: "build", es: "El escrito es muy cortés", answer: "Das Schreiben ist sehr höflich", extra: ["Die", "sind", "frech"] },
     { kind: "write", es: "Decí que la respuesta todavía falta.", references: ["Die Rückmeldung fehlt noch", "Die Rückmeldung fehlt noch."] },
     { kind: "dictation", de: "Die Zuschrift kam gestern", es: "La carta recibida llegó ayer" },
   ], "En la redacción", "Dos editores hablan", [
-    ["f", "Frau Aydin", "Die Zuschrift kam gestern.", "La carta recibida llegó ayer."],
+    ["f", "Frau Aydin", "Die Zuschrift kam gestern.", "La carta del lector llegó ayer."],
     ["m", "Herr Neumann", "Das Schreiben ist sehr höflich, aber die Rückmeldung fehlt noch.", "El escrito es muy cortés, pero la respuesta todavía falta."],
     ["f", "Frau Aydin", "Ich schreibe sie heute.", "La escribo hoy."],
   ], [

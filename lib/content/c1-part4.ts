@@ -21,7 +21,7 @@ export const UNITS_C1_PART4: Unit[] = [
           { de: "Die Freundschaft zwischen den beiden hält seit Jahren", es: "La amistad entre los dos dura desde hace años", emoji: "🤝", note: "-schaft: «der Freund» → «die Freundschaft». Femenino. «halten» = durar, aguantar." },
           { de: "Das Wort «Arbeitsplatz» besteht aus «Arbeit» und «Platz»", es: "La palabra «Arbeitsplatz» se compone de «Arbeit» y «Platz»", emoji: "🧩", note: "En las palabras compuestas, el último sustantivo da el género y el plural. A veces se agrega una «s» de unión: «Arbeit-s-platz»." },
           { de: "Das Verständnis zwischen den Kulturen wächst", es: "El entendimiento entre las culturas crece", emoji: "🌐", note: "-nis: «verstehen» → «das Verständnis». Neutro (o femenino: «die Erkenntnis»). «wachsen» = crecer." },
-          { de: "Die Gesundheit ist wichtiger als der Reichtum", es: "La salud es más importante que la riqueza", emoji: "💎", note: "-tum: «reich» → «der Reichtum». Casi siempre masculino (excepto «das Eigentum»)." },
+          { de: "Die Gesundheit ist wichtiger als der Reichtum", es: "La salud es más importante que la riqueza", emoji: "💎", note: "-tum: «reich» → «der Reichtum». Los en -tum suelen ser neutros («das Eigentum»); «der Reichtum» y «der Irrtum» son las excepciones." },
         ],
         exercises: [
           { kind: "speak", de: "Die Freundlichkeit der Mitarbeiter hat mich beeindruckt", es: "La amabilidad de los empleados me impresionó" },
@@ -105,7 +105,7 @@ export const UNITS_C1_PART4: Unit[] = [
           {
             title: "Sufijos de sustantivos y su género",
             body: [
-              "Muchos sufijos fijan el género del sustantivo: -keit, -heit, -ung y -schaft forman femeninos; -tum y -ling, masculinos; -chen y -lein, neutros. En las palabras compuestas manda el último elemento.",
+              "Muchos sufijos fijan el género del sustantivo: -keit, -heit, -ung y -schaft forman femeninos; -ling, masculinos; -chen y -lein, neutros; -tum, casi siempre neutros (excepciones: «der Reichtum», «der Irrtum»). En las palabras compuestas manda el último elemento.",
             ],
             table: {
               head: ["Sufijo", "Género", "Ejemplo"],
@@ -113,7 +113,7 @@ export const UNITS_C1_PART4: Unit[] = [
                 ["-keit / -heit", "femenino", "die Freundlichkeit, die Schönheit"],
                 ["-ung", "femenino", "die Entwicklung"],
                 ["-schaft", "femenino", "die Freundschaft"],
-                ["-tum", "masculino", "der Reichtum"],
+                ["-tum", "neutro (salvo der Reichtum, der Irrtum)", "das Eigentum"],
                 ["-nis", "neutro o femenino", "das Verständnis, die Erkenntnis"],
                 ["-chen / -lein", "neutro", "das Mädchen, das Kindlein"],
               ],
@@ -122,7 +122,7 @@ export const UNITS_C1_PART4: Unit[] = [
           {
             title: "Sufijos de adjetivos",
             body: [
-              "-bar significa «que se puede»; -los, «sin»; -voll y -reich, «lleno de»; -sam, «con tendencia a»; -lich, «relativo a». El prefijo «un-» niega: «lösbar» / «unlösbar», «glaublich» / «unglaublich».",
+              "-bar significa «que se puede»; -los, «sin»; -voll y -reich, «lleno de»; -sam, «con tendencia a»; -lich, «relativo a». El prefijo «un-» niega: «lösbar» / «unlösbar», «möglich» / «unmöglich».",
             ],
             table: {
               head: ["Sufijo", "Sentido", "Ejemplo"],
@@ -151,7 +151,7 @@ export const UNITS_C1_PART4: Unit[] = [
           { kind: "quiz", question: "¿Qué género tiene «die Entwicklung»?", options: ["Femenino", "Masculino", "Neutro", "Plural"], answer: "Femenino", explanation: "-ung forma sustantivos femeninos.", category: "artículo/género" },
           { kind: "quiz", question: "¿Qué significa «kostenlos»?", options: ["Sin costo, gratis", "Muy caro", "Con costo", "Barato"], answer: "Sin costo, gratis", explanation: "-los = sin.", category: "vocabulario" },
           { kind: "quiz", question: "«lösbar» significa…", options: ["que se puede resolver", "sin solución", "lleno de soluciones", "que no se resolvió"], answer: "que se puede resolver", explanation: "-bar = que se puede.", category: "vocabulario" },
-          { kind: "quiz", question: "«Das Wort «Arbeitsplatz» es…", options: ["der Arbeitsplatz", "die Arbeitsplatz", "das Arbeitsplatz", "die Arbeit"], answer: "der Arbeitsplatz", explanation: "Manda el último elemento: «der Platz».", category: "artículo/género" },
+          { kind: "quiz", question: "«Arbeitsplatz» es…", options: ["der Arbeitsplatz", "die Arbeitsplatz", "das Arbeitsplatz", "die Arbeit"], answer: "der Arbeitsplatz", explanation: "Manda el último elemento: «der Platz».", category: "artículo/género" },
           { kind: "quiz", question: "«zerstören» expresa…", options: ["destrucción", "comienzo", "error", "repetición"], answer: "destrucción", explanation: "zer- = destrucción.", category: "vocabulario" },
           { kind: "quiz", question: "¿Cuál es el sustantivo de «verstehen»?", options: ["das Verständnis", "die Verstehung", "der Verstand", "die Verstehbarkeit"], answer: "das Verständnis", explanation: "-nis: «das Verständnis».", category: "vocabulario" },
           { kind: "build", es: "La belleza del paisaje es indescriptible", answer: "Die Schönheit der Landschaft ist unbeschreiblich", extra: ["Der", "schön", "beschreibung"] },

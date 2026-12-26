@@ -286,7 +286,7 @@ export const THEMATIC_B2W: Record<string, Lesson> = {
     "Hablar de gastos, presupuesto, inflación y financiamiento.",
     [
       "En alemán económico abundan los sustantivos compuestos y los que terminan en «-ung»: «die Finanzierung», «die Kürzung», «die Verschuldung». Todos son femeninos y su plural termina en «-en».",
-      "«Das Budget» es neutro y se lee casi como en inglés, con «u» larga; «die Inflation» y «die Prognose» son femeninos.",
+      "«Das Budget» es neutro y se lee a la francesa, «büdshé», sin pronunciar la «t»; «die Inflation» y «die Prognose» son femeninos.",
     ],
     [
       "«Die Ausgabe» en singular puede ser «edición» (de una revista); como «gasto» se usa casi siempre en plural: «die Ausgaben».",

@@ -143,7 +143,7 @@ const U = [
       v("der Kamm", "el peine", "💈", "Ich brauche einen Kamm.", "Necesito un peine.", "No tiene que ver con «cama»."),
       v("der Schmuck", "las joyas / la decoración", "💍", "Sie trägt viel Schmuck.", "Usa muchas joyas.", "Siempre singular."),
       v("der Bote", "el mensajero", "📨", "Der Bote bringt ein Paket.", "El mensajero trae un paquete.", "No es un barco: barco es «das Boot»."),
-      v("eventuell", "posiblemente / en su caso", "🤔", "Eventuell komme ich später.", "Posiblemente llegue más tarde.", "No significa «eventualmente» (que es «gelegentlich»)."),
+      v("eventuell", "posiblemente / en su caso", "🤔", "Eventuell komme ich später.", "Posiblemente llegue más tarde.", "Quiere decir «quizás, si se da el caso». No es el inglés «eventually» (al final)."),
     ], [
       cs("Pass auf, das ist ___!", "Cuidado, ¡es veneno!", ["Gift", "Mist", "Schmuck", "Kamm"], "Gift", "«das Gift» = veneno."),
       cs("Wenn die Firma pleite ist, geht sie in ___.", "Si la empresa está arruinada, quiebra.", ["Konkurs", "Mappe", "Hut", "Mist"], "Konkurs", "«der Konkurs» = quiebra."),

@@ -30,7 +30,7 @@ export const UNITS_AUSSPRACHE_2: Unit[] = [
           { de: "Wen kennst du hier", es: "¿A quién conocés acá?", emoji: "❓", note: "Una consonante después de la vocal: la «e» es larga: «veen»." },
           { de: "Wenn es regnet, bleibe ich zu Hause", es: "Si llueve, me quedo en casa", emoji: "☔", note: "«nn» doble: la «e» es corta: «ven»." },
           { de: "Der Hut ist neu", es: "El sombrero es nuevo", emoji: "🎩", note: "«u» larga: «húut»." },
-          { de: "Die Hütte ist klein", es: "La cabaña es chica", emoji: "🛖", note: "«tt» doble: la «ü» es corta: «hüte»." },
+          { de: "Die Hütte ist klein", es: "La cabaña es chica", emoji: "🛖", note: "«tt» doble: la «ü» es corta: «hüt-te»." },
         ],
         exercises: [
           pair("Miete", "alquiler", "Mitte"),
@@ -55,7 +55,7 @@ export const UNITS_AUSSPRACHE_2: Unit[] = [
         icon: "🔚",
         vocab: [
           { de: "Der Tag ist lang", es: "El día es largo", emoji: "☀️", note: "«g» final suena como «k»: «Tak». En el plural «Tage» vuelve a sonar «g»." },
-          { de: "Das Kind ist klein", es: "El chico es chico", emoji: "👶", note: "«d» final suena como «t»: «Kint». En el plural «Kinder» suena «d»." },
+          { de: "Das Kind ist klein", es: "El nene es chico", emoji: "👶", note: "«d» final suena como «t»: «Kint». En el plural «Kinder» suena «d»." },
           { de: "Der Hund schläft", es: "El perro duerme", emoji: "🐕", note: "«d» final suena «t»: «Hunt»; con el plural «Hunde» vuelve la «d»." },
           { de: "Der Korb ist voll", es: "La canasta está llena", emoji: "🧺", note: "«b» final suena «p»: «Korp». Plural: «Körbe»." },
           { de: "Das Pferd steht dort", es: "El caballo está ahí", emoji: "🐴", note: "«pf» se dice con los dos sonidos juntos: una «p» que suelta enseguida una «f»." },
@@ -73,7 +73,7 @@ export const UNITS_AUSSPRACHE_2: Unit[] = [
           { kind: "speak", de: "Der Hund ist im Garten", es: "El perro está en el jardín" },
           { kind: "speak", de: "Mein Kind hat ein Pferd", es: "Mi hijo tiene un caballo" },
           { kind: "speak", de: "Das Knie tut mir weh", es: "Me duele la rodilla" },
-          { kind: "speak", de: "Der Korb steht vor dem Tag", es: "La canasta está antes del día" },
+          { kind: "speak", de: "Der Korb steht im Wald", es: "La canasta está en el bosque" },
           { kind: "dictation", de: "Die Pfanne ist heiß", es: "La sartén está caliente" },
           { kind: "write", es: "Necesito pimienta", references: ["Ich brauche Pfeffer"] },
         ],

@@ -320,7 +320,7 @@ export const UNITS_C1_PART3: Unit[] = [
               rows: [
                 ["obgleich / obwohl", "aunque (un hecho)", "Obgleich es regnete, gingen wir."],
                 ["wenngleich", "si bien", "Wenngleich der Plan teuer ist, …"],
-                ["auch wenn", "aunque (hipotético)", "Auch wenn du recht hast, …"],
+                ["auch wenn", "aunque, incluso si", "Auch wenn du recht hast, …"],
                 ["selbst wenn + Konj. II", "aunque viniera", "Selbst wenn er käme, …"],
               ],
             },

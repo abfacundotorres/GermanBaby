@@ -339,7 +339,7 @@ const T: Record<string, Lesson> = {
     cz("Die ___ gilt nur in Großstädten.", "El freno a los precios de alquiler rige solo en grandes ciudades.", ["Mietpreisbremse", "Wohnraumknappheit", "Leerstand", "Gabel"], "Mietpreisbremse", "Regulación."),
     cz("Der ___ ist auf dem Land höher.", "En el campo hay más viviendas vacías.", ["Leerstand", "Mietpreisbremse", "Wohnraumknappheit", "Suppe"], "Leerstand", "Sin ocupar."),
     { kind: "build", es: "La escasez de vivienda se agrava", answer: "Die Wohnraumknappheit verschärft sich", extra: ["Der", "verschärfen", "mildert"] },
-    { kind: "write", es: "Decí que las viviendas vacías son más en el campo.", references: ["Der Leerstand ist auf dem Land höher", "Der Leerstand ist auf dem Land größer"] },
+    { kind: "write", es: "Decí que en el campo hay más viviendas vacías. (con «Leerstand»)", references: ["Der Leerstand ist auf dem Land höher", "Der Leerstand ist auf dem Land größer"] },
     { kind: "dictation", de: "Die Mietpreisbremse gilt nur in Großstädten", es: "El freno a los precios de alquiler rige solo en grandes ciudades" },
   ], "En un foro", "Dos analistas", [
     ["f", "Dr. Lenz", "Die Mietpreisbremse gilt nur in Großstädten. Die Wohnraumknappheit verschärft sich.", "El freno a los precios de alquiler rige solo en grandes ciudades. La escasez de vivienda se agrava."],

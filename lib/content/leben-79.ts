@@ -22,7 +22,7 @@ const U = [
       cz("___ fehlte nur eine einzige Zahl.", "Me faltó un solo número.", ["Mir", "Mich", "Ich", "Mein"], "Mir", "«fehlen» + dativo."),
       cz("Ich würde ___ etwas davon verraten.", "No se lo contaría a nadie.", ["keinem", "keinen", "keiner", "keine"], "keinem", "Dativo: a nadie."),
       { kind: "build", es: "La mitad la donaría", answer: "Die Hälfte würde ich spenden", extra: ["halb", "werde", "spende"] },
-      { kind: "write", es: "Decí que la plata sola no hace feliz.", references: ["Geld allein macht nicht glücklich", "Geld macht nicht allein glücklich"] },
+      { kind: "write", es: "Decí que la plata sola no hace feliz.", references: ["Geld allein macht nicht glücklich", "Geld alleine macht nicht glücklich"] },
       { kind: "dictation", de: "Die Chance ist winzig klein", es: "La probabilidad es chiquitísima" },
       { kind: "speak", de: "Mir fehlte nur eine einzige Zahl", es: "Me faltó un solo número" },
     ], "Casi millonarios", "Una pareja mira el sorteo", [
@@ -74,7 +74,7 @@ const U = [
       v("Herzlich willkommen zu unserer ersten Folge!", "¡Bienvenidos a nuestro primer episodio!", "🎙️", "Herzlich willkommen zu unserer ersten Folge! Wir haben drei Zuhörer, hallo Mama!", "¡Bienvenidos a nuestro primer episodio! Tenemos tres oyentes, ¡hola, mamá!"),
       v("Heute ist eine ganz besondere Person bei uns.", "Hoy nos acompaña una persona muy especial.", "⭐", "Heute ist eine ganz besondere Person bei uns. Sie kam mit der Straßenbahn.", "Hoy nos acompaña una persona muy especial. Vino en tranvía."),
       v("Das müssen wir später rausschneiden.", "Eso lo tenemos que cortar después.", "✂️", "Das müssen wir später rausschneiden. Man hört dich kauen.", "Eso lo tenemos que cortar después. Se te oye masticar."),
-      v("Warst du überhaupt auf Aufnahme?", "¿Estabas grabando siquiera?", "🔴", "Warst du überhaupt auf Aufnahme? Bitte sag ja.", "¿Estabas grabando siquiera? Por favor, decí que sí."),
+      v("Hast du überhaupt aufgenommen?", "¿Estabas grabando siquiera?", "🔴", "Hast du überhaupt aufgenommen? Bitte sag ja.", "¿Estabas grabando siquiera? Por favor, decí que sí."),
       v("Schreibt uns eure Fragen in die Kommentare!", "¡Escríbannos sus preguntas en los comentarios!", "💬", "Schreibt uns eure Fragen in die Kommentare! Nette Fragen, bitte.", "¡Escríbannos sus preguntas en los comentarios! Preguntas amables, por favor."),
       v("Worum geht es in deinem Podcast?", "¿De qué se trata tu podcast?", "❓", "Worum geht es in deinem Podcast? Um Treppen, nur um Treppen.", "¿De qué se trata tu podcast? De escaleras, solo de escaleras."),
     ], [
@@ -217,7 +217,7 @@ const P: Record<string, Lesson> = {
     pcz("___ meinem Geburtstag kamen dreißig Leute.", "A mi cumpleaños vinieron treinta personas.", ["Zu", "In", "Nach", "Aus"], "Zu", "Eventos: «zu»."),
     pcz("Leg das Mikrofon bitte auf ___ Tisch!", "¡Poné el micrófono sobre la mesa, por favor!", ["den", "dem", "der", "das"], "den", "Adónde: acusativo."),
     qz("Tu invitado estornudó en la grabación. ¿Qué decís?", ["Das müssen wir später rausschneiden.", "Schreibt uns eure Fragen!", "Worum geht es?", "Herzlich willkommen!"], "Das müssen wir später rausschneiden.", "Se corta en la edición."),
-    { kind: "build", es: "¿Estabas grabando siquiera?", answer: "Warst du überhaupt auf Aufnahme", extra: ["Hast", "in", "übrigens"] },
+    { kind: "build", es: "¿Estabas grabando siquiera?", answer: "Hast du überhaupt aufgenommen", extra: ["Bist", "in", "übrigens"] },
     { kind: "write", es: "Decí que hoy los acompaña una persona muy especial.", references: ["Heute ist eine ganz besondere Person bei uns", "Bei uns ist heute eine ganz besondere Person"] },
     { kind: "dictation", de: "Das müssen wir später rausschneiden", es: "Eso lo tenemos que cortar después" },
     { kind: "speak", de: "Worum geht es in deinem Podcast", es: "¿De qué se trata tu podcast?" },

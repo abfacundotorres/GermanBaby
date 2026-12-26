@@ -95,7 +95,7 @@ export const UNITS_A2_PART8: Unit[] = [
         vocab: [
           { de: "benutzen", es: "usar", example: { de: "Wir benutzen den Bus.", es: "Usamos el colectivo." } },
           { de: "bauen", es: "construir", example: { de: "Wir bauen ein Haus.", es: "Construimos una casa." } },
-          { de: "starten", es: "arrancar / iniciar", example: { de: "Der Zug will gleich starten.", es: "El tren está por arrancar." } },
+          { de: "starten", es: "arrancar / iniciar", example: { de: "Das Auto will nicht starten.", es: "El auto no quiere arrancar." } },
           { de: "funktionieren", es: "funcionar", example: { de: "Der Drucker will nicht funktionieren.", es: "La impresora no quiere funcionar." } },
           { de: "stecken", es: "meter / estar metido", example: { de: "Ich will den Stecker in die Dose stecken.", es: "Quiero meter el enchufe en el tomacorriente." } },
           { de: "verschwinden", es: "desaparecer", example: { de: "Die Sonne wird bald hinter den Wolken verschwinden.", es: "El sol va a desaparecer pronto detrás de las nubes." } },

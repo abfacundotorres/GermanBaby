@@ -68,7 +68,7 @@ export const UNITS_B2_PART7: Unit[] = [
           { de: "die Rundreise", es: "el circuito turístico", example: { de: "Wir machen eine Rundreise.", es: "Hacemos un circuito turístico." } },
           { de: "die Halbpension", es: "la media pensión", example: { de: "Die Halbpension kostet extra.", es: "La media pensión cuesta extra." } },
           { de: "die Hauptsaison", es: "la temporada alta", example: { de: "In der Hauptsaison ist alles teuer.", es: "En temporada alta todo es caro." } },
-          { de: "die Anreise", es: "la llegada (viaje)", example: { de: "Die Anreise dauert zwei Tage.", es: "El viaje de llegada dura dos días." } },
+          { de: "die Anreise", es: "el viaje de ida / la llegada", example: { de: "Die Anreise dauert zwei Tage.", es: "El viaje de ida dura dos días." } },
           { de: "die Ermäßigung", es: "el descuento / la tarifa reducida", example: { de: "Es gibt eine Ermäßigung für Studenten.", es: "Hay una tarifa reducida para estudiantes." } }],
         exercises: [
           cz("In der ___ sind die Hotels besonders teuer.", "En la temporada alta los hoteles son especialmente caros.", ["Hauptsaison", "Halbpension", "Pauschalreise", "Rundreise"], "Hauptsaison", "«die Hauptsaison» = temporada alta."),
@@ -329,7 +329,7 @@ export const UNITS_B2_PART7: Unit[] = [
           { de: "abschmecken", es: "probar y ajustar el sabor", example: { de: "Wir müssen die Suppe abschmecken.", es: "Tenemos que probar y ajustar la sopa." } },
           { de: "das Training", es: "el entrenamiento", example: { de: "Das Training beginnt um sechs.", es: "El entrenamiento empieza a las seis." } },
           { de: "der Sportler", es: "el deportista", example: { de: "Der Sportler ist verletzt.", es: "El deportista está lesionado." } },
-          { de: "das Tor", es: "el gol / el portón", example: { de: "Das Tor fiel in der letzten Minute.", es: "El gol cayó en el último minuto." } },
+          { de: "das Tor", es: "el gol / el portón", example: { de: "Das Tor fiel in der letzten Minute.", es: "El gol llegó en el último minuto." } },
           { de: "der Ball", es: "la pelota", example: { de: "Der Ball ist rund.", es: "La pelota es redonda." } },
           { de: "die Disziplin", es: "la disciplina", example: { de: "Dafür braucht man Disziplin.", es: "Para eso se necesita disciplina." } },
           { de: "die Anstrengung", es: "el esfuerzo", example: { de: "Die Anstrengung hat sich gelohnt.", es: "El esfuerzo valió la pena." } }],
