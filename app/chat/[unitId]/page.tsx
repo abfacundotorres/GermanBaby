@@ -4,7 +4,7 @@ import { use, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { getUnit } from "@/lib/curriculum";
 import { assessPronunciation, MicError, prewarmSpeech, SpeechNotConfigured, speak, type PronunciationResult } from "@/lib/speech";
-import { addReport, addXp, aiAllowance, creditWord, getProgress, grantAchievement, logMistakes, markDid, update, useProgress } from "@/lib/progress";
+import { addXp, aiAllowance, creditWord, getProgress, grantAchievement, logMistakes, markDid, update, useProgress } from "@/lib/progress";
 import { callAi } from "@/lib/ai";
 import { CHAT_TURNS, pickTargets } from "@/lib/chatplan";
 import { PronunciationReport } from "@/components/PronunciationReport";
@@ -34,14 +34,6 @@ export default function ChatPage({ params }: { params: Promise<{ unitId: string 
   const [showEs, setShowEs] = useState(false);
   const [targets, setTargets] = useState<{ de: string; es: string }[]>([]);
   const [used, setUsed] = useState<string[]>([]);
-  const [flagged, setFlagged] = useState<number[]>([]);
-  /** Anota el turno entero: lo que dijiste, la corrección y la respuesta del personaje. */
-  const flag = (i: number) => {
-    const me = msgs[i], bot = msgs[i + 1];
-    if (me.role !== "user") return;
-    addReport(`chat/${unitId}`, "charla", `dije «${me.text}» · corrección: ${me.correction?.hasErrors ? `«${me.correction.corrected}» (${me.correction.explanation})` : "ninguna"} · respondió «${bot?.text ?? ""}»`);
-    setFlagged((f) => [...f, i]);
-  };
   const [toasts, setToasts] = useState<string[]>([]);
   const bottom = useRef<HTMLDivElement>(null);
 
@@ -189,9 +181,6 @@ export default function ChatPage({ params }: { params: Promise<{ unitId: string 
                   <PronunciationReport result={m.pron} compact />
                 </div>
               )}
-              {m.correction && (flagged.includes(i)
-                ? <span className="small muted" style={{ alignSelf: "flex-end" }}>🚩 Anotado</span>
-                : <button className="small muted" style={{ alignSelf: "flex-end", background: "none", border: 0, textDecoration: "underline", cursor: "pointer" }} onClick={() => flag(i)}>🚩 Algo está mal en este turno</button>)}
             </div>
           ),
         )}

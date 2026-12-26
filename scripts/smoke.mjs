@@ -148,8 +148,6 @@ check((await visible(page.getByText("Charla de hoy hecha"))) && (await visible(p
 check(await page.evaluate(() => { const p = JSON.parse(localStorage.getItem("germanbaby.progress.v1")); return p.daily.did.includes("chat") && p.srs["Tschüss"].box === 4; }), "usar una palabra vencida en la charla cuenta como repaso");
 
 // 9c) Control, alemán real, repaso desbordado y avisos.
-await page.getByRole("button", { name: /Algo está mal en este turno/ }).first().click();
-check(await visible(page.getByText("🚩 Anotado")), "se puede marcar un turno de la charla");
 await page.evaluate(() => {
   const day = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return d; };
   const lessons = {};
@@ -168,7 +166,7 @@ check(link?.startsWith("https://") && (await visible(page.getByText("Escribí co
 await page.goto(URL + "/perfil", { waitUntil: "networkidle" });
 await page.getByPlaceholder(/Anotá algo confuso/).fill("prueba");
 await page.getByRole("button", { name: /Agregar nota/ }).click();
-check(await visible(page.getByText("🚩 Avisos (2)")), "el perfil junta la nota y el turno marcado");
+check(await visible(page.getByText("🚩 Avisos (1)")), "el perfil guarda la nota");
 
 // 9d) Mi meta: proyección, minutos medidos, registro de charla con una persona y fecha.
 await page.goto(URL + "/meta", { waitUntil: "networkidle" });

@@ -319,7 +319,7 @@ En `/perfil`: «Guardar archivo» descarga un `.json` con el progreso y los hist
 
 ## Avisos de ejercicios, versión de datos, patrones y generadores
 
-- **Avisos** (`addReport` en `lib/progress.ts`): notas sueltas desde `/perfil`, turnos marcados en la charla y errores de la IA (hasta 300, sin duplicar); viajan con el progreso y la nube. En `/perfil` se copian como texto para corregirlos en lote. Los ejercicios no tienen botón de reporte: quien está aprendiendo no puede saber si el contenido está mal, así que eso lo cubren los tests y la revisión.
+- **Avisos** (`addReport` en `lib/progress.ts`): notas sueltas desde `/perfil` y errores de la IA (hasta 300, sin duplicar); viajan con el progreso y la nube. En `/perfil` se copian como texto para corregirlos en lote. Los ejercicios y las charlas no tienen botón de reporte: quien está aprendiendo no puede saber si el contenido está mal, así que eso lo cubren los tests y la revisión.
 - **Versión del formato** (`lib/migrate.ts`, `SCHEMA_VERSION`): el progreso guarda su versión; al cargar o restaurar se migra paso a paso. Datos de una versión más nueva no se tocan. Para cambiar el formato: subir la versión, agregar el paso en `MIGRATIONS` y sumar una copia de ejemplo en `tests/fixtures/` (hoy `progress-v1.json`, probada en `tests/migrate.test.ts`).
 - **Errores que se repiten** (`lib/patterns.ts`, en `/practice`): sin IA, detecta la misma confusión (p. ej. «dem» por «den», 3 veces o más) o una categoría que concentra el 35 % de los errores, y deja practicarlos.
 - **Generadores de contenido** (`tools/generators/`, con su README): los scripts y las especificaciones con que se armaron las tandas de B2; son de un solo uso, sirven de plantilla.
