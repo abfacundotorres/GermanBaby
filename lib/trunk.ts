@@ -12,7 +12,7 @@ export const TRUNK: Record<Level, string[]> = {
   A2: ids("vergangenheit gesundheit kleidung gruende geschenke ort reise arbeit charakter kommunikation adverbien pruefung-a2 aussprache-2"),
   B1: ids("erzaehlen wuensche relativ passiv ziele genitiv meinung praeposition-verben konjunktiv-vergangenheit konnektoren argumente genus falsche-freunde email-b1 planen-b1 vortrag-b1 erlebnis-b1 aussprache-3 pruefung-b1"),
   B2: ids("indirekte-rede partizipien nominalstil passiv-plus konnektoren-b2 meinungstext satzbau-b2 infinitiv-futur register kollokationen verben-praep2 umgangssprache zweiteilig zustandspassiv konj2-vergangenheit lassen-plus diskussion-b2 grafik-b2 pruefung-b2"),
-  C1: ids("bruecke-c1 akademisch konzessiv irrealis relativ-plus wortbildung funktionsverben vermutung redewendungen-c1 diskussion-c1 textanalyse medien-c1 technik-c1 pruefung-c1"),
+  C1: ids("bruecke-c1 akademisch konzessiv irrealis relativ-plus wortbildung funktionsverben vermutung verantwortung-c1 prognosen-c1 redewendungen-c1 diskussion-c1 textanalyse medien-c1 technik-c1 pruefung-c1"),
 };
 export const TRUNK_IDS = new Set(Object.values(TRUNK).flat());
 
@@ -45,7 +45,7 @@ export const TOPIC_CATEGORIES = [
   { id: "gente", label: "Gente y emociones", emoji: "👥", units: ids(`leute familie-a1 anruf-a1 nachbar-a1 tagesablauf-a1
     telefon-phrasen verabredung-phrasen smalltalk-a2 einladung-a2 babysitter-a2 spielplatz-a2 fotos-a2
     beziehung2 nachbarschaft nachbarn-b1 freundschaft-b1 streit-b1 heimweh-b1 kindheit-b1 baby-b1 klassentreffen-b1 geheimnis-b1 fernbeziehung-b1 trennung-b1 erste-liebe-b1 grosseltern-b1 gewohnheiten-b1 vergesslich-b1 leihen-b1 hochzeit-b1 erbe-b1
-    gefuehle-b2 charakter-b2 umgang-b2 haltung-b2 einsamkeit-b2 generationen-b2 luegen-b2 schoenheit-b2 glueck-b2 aufschieben-b2 mut-b2 geruechte-b2 zufall-b2 perfektion-b2 vertrauen-b2 abschied-b2 stille-b2 zeit-b2 vermitteln-b2 absage-b2`) },
+    gefuehle-b2 charakter-b2 umgang-b2 haltung-b2 einsamkeit-b2 generationen-b2 luegen-b2 schoenheit-b2 glueck-b2 aufschieben-b2 mut-b2 geruechte-b2 zufall-b2 perfektion-b2 vertrauen-b2 abschied-b2 stille-b2 zeit-b2 vermitteln-b2 absage-b2 zwischentoene-c1 diplomatie-c1`) },
   { id: "ocio", label: "Tiempo libre y fiestas", emoji: "🎬", units: ids(`hobby-a1 geburtstag-a1 sport-a1 buecherei-a1 park-a1 wochenende-a1 zoo-a1 filmabend-a1 musik-a1 weihnachten-a1 schwimmbad-a1 zirkus-a1 party-a1
     freizeit2 feste-phrasen freizeit-a2 fitness-a2 friseur-a2 kino-a2 schwimmbad-a2 museum-a2 tanzen-a2 konzert-a2 spieleabend-a2 bibliothek-a2 joggen-a2 silvester-a2 angeln-a2 geburtstag-a2 ostern-a2
     freizeit3 film-b1 fest-b1 chor-b1 theater-b1 fussball-b1 hobby-b1 podcast-b1

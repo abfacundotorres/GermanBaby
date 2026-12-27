@@ -8,7 +8,7 @@ import { startCapture, type CaptureEnd } from "./capture";
 import { pcmToWav } from "./pcm";
 import { clipKey, getClip, putClip } from "./audiocache";
 import { azureQuotaReached } from "./pricing";
-import { basicAssessment } from "./text";
+import { basicAssessment, joinTranscripts } from "./text";
 
 type SDK = typeof import("microsoft-cognitiveservices-speech-sdk");
 
@@ -66,7 +66,7 @@ function listenBrowser(opts: { maxSeconds: number; continuous: boolean }, hooks:
       clearTimeout(timer);
       hooks.onProcessing?.();
       if (failed) reject(failed);
-      else resolve({ text: parts.filter(Boolean).join(" ").trim(), seconds: (Date.now() - t0) / 1000, ended });
+      else resolve({ text: joinTranscripts(parts), seconds: (Date.now() - t0) / 1000, ended });
     };
     hooks.registerFinish?.(() => { try { rec.stop(); } catch { /* ya terminó */ } });
     try { rec.start(); } catch (e) { clearTimeout(timer); reject(e as Error); }

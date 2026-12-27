@@ -23,3 +23,5 @@ Orden de niveles usado: A1 → A2 → B1 → B2 (y repite). Plantillas: `leben-3
 - Las traducciones al español no pueden llevar palabras alemanas; `example.de` debe contener el vocab; en `build`, los tokens extra no pueden aparecer en la respuesta.
 - Palabras raras pueden requerir entrada en `tests/spell-ok.txt` (minúsculas, una por línea).
 - El smoke es flaky (~50%) en «No me acuerdo»: el script reintenta hasta 3 veces.
+- Una unidad con reglas de gramática (`grammar`) va en el tronco (`lib/trunk.ts`); las demás, en una categoría de temas. En C1, además, sumala a `C1_ORDER` (`lib/curriculum.ts`).
+- `node scripts/smoke-mic.mjs --url … --wav voz.wav` prueba todo lo que usa el micrófono con Azure simulado (el wav: unos segundos de sonido y después silencio).

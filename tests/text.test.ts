@@ -107,3 +107,10 @@ test("basicAssessment: puntaje por palabras sin Azure", async () => {
   const libre = basicAssessment("", "guten Tag");
   assert.equal(libre.words.length, 2);
 });
+
+test("transcripción del navegador: no repite lo que Android manda acumulado", async () => {
+  const { joinTranscripts } = await import("../lib/text.ts");
+  assert.equal(joinTranscripts(["ich", "ich heiße", "ich heiße Anna", "ich komme aus Argentinien"]), "ich heiße Anna ich komme aus Argentinien");
+  assert.equal(joinTranscripts(["Guten Tag", undefined, " ", "wie geht es"]), "Guten Tag wie geht es");
+  assert.equal(joinTranscripts(["ich", "ichbezogen"]), "ich ichbezogen"); // palabra distinta, no acumulada
+});

@@ -201,5 +201,6 @@ Paquetes en `lib/content/leben-1.ts` … `leben-6.ts` (cada uno exporta un `Pack
 - **Contenido A2 (`leben-8.ts`):** frases para situaciones reales — compras (`einkaufen-phrasen`), tren (`bahn-phrasen`), departamento (`wohnung-phrasen`), fiestas y deseos (`feste-phrasen`); entran antes del simulacro de A2.
 - **Contenido A2 (`leben-9.ts`):** médico y farmacia (`arzt-phrasen`), trámites, correo y banco (`amt-phrasen`), restaurante (`restaurant-phrasen`), conocer gente y teléfono (`telefon-phrasen`).
 - **Contenido A2 (`leben-10.ts`):** ropa (`kleidung-phrasen`), hotel (`hotel-phrasen`), citas y planes (`verabredung-phrasen`), trabajo (`arbeit-phrasen`).
+- **Contenido C1 (`leben-81.ts`):** leer entre líneas (`zwischentoene-c1`), criticar con tacto (`diplomatie-c1`), asumir errores con modales en pasado irreal (`verantwortung-c1`), pronósticos y Futur II (`prognosen-c1`).
 
 Para sumar otro paquete: crear `leben-N.ts` que exporte `PACK_LEBEN_N` y agregarlo a `PACKS` en `leben.ts`. Los contenidos solo los revisé yo y los tests; no hubo revisión de un hablante nativo.

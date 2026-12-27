@@ -142,3 +142,19 @@ export function basicAssessment(reference: string, heard: string) {
   const accuracy = Math.round((100 * same) / n);
   return { pronScore: accuracy, accuracy, completeness: Math.round((100 * said) / n), words };
 }
+
+/**
+ * Une los resultados finales del reconocimiento del navegador. Chrome de Android, en modo continuo, repite en
+ * cada resultado lo ya dicho («ich», «ich heiße», «ich heiße Anna»): si uno empieza igual que el anterior, lo reemplaza.
+ */
+export function joinTranscripts(parts: (string | undefined)[]): string {
+  const out: string[] = [];
+  for (const raw of parts) {
+    const p = raw?.trim();
+    if (!p) continue;
+    const prev = out[out.length - 1];
+    if (prev && `${p} `.toLowerCase().startsWith(`${prev} `.toLowerCase())) out[out.length - 1] = p;
+    else out.push(p);
+  }
+  return out.join(" ");
+}
