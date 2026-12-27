@@ -17,7 +17,7 @@ export const PRACTICE2_A2B: Record<string, Lesson> = {
   haushalt: pn("la casa y las tareas",
     "Repasar los aparatos, los muebles y las acciones de la casa con verbos separables.",
     [
-      cz("Mein ___ ist zu leise.", "Mi despertador suena muy bajo.", ["Wecker", "Herd", "Topf", "Kissen"], "Wecker", "«der Wecker» = despertador."),
+      cz("Mein ___ ist zu leise.", "Mi despertador suena demasiado bajo.", ["Wecker", "Herd", "Topf", "Kissen"], "Wecker", "«der Wecker» = despertador."),
       cz("Ich ___ das Licht aus.", "Apago la luz.", ["schalte", "wache", "räume", "putze"], "schalte", "«ausschalten»: Ich schalte das Licht aus."),
       cz("Die Wäsche ist in der ___.", "La ropa está en el lavarropas.", ["Waschmaschine", "Garage", "Schublade", "Heizung"], "Waschmaschine", "«die Waschmaschine» = lavarropas."),
       cz("Ich muss mein Zimmer ___.", "Tengo que ordenar mi cuarto.", ["aufräumen", "aufwachen", "einschalten", "auspacken"], "aufräumen", "«aufräumen» = ordenar."),
@@ -32,13 +32,13 @@ export const PRACTICE2_A2B: Record<string, Lesson> = {
     "Sábado de limpieza", "Mia y Tom limpian la casa",
     [
       ["m", "Tom", "Mia, steh auf! Es ist schon neun Uhr.", "¡Mia, levantate! Ya son las nueve."],
-      ["f", "Mia", "Ich habe verschlafen. Mein Wecker war zu leise.", "Me quedé dormida. Mi despertador sonaba muy bajo."],
+      ["f", "Mia", "Ich habe verschlafen. Mein Wecker war zu leise.", "Me quedé dormida. Mi despertador sonaba demasiado bajo."],
       ["m", "Tom", "Räum bitte dein Zimmer auf. Ich nehme den Staubsauger.", "Ordená tu cuarto, por favor. Yo agarro la aspiradora."],
       ["f", "Mia", "Gut. Und die Wäsche ist noch in der Waschmaschine.", "Bien. Y la ropa todavía está en el lavarropas."],
       ["m", "Tom", "Ich schalte sie jetzt aus.", "La apago ahora."],
     ],
     [
-      ch("¿Por qué se quedó dormida Mia?", ["Su despertador sonaba muy bajo", "Se acostó muy tarde", "Estaba enferma", "No tenía despertador"], "«Mein Wecker war zu leise»."),
+      ch("¿Por qué se quedó dormida Mia?", ["Su despertador sonaba demasiado bajo", "Se acostó muy tarde", "Estaba enferma", "No tenía despertador"], "«Mein Wecker war zu leise»."),
       ch("¿Qué hace Tom con la aspiradora?", ["La usa para limpiar", "La repara", "La vende", "La guarda"], "«Ich nehme den Staubsauger»."),
       tf("La ropa ya está seca.", false, "Todavía está en la Waschmaschine."),
     ]),
@@ -140,7 +140,7 @@ export const PRACTICE2_A2B: Record<string, Lesson> = {
       qz("¿Qué nos da la vaca?", ["Die Milch", "Das Wasser", "Das Salz", "Der Honig"], "Die Milch", "«Die Kuh gibt uns Milch»."),
       { kind: "build", es: "El cielo está lleno de estrellas", answer: "Der Himmel ist voller Sterne", extra: ["Mond", "viele"] },
       { kind: "build", es: "La isla está en el norte", answer: "Die Insel ist im Norden", extra: ["Süden", "der"] },
-      { kind: "write", es: "Hoy hacen diez grados", references: ["Heute sind es zehn Grad"] },
+      { kind: "write", es: "Hoy hace diez grados", references: ["Heute sind es zehn Grad"] },
       { kind: "write", es: "Sobre el río hay un puente", references: ["Über den Fluss führt eine Brücke", "Es gibt eine Brücke über den Fluss"] },
       { kind: "dictation", de: "Im Frühling blühen die Blumen im Garten", es: "En primavera florecen las flores del jardín" },
       { kind: "speak", de: "Die Landschaft ist wunderschön", es: "El paisaje es hermosísimo" },
@@ -183,7 +183,7 @@ export const PRACTICE2_A2B: Record<string, Lesson> = {
       ["f", "Lena", "Und danach machen wir eine Pause.", "Y después hacemos una pausa."],
     ],
     [
-      ch("¿Qué tienen mañana?", ["Un examen", "Una excursión", "Una fiesta", "Un vacío de clases"], "«einen Test»."),
+      ch("¿Qué tienen mañana?", ["Un examen", "Una excursión", "Una fiesta", "Un día libre"], "«einen Test»."),
       ch("¿Qué fue difícil?", ["El último ejercicio", "El diccionario", "La tarea de ayer", "El horario"], "«die letzte Übung»."),
       tf("Max escribe las reglas en su cuaderno.", true, "«in mein Heft»."),
     ]),
@@ -367,7 +367,7 @@ export const PRACTICE2_A2B: Record<string, Lesson> = {
     [
       cz("Der Weg ist sehr ___. Wir brauchen Zeit.", "El camino es muy empinado. Necesitamos tiempo.", ["steil", "rund", "weich", "satt"], "steil", "«steil» = empinado."),
       cz("Der Tisch ist ___ und hat keine Ecken.", "La mesa es redonda y no tiene esquinas.", ["rund", "schmal", "viereckig", "dunkel"], "rund", "«rund» = redondo."),
-      cz("Ich esse kein Fleisch. Ich bin ___.", "No como carne. Soy vegetariano.", ["vegetarisch", "unmöglich", "fremd", "knapp"], "vegetarisch", "«vegetarisch» = vegetariano."),
+      cz("Ich esse kein Fleisch. Ich esse ___.", "No como carne. Como vegetariano.", ["vegetarisch", "unmöglich", "fremd", "knapp"], "vegetarisch", "«vegetarisch» = vegetariano."),
       cz("Danke, ich bin ___. Ich esse nichts mehr.", "Gracias, estoy lleno. No como más nada.", ["satt", "hungrig", "schlank", "bunt"], "satt", "«satt» = lleno, satisfecho."),
       qz("¿Qué significa «schmal»?", ["Angosto", "Ancho", "Profundo", "Redondo"], "Angosto", "«schmal» = angosto."),
       { kind: "build", es: "El lago es muy profundo", answer: "Der See ist sehr tief", extra: ["flach", "das"] },
@@ -375,7 +375,7 @@ export const PRACTICE2_A2B: Record<string, Lesson> = {
       { kind: "write", es: "El pan está fresco", references: ["Das Brot ist frisch"] },
       { kind: "write", es: "Eso es imposible", references: ["Das ist unmöglich"] },
       { kind: "dictation", de: "Der Weg ist schmal und sehr steil", es: "El camino es angosto y muy empinado" },
-      { kind: "speak", de: "Die Hose ist zu eng", es: "El pantalón me queda muy justo" },
+      { kind: "speak", de: "Die Hose ist zu eng", es: "El pantalón me queda demasiado justo" },
     ],
     "Un paseo al lago", "Dos amigos caminan hasta un lago",
     [

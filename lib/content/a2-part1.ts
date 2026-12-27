@@ -143,7 +143,7 @@ export const UNITS_A2_PART1: Unit[] = [
           {
             title: "El pasado corto de sein, haben y los modales",
             body: [
-              "Para «sein», «haben» y los modales no se usa el Perfekt: se usa este pasado corto (Präteritum), que es más fácil. Los modales pierden la diéresis (ä/ö/ü) y agregan -te.",
+              "Para «sein», «haben» y los modales casi no se usa el Perfekt: se prefiere este pasado corto (Präteritum), que es más fácil. Los modales agregan -te, y können y müssen pierden la diéresis.",
             ],
             table: {
               head: ["", "können", "müssen", "wollen", "sein", "haben"],
@@ -388,7 +388,7 @@ export const UNITS_A2_PART1: Unit[] = [
         ],
         exercises: [
           { kind: "quiz", question: "Ich freue ___. (sich freuen)", options: ["mich", "dich", "sich", "mir"], answer: "mich", explanation: "Con «ich»: mich.", category: "gramática" },
-          { kind: "quiz", question: "Wir treffen ___.", options: ["uns", "euch", "sich", "mich"], answer: "uns", explanation: "Con «wir»: uns.", category: "gramática" },
+          { kind: "quiz", question: "Wir treffen ___. (sich treffen)", options: ["uns", "euch", "sich", "mich"], answer: "uns", explanation: "Con «wir»: uns.", category: "gramática" },
           { kind: "quiz", question: "Du fühlst ___ nicht gut.", options: ["dich", "mich", "sich", "uns"], answer: "dich", explanation: "Con «du»: dich.", category: "gramática" },
           { kind: "quiz", question: "___ Sie viel Wasser! (trinken)", options: ["Trinken", "Trinkt", "Trink", "Trinke"], answer: "Trinken", explanation: "Con «Sie»: infinitivo + Sie.", category: "gramática" },
           { kind: "quiz", question: "___ schnell! (kommen, a un amigo)", options: ["Komm", "Kommen", "Kommt", "Kommst"], answer: "Komm", explanation: "Con «du»: se saca la terminación.", category: "gramática" },

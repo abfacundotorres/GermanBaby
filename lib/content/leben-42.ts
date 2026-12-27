@@ -76,7 +76,7 @@ const U = [
       v("Der Kuchen kommt für vierzig Minuten in den Ofen.", "La tarta va al horno durante cuarenta minutos.", "⏲️", "Der Kuchen kommt für vierzig Minuten in den Ofen. Danach essen wir.", "La tarta va al horno durante cuarenta minutos. Después comemos."),
     ], [
       cz("___ fehlen noch zwei Eier.", "Me faltan dos huevos.", ["Mir", "Ich", "Mich", "Mein"], "Mir", "«fehlen» + dativo."),
-      cz("Dann ___ man das Mehl dazu.", "Después se agrega la harina.", ["gibt", "geben", "nimmt", "isst"], "gibt", "«dazugeben» = agregar; «man» va con él/ella."),
+      cz("Dann ___ man das Mehl dazu.", "Después se agrega la harina.", ["gibt", "geben", "trinkt", "isst"], "gibt", "«dazugeben» = agregar; «man» va con él/ella."),
       cz("Man muss alles gut ___.", "Hay que revolver todo bien.", ["umrühren", "umziehen", "aufmachen", "einkaufen"], "umrühren", "Con una cuchara."),
       cz("Der Kuchen kommt in ___ Ofen.", "La tarta va al horno.", ["den", "dem", "der", "das"], "den", "Movimiento: «in» + acusativo."),
       { kind: "build", es: "Primero se pican las cebollas", answer: "Zuerst schneidet man die Zwiebeln klein", extra: ["schneiden", "der", "groß"] },

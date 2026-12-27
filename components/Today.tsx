@@ -131,7 +131,7 @@ export default function Today() {
       {steps.length > 0 && steps.every((x) => x.done) && minutes < goal && (
         <span className="small">Terminaste el plan y te quedan {goal - minutes} min: hacé <Link href="/practice" style={{ textDecoration: "underline" }}>práctica</Link>, <Link href="/hoeren" style={{ textDecoration: "underline" }}>escuchá</Link> o seguí con otra lección del camino.</span>
       )}
-      {remind.person && <Link href="/meta" className="small" style={{ textDecoration: "underline", color: "inherit" }}>🧑‍🤝‍🧑 Esta semana todavía no hablaste con una persona</Link>}
+      {remind.person && <Link href="/preparar" className="small" style={{ textDecoration: "underline", color: "inherit" }}>🧑‍🤝‍🧑 Esta semana todavía no hablaste con una persona: preparar una charla</Link>}
       {topicsOpen && !overloaded && <Link href="/temas" className="small" style={{ textDecoration: "underline", color: "inherit" }}>🧭 ¿Querés más? Elegí un tema que te interese</Link>}
       <Link href="/perfil#avisos" className="small muted" style={{ textDecoration: "underline" }}>🚩 Anotar algo que no anduvo o no se entendió</Link>
       {syncFailing && (

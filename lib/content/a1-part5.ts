@@ -394,7 +394,7 @@ export const UNITS_A1_PART5: Unit[] = [
           { kind: "build", es: "Tomé café", answer: "Ich habe Kaffee getrunken", extra: ["bin", "trinken", "getrinkt"] },
           { kind: "build", es: "Nos fuimos a casa", answer: "Wir sind nach Hause gegangen", extra: ["haben", "gehen", "Haus"], alts: ["Nach Hause sind wir gegangen"] },
           { kind: "write", es: "Ayer cociné", references: ["Gestern habe ich gekocht", "Ich habe gestern gekocht"] },
-          { kind: "write", es: "Viajamos en tren", references: ["Wir sind mit dem Zug gefahren"] },
+          { kind: "write", es: "Viajamos en tren (pasado)", references: ["Wir sind mit dem Zug gefahren"] },
           { kind: "dictation", de: "aufgestanden", es: "levantado" },
           { kind: "speak", de: "Ich habe gut geschlafen", es: "Dormí bien" },
         ],

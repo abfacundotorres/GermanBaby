@@ -78,7 +78,7 @@ const U = [
       cz("Sie müssen zuerst Münzen ___.", "Primero tiene que poner monedas.", ["einwerfen", "einwerfe", "eingeworfen", "wegwerfen"], "einwerfen", "«einwerfen» = meter por la ranura."),
       cz("Der Pullover darf nicht in ___ Trockner.", "El pulóver no puede ir al secarropas.", ["den", "dem", "der", "das"], "den", "Hacia adentro: acusativo."),
       cz("Meine ___ Hemden sind jetzt rosa.", "Mis camisas blancas ahora son rosas.", ["weißen", "weiße", "weißer", "weißes"], "weißen", "Plural después de «meine»: -en."),
-      cz("Wie lange ___ das kurze Programm?", "¿Cuánto dura el programa corto?", ["dauert", "dauern", "kostet", "braucht"], "dauert", "Duración: «dauern»."),
+      cz("Wie lange ___ das kurze Programm?", "¿Cuánto dura el programa corto?", ["dauert", "dauern", "kostet", "wäscht"], "dauert", "Duración: «dauern»."),
       { kind: "build", es: "¿Acá puedo comprar jabón para la ropa?", answer: "Kann ich hier Waschmittel kaufen", extra: ["dort", "kaufe", "kannst"] },
       { kind: "write", es: "Preguntá cómo funciona este lavarropas.", references: ["Wie funktioniert diese Waschmaschine", "Wie funktioniert die Waschmaschine"] },
       { kind: "dictation", de: "Der Pullover darf nicht in den Trockner", es: "El pulóver no puede ir al secarropas" },
@@ -207,7 +207,7 @@ const P: Record<string, Lesson> = {
   "waschsalon-a2": practice("lavadero", "Repasar el lavadero con situaciones nuevas.", [
     pcz("Bitte legen Sie die Wäsche in ___ Korb.", "Por favor, ponga la ropa en el canasto.", ["den", "dem", "der", "das"], "den", "«legen in» + acusativo: movimiento."),
     pcz("Meine ___ Socken sind weg.", "Mis medias negras desaparecieron.", ["schwarzen", "schwarze", "schwarzer", "schwarzes"], "schwarzen", "Plural con posesivo: -en."),
-    pcz("Das lange Programm ___ zwei Stunden.", "El programa largo dura dos horas.", ["dauert", "dauern", "braucht", "kostet"], "dauert", "Duración."),
+    pcz("Das lange Programm ___ zwei Stunden.", "El programa largo dura dos horas.", ["dauert", "dauern", "wäscht", "kostet"], "dauert", "Duración."),
     qz("¿Qué significa «Der Pullover darf nicht in den Trockner»?", ["No hay que ponerlo en el secarropas", "No está seco", "No entra en la valija", "No hace falta lavarlo"], "No hay que ponerlo en el secarropas", "«nicht dürfen» = prohibido."),
     { kind: "build", es: "¿Cuánto dura el programa corto?", answer: "Wie lange dauert das kurze Programm", extra: ["viel", "der", "dauern"] },
     { kind: "write", es: "Preguntá si acá podés comprar jabón para la ropa.", references: ["Kann ich hier Waschmittel kaufen", "Kann man hier Waschmittel kaufen"] },

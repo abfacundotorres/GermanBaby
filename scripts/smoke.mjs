@@ -27,7 +27,7 @@ const pageErrors = [];
 page.on("pageerror", (e) => pageErrors.push(e.message));
 
 // 1) Todas las pantallas responden.
-for (const p of ["/", "/review", "/library", "/words", "/exam", "/mixed", "/glosario", "/perfil", "/nivel", "/progreso", "/schreiben", "/sprechen", "/hoeren", "/temas", "/control", "/echt", "/meta", "/voz"]) {
+for (const p of ["/", "/review", "/library", "/words", "/exam", "/mixed", "/glosario", "/perfil", "/nivel", "/progreso", "/schreiben", "/sprechen", "/hoeren", "/temas", "/control", "/echt", "/meta", "/voz", "/preparar"]) {
   const r = await page.goto(URL + p, { waitUntil: "networkidle" });
   check(r?.status() === 200, `${p} responde 200`);
 }
@@ -180,6 +180,24 @@ await page.goto(URL + "/library", { waitUntil: "networkidle" });
 await page.waitForTimeout(5600);
 await page.goto(URL + "/", { waitUntil: "networkidle" });
 check(await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("germanbaby.progress.v1")).study)[0] >= 1805), "el contador mide el tiempo de estudio");
+
+// 9e) Preparar la charla: elegir tema, ver el machete, practicar y anotar lo que no salió (la IA se simula).
+await page.route("**/api/phrase", (r) => r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ de: "Mein Akku ist leer.", note: "«der Akku» = la batería.", _usage: { input: 1, output: 1, model: "x" } }) }));
+await page.goto(URL + "/preparar", { waitUntil: "networkidle" });
+await page.getByLabel("Buscar tema").fill("hotel");
+await page.getByRole("button", { name: /Frases para el hotel/ }).click();
+check((await visible(page.getByText("Ich habe ein Zimmer reserviert.").first())) && (await visible(page.getByText("Lo que te pueden preguntar"))), "el tema elegido muestra frases y preguntas");
+await page.getByRole("button", { name: /Practicar en voz alta/ }).click();
+check(await visible(page.getByText("Frases para decir")), "la práctica de la charla empieza");
+await page.goto(URL + "/preparar?tema=hotel-phrasen", { waitUntil: "networkidle" });
+await page.getByLabel("Lo que quisiste decir, en español").fill("Me quedé sin batería");
+await page.getByRole("button", { name: /Cómo se dice/ }).click();
+await page.getByRole("button", { name: "Guardar en mi repaso" }).click();
+check((await visible(page.getByText(/Guardada/))) && (await page.evaluate(() => { const p = JSON.parse(localStorage.getItem("germanbaby.progress.v1")); return p.own["Mein Akku ist leer."].es === "Me quedé sin batería" && p.srs["Mein Akku ist leer."].box === 1; })), "lo que no supiste decir entra al repaso");
+await page.evaluate(() => { const k = "germanbaby.progress.v1", p = JSON.parse(localStorage.getItem(k)); p.srs = { "Mein Akku ist leer.": { box: 1, due: "2020-01-01" } }; localStorage.setItem(k, JSON.stringify(p)); });
+await page.goto(URL + "/review", { waitUntil: "networkidle" });
+await page.getByRole("button", { name: /Repasar 1 palabra/ }).click();
+check((await visible(page.getByText(/Me quedé sin batería|Mein Akku ist leer/).first())), "la frase propia vuelve en el repaso");
 
 check(pageErrors.length === 0, `sin errores de JavaScript (${pageErrors.length})`);
 await browser.close();

@@ -185,7 +185,7 @@ const P: Record<string, Lesson> = {
     ["m", "Tim", "Wir haben dieses Jahr aber nur rote Eier angemalt.", "Pero este año solo pintamos huevos rojos."],
   ], [
     ch("¿Dónde está el huevo?", ["Abajo del sofá", "En el jardín", "En la heladera", "En la cama"], "«unter dem Sofa»"),
-    ch("¿Por qué el color es una mala señal?", ["El huevo no era verde", "Tim odia el verde", "Es de chocolate", "Es de otro chico"], "«nur rote Eier angemalt»"),
+    ch("¿Por qué el color es una mala señal?", ["No pintaron verdes", "Tim odia el verde", "Es de chocolate", "Es de otro chico"], "«nur rote Eier angemalt»"),
     tf("El huevo está fresco.", false, "«hier riecht etwas»"),
   ]),
   "stau-a2": practice("el tránsito", "Repasar demoras y avisos con situaciones nuevas.", [

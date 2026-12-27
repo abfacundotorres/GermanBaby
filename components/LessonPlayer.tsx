@@ -123,6 +123,8 @@ type PlayerProps = {
   resumeKey?: string;
   /** Resumen de lo aprendido, que se muestra en la pantalla final. */
   recap?: ReactNode;
+  /** Si se pasa, el botón final vuelve a la pantalla que abrió la práctica en vez de ir al inicio. */
+  onExit?: () => void;
   onFinish: (info: FinishInfo) => { extraXp?: number; stars?: number; achievements?: string[] };
   onStepResult?: (step: Step, result: "ok" | "hold" | "bad") => void;
 };
@@ -156,6 +158,7 @@ function Session({
   resumeKey,
   init,
   recap,
+  onExit,
   onFinish,
   onStepResult,
 }: PlayerProps & { init?: Saved }) {
@@ -349,7 +352,7 @@ function Session({
           {summary.streak > 0 && <div className="banner streak-banner">🔥 ¡Racha de {summary.streak} día{summary.streak > 1 ? "s" : ""}!</div>}
           {summary.levelUp && <div className="banner level-banner">🚀 ¡Subiste al nivel {summary.levelUp}!</div>}
           {recap && <div style={{ width: "100%" }}>{recap}</div>}
-          <Link href="/" className="btn btn-primary btn-block btn-lg">Continuar</Link>
+          {onExit ? <button className="btn btn-primary btn-block btn-lg" onClick={onExit}>Continuar</button> : <Link href="/" className="btn btn-primary btn-block btn-lg">Continuar</Link>}
         </main>
       </div>
     );
@@ -427,7 +430,7 @@ function Session({
           <div className="h1">¡Sin corazones!</div>
           <p className="muted">Tranqui: no perdés tus XP ni tu progreso. Probá la lección de nuevo.</p>
           <button className="btn btn-primary btn-block btn-lg" onClick={retry}>Practicar de nuevo</button>
-          <Link href="/" className="btn btn-block">Salir</Link>
+          {onExit ? <button className="btn btn-block" onClick={onExit}>Salir</button> : <Link href="/" className="btn btn-block">Salir</Link>}
         </Modal>
       )}
 
@@ -437,7 +440,7 @@ function Session({
           <div className="h2">¿Salir de la lección?</div>
           <p className="muted">{resumeKey ? "Tu avance se guarda: podés retomar esta lección cuando quieras." : "Si salís ahora, perdés lo que avanzaste."}</p>
           <button className="btn btn-primary btn-block btn-lg" onClick={() => setConfirmExit(false)}>Seguir practicando</button>
-          <Link href="/" className="btn btn-block">Salir</Link>
+          {onExit ? <button className="btn btn-block" onClick={onExit}>Salir</button> : <Link href="/" className="btn btn-block">Salir</Link>}
         </Modal>
       )}
     </div>

@@ -365,7 +365,7 @@ const T: Record<string, Lesson> = {
     ["m", "Jan", "Der Besichtigungstermin ist am Samstag. Die Wohnfläche beträgt sechzig Quadratmeter.", "La fecha de la visita es el sábado. La superficie habitable es de sesenta metros cuadrados."],
     ["f", "Eva", "Das ist genug für uns.", "Eso es suficiente para nosotros."],
   ], [
-    ch("¿Qué está rota?", ["La luz de la escalera", "La puerta", "La ventana", "El timbre"], "«Treppenhauslampe»"),
+    ch("¿Qué está roto?", ["La luz de la escalera", "La puerta", "La ventana", "El timbre"], "«Treppenhauslampe»"),
     ch("¿Cuándo es la visita?", ["El sábado", "El lunes", "Hoy", "Nunca"], "«am Samstag»"),
     tf("Para ellos es suficiente espacio.", true, "«genug für uns»"),
   ]),

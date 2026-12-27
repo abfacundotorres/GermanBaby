@@ -241,7 +241,7 @@ export const PRACTICE_A1: Record<string, Lesson> = {
       cz("Die Wohnung hat zwei ___.", "El departamento tiene dos ambientes.", ["Zimmer", "Zimmers", "Zimmern", "Zimmere"], "Zimmer", "El plural de «Zimmer» es igual: zwei Zimmer."),
       qz("¿Cuál oración es correcta?", ["Die Lampe ist neben dem Bett.", "Die Lampe ist neben das Bett.", "Die Lampe ist neben der Bett.", "Die Lampe ist neben Bett."], "Die Lampe ist neben dem Bett.", "«neben» con «dem» (neutro) cuando algo está en un lugar."),
       { kind: "write", es: "El departamento tiene dos ambientes y una cocina.", references: ["Die Wohnung hat zwei Zimmer und eine Küche"] },
-      { kind: "write", es: "En el cuarto hay una cama y una mesa.", references: ["Im Zimmer gibt es ein Bett und einen Tisch", "Im Zimmer ist ein Bett und ein Tisch"] },
+      { kind: "write", es: "En el cuarto hay una cama y una mesa.", references: ["Im Zimmer gibt es ein Bett und einen Tisch", "Im Zimmer sind ein Bett und ein Tisch"] },
       { kind: "speak", de: "Die Wohnung hat zwei Zimmer", es: "El departamento tiene dos ambientes" },
       { kind: "speak", de: "Das Sofa ist im Wohnzimmer", es: "El sofá está en el living" },
     ],

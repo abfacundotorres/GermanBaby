@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { CAN_DO, GOALS, LEVEL_HOURS, LEVEL_ORDER, daysSince, minutesOn, neededPerDay, project, realPace, startHours } from "@/lib/goal";
 import { levelFromProgress, type Level } from "@/lib/level";
-import { addStudy, completeLesson, setSetting, useHydrated, useProgress } from "@/lib/progress";
+import { logPerson, setSetting, useHydrated, useProgress } from "@/lib/progress";
 
 const monthName = (n: number) => { const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() + n); return d.toLocaleDateString("es-AR", { month: "short", year: "numeric" }); };
 const label = (n: number) => (n === 1 ? "1 mes" : n < 24 ? `${n} meses` : `${(n / 12).toLocaleString("es-AR", { maximumFractionDigits: 1 })} años`);
@@ -79,7 +79,8 @@ export default function MetaPage() {
       <section className="card stack">
         <b>🧑‍🤝‍🧑 Hablar con una persona</b>
         <span className="small muted">Desde el segundo mes, media hora por semana con un profesor o un intercambio. La app no reemplaza esto. {ago(persona)}</span>
-        <button className="btn btn-block" disabled={persona === 0} onClick={() => { completeLesson(`persona/${today}`, 1, [], false); addStudy(30 * 60); }}>{persona === 0 ? "✅ Anotado hoy" : "Hoy hablé media hora"}</button>
+        <Link href="/preparar" className="btn btn-primary btn-block" style={{ textDecoration: "none" }}>Preparar la charla</Link>
+        <button className="btn btn-block" disabled={persona === 0} onClick={() => logPerson()}>{persona === 0 ? "✅ Anotado hoy" : "Hoy hablé media hora"}</button>
       </section>
       <Link href="/" className="btn btn-block">Volver</Link>
     </main>

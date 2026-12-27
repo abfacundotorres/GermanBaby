@@ -95,7 +95,7 @@ export const LONG_LISTENINGS_A1: Record<string, Lesson> = {
     ],
     [
       { type: "choice", q: "¿Qué pide primero el cliente?", options: ["Un café", "Un té", "Una limonada", "Una torta"], answer: "Un café", why: "«Ich möchte einen Kaffee»." },
-      { type: "choice", q: "¿Qué más pide?", options: ["Un pan y un agua", "Una torta", "Un té", "Una limonada"], answer: "Un pan y un agua", why: "«ein Brötchen und ein Wasser»." },
+      { type: "choice", q: "¿Qué más pide?", options: ["Un pancito y un agua", "Una torta", "Un té", "Una limonada"], answer: "Un pancito y un agua", why: "«ein Brötchen und ein Wasser»." },
       { type: "fill", q: "¿Cuántos euros cuesta todo?", answers: ["7", "sieben"], hint: "un número", why: "«Das macht sieben Euro»." },
       { type: "fill", q: "¿Con cuántos euros paga?", answers: ["10", "zehn"], hint: "un número", why: "«zehn Euro»." },
       { type: "fill", q: "¿Cuántos euros de vuelto le dan?", answers: ["3", "drei"], hint: "un número", why: "«Drei Euro zurück»." },
@@ -171,7 +171,7 @@ export const LONG_LISTENINGS_A1: Record<string, Lesson> = {
       ["m", "Paul", "Wir gehen ins Kino. Der Film beginnt um drei Uhr.", "Vamos al cine. La película empieza a las tres."],
       ["f", "Mia", "Um drei Uhr? Wie spät ist es jetzt?", "¿A las tres? ¿Qué hora es ahora?"],
       ["m", "Paul", "Es ist halb eins.", "Son las doce y media."],
-      ["f", "Mia", "Dann haben wir Zeit. Wir essen zuerst etwas, ja?", "Entonces tenemos tiempo. Primero comemos algo, ¿sí?"],
+      ["f", "Mia", "Schon halb eins? Am Sonntag essen wir zuerst etwas, ja?", "¿Ya las doce y media? El domingo primero comemos algo, ¿sí?"],
       ["m", "Paul", "Gute Idee! Um zwei Uhr?", "¡Buena idea! ¿A las dos?"],
       ["f", "Mia", "Gut. Um zwei Uhr vor dem Kino.", "Bien. A las dos frente al cine."],
       ["m", "Paul", "Super! Bis Sonntag!", "¡Genial! ¡Hasta el domingo!"],

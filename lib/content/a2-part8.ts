@@ -68,7 +68,7 @@ export const UNITS_A2_PART8: Unit[] = [
         exercises: [
           cz("Im Winter ist die Straße oft ___.", "En invierno la calle suele estar resbaladiza.", ["glatt", "rund", "breit", "wach"], "glatt", "«glatt» = liso / resbaladizo."),
           cz("Vorsicht, nicht ___! Der Boden ist nass.", "¡Cuidado, no te resbales! El piso está mojado.", ["rutschen", "heben", "brechen", "brennen"], "rutschen", "«rutschen» = resbalar; con «nicht» va en infinitivo si es imperativo impersonal."),
-          cz("Das Feuer ___ im Ofen.", "El fuego arde en el horno.", ["brennt", "bricht", "hebt", "tritt"], "brennt", "«brennen» con «das Feuer»: brennt."),
+          cz("Das Feuer ___ im Ofen.", "El fuego arde en la estufa.", ["brennt", "bricht", "hebt", "tritt"], "brennt", "«brennen» con «das Feuer»: brennt. «Der Ofen» es horno y también estufa."),
           { kind: "write", es: "Me caigo en la calle.", references: ["Ich falle auf der Straße hin"] },
           { kind: "speak", de: "Er bricht sich das Bein", es: "Él se rompe la pierna" },
         ],
@@ -120,7 +120,7 @@ export const UNITS_A2_PART8: Unit[] = [
             { who: "m", name: "Tom", de: "Gut. Danach verteilen wir die Zettel und packen alles ein.", es: "Bien. Después repartimos los papelitos y empacamos todo." },
           ],
           questions: [
-            { type: "choice", q: "¿Qué pasó con la máquina?", options: ["No funciona", "Está rota", "Está llena", "Está cerrada"], answer: "No funciona", why: "«funktioniert nicht»" },
+            { type: "choice", q: "¿Qué pasó con la máquina?", options: ["No funciona", "Es nueva", "Está llena", "Está cerrada"], answer: "No funciona", why: "«funktioniert nicht»" },
             { type: "choice", q: "¿Qué pasó con el dinero?", options: ["Desapareció", "Volvió", "Se perdió el ticket", "Se rompió"], answer: "Desapareció", why: "«Das Geld ist verschwunden»" },
             { type: "tf", q: "Nina le sugiere llamar al servicio.", answer: true, why: "«Ruf den Service an»" },
           ],
@@ -322,7 +322,7 @@ export const UNITS_A2_PART8: Unit[] = [
         ],
         exercises: [
           cz("Der Salat ist ___ und sehr gesund.", "La ensalada es colorida y muy sana.", ["bunt", "still", "satt", "schlank"], "bunt", "«bunt» = colorido."),
-          cz("Ich esse kein Fleisch. Ich bin ___.", "No como carne. Soy vegetariano.", ["vegetarisch", "ungesund", "schlank", "klar"], "vegetarisch", "«vegetarisch» = vegetariano (adjetivo)."),
+          cz("Ich esse kein Fleisch. Ich koche ___.", "No como carne. Cocino vegetariano.", ["vegetarisch", "ungesund", "schlank", "klar"], "vegetarisch", "«vegetarisch» va con la comida o con «essen» y «kochen», no con la persona."),
           cz("Danke, ich bin ___. Ich esse nichts mehr.", "Gracias, estoy lleno. No como más.", ["satt", "still", "frisch", "klar"], "satt", "«satt» = lleno (de comer)."),
           { kind: "write", es: "Pescado fresco es sano.", references: ["Frischer Fisch ist gesund", "Frischer Fisch ist sehr gesund"] },
           { kind: "speak", de: "Das ist mir klar", es: "Eso me queda claro" },

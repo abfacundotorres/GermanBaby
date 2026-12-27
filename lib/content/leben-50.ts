@@ -412,7 +412,7 @@ const T: Record<string, Lesson> = {
     ["f", "Mia", "Opa, die Schaukel ist gerade frei!", "¡Abuelo, la hamaca está libre ahora!"],
     ["m", "Opa", "Dann lauf schnell, bevor jemand kommt.", "Entonces corré rápido antes de que venga alguien."],
     ["f", "Mia", "Nein, die ist für dich!", "¡No, es para vos!"],
-    ["m", "Opa", "Für mich? Na gut. Aber nicht zu hoch!", "¿Para mí? Bueno. ¡Pero no muy alto!"],
+    ["m", "Opa", "Für mich? Na gut. Aber nicht zu hoch!", "¿Para mí? Bueno. ¡Pero no demasiado alto!"],
   ], [
     ch("¿Para quién quiere la hamaca Mia?", ["Para su abuelo", "Para ella", "Para un amigo", "Para el perro"], "«die ist für dich!»"),
     ch("¿Qué pide el abuelo?", ["No ir muy alto", "Ir más rápido", "Irse a casa", "Un helado"], "«Aber nicht zu hoch!»"),

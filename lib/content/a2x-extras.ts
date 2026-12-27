@@ -39,7 +39,7 @@ export const READINGS_A2X: Record<string, Lesson> = {
     ["Heute habe ich verschlafen. Der Wecker war zu leise und ich bin erst um acht Uhr aufgewacht. Schnell habe ich mein Gesicht gewaschen und die Zähne mit der Zahnbürste geputzt. Dann habe ich die Heizung ausgeschaltet und das Fenster aufgemacht. Mein Zimmer war nicht aufgeräumt: Die Decke lag auf dem Boden und das Kissen war in der Schublade. Am Abend räume ich alles auf und stelle den Wecker lauter."],
     ["Hoy me quedé dormido. El despertador estaba demasiado bajo y me desperté recién a las ocho. Rápido me lavé la cara y me cepillé los dientes con el cepillo. Después apagué la calefacción y abrí la ventana. Mi cuarto no estaba ordenado: la manta estaba en el piso y la almohada estaba en el cajón. A la noche ordeno todo y pongo el despertador más fuerte."],
     [
-      { type: "choice", q: "¿Por qué se quedó dormido?", options: ["El despertador estaba muy bajo", "Se acostó tarde", "Estaba enfermo", "No tenía despertador"], answer: "El despertador estaba muy bajo", why: "«Der Wecker war zu leise»" },
+      { type: "choice", q: "¿Por qué se quedó dormido?", options: ["El despertador sonaba demasiado bajo", "Se acostó tarde", "Estaba enfermo", "No tenía despertador"], answer: "El despertador sonaba demasiado bajo", why: "«Der Wecker war zu leise»" },
       { type: "fill", q: "¿A qué hora se despertó? (un número)", answers: ["8", "acht"], hint: "un número", why: "«um acht Uhr»" },
       { type: "choice", q: "¿Qué apagó?", options: ["La calefacción", "La luz", "La radio", "El horno"], answer: "La calefacción", why: "«die Heizung ausgeschaltet»" },
       { type: "choice", q: "¿Dónde estaba la manta?", options: ["En el piso", "En el cajón", "En la cama", "En el baño"], answer: "En el piso", why: "«Die Decke lag auf dem Boden»" },
@@ -244,7 +244,7 @@ export const PRACTICE_A2X: Record<string, Lesson> = {
       qz("¿Qué palabra significa «el oeste»?", ["der Westen", "der Osten", "der Norden", "der Süden"], "der Westen", "«der Westen» = el oeste."),
       { kind: "build", es: "El cielo está lleno de estrellas", answer: "Der Himmel ist voller Sterne", extra: ["Mond", "Stern"] },
       { kind: "write", es: "La isla está en el sur.", references: ["Die Insel ist im Süden", "Die Insel liegt im Süden"] },
-      { kind: "write", es: "En verano hace calor.", references: ["Im Sommer ist es heiß", "Im Sommer ist die Hitze stark"] },
+      { kind: "write", es: "En verano hace calor.", references: ["Im Sommer ist es heiß", "Im Sommer ist es warm"] },
       { kind: "dictation", de: "Das Gras auf der Wiese ist nass", es: "El pasto del prado está mojado" },
       { kind: "speak", de: "Im Frühling ist die Landschaft schön", es: "En primavera el paisaje es lindo" },
       { kind: "speak", de: "Ich mag die Brücke über den Fluss", es: "Me gusta el puente sobre el río" },
@@ -468,7 +468,7 @@ export const LONG_LISTENINGS_A2X: Record<string, Lesson> = {
       ["m", "Max", "Das ist ein guter Plan. Wir fangen gleich an!", "Es un buen plan. ¡Empezamos enseguida!"],
     ],
     [
-      { type: "choice", q: "¿Por qué Max durmió mal?", options: ["El despertador estaba muy fuerte", "Tenía frío", "Hacía calor", "Había ruido"], answer: "El despertador estaba muy fuerte", why: "«der Wecker war zu laut»" },
+      { type: "choice", q: "¿Por qué Max durmió mal?", options: ["El despertador sonaba demasiado fuerte", "Tenía frío", "Hacía calor", "Había ruido"], answer: "El despertador sonaba demasiado fuerte", why: "«der Wecker war zu laut»" },
       { type: "fill", q: "¿A qué hora se despertó Max? (un número)", answers: ["5", "fünf"], hint: "un número", why: "«um fünf aufgewacht»" },
       { type: "choice", q: "¿Qué apaga Max?", options: ["El lavarropas", "La luz", "El horno", "La radio"], answer: "El lavarropas", why: "«Ich schalte sie aus»" },
       { type: "choice", q: "¿Qué usa Eva?", options: ["La aspiradora", "El horno", "La olla", "La heladera"], answer: "La aspiradora", why: "«den Staubsauger»" },

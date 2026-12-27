@@ -506,7 +506,7 @@ export const UNITS_A1_PART7: Unit[] = [
           { de: "die Kreditkarte", es: "la tarjeta de crédito", example: { de: "Ich zahle mit Kreditkarte.", es: "Pago con tarjeta de crédito." } },
           { de: "die Karte", es: "la tarjeta / el mapa", example: { de: "Hast du eine Karte?", es: "¿Tenés una tarjeta?" } },
           { de: "der Mantel", es: "el abrigo", example: { de: "Der Mantel ist zu groß.", es: "El abrigo es demasiado grande." } },
-          { de: "der Schuh", es: "el zapato", example: { de: "Der Schuh ist zu klein.", es: "El zapato es muy chico." } },
+          { de: "der Schuh", es: "el zapato", example: { de: "Der Schuh ist zu klein.", es: "El zapato es demasiado chico." } },
         ],
         exercises: [
           cz("Der ___ ist zu hoch.", "El precio es demasiado alto.", ["Preis", "Kunde", "Markt", "Mantel"], "Preis", "«der Preis» = el precio."),

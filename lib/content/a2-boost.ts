@@ -224,7 +224,7 @@ export const PRACTICE2_A2: Record<string, Lesson> = {
     "Practicar werden, würde gern, dürfen y sollen en situaciones de trabajo.",
     [
       cz("Nächstes Jahr ___ ich in Berlin arbeiten.", "El año que viene voy a trabajar en Berlín.", ["werde", "wirst", "wird", "werden"], "werde", "Futuro: werden + infinitivo. Con «ich»: werde."),
-      cz("Ich ___ gern Lehrerin werden.", "Me gustaría ser maestra.", ["würde", "werde", "wirst", "will"], "würde", "«würde gern» expresa un deseo cortés."),
+      cz("Ich ___ gern Lehrerin werden.", "Me gustaría ser maestra.", ["würde", "werde", "wirst", "wurde"], "würde", "«würde gern» expresa un deseo cortés."),
       cz("Hier ___ man nicht rauchen.", "Acá no se puede fumar.", ["darf", "soll", "will", "wird"], "darf", "«nicht dürfen» = estar prohibido."),
       cz("Du ___ im Bett bleiben, sagt der Arzt.", "Tenés que quedarte en la cama, dice el médico.", ["sollst", "darfst", "willst", "wirst"], "sollst", "«sollen» = deber (por indicación de otro)."),
       qz("¿Qué significa «Ich würde gern nach Wien fahren»?", ["Me gustaría ir a Viena", "Voy a ir a Viena mañana", "Fui a Viena", "Tengo que ir a Viena"], "Me gustaría ir a Viena", "«würde gern» = me gustaría."),

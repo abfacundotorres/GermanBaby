@@ -339,7 +339,7 @@ const T: Record<string, Lesson> = {
     cz("Die ___ passt gut zu dir.", "El color de pelo te queda bien.", ["Haarfarbe", "Föhn", "Pony", "Gabel"], "Haarfarbe", "Tono."),
     cz("Der ___ ist sehr laut.", "El secador es muy ruidoso.", ["Föhn", "Pony", "Haarfarbe", "Suppe"], "Föhn", "Seca el pelo."),
     { kind: "build", es: "El flequillo es demasiado largo", answer: "Der Pony ist zu lang", extra: ["Die", "sind", "kurz"] },
-    { kind: "write", es: "Decí que el secador es muy ruidoso.", references: ["Der Föhn ist sehr laut", "Der Föhn ist zu laut"] },
+    { kind: "write", es: "Decí que el secador es muy ruidoso.", references: ["Der Föhn ist sehr laut"] },
     { kind: "dictation", de: "Die Haarfarbe passt gut zu dir", es: "El color de pelo te queda bien" },
   ], "En la peluquería", "Dos amigas conversan", [
     ["f", "Lea", "Die Haarfarbe passt gut zu dir.", "El color de pelo te queda bien."],

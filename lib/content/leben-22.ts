@@ -403,7 +403,7 @@ const T: Record<string, Lesson> = {
     ["f", "Lea", "Die Tischkarte liegt auf dem Teller. Das Mitbringsel ist eine Flasche Saft.", "La tarjeta de mesa está sobre el plato. El obsequio que se lleva es una botella de jugo."],
     ["f", "Eva", "Wunderbar, dann ist alles bereit.", "Maravilloso, entonces todo está listo."],
   ], [
-    ch("¿Qué está lista?", ["La lista de invitados", "La comida", "La música", "La casa"], "«Gästeliste»"),
+    ch("¿Qué está listo?", ["La lista de invitados", "La comida", "La música", "La casa"], "«Gästeliste»"),
     ch("¿Qué es el obsequio?", ["Una botella de jugo", "Flores", "Un libro", "Un postre"], "«Flasche Saft»"),
     tf("Todo está listo.", true, "«alles bereit»"),
   ]),

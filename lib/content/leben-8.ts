@@ -15,25 +15,25 @@ const U = [
       v("Haben Sie noch Brot?", "¿Tiene pan todavía?", "🍞", "Haben Sie noch Brot? Ja, ganz frisch.", "¿Tiene pan todavía? Sí, bien fresco."),
       v("Was kostet das Kilo?", "¿Cuánto cuesta el kilo?", "⚖️", "Was kostet das Kilo? Drei Euro.", "¿Cuánto cuesta el kilo? Tres euros."),
       v("Ich nehme das.", "Me llevo eso.", "👍", "Ich nehme das. Danke schön.", "Me llevo eso. Muchas gracias."),
-      v("Das ist zu teuer.", "Eso es muy caro.", "💸", "Das ist zu teuer. Haben Sie etwas Billigeres?", "Eso es muy caro. ¿Tiene algo más barato?"),
+      v("Das ist zu teuer.", "Eso es demasiado caro.", "💸", "Das ist zu teuer. Haben Sie etwas Billigeres?", "Eso es demasiado caro. ¿Tiene algo más barato?"),
       v("Das war's.", "Eso es todo.", "✅", "Das war's, danke.", "Eso es todo, gracias."),
     ], [
       cz("___ finde ich die Butter?", "¿Dónde encuentro la manteca?", ["Wo", "Was", "Wer", "Wie"], "Wo", "«Wo» pregunta por el lugar."),
-      cz("Das ist zu ___, ich nehme das andere.", "Eso es muy caro, me llevo el otro.", ["teuer", "frisch", "gut", "klein"], "teuer", "«zu teuer» = muy caro."),
+      cz("Das ist zu ___, ich nehme das andere.", "Eso es demasiado caro, me llevo el otro.", ["teuer", "frisch", "gut", "klein"], "teuer", "«zu teuer» = demasiado caro."),
       cz("Ich nehme das. ___ war's, danke.", "Me llevo eso. Eso es todo, gracias.", ["Das", "Wo", "Was", "Ich"], "Das", "«Das war's» = eso es todo."),
       cz("Was ___ das Kilo Äpfel?", "¿Cuánto cuesta el kilo de manzanas?", ["kostet", "nimmt", "findet", "macht"], "kostet", "«kostet» = cuesta."),
       { kind: "build", es: "¿Dónde encuentro la leche?", answer: "Wo finde ich die Milch", extra: ["Was", "kostet", "Brot"] },
       { kind: "write", es: "Decí que te llevás eso.", references: ["Ich nehme das", "Das nehme ich"] },
       { kind: "dictation", de: "Was kostet das Kilo", es: "¿Cuánto cuesta el kilo?" },
-      { kind: "speak", de: "Das ist zu teuer", es: "Eso es muy caro" },
+      { kind: "speak", de: "Das ist zu teuer", es: "Eso es demasiado caro" },
     ], "En el supermercado", "Un cliente pregunta a una empleada", [
       ["m", "Herr Lenz", "Entschuldigung, wo finde ich den Käse?", "Disculpe, ¿dónde encuentro el queso?"],
       ["f", "Frau Roth", "Da hinten, links neben dem Brot.", "Allá atrás, a la izquierda, junto al pan."],
-      ["m", "Herr Lenz", "Was kostet das Kilo? Das ist zu teuer.", "¿Cuánto cuesta el kilo? Eso es muy caro."],
+      ["m", "Herr Lenz", "Was kostet das Kilo? Das ist zu teuer.", "¿Cuánto cuesta el kilo? Eso es demasiado caro."],
       ["f", "Frau Roth", "Dann nehmen Sie den hier. Der ist im Angebot.", "Entonces lleve este. Está en oferta."],
     ], [
       ch("¿Dónde está el queso?", ["Atrás, junto al pan", "Cerca de la caja", "En la entrada", "Afuera"], "«Da hinten, links neben dem Brot»"),
-      ch("¿Qué le parece al cliente el primer queso?", ["Muy caro", "Muy feo", "Muy chico", "Muy viejo"], "«zu teuer»"),
+      ch("¿Qué le parece al cliente el primer queso?", ["Demasiado caro", "Demasiado feo", "Demasiado chico", "Demasiado viejo"], "«zu teuer»"),
       tf("El segundo queso está en oferta.", true, "«im Angebot»"),
     ], ["Con tres frases ya manejás casi todo en un negocio: dónde, cuánto y me lo llevo."], []),
 
@@ -75,7 +75,7 @@ const U = [
       v("Einmal hin und zurück.", "Uno de ida y vuelta.", "🎟️", "Einmal hin und zurück, bitte.", "Uno de ida y vuelta, por favor."),
       v("Ich möchte nach Köln.", "Quisiera ir a Colonia.", "📍", "Ich möchte nach Köln. Wie komme ich dahin?", "Quisiera ir a Colonia. ¿Cómo llego?"),
     ], [
-      cz("Wann ___ der nächste Zug?", "¿Cuándo sale el próximo tren?", ["fährt", "kommt", "macht", "geht"], "fährt", "«fahren» para trenes."),
+      cz("Wann ___ der nächste Zug?", "¿Cuándo sale el próximo tren?", ["fährt", "läuft", "macht", "nimmt"], "fährt", "«fahren» para trenes."),
       cz("Von welchem ___ fährt der Zug nach Berlin?", "¿De qué andén sale el tren a Berlín?", ["Gleis", "Bahnhof", "Bus", "Tag"], "Gleis", "«Gleis» = andén."),
       cz("Muss ich ___? Ja, in Köln.", "¿Tengo que hacer transbordo? Sí, en Colonia.", ["umsteigen", "ankommen", "bleiben", "warten"], "umsteigen", "«umsteigen» = hacer transbordo."),
       cz("Einmal hin und ___, bitte.", "Uno de ida y vuelta, por favor.", ["zurück", "weg", "hier", "dort"], "zurück", "«hin und zurück» = ida y vuelta."),
@@ -189,7 +189,7 @@ const U = [
       v("Frohe Ostern!", "¡Felices Pascuas!", "🐣", "Frohe Ostern! Viel Spaß mit den Eiern.", "¡Felices Pascuas! Que te diviertas con los huevos."),
       v("Gesundes neues Jahr!", "¡Un año nuevo con salud!", "🍀", "Gesundes neues Jahr! Bleib gesund.", "¡Un año nuevo con salud! Mantenete sano."),
     ], [
-      cz("___ Weihnachten! Wir sehen uns bald.", "¡Feliz Navidad! Nos vemos pronto.", ["Frohe", "Guten", "Schöne", "Gute"], "Frohe", "«Frohe Weihnachten»."),
+      cz("___ Weihnachten! Wir sehen uns bald.", "¡Feliz Navidad! Nos vemos pronto.", ["Frohe", "Guten", "Froher", "Guter"], "Frohe", "«Frohe Weihnachten»."),
       cz("Guten ___! Bis nächstes Jahr.", "¡Que empieces bien el año! Hasta el año próximo.", ["Rutsch", "Tag", "Abend", "Morgen"], "Rutsch", "«Guten Rutsch»."),
       cz("Frohes ___ Jahr! Alles Gute.", "¡Feliz año nuevo! Todo lo mejor.", ["neues", "alte", "gute", "schöne"], "neues", "«Frohes neues Jahr»."),
       cz("Frohe ___! Viel Spaß mit den Eiern.", "¡Felices Pascuas! Que te diviertas con los huevos.", ["Ostern", "Weihnachten", "Feiertage", "Sommer"], "Ostern", "Pascua."),
@@ -313,7 +313,7 @@ const R: Record<string, Lesson> = {
 const P: Record<string, Lesson> = {
   "einkaufen-phrasen": practice("compras", "Repasar las frases de compras con situaciones nuevas.", [
     pcz("Kann ich mit ___ zahlen?", "¿Puedo pagar con tarjeta?", ["Karte", "Tüte", "Brot", "Kasse"], "Karte", "«mit Karte zahlen»."),
-    pcz("Das ist zu ___.", "Eso es muy caro.", ["teuer", "frisch", "klein", "kalt"], "teuer", "«zu teuer»."),
+    pcz("Das ist zu ___.", "Eso es demasiado caro.", ["teuer", "frisch", "klein", "kalt"], "teuer", "«zu teuer»."),
     pcz("Wo ___ ich die Eier?", "¿Dónde encuentro los huevos?", ["finde", "nehme", "zahle", "gebe"], "finde", "«finden»."),
     qz("¿Qué significa «Stimmt so»?", ["quédese con el vuelto", "está mal", "es caro", "no hay más"], "quédese con el vuelto", "Propina."),
     { kind: "build", es: "Me llevo eso, gracias", answer: "Ich nehme das, danke", extra: ["Ich", "nimmt", "Tüte"].filter((x) => x !== "Ich").concat(["finde"]) },
@@ -331,7 +331,7 @@ const P: Record<string, Lesson> = {
     tf("Herr Roth no tiene peras.", false, "«auch Birnen»"),
   ]),
   "bahn-phrasen": practice("tren", "Repasar las frases del tren con situaciones nuevas.", [
-    pcz("Wann ___ der Bus nach Berlin?", "¿Cuándo sale el colectivo a Berlín?", ["fährt", "geht", "kommt", "macht"], "fährt", "«fahren»."),
+    pcz("Wann ___ der Bus nach Berlin?", "¿Cuándo sale el colectivo a Berlín?", ["fährt", "nimmt", "läuft", "macht"], "fährt", "«fahren»."),
     pcz("Ich habe den Zug ___.", "Perdí el tren.", ["verpasst", "gesehen", "genommen", "gemacht"], "verpasst", "«verpassen»."),
     pcz("Wo kann ich ein Ticket ___?", "¿Dónde puedo comprar un boleto?", ["kaufen", "essen", "lesen", "sehen"], "kaufen", "«kaufen»."),
     qz("¿Qué significa «umsteigen»?", ["hacer transbordo", "viajar", "perder", "comprar"], "hacer transbordo", "Cambiar de tren."),
@@ -415,7 +415,7 @@ const L: Record<string, Lesson> = {
   "bahn-phrasen": listening("un viaje con problemas", "Seguir una conversación larga con un problema de viaje.", "Un tren cancelado", "Un viajero habla con una empleada", [
     ["m", "Herr Neumann", "Entschuldigung, ich möchte nach Köln. Wann fährt der nächste Zug?", "Disculpe, quisiera ir a Colonia. ¿Cuándo sale el próximo tren?"],
     ["f", "Frau Beck", "Der Zug um zehn Uhr fällt leider aus. Der nächste fährt um elf.", "El tren de las diez lamentablemente se cancela. El próximo sale a las once."],
-    ["m", "Herr Neumann", "Oh nein. Ich habe einen Termin um ein Uhr.", "Ay no. Tengo una cita a la una."],
+    ["m", "Herr Neumann", "Oh nein. Ich habe einen Termin um zwei Uhr.", "Ay no. Tengo una cita a las dos."],
     ["f", "Frau Beck", "Die Fahrt dauert zwei Stunden. Sie sind rechtzeitig in Köln.", "El viaje dura dos horas. Llegará a tiempo a Colonia."],
     ["m", "Herr Neumann", "Muss ich umsteigen?", "¿Tengo que hacer transbordo?"],
     ["f", "Frau Beck", "Ja, in Bonn. Der Zug fährt von Gleis drei.", "Sí, en Bonn. El tren sale del andén tres."],
@@ -491,7 +491,7 @@ const T: Record<string, Lesson> = {
     cz("An der ___ bekomme ich frische Wurst.", "En el mostrador de frescos consigo fiambre fresco.", ["Frischetheke", "Kühltruhe", "Obsttheke", "Selbstbedienung"], "Frischetheke", "Frescos."),
     cz("Das Eis ist in der ___.", "El helado está en el congelador de exhibición.", ["Kühltruhe", "Obsttheke", "Frischetheke", "Selbstbedienung"], "Kühltruhe", "Congelados."),
     { kind: "build", es: "Escribo una lista de compras", answer: "Ich schreibe einen Einkaufszettel", extra: ["Kühltruhe", "schreibt", "Tüte"] },
-    { kind: "write", es: "Decí que compraste peras en la sección de frutas.", references: ["An der Obsttheke kaufe ich Birnen", "Ich kaufe Birnen an der Obsttheke"] },
+    { kind: "write", es: "Decí que comprás peras en la sección de frutas.", references: ["An der Obsttheke kaufe ich Birnen", "Ich kaufe Birnen an der Obsttheke"] },
   ], "En el super", "Dos vecinos se encuentran", [
     ["f", "Frau Lenz", "Haben Sie einen Einkaufszettel? Ich vergesse immer etwas.", "¿Tiene lista de compras? Yo siempre me olvido de algo."],
     ["m", "Herr Brandt", "Ja. Heute kaufe ich Wurst an der Frischetheke und Eis in der Kühltruhe.", "Sí. Hoy compro fiambre en el mostrador de frescos y helado en el congelador."],

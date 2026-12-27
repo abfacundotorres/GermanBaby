@@ -105,7 +105,7 @@ const U = [
       v("Hast du Lust mitzukommen?", "¿Tenés ganas de venir?", "🙋", "Hast du Lust mitzukommen? Es ist kostenlos.", "¿Tenés ganas de venir? Es gratis."),
     ], [
       cz("Ich spiele gern Fußball im ___.", "Me gusta jugar al fútbol en un club.", ["Verein", "Garten", "Zimmer", "Laden"], "Verein", "Club."),
-      cz("Wir ___ uns jeden Donnerstag.", "Nos juntamos todos los jueves.", ["treffen", "essen", "sehen", "kaufen"], "treffen", "«sich treffen»."),
+      cz("Wir ___ uns jeden Donnerstag.", "Nos juntamos todos los jueves.", ["treffen", "essen", "spielen", "kaufen"], "treffen", "«sich treffen»."),
       cz("Ich ___ mich für Fotografie.", "Me interesa la fotografía.", ["interessiere", "esse", "gehe", "kaufe"], "interessiere", "«sich interessieren für»."),
       cz("Hast du ___ mitzukommen?", "¿Tenés ganas de venir?", ["Lust", "Zeit", "Geld", "Durst"], "Lust", "«Lust haben»."),
       { kind: "build", es: "Salgo a correr dos veces por semana", answer: "Ich gehe zweimal pro Woche joggen", extra: ["Du", "gehst", "dreimal"] },
@@ -224,7 +224,7 @@ const P: Record<string, Lesson> = {
   ]),
   "freizeit-a2": practice("hobbies", "Repasar hobbies con situaciones nuevas.", [
     pcz("Ich spiele gern Tennis im ___.", "Me gusta jugar al tenis en un club.", ["Verein", "Garten", "Zimmer", "Laden"], "Verein", "Club."),
-    pcz("Wir ___ uns jeden Montag.", "Nos juntamos todos los lunes.", ["treffen", "essen", "sehen", "kaufen"], "treffen", "«sich treffen»."),
+    pcz("Wir ___ uns jeden Montag.", "Nos juntamos todos los lunes.", ["treffen", "essen", "spielen", "kaufen"], "treffen", "«sich treffen»."),
     pcz("Ich ___ mich für Musik.", "Me interesa la música.", ["interessiere", "esse", "gehe", "kaufe"], "interessiere", "«sich interessieren für»."),
     qz("¿Qué significa «joggen»?", ["correr", "nadar", "bailar", "saltar"], "correr", "Trotar."),
     { kind: "build", es: "Eso me divierte mucho", answer: "Das macht mir viel Spaß", extra: ["Es", "machen", "wenig"] },

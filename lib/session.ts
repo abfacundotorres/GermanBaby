@@ -2,6 +2,7 @@ import { ALL_VOCAB, type Dialogue, type GrammarRule, type HandExercise, type Lis
 import { mustProduce, type SrsItem } from "./srs.ts";
 import { levenshtein, shuffle, tiles } from "./text.ts";
 import { tokenize } from "./gloss.ts";
+import { isNoun } from "./vocab.ts";
 import { CORE_VOCAB } from "./content/core-vocab.ts";
 
 type BaseStep =
@@ -183,15 +184,17 @@ export function buildLessonSession(lesson: Lesson, unitVocab: Vocab[], dueVocab:
 }
 
 /** Repaso: un ejercicio por palabra vencida, de reconocer o de producir según su caja. Hasta 4 de hablar. */
-export function buildReviewSession(dueDe: string[], srs: Record<string, SrsItem> = {}, limit = 20): Step[] {
+export function buildReviewSession(dueDe: string[], srs: Record<string, SrsItem> = {}, limit = 20, own: Vocab[] = []): Step[] {
+  const mine = new Map(own.map((v) => [v.de, v]));
+  const phrases = own.length ? [...own, ...ALL_VOCAB.filter((v) => !isNoun(v.de) && v.de.split(" ").length >= 3)] : [];
   const items = dueDe
     .slice(0, limit)
-    .map((de) => ALL_VOCAB.find((v) => v.de === de) ?? CORE_VOCAB.find((v) => v.de === de))
-    .filter((v): v is (typeof ALL_VOCAB)[number] => Boolean(v));
+    .map((de): (Vocab & { unitId?: string }) | undefined => mine.get(de) ?? ALL_VOCAB.find((v) => v.de === de) ?? CORE_VOCAB.find((v) => v.de === de))
+    .filter((v) => v !== undefined);
   let speaks = 0;
   return items.map((v): Step => {
     // Las palabras del entrenador se repasan entre ellas: mezclarlas con frases del currículo daría opciones raras.
-    const pool = v.unitId === "core" ? CORE_VOCAB : ALL_VOCAB;
+    const pool = v.unitId === "core" ? CORE_VOCAB : v.unitId || tokenize(v.de).length < 3 ? ALL_VOCAB : phrases;
     const s = reviewStep(v, srs[v.de], pool, speaks < 4);
     if (s.kind === "speak") speaks++;
     return s;

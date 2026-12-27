@@ -67,7 +67,7 @@ export const THEMATIC_A2: Record<string, Lesson> = {
     ],
     [
       cz("Mein Kind hat ___ und kann nicht schlafen.", "Mi hijo tiene tos y no puede dormir.", ["Husten", "Pflaster", "Allergie", "Untersuchung"], "Husten", "Lo que hace toser es el «Husten»."),
-      cz("Ich habe mich im Winter oft ___.", "En invierno me resfrío seguido.", ["erkältet", "verletzt", "geimpft", "untersucht"], "erkältet", "«sich erkälten» → «hat sich erkältet»."),
+      cz("Ich habe mich im Winter oft ___.", "En el invierno me resfrié muchas veces.", ["erkältet", "verletzt", "geimpft", "untersucht"], "erkältet", "«sich erkälten» → «hat sich erkältet»."),
       cz("Für den Finger brauche ich ein ___.", "Para el dedo necesito una curita.", ["Pflaster", "Hustensaft", "Grippe", "Allergie"], "Pflaster", "Una curita es un «Pflaster»."),
       { kind: "build", es: "Tengo una alergia a las nueces", answer: "Ich habe eine Allergie gegen Nüsse", extra: ["Grippe", "hast", "für"] },
       { kind: "write", es: "Me lastimé jugando al fútbol", references: ["Ich habe mich beim Fußball verletzt"] },
@@ -105,11 +105,11 @@ export const THEMATIC_A2: Record<string, Lesson> = {
     [
       ["f", "Eva", "Guten Tag, ich möchte diesen Pullover umtauschen.", "Buenas tardes, quisiera cambiar este pulóver."],
       ["m", "Verkäufer", "Haben Sie die Quittung dabei?", "¿Tiene el comprobante?"],
-      ["f", "Eva", "Ja, hier. Er ist leider zu klein.", "Sí, acá. Lamentablemente es muy chico."],
+      ["f", "Eva", "Ja, hier. Er ist leider zu klein.", "Sí, acá. Lamentablemente me queda chico."],
       ["m", "Verkäufer", "Probieren Sie diesen an. Er ist gerade reduziert.", "Pruébese este. Justo está rebajado."],
       ["f", "Eva", "Super, den nehme ich. Wo ist die Kasse?", "Genial, me llevo ese. ¿Dónde está la caja?"],
     ],
-    [qc("¿Qué quiere hacer Eva?", ["Cambiar un pulóver", "Comprar un pantalón", "Devolver zapatos", "Pagar una cuenta"], "«umtauschen»."), qc("¿Por qué lo cambia?", ["Es muy chico", "Es muy caro", "Es feo", "Está roto"], "«zu klein»."), qc("¿Cómo está el pulóver nuevo?", ["Rebajado", "Roto", "Muy caro", "Muy grande"], "«gerade reduziert».")]),
+    [qc("¿Qué quiere hacer Eva?", ["Cambiar un pulóver", "Comprar un pantalón", "Devolver zapatos", "Pagar una cuenta"], "«umtauschen»."), qc("¿Por qué lo cambia?", ["Le queda chico", "Es caro", "Es feo", "Está roto"], "«zu klein»."), qc("¿Cómo está el pulóver nuevo?", ["Rebajado", "Roto", "Muy caro", "Muy grande"], "«gerade reduziert».")]),
   gruende: thema("sentimientos", "😊", "Decir cómo te sentís y por qué.",
     ["Para dar razones y opiniones también hablás de cómo te sentís. Estas palabras te sirven con «weil» y «dass»: «Ich freue mich, weil…», «Ich ärgere mich, dass…»."],
     ["«sich freuen / sich ärgern / sich fürchten» son reflexivos.", "«die Angst» y «die Freude» suelen llevar «vor» y «über»."],

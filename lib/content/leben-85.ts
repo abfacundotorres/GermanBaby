@@ -90,7 +90,7 @@ const U = [
       ["f", "Mia", "Ole, warum steht der Zimt neben dem Klavier?", "Ole, ¿por qué está la canela al lado del piano?"],
       ["m", "Ole", "Das ist so eine Marotte von mir. Ich sortiere nach Klang.", "Es una manía mía. Ordeno por sonido."],
       ["f", "Mia", "Und der Pfeffer?", "¿Y la pimienta?"],
-      ["m", "Ole", "Der ist zu laut. Der wohnt im Bad.", "Es muy ruidosa. Vive en el baño."],
+      ["m", "Ole", "Der ist zu laut. Der wohnt im Bad.", "Es demasiado ruidosa. Vive en el baño."],
       ["f", "Mia", "Jedem Tierchen sein Pläsierchen. Aber meine Zahnbürste riecht nach Curry.", "A cada loco con su tema. Pero mi cepillo de dientes huele a curry."],
     ], [
       ch("¿Con qué criterio ordena Ole las especias?", ["Por su sonido", "Por color", "Por precio", "Por letra"], "«Ich sortiere nach Klang»"),

@@ -47,7 +47,7 @@ export const UNITS_A2_PART3: Unit[] = [
           questions: [
             { type: "choice", q: "¿Por qué está cansada Marta?", options: ["Estudió hasta la medianoche", "Trabajó toda la noche", "Salió a bailar", "Está enferma"], answer: "Estudió hasta la medianoche", why: "«Weil ich bis Mitternacht Deutsch gelernt habe»." },
             { type: "choice", q: "¿Cuándo tiene el examen?", options: ["El viernes", "Mañana", "El lunes", "Hoy"], answer: "El viernes", why: "«Ich habe am Freitag eine Prüfung»." },
-            { type: "choice", q: "¿Qué le aconseja Jonas?", options: ["Dormirse temprano", "Tomar más café", "No dar el examen", "Estudiar más"], answer: "Dormirse temprano", why: "«geh heute früh ins Bett»." },
+            { type: "choice", q: "¿Qué le aconseja Jonas?", options: ["Acostarse temprano", "Tomar más café", "No dar el examen", "Estudiar más"], answer: "Acostarse temprano", why: "«geh heute früh ins Bett»." },
           ],
         },
       },

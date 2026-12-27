@@ -239,7 +239,7 @@ export const PRACTICE_A2Y: Record<string, Lesson> = {
     "Repasar adverbios de tiempo, secuencia y opinión con frases nuevas.",
     [
       cz("Ich esse ___ um zwölf Uhr zu Mittag.", "Casi siempre almuerzo a las doce.", ["meistens", "nie mehr", "übermorgen", "plötzlich"], "meistens", "«meistens» = casi siempre."),
-      cz("Das Konzert war ___ schön. Wir waren begeistert.", "El concierto fue realmente lindo.", ["wirklich", "nirgends", "niemand", "vorgestern"], "wirklich", "«wirklich» = realmente."),
+      cz("Das Konzert war ___ schön. Wir waren begeistert.", "El concierto fue realmente lindo. Estábamos encantados.", ["wirklich", "nirgends", "niemand", "vorgestern"], "wirklich", "«wirklich» = realmente."),
       cz("Er kommt ___, er hat es mir gesagt.", "Seguro que viene, me lo dijo.", ["bestimmt", "sondern", "nirgends", "zweimal"], "bestimmt", "«bestimmt» = seguramente."),
       qz("¿Qué palabra significa «por fin»?", ["endlich", "leider", "plötzlich", "eigentlich"], "endlich", "«endlich» = por fin."),
       { kind: "build", es: "Voy a venir sin falta", answer: "Ich komme auf jeden Fall", extra: ["jede", "nirgends"] },

@@ -110,12 +110,12 @@ const U = [
     ], "Una noche en casa", "Dos vecinos", [
       ["m", "Herr Said", "Guten Abend, Lea. Die Musik ist zu laut!", "Buenas noches, Lea. ¡La música está demasiado fuerte!"],
       ["f", "Lea", "Oh, Entschuldigung! Das ist mein Lieblingslied.", "¡Uy, perdón! Es mi canción favorita."],
-      ["m", "Herr Said", "Mein Lieblingslied auch! Kann ich hier tanzen?", "¡También la mía! ¿Puedo bailar acá?"],
+      ["m", "Herr Said", "Das ist auch mein Lieblingslied! Kann ich hier tanzen?", "¡También la mía! ¿Puedo bailar acá?"],
       ["f", "Lea", "Ja, kommen Sie!", "¡Sí, pase!"],
     ], [
       ch("¿Qué problema hay al principio?", ["La música está fuerte", "Hace frío", "La puerta está cerrada", "Es muy tarde"], "«Die Musik ist zu laut!»"),
       ch("¿Qué quiere hacer Herr Said?", ["Bailar", "Dormir", "Cocinar", "Llamar a la policía"], "«Kann ich hier tanzen?»"),
-      tf("A Herr Said no le gusta la canción.", false, "«Mein Lieblingslied auch!»"),
+      tf("A Herr Said no le gusta la canción.", false, "«Das ist auch mein Lieblingslied!»"),
     ], ["«Lieblings-» se pega a cualquier sustantivo: Lieblingslied, Lieblingsfilm, Lieblingsessen."], []),
   ], "Sos un/a amigo/a alemán/a que ama la música. Tuteás (du). Hablás despacio y le preguntás al usuario qué música escucha, si toca un instrumento y si baila.", "Hallo! Welche Musik hörst du gern?", "¡Hola! ¿Qué música te gusta escuchar?"),
 ];

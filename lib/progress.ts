@@ -3,7 +3,7 @@
 // Progreso local (un solo usuario): se guarda en localStorage.
 
 import { useSyncExternalStore } from "react";
-import { BONUS_PREV, LESSON_ORDER, TOPIC_PREV, getUnit, lessonKey } from "./curriculum.ts";
+import { BONUS_PREV, isTaught, LESSON_ORDER, TOPIC_PREV, getUnit, lessonKey } from "./curriculum.ts";
 import type { Level } from "./level.ts";
 import type { MistakeInput } from "./mistakes.ts";
 import type { Step } from "./session.ts";
@@ -14,6 +14,7 @@ import { plannedMistakes } from "./replay.ts";
 import { migrate, SCHEMA_VERSION } from "./migrate.ts";
 
 export type { SrsItem } from "./srs.ts";
+import { cleanPhrase, type OwnPhrase } from "./prepare.ts";
 import { dueSorted, gradeItem, holdItem, spreadBacklog, type SrsItem } from "./srs.ts";
 
 export type Mistake = MistakeInput & {
@@ -79,6 +80,7 @@ export type Progress = {
   streak: { count: number; lastDate: string | null };
   lessons: Record<string, { stars: number; bestAccuracy: number; completedAt: string }>;
   srs: Record<string, SrsItem>;
+  own: Record<string, OwnPhrase>; // frases propias (alemán → español): lo que no supiste decir en una charla
   achievements: string[];
   stats: { bestPron: number; chats: number; spoken: number; bestStreak: number };
   voice: string;
@@ -128,6 +130,7 @@ const DEFAULT: Progress = {
   streak: { count: 0, lastDate: null },
   lessons: {},
   srs: {},
+  own: {},
   achievements: [],
   stats: { bestPron: 0, chats: 0, spoken: 0, bestStreak: 0 },
   voice: "de-DE-KatjaNeural",
@@ -157,6 +160,7 @@ function normalize(input: Partial<Progress>): Progress {
   p.daily.did ??= [];
   p.reports ??= [];
   p.study ??= {};
+  p.own ??= {};
   if (p.daily.date !== today()) p.daily = freshDaily();
   p.ai = { ...freshAi(), ...raw.ai };
   rollAi(p.ai);
@@ -352,6 +356,33 @@ export function learnWords(des: string[]) {
     for (const de of des) if (!p.srs[de]) p.srs[de] = { box: 1, due: addDays(today(), 1) };
     return p;
   });
+}
+
+/** Guarda una frase propia y la pone en el repaso desde mañana. false si está vacía. */
+export function addOwnPhrase(de: string, es: string): boolean {
+  const d = cleanPhrase(de), e = cleanPhrase(es);
+  if (!d || !e) return false;
+  update((p) => {
+    p.own[d] = { es: e, at: new Date().toISOString() };
+    p.srs[d] ??= { box: 1, due: addDays(today(), 1) };
+    return p;
+  });
+  return true;
+}
+
+export function removeOwnPhrase(de: string) {
+  update((p) => {
+    if (!p.own[de]) return p;
+    p.own[de] = { ...p.own[de], at: new Date().toISOString(), off: true }; // queda la marca para que la otra copia no la reviva
+    if (!isTaught(de)) delete p.srs[de];
+    return p;
+  });
+}
+
+/** Anota una charla con una persona de verdad. */
+export function logPerson(minutes = 30) {
+  completeLesson(`persona/${today()}`, 1, [], false);
+  addStudy(minutes * 60);
 }
 
 /** «hold»: casi bien o con ayuda (no sube ni baja). `recognized`: se acertó eligiendo entre opciones. */

@@ -9,7 +9,7 @@ const base = (over: Partial<Progress> = {}): Progress => ({
   ai: { date: "2026-11-09", calls: 0, month: "2026-11", monthCalls: 0, monthIn: 0, monthOut: 0, monthCost: 0, unpriced: false, model: null },
   daily: { date: "2026-11-09", xp: 0, lessons: 0, correct: 0, claimed: [], did: [] }, dailyGoal: 50, minutesGoal: 40, study: {}, examGoal: null,
   streak: { count: 0, lastDate: null }, lessons: {}, srs: {}, achievements: [],
-  stats: { bestPron: 0, chats: 0, spoken: 0, bestStreak: 0 }, voice: "de-DE-KatjaNeural", mistakes: [], reports: [], ...over,
+  stats: { bestPron: 0, chats: 0, spoken: 0, bestStreak: 0 }, voice: "de-DE-KatjaNeural", mistakes: [], reports: [], own: {}, ...over,
 });
 const lesson = (stars: number, at = "2026-11-09T10:00:00Z") => ({ stars, bestAccuracy: stars / 3, completedAt: at });
 
@@ -93,4 +93,20 @@ test("avisos de ejercicios: se unen por id sin duplicar", () => {
   const b = base({ updatedAt: 200, reports: [r("2", "2026-03-02T00:00:00Z"), r("3", "2026-03-03T00:00:00Z")] });
   const m = mergeProgress(a, b);
   assert.deepEqual(m.reports.map((x) => x.id), ["3", "2", "1"]);
+});
+
+test("frases propias: se unen, y una borrada no revive ni queda en el repaso", () => {
+  const box = { box: 1, due: "2026-11-10" };
+  const old = base({ updatedAt: 1000, own: { "Mein Akku ist leer.": { es: "Me quedé sin batería", at: "2026-11-01T10:00:00Z" }, "Ich drücke dir die Daumen!": { es: "¡Suerte!", at: "2026-11-02T10:00:00Z" } }, srs: { "Mein Akku ist leer.": box, "Ich drücke dir die Daumen!": box } });
+  const neu = base({ updatedAt: 2000, own: { "Mein Akku ist leer.": { es: "Me quedé sin batería", at: "2026-11-05T10:00:00Z", off: true } } });
+  for (const m of [mergeProgress(old, neu), mergeProgress(neu, old)]) {
+    assert.equal(m.own["Mein Akku ist leer."].off, true);
+    assert.equal(m.srs["Mein Akku ist leer."], undefined);
+    assert.equal(m.own["Ich drücke dir die Daumen!"].es, "¡Suerte!");
+    assert.ok(m.srs["Ich drücke dir die Daumen!"]);
+  }
+  // Una copia guardada antes de que existiera este dato no rompe la fusión.
+  const { own: _own, ...before } = base();
+  void _own;
+  assert.deepEqual(mergeProgress(before as Progress, neu).own, neu.own);
 });

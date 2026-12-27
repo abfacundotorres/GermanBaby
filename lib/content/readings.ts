@@ -81,7 +81,7 @@ export const READINGS: Record<string, Lesson> = {
     ["Anna und Tom sind im Café. Anna möchte einen Tee und ein Brötchen. Tom möchte einen Kaffee und ein Glas Wasser. Die Kellnerin fragt: Sonst noch etwas? Tom sagt: Nein, danke. Die Rechnung, bitte. Das kostet sieben Euro. Zusammen oder getrennt? Zusammen, bitte! Stimmt so."],
     ["Anna y Tom están en el café. Anna quiere un té y un pan. Tom quiere un café y un vaso de agua. La moza pregunta: ¿Algo más? Tom dice: No, gracias. La cuenta, por favor. Eso cuesta siete euros. ¿Juntos o por separado? ¡Juntos, por favor! Quédese con el cambio."],
     [
-      { type: "choice", q: "¿Qué quiere Anna?", options: ["Un té y un pan", "Un café y una torta", "Un agua", "Una limonada"], answer: "Un té y un pan", why: "«einen Tee und ein Brötchen»." },
+      { type: "choice", q: "¿Qué quiere Anna?", options: ["Un té y un pancito", "Un café y una torta", "Un agua", "Una limonada"], answer: "Un té y un pancito", why: "«einen Tee und ein Brötchen»." },
       { type: "choice", q: "¿Qué quiere Tom?", options: ["Un café y un vaso de agua", "Un té", "Una torta", "Un jugo"], answer: "Un café y un vaso de agua", why: "«einen Kaffee und ein Glas Wasser»." },
       { type: "fill", q: "¿Cuántos euros cuesta todo?", answers: ["7", "sieben"], hint: "un número", why: "«Das kostet sieben Euro»." },
       { type: "choice", q: "¿Cómo pagan?", options: ["Juntos", "Por separado", "Con tarjeta", "No pagan"], answer: "Juntos", why: "«Zusammen, bitte!»." },

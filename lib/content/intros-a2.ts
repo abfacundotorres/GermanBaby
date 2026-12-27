@@ -13,8 +13,8 @@ export const INTROS_A2: Record<string, LessonNotes> = {
   // ---------- Unidad 15: Contar el pasado
   "vergangenheit/entschuldigung": {
     intro: [
-      "Para disculparte y dar razones vas a usar el pasado corto (Präteritum) de cinco verbos: «können» → «konnte», «müssen» → «musste», «wollen» → «wollte», «sein» → «war» y «haben» → «hatte». Con estos verbos no se usa el Perfekt: se dice «Ich konnte nicht kommen», no «Ich habe nicht kommen können».",
-      "En los tres modales se pierde la diéresis (ä, ö, ü) y se agrega «-te»: «müssen» → «musste». El otro verbo queda en infinitivo al final: «Ich musste arbeiten».",
+      "Para disculparte y dar razones vas a usar el pasado corto (Präteritum) de cinco verbos: «können» → «konnte», «müssen» → «musste», «wollen» → «wollte», «sein» → «war» y «haben» → «hatte». Con estos verbos, al hablar se prefiere el pasado corto y no el Perfekt: «Ich konnte nicht kommen» (no pude venir).",
+      "Los tres modales agregan «-te», y «können» y «müssen» además pierden la diéresis: «müssen» → «musste», «wollen» → «wollte». El otro verbo queda en infinitivo al final: «Ich musste arbeiten».",
       "Para preguntar «¿por qué?» se usa «warum». Y «Es tut mir leid» es la frase fija para decir «lo siento».",
     ],
     summary: [

@@ -108,7 +108,7 @@ const U = [
       { kind: "dictation", de: "Ich rufe dich später an", es: "Te llamo más tarde" },
       { kind: "speak", de: "Ich verstehe dich nicht gut", es: "No te entiendo bien" },
     ], "Por teléfono", "Dos personas hablan", [
-      ["m", "Tom", "Guten Tag. Kann ich bitte Frau Beck sprechen?", "Buen día. ¿Puedo hablar con la señora Beck, por favor?"],
+      ["m", "Tom", "Hallo Anna, hier ist Tom. Kann ich bitte Frau Beck sprechen?", "Hola, Anna, habla Tom. ¿Puedo hablar con la señora Beck, por favor?"],
       ["f", "Anna", "Sie ist gerade nicht da. Sie ruft dich später an.", "Ella no está en este momento. Te llama más tarde."],
       ["f", "Anna", "Wie ist deine Nummer?", "¿Cuál es tu número?"],
       ["m", "Tom", "Null, eins, fünf, zwei.", "Cero, uno, cinco, dos."],

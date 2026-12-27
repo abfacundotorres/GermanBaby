@@ -182,7 +182,7 @@ const P: Record<string, Lesson> = {
   ], [
     ch("¿Para cuántas personas es la mesa?", ["Seis", "Dos", "Cuatro", "Diez"], "«sechs Personen»"),
     ch("¿A qué hora llegan?", ["A las ocho y media", "A las seis", "A las diez", "A mediodía"], "«halb neun»"),
-    tf("La mozo no encuentra la reserva.", false, "«ich sehe es»"),
+    tf("La moza no encuentra la reserva.", false, "«ich sehe es»"),
   ]),
   "umzug-a2": practice("mudanza", "Repasar la mudanza con situaciones nuevas.", [
     pcz("Wir ziehen nächste Woche ___.", "Nos mudamos la semana próxima.", ["um", "ab", "an", "zu"], "um", "«umziehen»."),
@@ -348,7 +348,7 @@ const T: Record<string, Lesson> = {
   ], [
     ch("¿Cuál es el plato del día?", ["Pescado", "Carne", "Sopa", "Pasta"], "«Fisch»"),
     ch("¿Dónde se sienta el cliente habitual?", ["Junto a la ventana", "En la barra", "Afuera", "En la cocina"], "«am Fenster»"),
-    tf("La mozo se va sin llevar la comida.", false, "«bringe ich das Essen»"),
+    tf("La moza se va sin llevar la comida.", false, "«bringe ich das Essen»"),
   ]),
   "umzug-a2": thema("palabras de mudanza", "🧰", "Sumar palabras de mudanza.", ["Estas palabras aparecen al mudarse."], ["Mudanza."], [
     w("der Umzugstermin", "la fecha de la mudanza", "📮", "Der Umzugstermin ist am dreißigsten Juni.", "La fecha de la mudanza es el treinta de junio."),

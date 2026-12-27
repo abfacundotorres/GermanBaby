@@ -76,7 +76,7 @@ export const PRACTICE2_A1: Record<string, Lesson> = {
     "Repasar pedidos con einen / ein / eine y preguntar el precio.",
     [
       cz("Ich möchte ___ Tee.", "Quiero un té.", ["einen", "ein", "eine", "einem"], "einen", "«der Tee» es masculino: «einen»."),
-      cz("Ich möchte ___ Brötchen.", "Quiero un pan.", ["ein", "einen", "eine", "einem"], "ein", "«das Brötchen» es neutro: «ein»."),
+      cz("Ich möchte ___ Brötchen.", "Quiero un pancito.", ["ein", "einen", "eine", "einem"], "ein", "«das Brötchen» es neutro: «ein»."),
       cz("Ich möchte ___ Limonade.", "Quiero una limonada.", ["eine", "einen", "ein", "einem"], "eine", "«die Limonade» es femenino: «eine»."),
       qz("¿Cómo pedís la cuenta?", ["Die Rechnung, bitte", "Ich möchte Kaffee", "Guten Tag", "Sonst noch etwas?"], "Die Rechnung, bitte", "Se dice «Die Rechnung, bitte»."),
       { kind: "build", es: "Quiero una limonada", answer: "Ich möchte eine Limonade", extra: ["einen", "ein"] },
@@ -91,13 +91,13 @@ export const PRACTICE2_A1: Record<string, Lesson> = {
     [
       ["f", "Gast", "Guten Tag! Ich möchte eine Limonade, bitte.", "¡Buenas tardes! Quiero una limonada, por favor."],
       ["m", "Kellner", "Gern. Sonst noch etwas?", "Con gusto. ¿Algo más?"],
-      ["f", "Gast", "Ein Brötchen, bitte. Was kostet das?", "Un pan, por favor. ¿Cuánto cuesta?"],
+      ["f", "Gast", "Ein Brötchen, bitte. Was kostet das?", "Un pancito, por favor. ¿Cuánto cuesta?"],
       ["m", "Kellner", "Das macht vier Euro.", "Son cuatro euros."],
       ["f", "Gast", "Danke!", "¡Gracias!"],
     ],
     [
       { type: "choice", q: "¿Qué toma la clienta?", options: ["Una limonada", "Un café", "Un té", "Un agua"], answer: "Una limonada", why: "«eine Limonade»." },
-      { type: "choice", q: "¿Qué más pide?", options: ["Un pan", "Una torta", "Un té", "Un agua"], answer: "Un pan", why: "«ein Brötchen»." },
+      { type: "choice", q: "¿Qué más pide?", options: ["Un pancito", "Una torta", "Un té", "Un agua"], answer: "Un pancito", why: "«ein Brötchen»." },
       { type: "fill", q: "¿Cuántos euros cuesta todo?", answers: ["4", "vier"], hint: "un número", why: "«vier Euro»." },
     ],
   ),

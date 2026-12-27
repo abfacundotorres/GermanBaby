@@ -1,6 +1,7 @@
 // Fusión de dos copias del progreso (por ejemplo, el celular y la nube) sin perder nada.
-// Solo importa tipos: se puede probar con `npm test`.
+// Lógica pura: se puede probar con `npm test`.
 
+import { isTaught } from "./curriculum.ts";
 import type { Mistake, Progress } from "./progress";
 
 export const isPristine = (p: Progress) =>
@@ -48,6 +49,11 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
     const nv = n.srs[de];
     if (nv && (ov.last ?? "") > (nv.last ?? "")) out.srs[de] = structuredClone(ov);
   }
+
+  // Frases propias: por frase, el último cambio. Las borradas también salen del repaso.
+  out.own = structuredClone(o.own ?? {});
+  for (const [de, v] of Object.entries(n.own ?? {})) if (!out.own[de] || v.at >= out.own[de].at) out.own[de] = structuredClone(v);
+  for (const [de, v] of Object.entries(out.own)) if (v.off && !isTaught(de)) delete out.srs[de];
 
   // Racha: la copia con el último día más reciente; a igual día, la más larga.
   const la = a.streak.lastDate ?? "";

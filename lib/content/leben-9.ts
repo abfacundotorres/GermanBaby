@@ -275,7 +275,7 @@ const P: Record<string, Lesson> = {
     pcz("Gute ___!", "¡Que te mejores!", ["Besserung", "Reise", "Nacht", "Fahrt"], "Besserung", "Deseo."),
     qz("¿Qué significa «Mir ist schlecht»?", ["me siento mal", "tengo hambre", "estoy feliz", "tengo frío"], "me siento mal", "Náuseas."),
     { kind: "build", es: "¿Cuántas veces tengo que tomarlo?", answer: "Wie oft muss ich das nehmen", extra: ["Seit", "wann", "Termin"] },
-    { kind: "write", es: "Decí que estás resfriado.", references: ["Ich bin erkältet", "Ich bin krank"] },
+    { kind: "write", es: "Decí que estás resfriado.", references: ["Ich bin erkältet", "Ich habe eine Erkältung"] },
     { kind: "dictation", de: "Brauche ich ein Rezept", es: "¿Necesito receta?" },
     { kind: "speak", de: "Ich brauche einen Termin", es: "Necesito un turno" },
   ], "En el consultorio", "Un paciente habla con el médico", [

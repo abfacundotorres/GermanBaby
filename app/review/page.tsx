@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { buildReviewSession, isRecognition } from "@/lib/session";
 import { dueItems, getProgress, markDid, nextReview, openMistakes, todayQuota, reviewItem, spreadReviewBacklog, useProgress } from "@/lib/progress";
+import { ownVocab } from "@/lib/prepare";
 import { LessonPlayer } from "@/components/LessonPlayer";
 
 export default function ReviewPage() {
@@ -23,7 +24,7 @@ export default function ReviewPage() {
           Las palabras que sabés bien vuelven cada vez más espaciadas (1, 3, 7, 16, 35, 80 y 180 días). Las que fallás vuelven hoy mismo. Al principio alcanza con reconocerlas; desde la tercera vez hay que escribirlas o decirlas de memoria.
         </p>
         {due.length ? (
-          <button className="btn btn-primary btn-block" onClick={() => setSteps(buildReviewSession(batch, p.srs))}>
+          <button className="btn btn-primary btn-block" onClick={() => setSteps(buildReviewSession(batch, p.srs, 20, ownVocab(p.own)))}>
             Repasar {batch.length} palabra{batch.length === 1 ? "" : "s"}
           </button>
         ) : (

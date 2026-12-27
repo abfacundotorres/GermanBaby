@@ -2,6 +2,7 @@
 // genera ejercicios automáticos de opción múltiple y escucha) y ejercicios
 // escritos a mano (armar frases, hablar, traducir, dictado).
 
+import { CORE_VOCAB } from "./content/core-vocab.ts";
 import type { MistakeCategory } from "./mistakes.ts";
 import type { Level } from "./level.ts";
 import { TOPIC_GATE, TRUNK_IDS } from "./trunk.ts";
@@ -491,6 +492,10 @@ export const BONUS_PREV: Record<string, string> = Object.fromEntries(
     }),
   ),
 );
+
+const TAUGHT = new Set<string>([...UNITS.flatMap((u) => u.lessons.flatMap((l) => l.vocab.map((v) => v.de))), ...CORE_VOCAB.map((v) => v.de)]);
+/** La palabra o frase viene en alguna lección o en el entrenador. */
+export const isTaught = (de: string) => TAUGHT.has(de);
 
 export const ALL_VOCAB: (Vocab & { unitId: string })[] = UNITS.flatMap((u) =>
   u.lessons.flatMap((l) => l.vocab.map((v) => ({ ...v, unitId: u.id }))),
